@@ -1,0 +1,706 @@
+{
+ "ma_ca": "MT-0134",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_tha_nguyen_phat_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng, lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Đào Thị Nga",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Hưu trí (nguyên nhân viên thư viện)",
+  "can_nang": 49,
+  "chieu_cao": 151,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Con gái Phương gọi bà là 'mẹ', xưng 'con'.",
+  "tinh_cach": "Chỉn chu, hiền, hay lo xa, quen đọc tin trên điện thoại con cho mượn. Nói nhỏ nhẹ, hạ thấp triệu chứng vì không muốn làm phiền con. Sợ kim tiêm và sợ 'vào viện là khó ra'. Hiểu biết y khoa vừa phải nhưng hay hiểu sai từ bài đọc trên mạng.",
+  "kieu_nhieu": "Tự uống thuốc 5 ngày trước khi đến: hỏi chung 'đang uống thuốc gì' chỉ kể viên thuốc huyết áp màu trắng uống buổi sáng. Chỉ kể thuốc cảm và thuốc xương khớp mua ở nhà thuốc khi bác sĩ hỏi cụ thể thuốc tự mua, thuốc cảm, thuốc giảm đau hay 'mấy ngày nay có uống thêm gì'; không nhớ tên thuốc nào (chỉ nhớ màu, hình viên). Bà cũng chỉ kể chuyện tức ngực và nằm gối cao khi được hỏi riêng về ngực, hơi thở.",
+  "nguoi_nha": "Con gái Phương, 52 tuổi, nhân viên văn phòng, sống chung, đưa bà đi khám bằng taxi. Lo cho mẹ, nói nhanh. Biết: số đo huyết áp ở nhà mấy hôm nay, bà ho và sổ mũi vì rét. KHÔNG biết tên thuốc huyết áp (bà tự đi mua), không biết bà uống thuốc cảm, thuốc xương, cũng không biết bà bỏ thuốc huyết áp. Trả lời khi bác sĩ hỏi về số đo ở nhà, đường đi lại, ai ở nhà với bà.",
+  "ten_nguoi_nha": "Chị Phương (con gái)",
+  "ngoai_hinh": {
+   "da": "#d9b08c",
+   "toc": "#d8d8d6",
+   "kieuToc": "bui",
+   "ao": "#6f4f6b",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d9a982",
+    "toc": "#1c1512",
+    "kieuToc": "dai",
+    "ao": "#3d5a73",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nặng đầu, huyết áp cao, sợ đột quỵ vì trời rét",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đào Thị Nga, 78 tuổi, hưu trí, con gái Phương đưa đến vì nặng đầu mấy ngày nay, đo huyết áp ở nhà thấy cao, đang đợt trời rét đậm. Bà nói tối qua đọc trên điện thoại bài 'trời lạnh dễ đột quỵ' nên lo, xin khám. Sinh hiệu: HA 214/116 mmHg, mạch 76 l/p, nhiệt 36,8 °C, nhịp thở 20 l/p, SpO₂ 96%, cân nặng 49 kg, BMI 21,5.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Nga nhận thuốc rồi về nhà với con gái, HA vẫn trên 200/110 mmHg, hai cơn tức ngực khi gắng sức chưa được loại trừ thiếu máu cơ tim cấp vì chưa có troponin hay điện tim lặp lại (QĐ 5904 Phần 3 mục D.1: HA ≥ 180/110 kèm đau thắt ngực phải chuyển khẩn; ESC 2024 Bảng khuyến cáo 6). Tối đó bà tức ngực lại, hai mẹ con hoảng sợ gọi taxi vào cấp cứu giữa đêm, không có giấy chuyển viện lẫn lời bàn giao nên tuyến trên phải làm lại từ đầu; bà càng tin rằng 'đi khám cũng chẳng ai lo cho mình'.",
+    "theo_doi": "Bà Nga ngồi lại phòng khám theo dõi vài giờ, được cho thêm thuốc hạ áp liều lặp lại tới khi HA xuống dưới 160 mmHg rồi cho về. Hạ áp nhanh, không kiểm soát ở người 78 tuổi tăng huyết áp lâu năm có thể làm giảm tưới máu não và tim do mất tự điều hòa (ESC 2024 mục 10.1.2; AHA/ACC 2025 mục 6.2), trong khi phòng khám không có troponin, theo dõi điện tim liên tục hay siêu âm tim. Cơn tức ngực không được giải thích, bà về nhà vẫn sợ hơn trước."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy hôm nay tôi nặng đầu, con đo thấy huyết áp cao lắm. Tôi đọc trên mạng nói trời lạnh dễ bị tai biến, tôi sợ quá. Bác sĩ cho tôi thuốc hạ huyết áp mạnh uống cho yên tâm, đừng bắt tôi nằm viện nhé.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "214/116",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nặng đầu vùng gáy, hơi choáng khi đứng dậy nhanh, từ 3 ngày nay. Con gái đo HA ở nhà thấy cao. Bà lo vì tối qua đọc bài 'trời lạnh dễ đột quỵ' trên điện thoại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "tien_su_tha",
+     "noi_dung": "Tăng huyết áp khoảng 8 năm. Uống 'viên thuốc huyết áp màu trắng, nhỏ, tròn' 1 viên mỗi sáng do nhà thuốc đầu ngõ đưa vỉ cắt, bà không nhớ tên, không giữ hộp. Không đái tháo đường, chưa từng bị đột quỵ hay nhồi máu cơ tim. Hai năm nay chưa xét nghiệm máu hay thử nước tiểu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử THA, thuốc nền không rõ tên"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Từ 5 ngày nay trời rét đậm 12–14 °C, bà sổ mũi, nghẹt mũi, ho nhẹ; hai gối đau nhiều hơn khi lạnh. Mấy hôm nay ăn mặn hơn (dưa muối, cá kho) vì trời lạnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: đợt rét, ăn mặn"
+    },
+    {
+     "id": "tu_uong",
+     "noi_dung": "Năm ngày nay bà tự mua ở nhà thuốc: viên nang cảm cúm 'thông mũi' (vỏ xanh trắng) 2 viên × 3 lần/ngày, và viên 'giảm đau xương khớp' màu vàng, tròn, 1 viên × 2 lần/ngày. Không nhớ tên, vỉ đã bỏ. Từ 3 hôm nay bà bỏ luôn viên thuốc huyết áp vì 'uống nhiều thuốc sợ quá liều', lại nghĩ 'thuốc cảm, thuốc xương không liên quan huyết áp'.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì bà chỉ kể viên thuốc huyết áp. Chỉ kể khi bác sĩ hỏi cụ thể thuốc tự mua, thuốc cảm, thuốc giảm đau, thuốc xương khớp, hoặc 'mấy ngày nay có uống thêm gì'; hỏi 'còn uống thuốc huyết áp không' thì bà mới nhận bỏ 3 hôm.",
+     "y": "Thuốc tự mua nghi chứa thuốc co mạch thông mũi và NSAID, tự bỏ thuốc nền"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Máy đo của con gái: trước kia 140–150/80; 3 ngày nay 190–210/100–112. Chưa từng thấy mức này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến HA tại nhà"
+    },
+    {
+     "id": "tuc_nguc",
+     "noi_dung": "Hai ngày nay có 2 lần tức nặng giữa ngực khi leo cầu thang một tầng và khi bê nồi nước, kèm hụt hơi, kéo dài chừng 5 phút, nghỉ thì hết. Không đau lan tay hay hàm, không vã mồ hôi. Hiện giờ không đau ngực. Không nằm gối cao, không khó thở ban đêm.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng về ngực, hơi thở, leo cầu thang hoặc gắng sức. Hỏi chung 'còn khó chịu gì nữa không' thì bà chỉ nói nặng đầu.",
+     "y": "Đau thắt ngực khi gắng sức: dấu hiệu cờ đỏ"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không nhìn mờ, không nói khó, không méo miệng, không yếu hay tê tay chân, không nôn, không co giật. Tiểu bình thường, không giảm lượng nước tiểu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ dấu thần kinh, thận, nhìn"
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Khi bác sĩ đề nghị xét nghiệm máu, bà từ chối cả lấy máu tĩnh mạch lẫn chích đầu ngón tay: lần trước tay bầm tím cả tuần, đọc trên mạng 'người già mất máu thêm yếu', lo tốn tiền. Bà đồng ý điện tim, chụp X-quang ngực, thử nước tiểu. Nếu bị ép thì im lặng, đòi về. Được giải thích rõ vì sao cần và có con gái khuyên thì dịu lại; bà nói sẽ chịu lấy máu ở bệnh viện nếu 'chỉ lấy một lần'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ràng buộc: từ chối xét nghiệm máu, phần bà chấp nhận"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật: đêm qua đọc bài trên mạng 'trời rét làm vỡ mạch máu não, nửa người bất động', nhớ bà bạn cùng khu bị liệt sau một đợt rét. Bà muốn 'thuốc mạnh uống cho yên tâm' và rất sợ nằm viện ('vào viện là khó ra, con gái nghỉ làm vất vả').",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà lo điều gì nhất, sợ gì, đã đọc hay nghe gì, hoặc khi bác sĩ đề nghị chuyển viện thì bà phản đối và mới nói lý do.",
+     "y": "Động cơ thật: sợ đột quỵ, sợ nằm viện"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Tay phải 214/116, tay trái 210/114 mmHg (ngồi nghỉ 5 phút, đo hai lần cách 2 phút). Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút 212/114; sau đứng 3 phút 204/112 mmHg, hơi choáng nhẹ, không tụt huyết áp tư thế (ngưỡng ≥ 20/10 mmHg).",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, hơi lo lắng, nói đủ câu. BMI 21,5 kg/m². Không tím, không vã mồ hôi, không phù mặt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p. Mỏm tim khoang liên sườn V, ngoài đường trung đòn trái khoảng 1 cm. T1, T2 rõ, có tiếng T4, không âm thổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p. Mỏm tim khoang liên sườn V, ngoài đường trung đòn trái khoảng 1 cm.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-T4-01",
+       "chu": "T1, T2 rõ, thêm tiếng T4 cuối tâm trương, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran. Nhịp thở 20 l/p.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên. Nhịp thở 20 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng tốt, nói rõ, không méo miệng. Sức cơ 5/5 bốn chi, không lệch tay khi giơ hai tay. Phản xạ gân xương đều, Babinski âm tính, cổ mềm.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc hẹp nhẹ, dấu bắt chéo động–tĩnh mạch. Không xuất huyết, không xuất tiết bông, không phù gai thị (đèn soi cầm tay, có thể bỏ sót tổn thương nhỏ).",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù. Mạch mu chân và chày sau rõ hai bên. Hai gối lạo xạo khi gập, không nóng đỏ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Mềm, không điểm đau, gan lách không to. Không âm thổi vùng trên rốn.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi phù nề, nước mũi trong. Họng hơi đỏ, không mủ. Không hạch cổ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p, trục trái. Sokolow-Lyon 38 mm. ST chênh xuống 1 mm kèm T đảo nhẹ V5–V6 (kiểu căng thất trái). Không ST chênh lên, không block nhánh, không sóng Q bệnh lý. Không có điện tim cũ để so sánh.",
+     "ab": 1,
+     "n": "ECG 12 chuyển đạo cho mọi người THA (ESC 2024 Bảng khuyến cáo 9, I-B; QĐ 5904 Phần 1 Bước 2 mục 10). ECG kiểu căng thất trái không loại trừ thiếu máu cơ tim cấp khi đang đau thắt ngực gắng sức và chưa có troponin."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Que thử: protein 1+, hồng cầu âm tính, glucose âm tính, bạch cầu và nitrit âm tính.",
+     "ab": 1,
+     "n": "Tổng phân tích nước tiểu, tìm protein niệu thuộc xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2 mục 9). Bà chấp nhận vì không lấy máu. Protein 1+ một mẫu chưa kết luận được."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Bóng tim to nhẹ (chỉ số tim–ngực khoảng 0,54), cung động mạch chủ ngoằn nghèo. Hai phổi sáng, không đám mờ, góc sườn hoành nhọn.",
+     "ab": 1,
+     "n": "Làm vì có hụt hơi và tức ngực kèm HA rất cao (khó thở, đau ngực nằm trong triệu chứng cơn THA cấp cứu: ESC 2024 mục 10.1.1). Không thấy ứ huyết hay tràn dịch; X-quang bình thường không loại trừ thiếu máu cơ tim."
+    },
+    "uacr": {
+     "v": "a",
+     "r": "UACR 86 mg/g (tăng albumin niệu mức vừa), một mẫu.",
+     "ab": 1,
+     "n": "ESC 2024 Bảng khuyến cáo 8 (I, A): đo creatinin, eGFR và UACR cho mọi người THA. Làm từ nước tiểu nên bà chấp nhận; một mẫu, cần lặp lại."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu hôm nay, kể cả chích đầu ngón tay (lần trước bầm tím cả tuần, đọc trên mạng 'người già mất máu thêm yếu', lo tốn tiền). Đã được giải thích; ghi nhận từ chối. Không có kết quả. (Ure, creatinin, eGFR)",
+     "n": "Cần creatinin, eGFR để đánh giá tổn thương thận cấp/mạn và trước khi chọn thuốc (ESC 2024 Bảng khuyến cáo 8; QĐ 5904 Phần 1 Bước 2 mục 7, Phần 3 mục G). Ghi nhận từ chối, không bắt buộc (Luật KBCB 15/2023 Điều 13 khoản 1); đây là lý do không loại trừ được tổn thương cơ quan đích tại phòng khám."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu hôm nay, kể cả chích đầu ngón tay (lần trước bầm tím cả tuần, đọc trên mạng 'người già mất máu thêm yếu', lo tốn tiền). Đã được giải thích; ghi nhận từ chối. Không có kết quả. (Na, K, Cl)",
+     "n": "Kali nền trước khi dùng ức chế men chuyển; gợi ý nguyên nhân thứ phát (QĐ 5904 Phần 1 Bước 2 mục 7)."
+    },
+    "trop": {
+     "v": "e",
+     "r": "Bà từ chối lấy máu hôm nay, kể cả chích đầu ngón tay (lần trước bầm tím cả tuần, đọc trên mạng 'người già mất máu thêm yếu', lo tốn tiền). Đã được giải thích; ghi nhận từ chối. Không có kết quả. (Troponin)",
+     "n": "Có cơn đau thắt ngực gắng sức và ECG ST-T bất thường: phải đo troponin để loại trừ thiếu máu cơ tim cấp (ESC 2024 mục 10.1.1: đau ngực nằm trong biểu hiện của cơn THA cấp cứu). Bà chỉ đồng ý lấy máu ở bệnh viện, là một lý do để chuyển."
+    },
+    "echo": {
+     "v": "n",
+     "n": "Không thay được troponin: siêu âm tim bình thường vẫn không loại trừ thiếu máu cơ tim cấp, không đổi quyết định chuyển; làm ở tuyến trên (ESC 2024 Bảng khuyến cáo 9: siêu âm tim khi ECG bất thường hoặc có triệu chứng tim)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Không có dấu thần kinh khu trú, không nôn, tỉnh táo, nên không có chỉ định chụp tại phòng khám; tuyến trên quyết định (ESC 2024 mục 10.1.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp độ 3 (214/116 mmHg) trên nền THA nguyên phát điều trị không đều, kèm đau thắt ngực gắng sức và ECG căng thất trái: nghi có tổn thương cơ quan đích cấp, chưa loại trừ cơn THA cấp cứu và hội chứng vành cấp tại tuyến này",
+     "ok": 1,
+     "n": "HA ≥ 180/110 là độ 3 (QĐ 5904 Phần 1 Bước 3A). HA ≥ 180/110 kèm đau thắt ngực thuộc diện chuyển khẩn (QĐ 5904 Phần 3 mục D.1); ESC 2024 Bảng khuyến cáo 6: HA ≥ 180/110 phải loại trừ cơn cấp cứu. Thiếu troponin, creatinin vì bà từ chối nên không loại trừ được."
+    },
+    {
+     "t": "Yếu tố làm nặng: thuốc thông mũi và thuốc giảm đau xương khớp (nghi NSAID) tự mua, bỏ thuốc huyết áp 3 ngày, ăn mặn khi trời rét",
+     "ok": 1,
+     "n": "Thuốc thông mũi (phenylephrin, pseudoephedrin) và NSAID làm tăng HA, nên tránh (AHA/ACC 2025 Bảng 11; ESH 2023 Bảng 20). Không biết tên thuốc nên xử trí như đã có hai nhóm này."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "78 tuổi, THA 8 năm, trước đây 140–150/80, không có chỉ điểm (hạ kali chưa biết, không phù mặt, không âm thổi bụng): nghiêng nguyên phát với yếu tố ngoại sinh làm nặng. Còn nghi thì chuyển (QĐ 5904 Phần 1 Bước 4 mục A.1)."
+    },
+    {
+     "t": "Đột quỵ / xuất huyết não",
+     "n": "Không yếu liệt, không nói khó, không nôn, thần kinh bình thường (ESC 2024 mục 10.1.1: dấu thần kinh khu trú hiếm trong cơn cấp cứu và gợi ý đột quỵ). Không có chỉ định chụp ở đây."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển khẩn lên bệnh viện có troponin, theo dõi điện tim liên tục và siêu âm tim; gọi điện bàn giao với tuyến trên trước khi đi",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1: HA ≥ 180/110 kèm đau thắt ngực… phải chuyển khẩn cấp và liên hệ tuyến trên; Phần 1 Bước 4 mục A.4: nghi có biến chứng nặng. ESC 2024 Bảng khuyến cáo 6 (HA ≥ 180/110 phải loại trừ cơn cấp cứu); khi đã loại được tổn thương cấp thì chỉnh thuốc uống ngoại trú (AHA/ACC 2025 mục 6.2). Điều kiện đó chưa có hôm nay: triệu chứng thiếu máu cơ tim, ECG bất thường, thiếu troponin."
+    },
+    {
+     "t": "Ghi nhận từ chối lấy máu: hỏi lý do, giải thích từng xét nghiệm để làm gì, ghi hồ sơ (cam kết sau tư vấn), nhận phần bà chấp nhận (ECG, nước tiểu, X-quang); nói rõ phần còn thiếu chỉ làm được ở bệnh viện",
+     "v": "c",
+     "n": "Luật KBCB 15/2023 Điều 13 khoản 1: được từ chối nhưng phải cam kết bằng văn bản sau tư vấn; Điều 11 khoản 1. Luật nêu từ chối khám chữa bệnh nói chung, áp dụng cho từng xét nghiệm là cách làm thận trọng."
+    },
+    {
+     "t": "Cho 1 liều thuốc hạ áp uống sẵn có (amlodipin 5 mg), không hạ áp nhanh",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1: dùng thuốc hạ áp có sẵn nếu không chống chỉ định; amlodipin khởi đầu 5 mg (Phần 3 mục G). Hạ áp quá nhanh, không kiểm soát không khuyến cáo (ESC 2024 mục 10.1.2)."
+    },
+    {
+     "t": "Không để bà tự đi taxi một mình với con: dùng xe cấp cứu hoặc xe của cơ sở có nhân viên đi kèm, con gái đi theo, mang hết thuốc bà đang có",
+     "v": "c",
+     "n": "Người bệnh có triệu chứng tim, HA rất cao, nên vận chuyển an toàn là một phần của chuyển khẩn (QĐ 5904 Phần 3 mục D.1). Chi tiết phương tiện không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bàn giao bằng điện thoại và giấy chuyển viện: HA từng lần, cơn đau ngực gắng sức, ECG, X-quang, thuốc đã uống và việc đã làm, ghi nhận từ chối lấy máu",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1: liên hệ tuyến trên để được hướng dẫn thêm. Khuôn bàn giao không có trong tài liệu đã tải; nêu đủ dữ kiện để tuyến trên không làm lại từ đầu."
+    },
+    {
+     "t": "Ngưng ngay thuốc cảm thông mũi và thuốc xương khớp tự mua; không tự mua thêm thuốc nào trên đường đi",
+     "v": "c",
+     "n": "AHA/ACC 2025 Bảng 11: thuốc thông mũi tránh khi THA nặng hoặc không kiểm soát; tránh NSAID toàn thân khi có thể. ESH 2023 Bảng 20: thuốc thông mũi gây tăng HA kéo dài, phụ thuộc liều."
+    },
+    {
+     "t": "Giải đáp nỗi lo thật (sợ đột quỵ, sợ vào viện khó ra): nói đi để loại trừ biến chứng, dự kiến chỉ lấy máu một lần, được chỉnh thuốc uống rồi về",
+     "v": "c",
+     "n": "Người bệnh hiểu lý do và được trả lời nỗi sợ sẽ đồng ý đi; kỹ năng giao tiếp, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hạ áp tiêm hoặc nhiều thuốc lặp lại tại phòng khám để HA xuống dưới 160 mmHg rồi cho về",
+     "v": "w",
+     "n": "Hạ áp nhanh, không kiểm soát ở người THA lâu năm có thể gây giảm tưới máu cơ quan (ESC 2024 mục 10.1.2; AHA/ACC 2025 mục 6.2); phòng khám không theo dõi liên tục."
+    },
+    {
+     "t": "Cho thuốc uống, hẹn tái khám 1 tuần, không chuyển",
+     "v": "w",
+     "n": "Chưa loại trừ tổn thương cơ quan đích cấp (đau thắt ngực, ECG bất thường, thiếu troponin): AHA/ACC 2025 mục 6.2 chỉ cho xử trí ngoại trú khi không có tổn thương cấp; QĐ 5904 Phần 3 mục D.1 yêu cầu chuyển khẩn."
+    },
+    {
+     "t": "Nifedipin tác dụng nhanh (uống hoặc ngậm dưới lưỡi) để hạ áp ngay",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh vì hạ HA mạnh, khó kiểm soát."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp độ 3 (214/116 mmHg), nền THA nguyên phát 8 năm, điều trị không đều",
+     "Nghi tổn thương cơ quan đích cấp: đau thắt ngực gắng sức hai lần, ECG ST chênh xuống và T đảo V5–V6 (căng thất trái), chưa loại trừ cơn THA cấp cứu và hội chứng vành cấp",
+     "Yếu tố làm nặng: thuốc thông mũi và thuốc giảm đau xương khớp tự mua 5 ngày, bỏ thuốc huyết áp 3 ngày, ăn mặn trong đợt rét",
+     "Tổn thương cơ quan đích mạn nghi có: dày thất trái trên ECG, protein niệu 1+ (UACR 86 mg/g, một mẫu), động mạch võng mạc hẹp",
+     "Từ chối lấy máu: ghi nhận, không phải lý do để không chăm sóc"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: lý do khám → tiền sử THA và thuốc nền (bà không nhớ tên) → yếu tố khởi phát (rét, ăn mặn) → HỎI CỤ THỂ thuốc tự mua, thuốc cảm, thuốc xương khớp → hỏi riêng ngực, hơi thở, thần kinh, mắt, nước tiểu → hỏi nỗi lo thật và lý do từ chối xét nghiệm. Hỏi chung 'đang uống thuốc gì' sẽ bỏ sót thuốc thông mũi, NSAID và việc bỏ thuốc nền.",
+     "Phân độ: HA 214/116 là độ 3 (≥ 180/110, QĐ 5904 Phần 1 Bước 3A). Hai tay chênh dưới 10 mmHg, đo đúng quy trình sau nghỉ 5 phút.",
+     "Điểm quyết định: HA ≥ 180/110 phải loại trừ cơn THA cấp cứu (ESC 2024 Bảng khuyến cáo 6). Cơn cấp cứu là HA ≥ 180/110 kèm tổn thương cơ quan đích cấp, biểu hiện có thể là đau đầu, rối loạn thị giác, đau ngực, khó thở, choáng, dấu thần kinh (ESC 2024 mục 10.1.1). Ở bà có đau thắt ngực khi gắng sức hai lần và ECG ST-T bất thường, nhưng bà chỉ kể khi được hỏi riêng; nặng đầu là điều bà tự nói.",
+     "Cờ đỏ theo QĐ 5904 Phần 3 mục D.1: HA ≥ 200/120, hoặc ≥ 180/110 kèm đau thắt ngực, đau đầu dữ dội, nhìn mờ, đi tiểu giảm, lơ mơ, dấu thần kinh, dấu suy tim: chuyển khẩn cấp. Bà thỏa 'HA ≥ 200/120' và 'đau thắt ngực'.",
+     "Vì sao chưa loại trừ được ở đây: tiêu chuẩn đã có (ECG, nước tiểu, X-quang) không đủ; thiếu troponin, creatinin, kali do bà từ chối, và phòng khám không theo dõi điện tim liên tục hay siêu âm tim. Luật KBCB 15/2023 Điều 13 khoản 1 cho phép từ chối nhưng phải cam kết sau tư vấn; từ chối của bà không làm giảm nguy cơ, nên phải chuyển nơi làm được.",
+     "Nếu đã loại trừ tổn thương cơ quan đích cấp và theo dõi sát được thì HA rất cao vẫn chỉnh bằng thuốc uống ngoại trú (AHA/ACC 2025 mục 6.2); đó là hai tiêu chuẩn khác nhau, không phải ai cũng phải nằm viện. Hôm nay điều kiện đó chưa có.",
+     "THA thứ phát: tuổi 78, THA 8 năm, trước đây 140–150/80, có yếu tố ngoại sinh rõ (thuốc thông mũi, NSAID, bỏ thuốc nền) nên nghiêng THA nguyên phát làm nặng; tầm soát thứ phát chuyên sâu để sau khi ổn định (ESC 2024: aldosterone IIa; AHA/ACC 2025 mục 3.2.3.1).",
+     "Thuốc thông mũi và NSAID làm tăng HA, NSAID còn làm giảm tác dụng thuốc hạ áp: AHA/ACC 2025 Bảng 11 (tránh thông mũi khi THA nặng hoặc không kiểm soát; tránh NSAID toàn thân khi có thể); ESH 2023 Bảng 20 (thông mũi: tăng HA kéo dài, phụ thuộc liều). Tên thuốc không biết nên coi như đã dùng cả hai nhóm."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển khẩn (QĐ 5904 Phần 3 mục D.1; Phần 1 Bước 4 mục A.4), đưa đi bằng phương tiện có nhân viên đi kèm, con gái đi theo. Bàn giao qua điện thoại và giấy chuyển viện đủ dữ kiện để tuyến trên không làm lại. Tài liệu đã tải không nêu chi tiết phương tiện hay khuôn bàn giao.",
+     "Trước khi đi: 1 viên amlodipin 5 mg (QĐ 5904 Phần 3 mục G); không nifedipin nhanh (Phần 3 mục D.1); không hạ nhanh (ESC 2024 mục 10.1.2). Ngưng ngay thuốc thông mũi và thuốc xương khớp.",
+     "Từ chối lấy máu: tôn trọng, ghi hồ sơ, dùng phương án B (ECG, nước tiểu, X-quang), hỏi lý do, giải thích để bà đồng ý lấy máu một lần ở bệnh viện (Luật KBCB 15/2023 Điều 13 khoản 1).",
+     "Giải đáp nỗi sợ: nói rõ chuyển để loại trừ biến chứng, không phải vì bệnh chắc chắn nặng; dự kiến chỉ lấy máu một lần; khả năng cao ra viện với thuốc uống. Bà từ chối vì sợ vào viện khó ra, nên lý do cụ thể quan trọng hơn mệnh lệnh."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 viên",
+      "duong": "Uống",
+      "thoi_diem": "Một liều trước khi lên xe",
+      "so_ngay": "Một liều; tuyến trên quyết định thuốc tiếp",
+      "ghi_chu": "Thuốc hạ áp sẵn có, liều khởi đầu amlodipin 5 mg (QĐ 5904 Phần 3 mục G, mục D.1). Không dùng nifedipin tác dụng nhanh (Phần 3 mục D.1). Không cho thêm liều để hạ nhanh (ESC 2024 mục 10.1.2)."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay bệnh viện theo giấy chuyển viện, không tự về nhà trước; con Phương đi cùng và mang tất cả thuốc đang có (vỉ thuốc huyết áp, thuốc cảm, thuốc xương khớp, kể cả vỏ) cho bác sĩ tuyến trên xem.",
+     "Không uống thêm thuốc cảm thông mũi và thuốc xương khớp; không tự mua thuốc trên đường đi (AHA/ACC 2025 Bảng 11).",
+     "Trên đường đi có đau ngực, khó thở, nhìn mờ, yếu tay chân, nói khó, lơ mơ thì gọi xe cấp cứu ngay (QĐ 5904 Phần 3 mục D.1).",
+     "Nói với bác sĩ tuyến trên về việc bà không muốn lấy máu nhiều lần: xin lấy gộp một lần, hẹn thông tin cho con gái.",
+     "Tôi đã ghi nhận bà từ chối lấy máu ở đây và bà đã ký cam kết sau khi nghe giải thích (Luật KBCB 15/2023 Điều 13 khoản 1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 10 ngày",
+   "tiep_don": "Bà Nga tái khám sau 10 ngày, con gái Phương đưa đi, mang giấy ra viện của bệnh viện tỉnh (bà nằm 3 ngày) và hai vỉ thuốc mới. Bà nói hết nặng đầu, hết tức ngực, 'khỏe như chưa có chuyện gì'. Sinh hiệu: HA 132/74 mmHg, mạch 70 l/p, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 97%, cân nặng 49 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà Nga bị gửi lại bệnh viện tỉnh 'kiểm tra lại cho chắc' dù HA 132/74 mmHg, hết triệu chứng và bệnh viện đã loại trừ tổn thương cơ quan đích cấp. Bà mất thêm một ngày, lại bị đề nghị lấy máu, đúng điều bà sợ nhất, mà việc tiếp theo cần làm (đo HA tại nhà, hẹn kiểm tra creatinin, kali sau 2–4 tuần) làm được tại phòng khám (AHA/ACC 2025 mục 5.2.9; QĐ 5904 Phần 1 Bước 2 mục 3). Bà dễ ngại tái khám và bỏ thuốc.",
+    "nhap_vien": "Bà Nga bị giữ lại nhập viện theo dõi HA dù đã ổn định và không có triệu chứng. Nằm viện thêm ngày không giúp ích, trong khi bà vốn sợ 'vào viện khó ra', tốn kém cho con gái, và nỗi lo thật (uống thuốc suốt đời có hại thận không, có tốn tiền không) vẫn chưa được trả lời nên bà dễ tự ý bớt thuốc khi về (ESC 2024 mục 9.3.4 (I, A): duy trì điều trị lâu dài nếu dung nạp tốt)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi khỏe lắm rồi, hết nặng đầu, hết tức ngực. Huyết áp đo ở nhà cũng bình thường. Vậy tôi có phải uống thuốc mãi không? Tôi định uống cách ngày cho đỡ hại thận, bác sĩ thấy sao?",
+   "sinh_hieu": {
+    "mach": 70,
+    "ha": "132/74",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do2",
+     "noi_dung": "Hết nặng đầu và tức ngực từ ngày thứ 2 ở bệnh viện. HA tại nhà sáng 125–135/70–78, tối 120–130/70. Đến để xin thuốc và hỏi có phải uống mãi không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, diễn tiến sau chuyển tuyến"
+    },
+    {
+     "id": "giay_ra_vien",
+     "noi_dung": "Giấy ra viện: THA nguyên phát độ 3, đợt tăng do thuốc thông mũi, NSAID và bỏ thuốc; không có tổn thương cơ quan đích cấp. Troponin lấy hai lần đều âm tính; điện tim không thay đổi động học; X-quang ngực không ứ huyết; siêu âm tim dày thất trái, EF 62%, không rối loạn vận động vùng. Creatinin 84 µmol/L, eGFR 61, K 4,2 mmol/L, glucose 5,6 mmol/L, LDL-C 3,3 mmol/L. Hạ HA từ từ bằng thuốc uống. Ra viện với amlodipin 5 mg và perindopril 5 mg, mỗi loại 1 viên buổi sáng; dặn kiểm tra lại creatinin và kali sau 2–4 tuần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả tuyến trên: loại trừ cơn cấp cứu, thuốc mới"
+    },
+    {
+     "id": "tuan_thu2",
+     "noi_dung": "Uống đều 2 viên mỗi sáng sau ăn, chưa quên ngày nào, con gái chia sẵn vào hộp. Đã bỏ hẳn thuốc cảm và thuốc xương khớp. Còn đau gối thì uống 1 viên paracetamol 500 mg khi đau, khoảng 2 viên mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, thuốc cũ đã bỏ, thuốc giảm đau"
+    },
+    {
+     "id": "ha_dung",
+     "noi_dung": "Thỉnh thoảng hơi choáng khi đứng dậy nhanh buổi sáng, vài giây là hết. Không ngã, không ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hạ HA tư thế sau tăng thuốc ở người 78 tuổi"
+    },
+    {
+     "id": "muon_ngung",
+     "noi_dung": "Bà định uống cách ngày hoặc bỏ perindopril vì bà hàng xóm nói thuốc huyết áp hại thận, đọc trên mạng 'uống thuốc huyết áp phải uống cả đời'. Bà sợ uống suốt đời vừa tốn tiền vừa hại thận; HA đã bình thường nên nghĩ có thể bớt.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà nghĩ gì về uống thuốc lâu dài, còn lo điều gì khi uống thuốc, hoặc có định tự bớt thuốc không. Hỏi chung 'có uống đều không' thì bà đáp 'uống đều'.",
+     "y": "Ý định tự giảm thuốc và nỗi lo thật"
+    },
+    {
+     "id": "tu_choi_xn2",
+     "noi_dung": "Bà vẫn ngại lấy máu: ở bệnh viện bị lấy hai lần, mệt cả ngày. Bà đồng ý lấy máu một lần ở phòng khám nếu được báo trước ngày và biết lấy để làm gì, có con gái đi cùng. Hôm nay không muốn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ràng buộc: vẫn từ chối lấy máu hôm nay, đồng ý lần sau"
+    },
+    {
+     "id": "khong_trieu_chung",
+     "noi_dung": "Không ho, không phù chân, không khó thở, không tức ngực, không nhìn mờ, không yếu liệt. Ăn nhạt hơn từ khi ra viện, con gái nấu riêng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co2",
+     "noi_dung": "Lý do thật (còn nguyên): sợ phải uống thuốc suốt đời gây hại thận và tốn kém; sợ lại bị 'tai biến' như bà bạn. Muốn nghe bác sĩ nói chắc chắn.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà còn lo gì, hoặc khi bác sĩ giải thích mà bà chưa yên tâm.",
+     "y": "Nỗi lo thật cần được trả lời"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Tay phải 132/74, tay trái 130/74 mmHg (ngồi nghỉ 5 phút, đo hai lần).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Ngồi/nằm 5 phút 134/74; sau đứng 1 phút 126/72, sau đứng 3 phút 128/74 mmHg, hơi choáng thoáng qua. Hạ dưới ngưỡng 20/10 mmHg: không có hạ HA tư thế.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, vui, đi lại nhanh nhẹn. BMI 21,5 kg/m². Không phù.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 70 l/p, T1, T2 rõ, không âm thổi, không T3 hay T4.",
+     "k": 0,
+     "hien": "Tim đều, tần số 70 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3, không T4."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran. Nhịp thở 16 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên. Nhịp thở 16 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù hai chân, mạch mu chân rõ. Hai gối lạo xạo khi gập, không nóng đỏ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 70 l/p. Sokolow-Lyon 36 mm, T dẹt V5–V6, không ST chênh, không thay đổi động học so với giấy ra viện.",
+     "n": "Không bắt buộc lặp lại; ECG nền và siêu âm tim tuyến trên đã khẳng định dày thất trái. Làm hay không đều chấp nhận."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Que thử: protein vết, hồng cầu và glucose âm tính.",
+     "n": "Nước tiểu theo dõi albumin niệu; protein 1+ lượt trước nhiều khả năng do HA rất cao và thuốc thông mũi, kiểm lại UACR sau khi ổn định (ESC 2024 Bảng khuyến cáo 8)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu hôm nay, kể cả chích đầu ngón tay (lần trước bầm tím cả tuần, đọc trên mạng 'người già mất máu thêm yếu', lo tốn tiền). Đã được giải thích; ghi nhận từ chối. Không có kết quả. (Ure, creatinin, eGFR). Dùng kết quả bệnh viện: creatinin 84 µmol/L, eGFR 61.",
+     "n": "Cần kiểm creatinin, eGFR, kali 2–4 tuần sau khởi ức chế men chuyển (AHA/ACC 2025 mục 5.2.9; QĐ 5904 Phần 3 mục G). Mới 10 ngày nên chưa đến mốc; hẹn lấy máu một lần ở tuần 3–4, dùng kết quả bệnh viện làm phương án B hôm nay."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu hôm nay, kể cả chích đầu ngón tay (lần trước bầm tím cả tuần, đọc trên mạng 'người già mất máu thêm yếu', lo tốn tiền). Đã được giải thích; ghi nhận từ chối. Không có kết quả. (Na, K, Cl). Dùng kết quả bệnh viện: K 4,2 mmol/L.",
+     "n": "Kali nền sau khởi ức chế men chuyển cần kiểm lại cùng đợt creatinin (AHA/ACC 2025 mục 5.2.9)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 3 lúc nhập viện, nay kiểm soát (132/74) sau khi bỏ thuốc thông mũi, NSAID và dùng đều amlodipin + perindopril; có dày thất trái",
+     "ok": 1,
+     "n": "HA 132/74 và HA tại nhà 120–135/70–78 trong mục tiêu (QĐ 5904 Phần 1 Bước 5 mục A.2; VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 18). Đỡ nhờ thuốc và bỏ yếu tố làm nặng, không phải 'khỏi bệnh'."
+    },
+    {
+     "t": "Cơn THA cấp cứu",
+     "n": "Đã loại trừ ở bệnh viện: hết đau ngực, troponin âm tính hai lần, ECG không động học, X-quang không ứ huyết, siêu âm tim không rối loạn vận động vùng, creatinin bình thường (giấy ra viện). Hôm nay HA 132/74, không triệu chứng."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Không có chỉ điểm (K 4,2, creatinin bình thường, HA về mục tiêu sau khi bỏ yếu tố ngoại sinh và dùng hai thuốc liều thấp). Sàng lọc aldosterone chấp nhận làm hay không (ESC 2024 IIa; VSH/VNHA 2024, AHA/ACC 2025 mục 3.2.3.1)."
+    },
+    {
+     "t": "Hạ huyết áp tư thế do thuốc mới",
+     "n": "Đo nằm/đứng: hạ 8/2 mmHg ở phút 1, dưới ngưỡng 20/10 mmHg (ESC 2024 mục 5.5.3; Bảng khuyến cáo 24: đo trước khi bắt đầu hoặc tăng thuốc). Choáng thoáng qua khi đứng nhanh: dặn đứng dậy từ từ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đỡ bằng HA phòng khám và HA tại nhà đạt mục tiêu, không ngưng thuốc: HATT 130–< 140 mmHg (người ≥ 65 tuổi) hoặc < 130/80 mmHg, hướng tới 120–129 mmHg nếu dung nạp; nới khi ≥ 85 tuổi, suy yếu hoặc hạ HA tư thế",
+     "v": "c",
+     "n": "QĐ 5904/2019 Phần 1 Bước 5 mục A.2: 130–< 140 ở người ≥ 65 tuổi. VSH/VNHA 2024 Bảng 4: < 130/80, có thể thấp hơn nếu dung nạp. ESC 2024 Bảng khuyến cáo 18: 120–129. AHA/ACC 2025 mục 5.2.7: < 130. ESH 2023 Hình 10: ≥ 80 tuổi không yếu < 150, có thể 130–139. Khác vì QĐ 5904 viết cho trạm y tế xã năm 2019 nên thận trọng hơn, các hướng dẫn mới dựa trên thử nghiệm điều trị tích cực; HA 132/74 của bà đạt cả hai (xem sổ mâu thuẫn 'Mục tiêu HA ở người ≥ 65 tuổi')."
+    },
+    {
+     "t": "Giữ amlodipin 5 mg + perindopril 5 mg mỗi sáng, uống đều mỗi ngày, không uống cách ngày, không tự bớt hay ngưng; giải thích vì sao thuốc không hại thận khi theo dõi creatinin, kali",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục G: perindopril 5 mg khởi đầu, duy trì 5–10 mg, nên kiểm tra creatinin và kali. ESC 2024 Bảng khuyến cáo 23 (mục 9.3.4): duy trì điều trị suốt đời nếu dung nạp tốt, kể cả sau 85 tuổi. HA bình thường là nhờ thuốc; uống cách ngày không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn lấy máu MỘT lần gộp (creatinin, eGFR, kali, đường, mỡ máu) vào tuần 3–4 sau khởi perindopril, báo trước ngày; hôm nay dùng kết quả bệnh viện làm phương án B",
+     "v": "c",
+     "n": "AHA/ACC 2025 mục 5.2.9: kiểm eGFR, kali 2–4 tuần sau khởi hoặc chỉnh ức chế RAS; QĐ 5904 Phần 3 mục G; Phần 1 Bước 2: xét nghiệm cơ bản trong 3 tháng đầu. Luật KBCB 15/2023 Điều 13 khoản 1: tôn trọng từ chối, không ép, ghi hồ sơ."
+    },
+    {
+     "t": "Giải đáp nỗi lo thật: thuốc huyết áp uống lâu dài không hại thận khi theo dõi, bỏ thuốc làm HA trở lại cao và tăng nguy cơ đột quỵ; nêu rõ tiền sử: HA đang bình thường là nhờ thuốc",
+     "v": "c",
+     "n": "ESC 2024 mục 9.3.4 (I, A): duy trì điều trị suốt đời nếu dung nạp tốt. Con số cụ thể về nguy cơ không có trong tài liệu đã đối chiếu; đây là giao tiếp, dựa trên khuyến cáo duy trì điều trị."
+    },
+    {
+     "t": "Tránh thuốc cảm thông mũi và NSAID đường uống; đau gối dùng paracetamol, không quá 3 g/ngày (QĐ 361/2014) hoặc dưới 4 g/ngày (AHA/ACC 2025)",
+     "v": "c",
+     "n": "AHA/ACC 2025 Bảng 11: thông mũi dùng ngắn nhất, tránh khi THA nặng hoặc không kiểm soát; tránh NSAID toàn thân; paracetamol < 4 g/ngày. QĐ 361/2014 Phụ lục NSAID mục 3.3: < 3 g/ngày cho người cao tuổi, THA. Con số 3 g thận trọng hơn; bà đang dùng khoảng 1 g."
+    },
+    {
+     "t": "Giảm muối khoảng 5 g muối/ngày, nấu riêng nhạt; chú ý nước mắm, dưa muối khi trời rét",
+     "v": "c",
+     "n": "ESC 2024 mục 8: natri khoảng 2 g/ngày, tương đương khoảng 5 g muối. Bà ăn mặn trước lượt 1."
+    },
+    {
+     "t": "Hẹn tái khám 2 tuần (hoặc khi có kết quả máu) rồi 4 tuần; khi ổn định thì 1–3 tháng/lần, ít nhất hằng năm",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 3: theo dõi sát trong 1 tháng đầu khi khởi trị, khi ổn định 1–3 tháng/lần; ESC 2024 Bảng khuyến cáo 19 (IIa, C): ít nhất hằng năm."
+    },
+    {
+     "t": "Sàng lọc aldosterone/renin",
+     "v": "a",
+     "n": "ESC 2024 IIa cho mọi THA đã xác định; QĐ 5904, VSH/VNHA 2024, AHA/ACC 2025 chỉ khi gợi ý; không bắt buộc ở ca này."
+    },
+    {
+     "t": "Tăng liều hoặc thêm thuốc thứ ba vì sợ HA lại tăng",
+     "v": "w",
+     "n": "HA 132/74 đã đạt mục tiêu, 78 tuổi và có choáng khi đứng nhanh: tăng thuốc không cần (ESC 2024 Bảng khuyến cáo 18, 24)."
+    },
+    {
+     "t": "Đồng ý cho bà uống cách ngày hoặc ngưng perindopril vì HA đã bình thường",
+     "v": "w",
+     "n": "Duy trì điều trị lâu dài nếu dung nạp tốt (ESC 2024 mục 9.3.4, I-A); HA hiện nay là do thuốc."
+    },
+    {
+     "t": "Gửi lại bệnh viện hoặc nhập viện để theo dõi tiếp",
+     "v": "a",
+     "n": "Quá tay vì HA, triệu chứng đã ổn định và tuyến trên đã loại trừ tổn thương cấp (xem phần 'neu_sai'); không ghi hại cụ thể trong tài liệu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 3 lúc vào viện, nay kiểm soát tốt (132/74 mmHg) sau điều trị: đáp ứng thuốc và bỏ yếu tố làm nặng",
+     "Cơn THA cấp cứu và hội chứng vành cấp: đã được bệnh viện loại trừ",
+     "THA thứ phát: chưa có chỉ điểm; yếu tố ngoại sinh đã bỏ",
+     "Dày thất trái (ECG, siêu âm tim); albumin niệu một mẫu, cần lặp lại",
+     "Nỗi lo thuốc hại thận, sợ uống suốt đời: cần giải đáp"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi triệu chứng và HA tại nhà → xem giấy ra viện (kết quả troponin, siêu âm tim, creatinin, kali, thuốc) → hỏi cụ thể thuốc đang uống (đã bỏ thuốc cảm, thuốc xương chưa) → hỏi choáng khi đứng → hỏi nỗi lo thật và ý định tự bớt thuốc → đo HA hai tay, HA nằm/đứng → nghe tim phổi.",
+     "'Đỡ hoàn toàn' ở lượt này nghĩa là HA và triệu chứng đạt mục tiêu nhờ thuốc và bỏ yếu tố làm nặng, không phải khỏi bệnh: HA 132/74 phòng khám và 120–135/70–78 tại nhà, hết đau ngực và nặng đầu, không phù (QĐ 5904 Phần 1 Bước 5 mục A.2; VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 18; AHA/ACC 2025 mục 5.2.7).",
+     "Mục tiêu HA khác nhau giữa các nguồn, bà đạt cả hai: QĐ 5904 (2019, trạm y tế xã) HATT 130–< 140 ở người ≥ 65; VSH/VNHA 2024, ESC 2024, AHA/ACC 2025 thấp hơn (< 130/80 hoặc 120–129). ESH 2023 Hình 10 nới cho ≥ 80 tuổi. Nới thêm khi ≥ 85 tuổi, suy yếu, hạ HA tư thế (VSH/VNHA 2024 Bảng 4; ESC 2024).",
+     "Loại trừ biến chứng đã có: cơn THA cấp cứu và hội chứng vành cấp loại trừ nhờ troponin hai lần, ECG, siêu âm tim (giấy ra viện; ESC 2024 mục 10.1.1). Đây là kết quả của việc chuyển tuyến kịp thời ở lượt 1.",
+     "Hạ HA tư thế: phải đo trước khi bắt đầu hoặc tăng thuốc, nằm/ngồi 5 phút rồi đo sau đứng 1 và 3 phút, ngưỡng ≥ 20/10 mmHg (ESC 2024 Bảng khuyến cáo 24, mục 5.5.3). Bà hạ 8/2 mmHg: không đạt ngưỡng.",
+     "Đổi thuốc mới (perindopril) cần kiểm creatinin, kali 2–4 tuần sau khởi (AHA/ACC 2025 mục 5.2.9; QĐ 5904 Phần 3 mục G); mốc này chưa đến, nên hẹn lấy máu tuần 3–4.",
+     "Nỗi lo thật: sợ uống thuốc suốt đời hại thận và tốn tiền, sợ lại 'tai biến'. Không giải đáp thì bà tự uống cách ngày, nguy cơ HA tăng lại."
+    ],
+    "phan_tich_xu_tri": [
+     "Không ngưng thuốc: THA là bệnh kiểm soát lâu dài, ESC 2024 mục 9.3.4 duy trì điều trị suốt đời nếu dung nạp. 'Khi nào ngưng thuốc': không ngưng chỉ vì HA bình thường; chỉ cân nhắc giảm khi HA thấp dần cùng suy yếu tiến triển (ESC 2024 Bảng khuyến cáo 23, IIb C) hoặc tác dụng phụ.",
+     "'Khi nào cần xét nghiệm kiểm tra dù đã đỡ': creatinin, eGFR, kali sau 2–4 tuần dùng ức chế men chuyển (AHA/ACC 2025 mục 5.2.9); UACR lặp lại để xác nhận albumin niệu (ESC 2024 Bảng khuyến cáo 8); bilan nền hoàn thành trong 3 tháng đầu (QĐ 5904 Phần 1 Bước 2).",
+     "Từ chối lấy máu: tôn trọng, không ép, hẹn lấy một lần gộp có báo trước, dùng kết quả bệnh viện làm phương án B (Luật KBCB 15/2023 Điều 13 khoản 1).",
+     "Thuốc: giữ amlodipin 5 mg + perindopril 5 mg đã chọn; liều khởi đầu và duy trì theo QĐ 5904 Phần 3 mục G (amlodipin 5–10 mg, perindopril 5–10 mg). Hàm lượng viên phối hợp cố định không có trong tài liệu đã tải nên giữ hai viên riêng như giấy ra viện.",
+     "Tránh thuốc thông mũi, NSAID: AHA/ACC 2025 Bảng 11; ESH 2023 Bảng 20. Paracetamol: dưới 3 g/ngày (QĐ 361/2014) hoặc dưới 4 g/ngày (AHA/ACC 2025) vì nguồn khác bối cảnh, ghi cả hai."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, sau ăn",
+      "so_ngay": "Dùng lâu dài; hẹn tái khám 2 và 4 tuần",
+      "ghi_chu": "Giữ nguyên như giấy ra viện (QĐ 5904 Phần 3 mục G: khởi đầu 5 mg, duy trì 5–10 mg). Tác dụng phụ phù mắt cá chân, đỏ mặt, đánh trống ngực (Phần 3 mục G). Giờ uống không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Perindopril",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, cùng amlodipin",
+      "so_ngay": "Dùng lâu dài; kiểm creatinin, kali tuần 3–4",
+      "ghi_chu": "Giữ nguyên như giấy ra viện (QĐ 5904 Phần 3 mục G: khởi đầu 5 mg, duy trì 5–10 mg; nên kiểm creatinin, kali; ho 1–2%, tăng kali, phù mạch; chống chỉ định có thai, tiền sử phù mạch). Kiểm eGFR, kali 2–4 tuần sau khởi (AHA/ACC 2025 mục 5.2.9)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần, khi đau gối, cách nhau ít nhất 6 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sau ăn",
+      "so_ngay": "Ngắn ngày khi còn đau; số ngày không có trong tài liệu đã tải",
+      "ghi_chu": "Thay NSAID. Tổng ≤ 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3, người cao tuổi/THA) hoặc < 4 g/ngày (AHA/ACC 2025 Bảng 11); con số 3 g thận trọng hơn. Khoảng cách 6 giờ là cách dặn của tôi, không phải số trích từ tài liệu."
+     }
+    ],
+    "dan_do": [
+     "Uống 2 viên buổi sáng đều mỗi ngày, không uống cách ngày, không tự ngưng dù HA bình thường: HA bình thường là nhờ thuốc (ESC 2024 mục 9.3.4, I-A).",
+     "Đo HA tại nhà sáng và tối, ghi sổ, mang theo mỗi lần khám (VSH/VNHA 2024 Đ1.2.2); HA ≥ 180/110 sau nghỉ 5 phút, hoặc đau ngực, khó thở, nhìn mờ, yếu liệt, nói khó thì đi khám ngay (QĐ 5904 Phần 3 mục D.1).",
+     "Đứng dậy từ từ, ngồi một chút trước khi đứng; nếu choáng nhiều hoặc ngã thì báo (ESC 2024 Bảng khuyến cáo 24).",
+     "Không tự mua thuốc cảm thông mũi và thuốc xương khớp; trước khi mua thuốc nào hỏi bác sĩ hoặc dược sĩ và đưa xem danh sách thuốc huyết áp (AHA/ACC 2025 Bảng 11). Đau gối: paracetamol theo đơn.",
+     "Ăn nhạt, khoảng 5 g muối/ngày (khoảng 1 muỗng cà phê gồm cả muối trong nước mắm, dưa muối); trời rét cũng giữ nhạt (ESC 2024 mục 8).",
+     "Hẹn lấy máu một lần gộp vào tuần 3–4 sau khởi perindopril, báo trước ngày, có con Phương đi cùng; nhắc đã đồng ý không lấy hôm nay và sẽ không ép (Luật KBCB 15/2023 Điều 13 khoản 1).",
+     "Tái khám sau 2 tuần hoặc khi có kết quả máu, sau 4 tuần; khi ổn định 1–3 tháng/lần (QĐ 5904 Phần 1 Bước 2 mục 3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Nga được chuyển lên bệnh viện tỉnh bằng xe có nhân viên đi kèm, chị Phương đi cùng; sau khi nghe giải thích bà đồng ý lấy máu một lần ở bệnh viện. Troponin hai lần âm tính, siêu âm tim chỉ có dày thất trái, không có cơn THA cấp cứu; HA hạ từ từ bằng amlodipin và perindopril, bà nằm viện 3 ngày. Lượt 2, bà đỡ hoàn toàn, HA 132/74 mmHg. Bà được giải đáp nỗi lo uống thuốc suốt đời hại thận, đồng ý không uống cách ngày, hẹn lấy máu một lần ở tuần 3–4 sau khởi perindopril và đo HA tại nhà.",
+ "nhieu": [
+  "Tự uống thuốc 5 ngày: viên cảm 'thông mũi' và viên 'xương khớp' tự mua, không nhớ tên; hỏi chung chỉ kể thuốc huyết áp. Nghi thuốc thông mũi co mạch (AHA/ACC 2025 Bảng 11; ESH 2023 Bảng 20) và NSAID làm HA tăng; vì không biết tên nên xử trí như đã dùng hai nhóm.",
+  "Thuốc nền không rõ loại: 'viên trắng nhỏ' mua rời, bà bỏ 3 ngày; tuyến trên cho amlodipin + perindopril (lượt 2). Không suy ra tên thuốc cũ từ màu viên.",
+  "Từ chối xét nghiệm máu: sợ kim, bầm tím, tốn tiền, đọc trên mạng; chấp nhận ECG, X-quang, nước tiểu. Từ chối làm không loại trừ được tổn thương cơ quan đích cấp nên phải chuyển.",
+  "Lý do thật: đọc bài 'trời rét dễ đột quỵ', sợ liệt, rất sợ nằm viện; lượt 2 chuyển thành sợ uống thuốc suốt đời hại thận, định uống cách ngày."
+ ],
+ "bai_hoc_bien": [
+  "Cờ đỏ núp dưới 'nặng đầu': tức ngực gắng sức và hụt hơi chỉ lộ khi hỏi riêng về ngực; HA ≥ 180/110 kèm đau thắt ngực phải chuyển khẩn (QĐ 5904 Phần 3 mục D.1).",
+  "Chuyển tuyến không phải thất bại: lý do là phòng khám không loại trừ được tổn thương cơ quan đích cấp (thiếu troponin, theo dõi liên tục), không phải vì HA rất cao đơn thuần. Nếu đã loại trừ thì chỉnh thuốc uống ngoại trú (AHA/ACC 2025 mục 6.2).",
+  "Hỏi cụ thể thuốc tự mua, thuốc cảm, thuốc xương khớp, và việc bỏ thuốc nền; thông mũi và NSAID làm tăng HA (AHA/ACC 2025 Bảng 11).",
+  "Từ chối xét nghiệm: tôn trọng, giải thích, ghi hồ sơ, dùng phương án B, đề nghị lại nơi và thời điểm bà chấp nhận (Luật KBCB 15/2023 Điều 13 khoản 1).",
+  "Không hạ áp nhanh, không nifedipin tác dụng nhanh; một liều thuốc uống sẵn có rồi chuyển (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.2).",
+  "'Đỡ hoàn toàn' là kiểm soát nhờ thuốc, không phải khỏi: không ngưng thuốc, kiểm creatinin, kali sau 2–4 tuần dùng ức chế men chuyển (AHA/ACC 2025 mục 5.2.9), đo HA tại nhà, kiểm hạ HA tư thế (ESC 2024 Bảng khuyến cáo 24).",
+  "Nỗi lo thật (sợ đột quỵ, sợ nằm viện, rồi sợ thuốc hại thận) quyết định bà có đi và có uống thuốc hay không; hỏi thẳng và trả lời cụ thể."
+ ],
+ "diem_nho": [
+  "HA ≥ 200/120 mmHg, hoặc ≥ 180/110 kèm đau thắt ngực, đau đầu dữ dội, nhìn mờ, đi tiểu giảm, lơ mơ, dấu thần kinh, dấu suy tim: chuyển khẩn cấp và liên hệ tuyến trên (QĐ 5904 Phần 3 mục D.1).",
+  "Cơn THA cấp cứu là HA ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1); HA ≥ 180/110 phải loại trừ cơn cấp cứu (ESC 2024 Bảng khuyến cáo 6).",
+  "Hạ áp quá nhanh không khuyến cáo (ESC 2024 mục 10.1.2); tránh nifedipin tác dụng nhanh (QĐ 5904 Phần 3 mục D.1).",
+  "Thuốc thông mũi và NSAID toàn thân làm tăng HA: tránh (AHA/ACC 2025 Bảng 11; ESH 2023 Bảng 20).",
+  "Mục tiêu HA ≥ 65 tuổi: 130–< 140 (QĐ 5904 Phần 1 Bước 5 mục A.2) hoặc < 130/80, hướng tới 120–129 nếu dung nạp (VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 18; AHA/ACC 2025 mục 5.2.7).",
+  "Kiểm creatinin, eGFR, kali 2–4 tuần sau khởi ức chế men chuyển (AHA/ACC 2025 mục 5.2.9). Duy trì điều trị lâu dài nếu dung nạp, kể cả sau 85 tuổi (ESC 2024 mục 9.3.4, I-A).",
+  "Hạ HA tư thế: hạ ≥ 20/10 mmHg sau đứng 1 và/hoặc 3 phút (ESC 2024 mục 5.5.3; Bảng khuyến cáo 24)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2 mục 1–10 và khoảng cách giữa các lần khám, Bước 3A, Bước 4 mục A.1, A.4, Bước 5 mục A.2); Phần 3 mục D.1, G.",
+  "VSH/VNHA 2024 – Chiến lược thực hành lâm sàng quản lý THA tại Việt Nam – TL-0288 – Bảng 4; Đ1.2.2 (trích theo sổ mâu thuẫn).",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – mục 5.5.3, 8, 9.3.4, 10.1.1, 10.1.2; Bảng khuyến cáo 6, 8, 9, 18, 19, 23, 24.",
+  "2025 AHA/ACC Guideline for High BP in Adults – TL-0297 – mục 3.2.3.1, 5.2.7, 5.2.9, 6.2; Bảng 11.",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – Bảng 20, Hình 10 (trích theo sổ mâu thuẫn).",
+  "BYT – QĐ 361/QĐ-BYT 2014, bệnh cơ xương khớp – TL-0286 – Phụ lục NSAID mục 3.3 (trích theo sổ mâu thuẫn).",
+  "Luật Khám bệnh, chữa bệnh 15/2023 – TL-0007 – Điều 11 khoản 1, Điều 13 khoản 1."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-11-28). Soạn mới từ sổ cái MT-0134 (nữ 78 tuổi, THA nguyên phát, chuyển tuyến, từ chối xét nghiệm). Tài liệu đã đối chiếu bản chữ: TL-0284 (Phần 1 Bước 2, 3A, 4; Phần 3 mục D.1, G), TL-0305 (mục 5.5.3, 8, 10.1.1, 10.1.2, Bảng khuyến cáo 6, 8, 9, 18, 19, 23, 24), TL-0297 (mục 5.2.9, 6.2, Bảng 11), TL-0007 (Điều 13).",
+  "Thiếu tài liệu: chi tiết vận chuyển bệnh nhân và khuôn bàn giao; số ngày paracetamol; hàm lượng viên phối hợp cố định tại Việt Nam; thuốc xương khớp và thuốc cảm cụ thể bà dùng (không biết tên); ngưỡng và công cụ tính nguy cơ để dùng statin ở tuổi 78; mốc 'giờ uống' của amlodipin, perindopril.",
+  "Mâu thuẫn ghi cả hai (dùng lại mục có sẵn, không mục mới): mục tiêu HA ở người ≥ 65 tuổi; paracetamol tối đa; sàng lọc aldosterone; chuyển khẩn (QĐ 5904) và xử trí ngoại trú khi đã loại trừ tổn thương cấp (ESC 2024, AHA/ACC 2025). Chi tiết ở MT-0134_mau_thuan.md.",
+  "Không có ảnh da; âm thanh: tim T4 (mạch 76 l/p) lượt 1, tim bình thường lượt 2, phổi bình thường cả hai lượt.",
+  "Khác MT-0114 (nữ 67 tuổi, chuyển khẩn vì HA 206/122 và nhìn mờ, không có siêu âm): ca này 78 tuổi, cờ đỏ là đau thắt ngực gắng sức giấu, bà từ chối lấy máu, nhiễu do thuốc thông mũi và NSAID tự mua."
+ ]
+}

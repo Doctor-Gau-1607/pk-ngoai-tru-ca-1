@@ -1,0 +1,856 @@
+{
+ "ma_ca": "HH-1397",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Đợt cấp giãn phế quản",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Đợt cấp giãn phế quản",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "COPD"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Bảo vệ",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Văn Tước",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Bảo vệ kho hàng (trực đêm 19 giờ đến 5 giờ sáng)",
+  "can_nang": 58,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi', gọi 'bác sĩ'. Vợ là bà Lụa, gọi chồng là 'ông nhà tôi', xưng 'tôi' với bác sĩ.",
+  "tinh_cach": "Cần mẫn, ít nói, quen chịu đựng, sợ mất việc trực đêm vì tuổi đã cao. Mệt vì đã đi ba nơi khám mà ho vẫn không dứt; hơi nghi ngờ bác sĩ mới, ngại bị bắt làm lại xét nghiệm.",
+  "kieu_nhieu": "Mất niềm tin sau ba nơi khám: nhắc 'chỗ nào cũng cho thuốc ho với kháng sinh, uống xong lại ho'. Không muốn bị hỏi lại từ đầu, trả lời cộc ('hỏi nhiều thế, mấy chỗ kia khám rồi'). Chỉ mở lòng khi bác sĩ thừa nhận ba lần khám trước và hỏi cụ thể thuốc đã uống từng nơi. Xin thuốc ngủ liên tục, nói là để 'ngủ ban ngày cho khỏi ho'.",
+  "nguoi_nha": "Vợ, bà Lụa, 63 tuổi, bán rau ở chợ, đi cùng. Hay phàn nàn thay chồng. Bà biết: ông uống 'thuốc mấy viên trắng nhỏ' (prednisolon) mua ở tiệm thuốc ba đợt, mỗi đợt vài ngày, uống nước nhiều và đi tiểu đêm 4 lần. Bà KHÔNG biết tên thuốc, chỉ biết 'thuốc hết ho nhanh'.",
+  "ten_nguoi_nha": "Bà Lụa (vợ)",
+  "ngoai_hinh": {
+   "da": "#c9a07a",
+   "toc": "#8a8a8a",
+   "kieuToc": "ngan",
+   "ao": "#3f5a6e",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d4aa86",
+    "toc": "#b5b0a8",
+    "kieuToc": "dai",
+    "ao": "#9c6b5a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho đờm 12 ngày chưa dứt, đã khám ba nơi; xin thuốc ngủ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (tối thứ Sáu, thứ Hai, Chủ nhật): kỹ thuật viên xét nghiệm, X-quang, siêu âm đã về. Phòng khám không làm được xét nghiệm máu, Xpert, cấy đờm, hô hấp ký, X-quang hay siêu âm; mẫu gửi đi chỉ có kết quả sáng hôm sau, cấy 48–72 giờ. Còn dùng được: ống nghe, nhiệt kế, huyết áp kế, máy đo SpO₂, nghiệm pháp đi bộ, máy đo đường huyết mao mạch, que thử nước tiểu, máy điện tim. Quyết định phải đưa ra trước khi có kết quả."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · Tối thứ Sáu",
+   "tiep_don": "Ông Phạm Văn Tước, 66 tuổi, bảo vệ kho hàng, vợ đi cùng, đến lúc 18 giờ 20 tối thứ Sáu (trước ca trực 19 giờ) vì ho đờm 12 ngày chưa dứt, đã khám ba nơi. Sinh hiệu: nhiệt độ 38,4 °C, mạch 100 l/p, HA 132/78 mmHg, nhịp thở 22 l/p, SpO₂ 94% khí trời, cân nặng 58 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Tước nhập viện ngay đêm thứ Sáu dù đường huyết 15 mmol/L không toan ceton, SpO₂ 94%, ho máu chưa có, uống được, vợ ở cùng. Nằm viện cuối tuần không có thêm xét nghiệm hay phim nào nhanh hơn, ông mất đêm trực (nguồn thu) và có thể bị cho thuốc ngủ ở khoa, trong khi ho máu và suy hô hấp chưa có (QĐ 4235/2012, bài Giãn phế quản mục 3.5: chỉ dùng an thần khi không co thắt phế quản, không suy hô hấp).",
+    "chuyen_tuyen": "Ông Tước bị chuyển đêm lên bệnh viện tỉnh cách 60 km chỉ để chụp phim và thử đường: chờ nhiều giờ ở khoa cấp cứu, rồi vẫn được hẹn ngày làm việc. Ông sẽ coi đây là lần khám thứ tư vô ích, dễ bỏ thuốc và bỏ hẹn, trong khi mẫu đờm trước kháng sinh có thể chưa ai lấy (ERS 2025, câu hỏi tường thuật 2)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi ho gần hai tuần rồi, đi ba chỗ khám, chỗ nào cũng cho thuốc ho với kháng sinh, uống xong lại ho. Bác sĩ cho tôi thuốc ngủ để ban ngày ngủ cho đỡ ho, tôi còn đi làm đêm.",
+   "sinh_hieu": {
+    "mach": 100,
+    "ha": "132/78",
+    "nhiet": "38,4",
+    "nhip_tho": 22,
+    "spo2": 94,
+    "canh_bao": [
+     "SpO₂ 94%, thở 22 l/p, sốt 38,4 °C ở người 66 tuổi"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho đờm 12 ngày chưa dứt, đã khám ba nơi không khỏi; ông xin thuốc ngủ để 'ngủ ban ngày cho đỡ ho'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám nêu ra"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Tối 12 ngày trước ông ăn bún riêu vỉa hè gần kho, sau đó đau bụng, đi phân lỏng một ngày, sáng hôm sau ớn lạnh, ho tăng, đờm đặc vàng xanh. Ông cho là 'trúng thực, trúng gió', vợ cũng nghĩ vậy.",
+     "che_do": "khi_hoi",
+     "nhieu": 1,
+     "k": 1,
+     "y": "Yếu tố khởi phát (thức ăn đường phố), dễ lái sang tiêu hóa"
+    },
+    {
+     "id": "dom",
+     "noi_dung": "Ho đờm buổi sáng nhiều năm, mỗi năm 2–3 đợt; đợt này đờm vàng xanh đặc 4–5 thìa cà phê/ngày, không hôi. Chưa ho ra máu đợt này; có một lần ho ra máu ít cách đây 5 năm. Hồi 9 tuổi bị viêm phổi nặng sau sởi nằm viện lâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho khạc đờm mạn, viêm phổi thuở nhỏ"
+    },
+    {
+     "id": "ba_noi",
+     "noi_dung": "Ba nơi: (1) phòng khám tư ngày 3: sirô ho và azithromycin 3 ngày; (2) trạm y tế ngày 6: amoxicillin 500 mg × 3 lần/ngày × 3 ngày; (3) bác sĩ tư ngày 9: kê thuốc ho, không xét nghiệm gì. Chưa nơi nào đo SpO₂, đường huyết hay chụp phim, ông cũng không kể chuyện thuốc trắng nhỏ vì 'có phải bác sĩ kê đâu'.",
+     "che_do": "khi_hoi",
+     "nhieu": 1,
+     "k": 1,
+     "y": "Thuốc đã dùng từng nơi; không nơi nào xét nghiệm"
+    },
+    {
+     "id": "cortico",
+     "noi_dung": "Từ tiệm thuốc ông tự mua 'viên trắng nhỏ trị viêm' (prednisolon 5 mg), uống 4 viên/ngày × 4–5 ngày, đã ba đợt trong 6 tuần cho 'ho tái đi tái lại'; lần cuối ngưng 3 ngày trước. Ông không nhớ tên thuốc, vợ đưa vỉ thuốc còn lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có thuốc gì khác không' thì ông chỉ nhắc kháng sinh và thuốc ho; hỏi 'có mua thuốc ở tiệm không', hoặc xem vỉ thuốc bà Lụa mang theo thì lộ.",
+     "k": 1,
+     "y": "Corticoid tự mua (thuốc đang dùng)"
+    },
+    {
+     "id": "khat",
+     "noi_dung": "Khát nhiều, uống hơn 3 lít nước/ngày, đi tiểu đêm 4 lần, sụt 2 kg trong 6 tuần. Ông nghĩ 'ho nhiều nên khô cổ', 'tuổi già thận yếu', và nói chính tiểu đêm làm ông mất ngủ nên mới xin thuốc ngủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi riêng về khát, nước tiểu, ngủ ban ngày hoặc vì sao cần thuốc ngủ thì kể; không hỏi thì ông chỉ nói 'ho nên không ngủ'.",
+     "k": 1,
+     "y": "Triệu chứng tăng đường huyết, lý do thật xin thuốc ngủ"
+    },
+    {
+     "id": "tienxa",
+     "noi_dung": "Hút thuốc lá 15 năm (khoảng 15 bao-năm), bỏ cách đây 8 năm. Không tiếp xúc người ho lâu ngày, không sụt cân nhiều tháng, không mồ hôi đêm, không ho máu. Chưa từng thử đường huyết; mẹ từng bị tiểu đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử hút thuốc, lao, tiểu đường gia đình"
+    },
+    {
+     "id": "giay_cu",
+     "noi_dung": "Ông giữ một xấp giấy cũ: hô hấp ký tại bệnh viện tỉnh 3 năm trước (FEV1/FVC sau thuốc giãn phế quản 0,76), phim X-quang ghi 'tăng đậm rốn phổi, đường ray đáy phải', chưa ai giải thích cho ông; không có tên bệnh trong tờ ra viện.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Dữ kiện giúp loại trừ COPD, nghĩ giãn phế quản"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "Ông muốn thuốc ngủ vì làm đêm, ban ngày về ngủ phải nằm nghiêng ho và dậy tiểu; thường ngủ không quá 3 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật đến khám (thuốc ngủ)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, gầy (BMI 21,8), khô môi, da nhăn nheo nhẹ, nói được cả câu, thỉnh thoảng ngắt lấy hơi.",
+     "k": 1,
+     "hien": "Tỉnh, gầy, môi khô, nói được cả câu."
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p. Đáy phổi phải phía sau: ran nổ to hạt cố định cuối thì hít vào, không mất sau ho, rì rào giảm nhẹ; rung thanh bình thường. Đáy trái và hai đỉnh: rì rào êm, không ran rít.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Lồng ngực cân đối, di động đều.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-TO-01",
+       "chu": "Ran nổ to hạt vùng đáy phải."
+      },
+      {
+       "vi_tri": "Đỉnh phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 100 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 100 l/p, không âm thổi.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh khoảng 115 l/p quy ước, T1 T2 rõ."
+      }
+     ]
+    },
+    "di_bo_spo2": {
+     "a": "Đi 40 m phải dừng thở; SpO₂ 94% → 90%, mạch 116, nhịp thở 26 l/p. Nghỉ 2 phút lên 93%.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Đóng bựa trắng ở lưỡi và vòm miệng, cạo ra được nền đỏ: nấm miệng. Răng sâu nhiều, không có ổ mủ.",
+     "k": 1,
+     "hien": "Lưỡi và vòm miệng có mảng trắng dễ cạo."
+    },
+    "da_dau_mong": {
+     "a": "Móng tay hơi khum, đầu ngón hơi tròn, chưa ngón dùi trống rõ.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, thượng đòn. Tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Mạch mu chân bắt rõ hai bên, bàn chân không loét.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch ngẫu nhiên (ăn cách 3 giờ): 15,2 mmol/L (274 mg/dL).",
+     "ab": 1,
+     "n": "Triệu chứng tăng đường huyết (khát, tiểu đêm, sụt cân) cộng đường huyết ngẫu nhiên ≥ 11,1 mmol/L đủ để chẩn đoán đái tháo đường (ADA 2026, Bảng 2.1), nên làm xét nghiệm tĩnh mạch hoặc HbA1c xác nhận. Máy mao mạch dùng được ngoài giờ. Với corticoid, đường huyết ngẫu nhiên phản ánh đúng hơn đường huyết đói (ADA 2026, mục 2, đoạn về thuốc gây tăng đường huyết)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Que thử nước tiểu: glucose +++, ceton vết âm, protein âm, bạch cầu âm.",
+     "ab": 1,
+     "n": "Ceton âm: chưa toan ceton, cho phép theo dõi ngoại trú. Ngưỡng ceton niệu để chuyển tuyến: không có trong tài liệu đã tải."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 100 l/p, trục trung gian, không ST chênh, QTc 420 ms.",
+     "n": "Nhịp nhanh xoang do sốt; QTc cần theo dõi nếu sau này dùng macrolid dài hạn (ERS 2025, khuyến cáo 7)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Không chụp được tối nay. Nếu chụp: đường ray và thâm nhiễm không đồng nhất đáy phổi phải, không hang, không tràn dịch.",
+     "ab": 1,
+     "n": "Chụp ngày làm việc kế tiếp (QĐ 4235/2012, bài Giãn phế quản mục 2.1.2: đường ray, ổ sáng tổ ong, đám mờ hình ống; 7–30% giãn phế quản có phim thường)."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Mẫu gửi tối nay, kết quả sáng thứ Bảy: Xpert MTB/RIF không phát hiện MTB, AFB âm.",
+     "ab": 1,
+     "n": "Ho kéo dài, đã dùng corticoid nhiều đợt nên cần loại trừ lao; xét nghiệm phân tử nhanh là xét nghiệm ban đầu (QĐ 162/2024, Phần II, Sơ đồ 2). Lấy đờm trước kháng sinh mới."
+    },
+    "cay": {
+     "v": "e",
+     "r": "Mẫu gửi tối nay: Gram nhiều bạch cầu đa nhân, trực khuẩn Gram âm nhỏ; cấy sau 48–72 giờ.",
+     "ab": 1,
+     "n": "Lấy đờm vi sinh trước kháng sinh (ERS 2025, câu hỏi tường thuật 2; QĐ 708/2015, Giãn phế quản mục 3.2e)."
+    },
+    "glu": {
+     "v": "e",
+     "r": "Không có tối nay.",
+     "thay_the": "glu_mm",
+     "n": "Dùng đường huyết mao mạch; glucose tĩnh mạch và HbA1c làm sáng hôm sau để xác nhận."
+    },
+    "ho_hap_ky": {
+     "v": "u",
+     "r": "Không đo tối nay. Giấy cũ: FEV1/FVC sau thuốc giãn 0,76.",
+     "n": "Không đo lúc đang đợt cấp; COPD là FEV1/FVC < 70% sau thuốc giãn (QĐ 2767/2023, mục 1.2.2); mốc đo sau đợt cấp không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp giãn phế quản đáy phổi phải (chẩn đoán lâm sàng, chờ CT), mức nhẹ–vừa, khởi phát sau viêm đường hô hấp",
+     "ok": 1,
+     "n": "Ho khạc đờm mạn, viêm phổi nặng thuở nhỏ, ran nổ to hạt cố định (QĐ 4235/2012, bài Giãn phế quản mục 2.1.1, 2.2); đợt cấp là thay đổi ho, đờm vượt biến thiên hằng ngày (ERS 2025, câu hỏi tường thuật 2). Ba đợt kháng sinh ngắn, liều thấp đều thất bại."
+    },
+    {
+     "t": "Đái tháo đường typ 2 mới phát hiện (tăng đường huyết có triệu chứng, bị lộ hoặc nặng thêm do prednisolon tự mua), chưa toan ceton",
+     "ok": 1,
+     "n": "Triệu chứng + đường huyết ngẫu nhiên 15,2 mmol/L ≥ 11,1 (QĐ 5481/2020 mục 1.1d; ADA 2026, Bảng 2.1); corticoid là yếu tố nguy cơ tăng đường huyết (ADA 2026, mục 2); mẹ bị đái tháo đường. Dữ kiện KHÔNG được giải thích bởi đợt cấp giãn phế quản: khát, tiểu đêm, sụt cân, nấm miệng, vì sao ông mất ngủ. Chẩn đoán xác nhận bằng HbA1c."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Chưa loại hẳn: ho dài ngày, dùng corticoid (QĐ 162/2024, Phần II Bảng 1, 2); nghiêng giãn phế quản vì ran nổ to hạt cố định, không sụt cân kéo dài, mồ hôi đêm, tiếp xúc, phim cũ đường ray đáy phải. Gửi Xpert trước kháng sinh mới; tránh fluoroquinolon (Sơ đồ 1)."
+    },
+    {
+     "t": "COPD",
+     "n": "Hút thuốc 15 bao-năm nhưng hô hấp ký cũ FEV1/FVC sau thuốc giãn 0,76 (QĐ 2767/2023, mục 1.2.2: COPD khi < 0,70); hai bệnh có thể cùng có (ERS 2025, câu hỏi tường thuật 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về điều trị ngoại trú, hẹn tái khám 48–72 giờ (tối Chủ nhật hoặc thứ Hai); không nhập viện, không chuyển tuyến đêm nay",
+     "v": "c",
+     "n": "SpO₂ 94%, thở 22 l/p, huyết động ổn, uống được, không toan ceton, vợ ở cùng; ERS 2025 (câu hỏi tường thuật 2): không đáp ứng sớm thì xem lại; mốc 48–72 giờ: QĐ 2147/2026 mục 5.2."
+    },
+    {
+     "t": "Lấy đờm vô khuẩn trước liều kháng sinh mới (Gram, cấy, Xpert), gửi tối nay",
+     "v": "c",
+     "n": "ERS 2025 (câu hỏi tường thuật 2); QĐ 708/2015, Giãn phế quản mục 3.2e; QĐ 162/2024, Sơ đồ 2."
+    },
+    {
+     "t": "Amoxicillin/acid clavulanic uống 875/125 mg mỗi 12 giờ hoặc 1 g × 3 lần/ngày, 10–14 ngày",
+     "v": "c",
+     "n": "Nghi beta-lactamase (QĐ 708/2015, Giãn phế quản mục 4.3.2b); liều 875/125 mg mỗi 8–12 giờ (QĐ 2147/2026 Bảng 4.4) hoặc 1 g × 3 lần/ngày (QĐ 4235 bài Viêm phổi mắc phải ở cộng đồng mục 3.2.2); 10 ngày–2 tuần (QĐ 708 mục 4.3.3), ERS 2025: 14 ngày. Các lần kháng sinh trước ngắn và liều thấp (amoxicillin 1,5 g/ngày × 3 ngày)."
+    },
+    {
+     "t": "Ngưng hẳn prednisolon tự mua; giải thích đã uống ba đợt và không mua lại",
+     "v": "c",
+     "n": "Corticoid làm tăng đường huyết (ADA 2026, mục 2) và nguy cơ lao (QĐ 162/2024, Phần II Bảng 1). Cần dặn vì ông không coi đây là thuốc của bác sĩ."
+    },
+    {
+     "t": "Kiểm soát đường huyết ban đầu: uống đủ nước, giảm đường, thử đường huyết lại; hẹn xét nghiệm HbA1c, glucose đói, creatinin sáng thứ Bảy, chưa khởi đầu thuốc hạ đường huyết tối nay",
+     "v": "a",
+     "n": "Chưa có HbA1c, creatinin để chọn thuốc (ADA 2026, Bảng 9.2: metformin chống chỉ định khi eGFR < 30). Insulin khi triệu chứng nặng hoặc glucose ≥ 300 mg/dL (16,7 mmol/L), HbA1c > 10% (ADA 2026, khuyến cáo 9.20); ông ở dưới ngưỡng này. Hạ đường huyết kịp thời cũng chấp nhận."
+    },
+    {
+     "t": "Dẫn lưu đờm: ho khạc có kiểm soát, dẫn lưu tư thế 2–3 lần/ngày trước bữa ăn, uống đủ nước",
+     "v": "c",
+     "n": "QĐ 4235 mục 3.2 (2–3 lần/ngày, 5–10–20 phút, trước bữa ăn); ERS 2025 khuyến cáo 2 (mạnh)."
+    },
+    {
+     "t": "Cho thuốc ngủ (diazepam, zolpidem) để ngủ ban ngày",
+     "v": "w",
+     "n": "Ông 66 tuổi, SpO₂ 94%, ran nổ, đang ho đờm: tránh benzodiazepin ≥ 65 tuổi (AGS Beers 2023, Bảng 2); an thần chỉ khi ho máu nhẹ không suy hô hấp (QĐ 4235 mục 3.5). Mất ngủ ở đây có nguyên nhân: tiểu đêm do đường huyết, ho."
+    },
+    {
+     "t": "Fluoroquinolon uống (levofloxacin, ciprofloxacin) làm kháng sinh thử",
+     "v": "w",
+     "n": "Không dùng fluoroquinolon khi chưa loại trừ lao (QĐ 162/2024, Phần II Sơ đồ 1); vừa dùng corticoid lặp (NICE NG250 2025 Bảng 1)."
+    },
+    {
+     "t": "Thuốc giảm ho codein hoặc dextromethorphan",
+     "v": "h",
+     "n": "Cần ho để thải đờm trong giãn phế quản; thuốc giảm ho làm ứ đờm (QĐ 4235 bài Ho kéo dài mục 3.2; xem sổ mâu thuẫn HH-0842 mục 5)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp giãn phế quản đáy phổi phải, mức nhẹ–vừa, chẩn đoán lâm sàng chờ CT (QĐ 4235/2012, bài Giãn phế quản mục 2.1; ERS 2025, câu hỏi tường thuật 2)",
+     "Đái tháo đường typ 2 mới phát hiện có triệu chứng, đường huyết 15,2 mmol/L, chưa toan ceton; corticoid tự mua làm lộ hoặc nặng thêm (ADA 2026, Bảng 2.1, mục 2)",
+     "Nấm miệng do corticoid và đường huyết cao",
+     "Lao phổi chưa loại hẳn (chờ Xpert); COPD ít khả năng (hô hấp ký cũ 0,76)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: (1) hỏi bệnh: thừa nhận ba lần khám trước, hỏi từng thuốc đã uống từng nơi, hỏi 'có mua thuốc ở tiệm không', xem vỉ thuốc; hỏi khát, tiểu đêm, sụt cân, vì sao cần thuốc ngủ; (2) khám: SpO₂ khi đi bộ, nghe đáy phải, miệng; (3) cận lâm sàng: tối nay chỉ có đường huyết mao mạch, que nước tiểu, điện tim và lấy mẫu đờm gửi; (4) chẩn đoán; (5) xử trí.",
+     "Bẫy hai chẩn đoán: tìm ra đợt cấp giãn phế quản rồi đóng hồ sơ thì bỏ sót đái tháo đường (triệu chứng kinh điển + glucose bất kỳ ≥ 11,1 mmol/L là đủ chẩn đoán: QĐ 5481/2020 mục 1.1d; ADA 2026 Bảng 2.1). Dữ kiện không giải thích bởi giãn phế quản: khát 3 lít/ngày, tiểu đêm 4 lần, sụt 2 kg, nấm miệng, đường huyết 15,2 mmol/L. Nấm miệng và tiểu đêm cũng chính là lý do ông xin thuốc ngủ: điều trị đúng nguyên nhân thì không cần thuốc ngủ.",
+     "Vì sao giãn phế quản chứ không 'trúng thực': khởi phát sau bún vỉa hè chỉ là dịp (tiêu chảy 1 ngày trước ho, không liên quan); ho khạc đờm mạn, viêm phổi nặng thuở nhỏ, ran nổ to hạt cố định (QĐ 4235 mục 2.1.1; QĐ 708 mục 3.1). Lao chưa loại (Bảng 1, 2 QĐ 162/2024) nên gửi Xpert; COPD loại bằng hô hấp ký cũ."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú, hẹn 48–72 giờ (QĐ 2147/2026 mục 5.2; ERS 2025, câu hỏi tường thuật 2: không đáp ứng sớm với kháng sinh uống thì xem lại) vì chưa suy hô hấp, uống được, không toan ceton; mất niềm tin sau ba nơi nên cần nói rõ kế hoạch từng bước và lý do làm xét nghiệm.",
+     "Kháng sinh: amoxicillin–clavulanat vì nghi beta-lactamase (QĐ 708 mục 4.3.2b); không fluoroquinolon vì chưa loại lao. Dẫn lưu đờm là một nửa điều trị (ERS 2025 khuyến cáo 2).",
+     "Đái tháo đường: chưa khởi đầu thuốc tối nay vì thiếu creatinin và HbA1c; sẽ khởi đầu ở lượt sau theo kết quả. Không cho thuốc ngủ: nguyên nhân mất ngủ là tiểu đêm và ho; ông 66 tuổi (AGS Beers 2023 Bảng 2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin/acid clavulanic",
+      "ham_luong": "Viên 875/125 mg",
+      "lieu": "875/125 mg mỗi 12 giờ (QĐ 2147/2026 Bảng 4.4: mỗi 8–12 giờ) hoặc 1 g × 3 lần/ngày (QĐ 4235 bài VPMPCĐ mục 3.2.2)",
+      "duong": "Uống",
+      "thoi_diem": "Sau khi lấy đờm; uống sau ăn",
+      "so_ngay": "10–14 ngày (QĐ 708 mục 4.3.3; ERS 2025: 14 ngày); xem lại sau 48–72 giờ và khi có cấy đờm",
+      "ghi_chu": "Chọn vì nghi beta-lactamase (QĐ 708 mục 4.3.2b). Liều riêng cho giãn phế quản: không có trong tài liệu đã tải. Chưa có creatinin."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 0,5 g",
+      "lieu": "1 viên mỗi lần, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi nhiệt độ > 38,5 °C",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 4235 bài VPMPCĐ mục 3.2.2 (ngưỡng hạ sốt)."
+     }
+    ],
+    "dan_do": [
+     "Ngừng prednisolon, không mua thuốc ở tiệm khi chưa hỏi bác sĩ; mang vỉ thuốc và xấp giấy cũ đến lần sau.",
+     "Uống nước đủ (QĐ 708/2015 mục 4.1), giảm đồ ngọt, không ăn quán vỉa hè khi đang bệnh; xét nghiệm máu, X-quang sáng thứ Bảy, kết quả mang đến lần tái khám (giờ làm việc của bệnh viện: không có trong tài liệu đã tải).",
+     "Quay lại ngay nếu khó thở nặng, ho ra máu (QĐ 4235/2012 mục 3.5), sốt cao, lơ mơ, khát và tiểu nhiều hơn, buồn nôn nôn (dấu hiệu tăng đường huyết cấp: QĐ 5481/2020 mục 1.1d); tái khám sau 48–72 giờ (QĐ 2147/2026 mục 5.2).",
+     "Chưa dùng thuốc ngủ (AGS Beers 2023, Bảng 2); xin đổi ca trực nếu có thể (thời gian đổi ca: không có trong tài liệu đã tải)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · Tối thứ Hai (ngày 4 kháng sinh)",
+   "tiep_don": "Ông Tước tái khám đúng hẹn lúc 18 giờ 30 tối thứ Hai, mang kết quả xét nghiệm sáng thứ Bảy. Ông nói ho đã bớt khoảng một phần ba, hết sốt, nhưng đờm vẫn vàng và khát nhiều. Sinh hiệu: nhiệt độ 37,5 °C, mạch 92 l/p, HA 130/76 mmHg, nhịp thở 20 l/p, SpO₂ 95% khí trời.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Tước nhập viện huyện dù đã hết sốt, SpO₂ 95%, đường huyết ngoài 13 mmol/L, đáp ứng một phần sau 4 ngày kháng sinh, vốn là diễn tiến bình thường (ERS 2025, câu hỏi tường thuật 3). Ông nằm viện mất ca trực, chịu thêm chi phí, và rời viện vẫn chưa có CT hay hô hấp ký vì các xét nghiệm này không đẩy nhanh hơn ở nội trú.",
+    "chuyen_tuyen": "Ông Tước bị chuyển lên tuyến tỉnh ngay trong tuần với kết quả đã ổn dần, phải nghỉ trực nhiều ngày, mất việc làm bán thời gian; ông lại cho rằng thêm một nơi khám nữa không giải quyết gì và có thể bỏ hẹn CT, hô hấp ký sau đó.",
+    "theo_doi": "Ông Tước được giữ lại phòng khám vài giờ rồi cho về mà không hẹn rõ ngày CT, hô hấp ký, khám chuyên khoa; ông tưởng đã khỏi nên ngưng kháng sinh và không tái khám đúng hẹn, đợt cấp dễ tái phát khi chưa dùng đủ 14 ngày (QĐ 708/2015, Giãn phế quản mục 4.3.3)."
+   },
+   "loi_mo": "Chào bác sĩ. Bớt ho chút rồi, hết nóng, nhưng đờm vẫn vàng, uống nước nhiều vẫn khát. Bác sĩ cho tôi thuốc ngủ đi, hai đêm nay tôi vẫn dậy tiểu liên tục.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "130/76",
+    "nhiet": "37,5",
+    "nhip_tho": 20,
+    "spo2": 95,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do2",
+     "noi_dung": "Ho giảm một phần ba, hết sốt từ chiều thứ Bảy, đờm còn vàng nhưng ít hơn (2–3 thìa/ngày), vẫn khát và tiểu đêm 3–4 lần. Ông xin lại thuốc ngủ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Ông uống amoxicillin–clavulanat đủ 3 lần/ngày; ngày 4. Không dùng lại prednisolon, vợ đã bỏ vỉ thuốc còn lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, ngưng corticoid"
+    },
+    {
+     "id": "phieu_sang",
+     "noi_dung": "Phiếu sáng thứ Bảy (bệnh viện huyện): bạch cầu 11,8 G/L (đa nhân 76%); CRP 36 mg/L; glucose đói 9,4 mmol/L; HbA1c 8,6%; creatinin 78 µmol/L (eGFR 88 mL/ph/1,73 m²); AST, ALT bình thường. X-quang: đường ray và thâm nhiễm không đồng nhất đáy phổi phải, không hang, không tràn dịch, tim bình thường. Xpert MTB/RIF không phát hiện MTB, AFB âm; cấy đờm: Haemophilus influenzae nhạy amoxicillin–clavulanat.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Kết quả đờm, phim, HbA1c, creatinin"
+    },
+    {
+     "id": "duong_nha",
+     "noi_dung": "Ông tự đo đường huyết bằng máy cầm tay của hàng xóm: sáng 9–10 mmol/L, tối 13–14 mmol/L. Không đau ngực, không ho máu, không nôn, ăn uống được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết tại nhà, không dấu hiệu nặng"
+    },
+    {
+     "id": "thuoc_ngu2",
+     "noi_dung": "Ông vẫn muốn thuốc ngủ vì ban ngày ngủ chập chờn; khi được giải thích đường huyết cao làm khát và tiểu đêm, ông nói 'vậy chữa cái đó thì có ngủ được không'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật xin thuốc ngủ, mở lòng sau khi được giải thích"
+    },
+    {
+     "id": "so_tien",
+     "noi_dung": "Ông chỉ có bảo hiểm y tế thông tuyến huyện; CT ngực và hô hấp ký chỉ làm được tại bệnh viện tỉnh vào ngày làm việc. Ông ngại nghỉ ngày công.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Rào cản chi phí, thời gian"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, môi bớt khô, da bớt nhăn nheo.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Đáy phổi phải: còn ran nổ to hạt cố định, giảm so với lần trước; không ran rít, không đông đặc.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p. Lồng ngực di động đều.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-TO-01",
+       "chu": "Ran nổ to hạt còn ở đáy phải, thưa hơn."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm."
+      }
+     ]
+    },
+    "di_bo_spo2": {
+     "a": "Đi 60 m, SpO₂ 95% → 93%, mạch 104, nhịp thở 22 l/p, không phải dừng.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Mảng trắng ở lưỡi giảm, còn vài đốm ở vòm miệng.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, không loét bàn chân, cảm giác tinh bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch ngẫu nhiên (ăn cách 2 giờ): 13,6 mmol/L.",
+     "n": "Cao hơn 11,1 mmol/L; thấp hơn ngưỡng cần insulin 16,7 mmol/L (ADA 2026, khuyến cáo 9.20)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose ++, ceton âm.",
+     "n": "Không toan ceton."
+    },
+    "ct_nguc": {
+     "v": "e",
+     "r": "Không chụp ở phòng khám. CT lớp mỏng (làm sau ở tỉnh): giãn phế quản hình trụ và túi đáy phải và thùy giữa, nhiều nút nhầy, không u, không hang.",
+     "n": "CT lớp mỏng độ phân giải cao xác định giãn phế quản (QĐ 4235/2012 mục 2.1.2); sau đợt cấp, thời điểm chụp không có trong tài liệu đã tải; xếp lịch ngày làm việc ở tỉnh."
+    },
+    "ho_hap_ky": {
+     "v": "u",
+     "r": "Không đo ở phòng khám.",
+     "n": "Hô hấp ký cũ 0,76; đo lại khi ổn định ở tỉnh."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp giãn phế quản đáy phổi phải đáp ứng một phần sau 4 ngày kháng sinh (diễn tiến bình thường), H. influenzae",
+     "ok": 1,
+     "n": "Đáp ứng sau 48–72 giờ là bình thường; không đáp ứng hoặc xấu đi thì đánh giá lại toàn diện (ERS 2025, câu hỏi tường thuật 3; mốc 48–72 giờ: QĐ 2147/2026 mục 5.2). Vi khuẩn nhạy thuốc đang dùng; hết sốt, SpO₂ 95%, CRP 36."
+    },
+    {
+     "t": "Đái tháo đường typ 2 xác nhận (HbA1c 8,6%, glucose đói 9,4 mmol/L), eGFR 88, chưa biến chứng cấp",
+     "ok": 1,
+     "n": "HbA1c ≥ 6,5% và glucose đói ≥ 7,0 mmol/L (QĐ 5481/2020 mục 1.1a, c; ADA 2026, Bảng 2.1); HbA1c 8,6% phản ánh 3 tháng, chứng tỏ tăng đường huyết đã có trước các đợt prednisolon ngắn. Triệu chứng còn: khát, tiểu đêm."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Xpert MTB/RIF không phát hiện MTB, AFB âm, không hang, cấy ra H. influenzae, hết sốt khi dùng amoxicillin–clavulanat: giảm nhiều khả năng; vẫn nhắc nếu không đáp ứng hoặc có ho máu (QĐ 162/2024, Phần II Sơ đồ 2)."
+    },
+    {
+     "t": "COPD",
+     "n": "Hô hấp ký cũ 0,76; sẽ đo lại khi ổn định ở tỉnh (QĐ 2767/2023, mục 1.2.2). Hai bệnh có thể cùng có (ERS 2025, câu hỏi tường thuật 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về, tiếp tục amoxicillin–clavulanat đủ 14 ngày; tái khám sau 7 ngày hoặc ngay khi có dấu hiệu xấu",
+     "v": "c",
+     "n": "10 ngày–2 tuần (QĐ 708/2015 mục 4.3.3) hoặc 14 ngày (ERS 2025, câu hỏi tường thuật 2); đáp ứng một phần sau 4 ngày không phải thất bại (ERS 2025, câu hỏi tường thuật 3)."
+    },
+    {
+     "t": "Khởi đầu metformin viên 500 mg liều thấp, tăng dần, 500–2.000 mg/ngày, kèm hướng dẫn ăn uống",
+     "v": "c",
+     "n": "Metformin là lựa chọn đầu tiên cùng thay đổi lối sống (QĐ 5481/2020 mục 4.2a); liều thường dùng 500–2.000 mg/ngày, dùng liều thấp tăng dần, uống sau bữa ăn (QĐ 5481/2020, phụ lục thuốc, mục 2 Metformin); chống chỉ định eGFR < 30, giảm liều khi 30–45 (cùng mục); ông eGFR 88. Tối đa 2.000 mg/ngày với viên 500 mg (ADA 2026, Bảng 9.3; hai nguồn cùng hướng). Liều khởi đầu bằng số mg cụ thể: không có trong tài liệu đã tải. Insulin chỉ khi glucose ≥ 16,7 mmol/L hoặc HbA1c > 10% (khuyến cáo 9.20); ông dưới ngưỡng. Thuốc khác (SGLT2, GLP-1 RA) cũng hợp lý khi có bệnh đi kèm (ADA 2026, khuyến cáo 9.8–9.11); ông chưa có."
+    },
+    {
+     "t": "Hẹn khám hô hấp tuyến tỉnh có CT lớp mỏng và hô hấp ký khi ổn định; nội tiết hoặc khám đái tháo đường (mắt, thận, bàn chân)",
+     "v": "c",
+     "n": "CT lớp mỏng xác định (QĐ 4235 mục 2.1.2); đánh giá sau đợt cấp, xét nghiệm đờm NTM, macrolid dài hạn nếu đợt cấp thường xuyên (ERS 2025, khuyến cáo 7)."
+    },
+    {
+     "t": "Tiếp tục dẫn lưu đờm và uống đủ nước; không corticoid, không thuốc ngủ",
+     "v": "c",
+     "n": "ERS 2025 khuyến cáo 2; AGS Beers 2023 Bảng 2. Mất ngủ có nguyên nhân (tiểu đêm do đường huyết, ho) sẽ đỡ khi đường huyết được kiểm soát."
+    },
+    {
+     "t": "Cho thuốc ngủ benzodiazepin hoặc nhóm Z",
+     "v": "w",
+     "n": "Ông 66 tuổi, còn ran nổ và SpO₂ 93% khi đi bộ: tránh benzodiazepin (AGS Beers 2023 Bảng 2); xem QĐ 4235 mục 3.5."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển tuyến gấp để CT ngay",
+     "v": "w",
+     "n": "Đã đỡ một phần, không có dấu hiệu nặng; chỉ xếp lịch ngày làm việc."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp giãn phế quản đáy phổi phải đáp ứng một phần, H. influenzae (QĐ 4235/2012 mục 2.1; ERS 2025, câu hỏi tường thuật 2, 3)",
+     "Đái tháo đường typ 2 xác nhận, HbA1c 8,6%, chưa biến chứng cấp (ADA 2026, Bảng 2.1)",
+     "Lao phổi giảm khả năng (Xpert âm); COPD chờ hô hấp ký"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: (1) hỏi bệnh: đáp ứng, tuân thủ kháng sinh, ngưng prednisolon, đường huyết tại nhà; (2) khám: SpO₂ đi bộ, nghe lại; (3) cận lâm sàng: đọc phiếu, đường huyết lại, ceton nước tiểu; (4) chẩn đoán; (5) xử trí.",
+     "Đáp ứng một phần sau ngày 4: sốt hết, SpO₂ 95%, CRP giảm khớp một vi khuẩn nhạy thuốc đang dùng nên đây là hồi phục chậm bình thường, không phải thất bại sớm (ERS 2025, câu hỏi tường thuật 3). Dấu hiệu thất bại sớm sẽ là sốt trở lại, ho máu, SpO₂ giảm.",
+     "Bẫy: hài lòng vì ho bớt rồi bỏ đái tháo đường (HbA1c 8,6%, khát, tiểu đêm vẫn còn). Ông cũng có thể lặp lại vòng ba nơi khám nếu bị coi nhẹ."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiếp tục kháng sinh đủ 10–14 ngày (QĐ 708/2015 mục 4.3.3; ERS 2025, câu hỏi tường thuật 2); không đổi vì vi khuẩn nhạy và đang đáp ứng.",
+     "Metformin vì eGFR 88 (QĐ 5481/2020, phụ lục mục 2) và đường huyết dưới ngưỡng insulin (ADA 2026, khuyến cáo 9.20); tái khám theo dõi triệu chứng và tác dụng phụ tiêu hóa.",
+     "Hẹn CT lớp mỏng và hô hấp ký ở tỉnh ngày làm việc; nói rõ vì sao cần để ông không bỏ hẹn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin/acid clavulanic",
+      "ham_luong": "Viên 875/125 mg",
+      "lieu": "875/125 mg mỗi 12 giờ (QĐ 2147/2026 Bảng 4.4: mỗi 8–12 giờ) hoặc 1 g × 3 lần/ngày (QĐ 4235 bài VPMPCĐ mục 3.2.2)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Tiếp tục đủ 10–14 ngày tổng cộng (QĐ 708 mục 4.3.3; ERS 2025: 14 ngày)",
+      "ghi_chu": "H. influenzae nhạy. Liều riêng cho giãn phế quản: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "Liều thấp tăng dần trong khoảng 500–2.000 mg/ngày (QĐ 5481/2020, phụ lục mục 2); tối đa 2.000 mg/ngày với viên 500 mg (ADA 2026, Bảng 9.3); liều khởi đầu bằng số mg: không có trong tài liệu đã tải",
+      "duong": "Uống",
+      "thoi_diem": "Trong hoặc sau bữa ăn",
+      "so_ngay": "Dùng tiếp, tái khám sau 7 ngày",
+      "ghi_chu": "eGFR 88; chống chỉ định khi eGFR < 30, giảm liều khi 30–45 (QĐ 5481/2020, phụ lục mục 2; ADA 2026, Bảng 9.2). Tác dụng phụ tiêu hóa: dùng sau ăn."
+     }
+    ],
+    "dan_do": [
+     "Uống đủ kháng sinh đến hết ngày thứ 14 dù ho đã bớt.",
+     "Ăn bớt đường, tinh bột; đo đường huyết sáng và tối, ghi sổ mang đến lần sau.",
+     "Đi CT và hô hấp ký tại bệnh viện tỉnh ngày làm việc; giữ giấy này mang theo.",
+     "Quay lại ngay nếu sốt lại, ho máu, khó thở, khát nhiều hơn, nôn, lơ mơ (ERS 2025, câu hỏi tường thuật 3: xấu đi thì đánh giá lại toàn diện); tái khám sau 7 ngày (lịch tái khám này: không có trong tài liệu đã tải, do phòng khám đặt)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · Tối Chủ nhật (ngày 12)",
+   "tiep_don": "Ông Tước đến lúc 19 giờ 40 tối Chủ nhật, bà Lụa dìu vào, vì sáng nay ho ra máu. Đã uống kháng sinh đủ 12 ngày, ho đờm vẫn chưa hết, hai hôm nay sốt trở lại. Sinh hiệu: nhiệt độ 38,5 °C, mạch 108 l/p, HA 126/74 mmHg, nhịp thở 24 l/p, SpO₂ 92% khí trời.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Ông Tước được cho về với thuốc ho máu và kháng sinh, hẹn tái khám sau 3 ngày. Ho máu mức trung bình dễ tái phát và có thể thành ho máu nặng (QĐ 4235/2012, bài Giãn phế quản mục 3.5: ho máu mức trung bình 50–200 ml/ngày cần tranexamic acid tĩnh mạch, có thể morphin và kháng sinh); đêm đó ông ho thêm máu cục tại nhà cách bệnh viện 60 km, bà Lụa chở xe máy, mất thêm thời gian vận chuyển và có nguy cơ tắc nghẽn đường thở.",
+    "theo_doi": "Ông Tước được giữ lại phòng khám theo dõi qua đêm mà phòng khám không có xét nghiệm, tranexamic acid tĩnh mạch hay oxy dự phòng, không có người thức theo dõi liên tục; nếu ho máu tăng thì chậm chuyển tuyến, mất thêm thời gian trên đường 60 km (QĐ 4235 mục 3.5)."
+   },
+   "loi_mo": "Chào bác sĩ. Sáng nay tôi ho ra máu, nửa chén con, mà tối nay lại sốt. Tôi đã uống thuốc đủ mà, sao lại thế. Thôi, cho tôi thuốc ngủ về nghỉ một đêm xem sao.",
+   "sinh_hieu": {
+    "mach": 108,
+    "ha": "126/74",
+    "nhiet": "38,5",
+    "nhip_tho": 24,
+    "spo2": 92,
+    "canh_bao": [
+     "SpO₂ 92%, thở 24 l/p, sốt, ho máu trong ngày"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do3",
+     "noi_dung": "Ho ra máu đỏ tươi lẫn đờm, 4 lần từ sáng, mỗi lần khoảng 2–3 thìa canh, tổng ước 100 ml/ngày; sốt trở lại từ hai hôm trước; ông vẫn xin thuốc ngủ về nghỉ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do khám lại: ho máu mức trung bình, sốt"
+    },
+    {
+     "id": "giau",
+     "noi_dung": "Ông nói 'nửa chén con', lúc đầu bảo 'chút ít thôi'. Bà Lụa bổ sung bát nhỏ máu và khăn thấm đẫm; khi được hỏi bằng số thìa thì ông kể đúng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có ho máu không' thì ông nói 'chút ít'; hỏi số lần, mấy thìa, màu máu, hoặc bà Lụa đưa khăn thì lộ ra khoảng 100 ml/ngày.",
+     "k": 1,
+     "y": "Lượng ho máu thật (mức trung bình)"
+    },
+    {
+     "id": "kq_tinh",
+     "noi_dung": "Ông đã đi CT và hô hấp ký tại tỉnh thứ Năm: giãn phế quản hình trụ và túi đáy phải, thùy giữa, nhiều nút nhầy, không hang, không u (ông mang phim tóm tắt); hô hấp ký FEV1/FVC sau thuốc giãn 0,74. Bác sĩ tỉnh hẹn khám lại sau 2 tuần, chưa kê thêm gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "CT và hô hấp ký, loại trừ COPD"
+    },
+    {
+     "id": "duong3",
+     "noi_dung": "Đường huyết nhà: sáng 8–9, tối 12–13 mmol/L; uống metformin 500 mg ngày hai lần, thỉnh thoảng buồn nôn; tiểu đêm giảm còn 1–2 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng với metformin"
+    },
+    {
+     "id": "khat3",
+     "noi_dung": "Hôm qua ông ăn tiệc nhà đồng nghiệp, uống bia, ăn nhiều đồ ngọt; ông giấu vợ vì sợ bị mắng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi được hỏi riêng về hôm qua, ăn uống, rượu bia và ông không bị trách mắng.",
+     "k": 0,
+     "y": "Ăn uống sai chế độ"
+    },
+    {
+     "id": "thuoc_ngu3",
+     "noi_dung": "Ông thú nhận ban ngày vẫn ngủ không quá 4 giờ; từ lúc đường huyết bớt, tiểu đêm giảm nhưng ho đêm vẫn làm mất ngủ. Ông xin thuốc ngủ lần cuối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lý do thật xin thuốc ngủ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, da niêm hồng nhạt, không tím; nói được từng câu ngắn. Có vết máu khô ở khóe miệng.",
+     "k": 1,
+     "hien": "Tỉnh, mệt, nói từng câu ngắn."
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p. Đáy phổi phải: ran nổ to hạt nhiều hơn, thêm ran ẩm, gõ đục nhẹ; không ran rít. Trái rì rào êm.",
+     "k": 1,
+     "hien": "Nhịp thở 24 l/p. Lồng ngực di động đều, hơi giảm di động bên phải.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-TO-01",
+       "chu": "Ran nổ to hạt đáy phải, nhiều hơn lần trước."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 108 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 108 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh, T1 T2 rõ."
+      }
+     ]
+    },
+    "di_bo_spo2": {
+     "a": "Đi 15 m phải dừng; SpO₂ 92% → 88%, mạch 120, nhịp thở 30 l/p. Không nên cho đi tiếp.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Hết mảng nấm; vòm miệng có vệt máu khô nhẹ, không chảy máu răng, không mủ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch ngẫu nhiên: 16,8 mmol/L.",
+     "ab": 1,
+     "n": "Tăng do nhiễm trùng và bữa ăn hôm qua; dưới ngưỡng toan ceton nhưng sát ngưỡng 16,7 mmol/L (ADA 2026, khuyến cáo 9.20): cần cân nhắc insulin trong lúc nhiễm trùng ở nơi nhập viện."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose +++, ceton vết dương nhẹ.",
+     "n": "Ceton vết do ăn uống kém và nhiễm trùng; cần theo dõi ở nơi có xét nghiệm."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 108 l/p, QTc 424 ms.",
+     "n": "Nhịp nhanh xoang do sốt, mất máu và nhiễm trùng."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Không chụp được tối nay. Phim bệnh viện (nếu chụp): thâm nhiễm đáy phải rộng hơn lần trước, một ổ sáng 2 cm có mức khí–dịch nhỏ, không tràn dịch.",
+     "ab": 1,
+     "n": "Ho máu mức trung bình cần hình ảnh và nội soi phế quản ở nơi có đủ điều kiện (QĐ 4235 mục 3.5); thiếu phim ở phòng khám không phải lý do hoãn chuyển."
+    },
+    "cay": {
+     "v": "e",
+     "r": "Không có tối nay.",
+     "n": "Cấy đờm lặp, kiểm tra NTM, Pseudomonas, nấm tại bệnh viện (ERS 2025, câu hỏi tường thuật 3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp giãn phế quản đáy phải không đáp ứng, có biến chứng ho máu mức trung bình (50–200 ml/ngày) kèm sốt trở lại",
+     "ok": 1,
+     "n": "Ho máu trung bình 50–200 ml/ngày (QĐ 4235/2012, bài Giãn phế quản mục 3.5); sốt lại, SpO₂ 92%, thở 24 l/p ở ngày 12 là không đáp ứng, cần đánh giá lại toàn diện (ERS 2025, câu hỏi tường thuật 3)."
+    },
+    {
+     "t": "Đái tháo đường typ 2 kiểm soát chưa tốt (đường huyết 16,8 mmol/L khi nhiễm trùng), ceton vết",
+     "ok": 1,
+     "n": "ADA 2026, khuyến cáo 9.20 (ngưỡng cân nhắc insulin ≥ 16,7 mmol/L); nhiễm trùng làm tăng đường huyết (mối liên hệ này: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Xpert âm trước đây, CT không hang; vẫn nhắc khi ho máu, lặp mẫu đờm tại bệnh viện (QĐ 162/2024, Phần II Sơ đồ 2); không dùng fluoroquinolon thử."
+    },
+    {
+     "t": "COPD",
+     "n": "Hô hấp ký 0,74 sau thuốc giãn phế quản (ngưỡng 0,70, QĐ 2767/2023, mục 1.2.2): không COPD."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện tỉnh (khoa Hô hấp có nội soi phế quản, CT, hồi sức) ngay đêm nay bằng xe cấp cứu, bác sĩ hoặc điều dưỡng đi cùng, gọi điện bàn giao trước",
+     "v": "c",
+     "n": "Ho máu mức trung bình cần tranexamic acid, kháng sinh, có thể morphin, theo dõi và chuẩn bị can thiệp (QĐ 4235 mục 3.5); SpO₂ 92% tụt 88% khi đi bộ; điều kiện ngoài giờ không có xét nghiệm. Tiêu chuẩn chuyển tuyến riêng cho giãn phế quản: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trước và trong lúc chuyển: nằm nghỉ, đầu cao, nằm nghiêng bên phổi tổn thương, thở oxy khi SpO₂ < 94%, đường truyền tĩnh mạch, ngồi ho nhẹ; tranexamic acid 250 mg × 4 ống/ngày tiêm tĩnh mạch nếu có",
+     "v": "c",
+     "n": "QĐ 4235 mục 3.5: transamin 250 mg × 4 ống/ngày tiêm tĩnh mạch, chăm sóc chung, kháng sinh cho mọi ho máu từ mức trung bình trở lên. Ngưỡng SpO₂ để thở oxy: không có trong tài liệu đã tải; ghi 94% thận trọng."
+    },
+    {
+     "t": "Kháng sinh: đổi sang kháng sinh tĩnh mạch phủ Pseudomonas (ceftazidim hoặc piperacillin–tazobactam kèm aminoglycosid) tại bệnh viện, sau khi cấy đờm lặp, 14 ngày hoặc đến 3 tuần",
+     "v": "c",
+     "n": "QĐ 708/2015 mục 4.3.2e, 4.3.3 (10 ngày–2 tuần, nặng hoặc trực khuẩn mủ xanh tới 3 tuần); ERS 2025 (câu hỏi tường thuật 2): 14 ngày chuẩn; không đáp ứng với kháng sinh đúng liều: xem lại vi khuẩn kháng thuốc (câu hỏi tường thuật 3). Không có trong phòng khám; chuyển để thực hiện."
+    },
+    {
+     "t": "Đường huyết: thử lại, tiếp tục metformin nếu ăn được; insulin tại bệnh viện nếu glucose ≥ 16,7 mmol/L kéo dài hoặc nhiễm trùng nặng",
+     "v": "c",
+     "n": "ADA 2026, khuyến cáo 9.20. Tạm ngưng metformin khi giảm oxy tổ chức (SpO₂ 92%, tụt 88% khi đi bộ) và khi dùng thuốc cản quang hoặc phẫu thuật (QĐ 5481/2020, phụ lục mục 2: chống chỉ định tình huống giảm oxy đến tổ chức; ngưng 24 giờ trước thuốc cản quang, phẫu thuật); insulin tại bệnh viện nếu glucose ≥ 16,7 mmol/L kéo dài (ADA 2026, khuyến cáo 9.20)."
+    },
+    {
+     "t": "Cho về, uống thuốc ngủ, hẹn khám lại sau 3 ngày",
+     "v": "w",
+     "n": "Ho máu trung bình, SpO₂ 92% (QĐ 4235 mục 3.5; AGS Beers 2023, Bảng 2: benzodiazepin ở người ≥ 65 tuổi)."
+    },
+    {
+     "t": "Giữ lại phòng khám theo dõi qua đêm",
+     "v": "w",
+     "n": "Phòng khám không có xét nghiệm, oxy dự phòng, thuốc cầm máu tĩnh mạch hay hồi sức; hoãn chuyển tuyến làm tăng nguy cơ."
+    },
+    {
+     "t": "Thuốc giảm ho (codein, dextromethorphan)",
+     "v": "h",
+     "n": "Cần ho để thải đờm, ho máu mức trung bình, SpO₂ thấp (QĐ 4235 bài Ho kéo dài mục 3.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp giãn phế quản đáy phải không đáp ứng, ho máu mức trung bình ước 100 ml/ngày, sốt, SpO₂ 92% (QĐ 4235/2012 mục 3.5; ERS 2025, câu hỏi tường thuật 3)",
+     "Đái tháo đường typ 2 kiểm soát chưa tốt, đường huyết 16,8 mmol/L khi nhiễm trùng",
+     "Không COPD (0,74), lao phổi giảm khả năng (Xpert âm, CT không hang)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: (1) hỏi bệnh: lượng máu bằng thìa hoặc khăn, thời gian, kháng sinh đã uống, ăn uống hôm qua; (2) khám: SpO₂ đi bộ tụt 88%, ran đáy phải nhiều hơn; (3) cận lâm sàng: đường huyết, ceton, điện tim; (4) chẩn đoán; (5) xử trí.",
+     "Biến chứng do bỏ sót: ba nơi khám trước đây chưa nơi nào đo đường huyết hay hỏi thuốc tự mua; prednisolon cùng tăng đường huyết kéo dài nhiều tuần là điều kiện thuận lợi cho nhiễm khuẩn dai dẳng, nhưng liên hệ nhân quả cụ thể với ho máu không có trong tài liệu đã tải. Ở phòng khám này, mọi quyết định lượt 1, 2 đều đúng; ho máu và sốt lại ở ngày 12 là diễn tiến của bệnh nền đã kéo dài.",
+     "Ho máu mức trung bình: 50–200 ml/ngày (QĐ 4235 mục 3.5). Bẫy: lượng 'nửa chén' mơ hồ, ông xin thuốc ngủ để về; hỏi bằng số thìa và khăn."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến vì cần tranexamic acid, kháng sinh tĩnh mạch, theo dõi SpO₂, có thể soi phế quản hoặc nút động mạch phế quản (QĐ 4235 mục 3.5); phòng khám ngoài giờ không có xét nghiệm.",
+     "Sơ cứu trước chuyển: nằm nghiêng bên tổn thương, oxy khi cần, đường truyền, tranexamic acid, bàn giao qua điện thoại; không cho thuốc ngủ (người ≥ 65 tuổi, suy hô hấp).",
+     "Kháng sinh đổi sau cấy lặp ở bệnh viện: Pseudomonas phủ khi cần (QĐ 708 mục 4.3.2e); thời gian 14 ngày hoặc tới 3 tuần (ERS 2025; QĐ 708 mục 4.3.3)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Tranexamic acid (Transamin)",
+      "ham_luong": "Ống 250 mg",
+      "lieu": "250 mg × 4 ống/ngày (QĐ 4235 mục 3.5)",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Liều đầu tại phòng khám nếu có, rồi tiếp tục ở bệnh viện",
+      "so_ngay": "Không có trong tài liệu đã tải",
+      "ghi_chu": "Chỉ cho ho máu mức trung bình trở lên (QĐ 4235 mục 3.5)."
+     }
+    ],
+    "dan_do": [
+     "Nằm nghiêng bên phổi đau, không ngồi dậy đi lại, không nuốt máu, nhổ vào bát.",
+     "Mang xấp giấy CT, hô hấp ký, kết quả xét nghiệm và hộp thuốc metformin lên bệnh viện.",
+     "Bà Lụa đi cùng xe cấp cứu; báo đơn vị nơi ông làm việc để nghỉ trực.",
+     "Sau ra viện: tái khám hô hấp ở tỉnh, khám đái tháo đường định kỳ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Tước được chuyển bệnh viện tỉnh đêm Chủ nhật, xe cấp cứu có điều dưỡng; ho máu giảm sau 48 giờ với tranexamic acid, thở oxy, kháng sinh tĩnh mạch đổi theo cấy đờm lặp. Soi phế quản không thấy khối. Insulin tiêm dưới da trong 5 ngày khi nhiễm trùng, sau đó trở lại metformin. Ông nằm viện 9 ngày, nghỉ trực 4 tuần, ra viện được dạy dẫn lưu đờm và đo đường huyết. Mốc gãy trong chuỗi quyết định: ba nơi khám trước tuần 1 không đo SpO₂, không thử đường huyết, không hỏi thuốc tự mua; prednisolon lặp lại cùng đường huyết cao kéo dài nhiều tuần. Quyết định của phòng khám đều đúng với dữ kiện lúc đó. Mối liên hệ nhân quả cụ thể với ho máu: không có trong tài liệu đã tải.",
+ "nhieu": [
+  "Từng khám ba nơi không khỏi: mất niềm tin, trả lời cộc, ngại bị hỏi lại; chỉ mở lòng khi bác sĩ thừa nhận ba lần khám trước và hỏi thuốc từng nơi.",
+  "Thức ăn vỉa hè và 'trúng gió' làm lái sang tiêu hóa: khởi phát thật là đợt cấp trên nền giãn phế quản cũ (ERS 2025, câu hỏi tường thuật 2).",
+  "Xin thuốc ngủ liên tục che lý do thật: tiểu đêm do tăng đường huyết và ho đêm; thuốc ngủ ở người ≥ 65 tuổi có hại (AGS Beers 2023, Bảng 2)."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: đóng hồ sơ ở đợt cấp giãn phế quản bỏ sót đái tháo đường; dữ kiện không giải thích bởi giãn phế quản: khát, tiểu đêm, sụt cân, nấm miệng (ADA 2026, Bảng 2.1).",
+  "Corticoid tự mua là thuốc đang dùng bị giấu: hỏi 'có mua thuốc ở tiệm không', xem vỉ; corticoid làm tăng đường huyết (ADA 2026, mục 2) và là yếu tố nguy cơ lao (QĐ 162/2024).",
+  "Đáp ứng một phần sau 48–72 giờ kháng sinh là bình thường; phân biệt với thất bại sớm bằng sốt lại, ho máu, SpO₂ giảm (ERS 2025, câu hỏi tường thuật 3).",
+  "Ho máu trung bình 50–200 ml/ngày hỏi bằng thìa, khăn; xử trí và chuyển tuyến (QĐ 4235 mục 3.5)."
+ ],
+ "diem_nho": [
+  "Đợt cấp giãn phế quản: thay đổi vượt biến thiên hằng ngày về ho, đờm, khó thở, ho máu (ERS 2025, câu hỏi tường thuật 2).",
+  "Chẩn đoán đái tháo đường: triệu chứng cộng glucose ngẫu nhiên ≥ 11,1 mmol/L hoặc HbA1c ≥ 6,5% (QĐ 5481/2020 mục 1.1; ADA 2026, Bảng 2.1); insulin khi ≥ 16,7 mmol/L hoặc HbA1c > 10% (khuyến cáo 9.20).",
+  "Ho máu: nhẹ < 50 ml, trung bình 50–200 ml, nặng > 200 ml/ngày (QĐ 4235 mục 3.5); kháng sinh cho ho máu từ trung bình trở lên."
+ ],
+ "nguon": [
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012 – Bệnh hô hấp – bài Giãn phế quản mục 2.1.1, 2.1.2, 2.2, 3.2, 3.5; bài Viêm phổi mắc phải ở cộng đồng mục 3.2.2; bài Ho kéo dài mục 3.2",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Giãn phế quản mục 3.1, 3.2e, 4.3.2b, 4.3.2e, 4.3.3",
+  "TL-0142 · ERS 2025 – Management of adult bronchiectasis – Bảng 1 (khuyến cáo 2, 7, 10), câu hỏi tường thuật 1, 2, 3",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 – mục 5.2, Bảng 4.4",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Bệnh lao – Phần II Bảng 1, 2, Sơ đồ 1, 2",
+  "TL-0125 · QĐ 2767/QĐ-BYT 2023 – COPD – mục 1.2.2",
+  "TL-0022 · AGS Beers 2023 – Bảng 2",
+  "TL-0031 · QĐ 5481/QĐ-BYT 2020 – Đái tháo đường típ 2 – mục 1.1 (a, c, d), mục 4.2a, phụ lục thuốc mục 2 Metformin",
+  "TL-0296 · ADA Standards of Care 2026 – Bảng 2.1, mục 2 (thuốc gây tăng đường huyết), mục 9 (khuyến cáo 9.20, Bảng 9.2, 9.3)",
+  "NICE NG250 2025 – Bảng 1 (chú thích fluoroquinolon và corticoid, theo mục sổ mâu thuẫn)",
+  "Không có trong tài liệu đã tải: liều uống amoxicillin/acid clavulanic riêng cho giãn phế quản; liều khởi đầu bằng số mg của metformin; ngưỡng SpO₂ thở oxy; tiêu chuẩn chuyển tuyến riêng cho giãn phế quản; mốc chụp CT và đo hô hấp ký sau đợt cấp; số ngày tranexamic acid; liên hệ nhân quả cụ thể giữa tăng đường huyết, corticoid và ho máu"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-29 (viết: Sonnet): bản 1. Lượt 1 tối thứ Sáu (về, hẹn 48–72 giờ), lượt 2 tối thứ Hai ngày 4 (đỡ một phần, về, tiếp kháng sinh, khởi metformin), lượt 3 tối Chủ nhật ngày 12 (ho máu trung bình, chuyển tuyến). Tài liệu đã đọc: TL-0131 (QĐ 4235) bài Giãn phế quản mục 3.5; TL-0015 (QĐ 708) Giãn phế quản; TL-0142 (ERS 2025); TL-0123 (QĐ 162/2024); TL-0125 (QĐ 2767/2023); TL-0296 (ADA 2026) Bảng 2.1, khuyến cáo 9.20, Bảng 9.2, 9.3; AGS Beers 2023. Chỗ thiếu tài liệu: xem mục cuối trường nguon.",
+  "Số liệu phụ do người viết dựng cho khớp bệnh cảnh (không phải số liệu tài liệu): công thức máu, CRP, HbA1c, creatinin, đường huyết, CT, hô hấp ký, phiếu cấy. Không ảnh da. Sổ mâu thuẫn: thời gian kháng sinh đợt cấp GPQ (HH-1413), liều amoxicillin–clavulanat (HH-0916), thuốc ho (HH-0842 mục 5), thuốc ngủ ≥ 65 tuổi (HH-1406), fluoroquinolon khi chưa loại lao (HH-1409)."
+ ]
+}

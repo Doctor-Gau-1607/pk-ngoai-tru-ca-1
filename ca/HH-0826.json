@@ -1,0 +1,554 @@
+{
+ "ma_ca": "HH-0826",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "HH_cum_mua",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Cúm mùa",
+  "chan_doan_phai_loai_tru": [
+   "COVID-19",
+   "Sốt xuất huyết giai đoạn sớm"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Cơ đỏ ngụy trang",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nữ",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Khởi phát âm thầm, từ từ",
+  "thuoc_dang_dung": "Tự mua amoxicillin",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám"
+ },
+ "benh_nhan": {
+  "ten": "Trần Khánh Chi",
+  "tuoi": 0.67,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 7.6,
+  "chieu_cao": 68,
+  "xung_ho": "Bé gái 8 tháng, chưa nói được, hầu như không khóc. Mẹ là người kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' với bác sĩ và gọi bé là 'bé Chi' hoặc 'con'.",
+  "tinh_cach": "Mẹ 30 tuổi, nhân viên kế hoạch ở công ty, nhẹ nhàng, lễ phép, trả lời đủ và thật mọi câu hỏi, mang theo sổ tiêm chủng và vỉ thuốc đã mua. Mẹ tin bé 'ngoan là đỡ bệnh' nên ban đầu không thấy gì đáng lo; bà nội (mẹ chồng) lo lắng nên ép đi khám, mẹ đi cho yên lòng bà. Bé nằm im trong lòng mẹ, ít cựa quậy, ít khóc.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: mẹ không giấu điều gì, hỏi gì đáp nấy, chìa vỉ thuốc và sổ ra. Chỗ khó là mẹ không biết đâu là dấu hiệu nặng: không tự kể chuyện bé ngủ li bì, bỏ bú, ít tiểu vì cho là bé 'ngoan, dễ chăm'; chỉ kể khi bác sĩ hỏi đúng (bé thức bao lâu, có cười không, bú mấy cữ, thay tã mấy lần).",
+  "nguoi_nha": "Mẹ bé, chị Mai (Nguyễn Thị Thanh Mai), 30 tuổi, đi cùng và bế bé. Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bé chỉ ê a yếu ớt. Chồng chị làm xa nhà, bà nội ở nhà trông bé chị gái 4 tuổi.",
+  "ten_nguoi_nha": "Mẹ bé (chị Mai)",
+  "ngoai_hinh": {
+   "da": "#f1c9a5",
+   "toc": "#2a1b14",
+   "kieuToc": "tre",
+   "ao": "#f2b6c6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e8b590",
+    "toc": "#1f1713",
+    "kieuToc": "dai",
+    "ao": "#8fb8d9",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé gái 8 tháng ho, sổ mũi, nóng nhẹ 3–4 ngày, đã uống thuốc tự mua mà chưa hết; bà nội thúc đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy chụp CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Thứ Năm 15 giờ, Phòng khám Nhi thuộc Trung tâm Y tế huyện (có khoa Nhi nội trú cùng khuôn viên, oxy, X-quang, xét nghiệm huyết học–sinh hóa, test nhanh, siêu âm; không có máy CT). Mẹ bế bé Khánh Chi, 8 tháng, 7,6 kg, đến vì bà nội thúc. Bé ho, sổ mũi, nóng nhẹ đã 4 ngày, mẹ đã cho uống amoxicillin mua ở nhà thuốc. Lúc đo, bé đang ngủ trong lòng mẹ. Sinh hiệu: nhiệt 38,2 °C, mạch 158 l/p, nhịp thở 52 l/p, SpO₂ 94% khí trời.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Chỉ cho về nhà với thuốc uống và hẹn tái khám, bé tiếp tục ngủ li bì, bú ít, tiểu ít; mẹ vẫn cho là bé 'ngoan' nên không nhận ra bé yếu dần. Viêm phổi do cúm có thể tiến triển nhanh tới suy hô hấp, thậm chí sốc nếu không được phát hiện kịp (QĐ 1840/2025 mục II.1.2); trẻ có dấu nguy hiểm vốn phải nhập viện (QĐ 708/2015 mục 4.4). Nhiều khả năng bé phải cấp cứu trong đêm, khi mất nước và hạ oxy đã nặng hơn lúc này, chi phí và nguy cơ cao hơn hẳn nhập viện sớm.",
+    "chuyen_tuyen": "Bé bị chuyển thẳng bệnh viện nhi tuyến tỉnh cách khoảng 90 km, mất nửa ngày đường, mẹ phải xa chị gái 4 tuổi và bà nội, chi phí tăng. Bé có SpO₂ 94%, không tím, không thở rên nên chưa có chỉ định hồi sức; khoa Nhi của trung tâm y tế huyện có oxy, kháng sinh tiêm và theo dõi, đủ để điều trị cúm nặng ở mức này (QĐ 1840/2025 mục III.2.4). Cơ hội dùng oseltamivir và kháng sinh ngay bị chậm lại trong lúc chuẩn bị chuyển."
+   },
+   "loi_mo": "Dạ chào bác sĩ, bé nhà em chỉ ho với sổ mũi chút xíu thôi, em cho uống kháng sinh rồi nên chắc đỡ. Tại bà nội cứ bắt đi khám, chứ em thấy bé ngoan lắm, ngủ suốt không quấy.",
+   "sinh_hieu": {
+    "mach": 158,
+    "ha": "Không đo",
+    "nhiet": "38,2",
+    "nhip_tho": 52,
+    "spo2": 94,
+    "canh_bao": [
+     "nhiet",
+     "mach",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho, sổ mũi, nóng nhẹ từ 3–4 ngày, uống thuốc tự mua chưa hết. Mẹ thấy bé 'cũng bình thường', bà nội lo nên bắt đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Ngày 1 (thứ Hai): sổ mũi trong, bú như thường. Ngày 2: nghẹt mũi, ho khan nhẹ, chiều sờ thấy nóng, đo nách 37,9 °C. Ngày 3: sốt 38,3 °C, ho nhiều hơn. Không có cơn sốt đột ngột hay run lạnh nào mẹ nhớ được. Hôm nay là ngày 4.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát âm thầm, diễn tiến theo ngày"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Chị gái 4 tuổi đi mẫu giáo bị ho, sốt từ cuối tuần trước; lớp có nhiều bạn nghỉ vì 'cúm'. Mẹ ho nhẹ, đau họng từ hôm kia. Bé ở cùng chị gái và ngủ chung giường với mẹ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi trong nhà, trường lớp của chị có ai ho sốt không.",
+     "k": 1,
+     "y": "Tiếp xúc cúm (yếu tố dịch tễ)"
+    },
+    {
+     "id": "thuoc_tu_mua",
+     "noi_dung": "Từ ngày 2 mẹ ra nhà thuốc mua amoxicillin gói 250 mg, cho ½ gói × 3 lần/ngày, đã 3 ngày; không có đơn bác sĩ. Hạ sốt bằng paracetamol gói 80 mg khi sờ thấy nóng, 3 lần/ngày, lần cuối lúc 11 giờ trưa nay. Không cho aspirin hay thuốc khác. Mẹ nói 'uống kháng sinh rồi nên chắc đỡ'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã dùng (kháng sinh tự mua, paracetamol che sốt)"
+    },
+    {
+     "id": "ngu_nhieu",
+     "noi_dung": "Từ hôm qua bé ngủ nhiều hẳn, ít khóc, ít đòi chơi; sáng nay mẹ phải lay mới dậy bú. Lúc thức bé nhìn lơ đãng, không cười như mọi hôm. Mẹ mừng vì bé 'ngoan, dễ chăm'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Mẹ không tự kể. Hỏi chung 'bé có ăn ngủ được không' thì mẹ nói 'ngủ ngoan lắm'. Chỉ kể rõ khi bác sĩ hỏi bé thức chơi được bao lâu, có cười, nhìn theo mẹ không, phải đánh thức mới bú không.",
+     "k": 1,
+     "y": "Ngủ li bì, kém đáp ứng (dấu hiệu nguy hiểm toàn thân)"
+    },
+    {
+     "id": "bu_giam",
+     "noi_dung": "Bú mẹ kèm sữa công thức bổ sung; bình thường 7–8 cữ/ngày. Hôm qua chỉ 4 cữ, từ sáng nay mới 2 cữ, mỗi cữ vài phút rồi ngủ lại. Không nôn, không sặc, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi số cữ bú mỗi ngày và so với thường ngày thì mẹ đếm được.",
+     "k": 1,
+     "y": "Bú kém (không bú được đủ)"
+    },
+    {
+     "id": "tieu_it",
+     "noi_dung": "Từ sáng đến chiều tã chỉ ướt 2 lần, nước tiểu vàng sậm; thường ngày 5–6 tã ướt. Bé ít khóc nên mẹ không thấy có nước mắt.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi số lần thay tã ướt hoặc màu nước tiểu.",
+     "k": 1,
+     "y": "Mất nước (tiểu ít)"
+    },
+    {
+     "id": "tho",
+     "noi_dung": "Mẹ để ý bụng bé phập phồng nhanh khi ngủ và thỉnh thoảng khụt khịt; mẹ nghĩ 'do nghẹt mũi'. Không thấy tím môi, không ngưng thở, không rên.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi về kiểu thở của bé lúc ngủ, có phập phồng, thở nhanh, tím không.",
+     "k": 1,
+     "y": "Thở nhanh khi ngủ"
+    },
+    {
+     "id": "phu_dinh",
+     "noi_dung": "Không co giật, không nôn, không phát ban, không chảy máu mũi hay chân răng, không tiêu chảy, không sốt cao kèm run lạnh, không kêu khóc khi chạm bụng hay đầu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dich_te_sxh",
+     "noi_dung": "Đang mùa mưa, khu phố có vài ca sốt xuất huyết được báo trong tháng. Bé không đi đâu xa, nhà có muỗi buổi chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ sốt xuất huyết (để loại trừ)"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Chưa dị ứng thuốc hay thức ăn nào; uống amoxicillin 3 ngày nay không nổi mẩn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng thuốc (trước khi kê kháng sinh)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh thường đủ tháng 3,1 kg, bú mẹ, chưa từng bệnh nặng hay nằm viện, tiêm chủng theo lịch chương trình, chưa tiêm cúm. Sổ ghi cân nặng 8,0 kg cách đây 3 tuần.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Nhà cách trung tâm y tế 12 km. Chồng làm xa nhà, mẹ nghỉ phép hôm nay. Bé có thẻ BHYT trẻ em. Bà nội ở nhà trông chị gái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hoàn cảnh (quyết định nơi điều trị)"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Mẹ tin 'ngoan là đỡ', chỉ đi cho bà nội yên lòng. Mẹ sợ nằm viện thì bé lây bệnh khác và tốn kém, nhưng sẽ đồng ý nếu được giải thích rằng ngủ li bì, bỏ bú ở trẻ nhỏ là dấu hiệu nặng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ lo điều gì, nghĩ bé bệnh gì, hay vì sao đi khám hôm nay.",
+     "k": 1,
+     "y": "Động cơ thật: bà nội ép đi, mẹ nghĩ bé chỉ cảm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bé nằm im trong lòng mẹ, mắt nhắm. Gọi tên và vỗ gan bàn chân phải mất khoảng 30 giây bé mới mở mắt, nhìn lơ đãng, không theo mặt mẹ, không cười, khóc yếu rồi thiếp đi ngay khi ngừng kích thích. Da nóng, môi hồng nhưng khô, tay chân hơi mát, đổ đầy mao mạch 3 giây, véo da trở lại chậm khoảng 2 giây. Cân 7,6 kg, dài 68 cm.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước hơi lõm, mềm, khoảng 1,5 cm. Mắt trũng nhẹ, niêm mạc miệng khô. Cổ mềm, không dấu màng não, không hạch to.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi có nhầy trong, họng đỏ nhẹ, không loét, không giả mạc. Màng nhĩ hai bên xám hồng, di động, không phồng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 52 l/p, cánh mũi phập phồng, rút lõm vùng dưới lồng ngực nhẹ, không thở rên. Đáy phổi phải: ran nổ nhỏ hạt, rì rào phế nang giảm nhẹ. Phổi trái: rì rào phế nang êm dịu, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 52 l/p, cánh mũi phập phồng, rút lõm vùng dưới lồng ngực nhẹ.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt ở đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 158 l/p (sốt, mất nước), T1 T2 rõ, không âm thổi, không T3. Mạch bẹn nảy rõ, đều.",
+     "k": 0,
+     "hien": "Tim đều, tần số 158 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn không quấy thêm. Gan sờ dưới bờ sườn 1 cm, mềm; lách không sờ thấy.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da nóng, hồng nhợt, không ban, không chấm xuất huyết, không bầm.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 7,6 kg (8,0 kg ghi trong sổ cách 3 tuần), dài 68 cm. Vòng đầu bình thường theo tuổi.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Mẹ cho bú: bé ngậm vú lơ mơ, mút vài nhịp yếu rồi nhả ra ngủ, bú được khoảng 2 phút; phải kích thích gan bàn chân mới mút tiếp. Không sặc, không nôn.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Trương lực cơ giảm nhẹ, ít vận động chủ động, phản xạ mút yếu. Không co giật, không dấu thần kinh khu trú, cổ mềm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "flu": {
+     "v": "u",
+     "r": "Cúm A dương tính; SARS-CoV-2 âm tính (kết quả sau 20 phút).",
+     "ab": 1,
+     "n": "Có thể làm để khẳng định ở người nghi cúm có yếu tố dịch tễ (QĐ 1840/2025 mục II.2.1, II.2.4.2); điều trị không chờ kết quả (CDC 2026 tr. 4). Âm tính không loại trừ cúm vì test nhanh độ nhạy gộp khoảng 62% (CDC 2026 tr. 9). Test kháng nguyên SARS-CoV-2 kém nhạy hơn PCR (QĐ 2671/2023 mục 4.8.2b)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Thâm nhiễm mờ không đồng nhất rải rác hai phổi, rõ vùng cạnh rốn phổi phải, kèm đám đông đặc nhỏ ở thùy dưới phải có hình phế quản hơi. Không tràn dịch, không tràn khí màng phổi. Bóng tim bình thường.",
+     "ab": 1,
+     "n": "X-quang chỉ định khi nghi viêm phổi hoặc suy hô hấp (QĐ 1840/2025 mục II.2.2); ở trẻ chỉ chụp khi viêm phổi nặng cần điều trị tại bệnh viện (QĐ 708/2015 mục 3.2). Đã thở nhanh, rút lõm, ran nổ và có dấu hiệu nguy hiểm nên có chỉ định; kết quả cho thấy tổn thương phổi cả hai bên trên nền đông đặc thùy dưới phải."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 15,8 G/L · Neutrophil 68% · Lympho 24% · Hb 108 g/L · Hct 0,34 · Tiểu cầu 322 G/L (khoảng tham chiếu nhũ nhi: không có trong kho)",
+     "ab": 1,
+     "n": "Xét nghiệm viêm làm ở cúm nặng (QĐ 1840/2025 mục II.2.2). Bạch cầu tăng, tiểu cầu bình thường, Hct 0,34: không giống sốt xuất huyết giai đoạn sốt (bạch cầu thường giảm; Hct bình thường, tiểu cầu bình thường hoặc giảm dần; QĐ 2760/2023 mục II.1.2); Hct này làm mốc nền nếu phải theo dõi tiếp. Khoảng tham chiếu nhũ nhi: không có trong tài liệu đã tải."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 38 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 38
+     },
+     "n": "CRP làm ở cúm nặng (QĐ 1840/2025 mục II.2.2); CRP tăng cùng đông đặc trên X-quang làm nghĩ có thành phần bội nhiễm vi khuẩn nhưng không phân biệt chắc virus hay vi khuẩn (QĐ 708/2015 mục 5.1)."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "NS1 âm tính.",
+     "ab": 0,
+     "n": "Sốt ngày 4, ngủ li bì, tiểu ít, khu phố có ca sốt xuất huyết: phải loại trừ vì vật vã, lừ đừ, li bì là biểu hiện của giai đoạn nguy hiểm (QĐ 2760/2023 mục II.2.1b). NS1 làm được ngày 1–7, ưu tiên 5 ngày đầu (mục III.1.1); âm tính cùng công thức máu như trên làm nghĩ nhiều tới cúm, vẫn dặn theo dõi."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 136 · K 4,8 · Cl 102 mmol/L",
+     "bang": {
+      "na": 136,
+      "k": 4.8,
+      "cl": 102
+     },
+     "n": "Làm ở người cúm nặng có biểu hiện mất nước, bú kém (QĐ 1840/2025 mục II.2.2; NICE NG143 2025 khuyến cáo 1.5.9). Điện giải bình thường: mất nước không có rối loạn natri."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "4,6 mmol/L",
+     "n": "Trẻ bỏ bú, ngủ li bì: kiểm tra đường huyết; hạ đường huyết khi < 2,5 mmol/L ở trẻ dinh dưỡng tốt (WHO Pocket book 2013, Chart 10). Bình thường."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 4,9 mmol/L · Creatinin 34 µmol/L (khoảng tham chiếu nhũ nhi: không có trong kho)",
+     "n": "Không bắt buộc ở phòng khám; có thể làm trước gentamicin ở trẻ mất nước (gentamicin thải qua thận; ngưỡng cần chỉnh liều: không có trong tài liệu đã tải)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bạch cầu niệu âm tính, nitrit âm tính, tỷ trọng cao (1,026).",
+     "n": "Trẻ sốt có cúm vẫn nên cân nhắc thử nước tiểu để loại nhiễm khuẩn tiết niệu (NICE NG143 2025 khuyến cáo 1.5.13). Lấy mẫu bằng túi hoặc que thử tại giường; cách lấy mẫu ở trẻ nhỏ: không có trong tài liệu đã tải."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Cấy máu: đang chờ (có kết quả sau 48 giờ). Trẻ chưa khạc đờm nên không có mẫu đờm.",
+     "ab": 1,
+     "n": "Nên lấy bệnh phẩm nuôi cấy trước khi dùng kháng sinh khi nghi bội nhiễm ở cúm nặng (QĐ 1840/2025 mục III.2.3). Lấy lúc đặt đường truyền, ngay trước liều kháng sinh đầu."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Cúm A dương tính (cùng kết quả test nhanh).",
+     "n": "Không cần: test nhanh đã dương tính. RT-PCR để xác định subtype hoặc khi test âm mà vẫn nghi (QĐ 1840/2025 mục II.2.1, II.2.4.3)."
+    },
+    "abg": {
+     "n": "Không cần: SpO₂ 94% khí trời, không tím, chưa có suy hô hấp nặng. Khí máu dành cho cúm nặng có suy cơ quan (QĐ 1840/2025 mục II.2.2)."
+    },
+    "cho_dich_nao_tuy": {
+     "n": "Không cần lúc này: có ổ nhiễm rõ (cúm A, đông đặc phổi), thóp không phồng, cổ mềm, không co giật; NICE NG143 2025 khuyến cáo 1.5.9 chỉ nói cân nhắc chọc dò ở trẻ có dấu hiệu đỏ theo lâm sàng. Làm khi có thóp phồng, cổ cứng, co giật hoặc li bì không giải thích được sau khi đã bù nước và nguyên nhân không rõ (cách làm này không có trong tài liệu đã tải)."
+    },
+    "ct_nguc": {
+     "n": "Cơ sở không có CT; không cần: X-quang đã xác định tổn thương. CT ngực dành cho khi nghi biến chứng không rõ trên X-quang (QĐ 1840/2025 mục II.2.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Cúm A thể nặng ở nhũ nhi 8 tháng: viêm phổi rất nặng (thở nhanh, rút lõm lồng ngực, ngủ li bì, bỏ bú), có thành phần bội nhiễm vi khuẩn nghi ngờ, kèm mất nước",
+     "ok": 1,
+     "n": "Test nhanh cúm A dương, tiếp xúc cúm trong nhà, ho sốt ngày 4 (QĐ 1840/2025 mục II.2.4.2). Cúm nặng khi thở nhanh, thở gắng sức hoặc rối loạn tri giác (mục II.2.3); trẻ < 2 tuổi là yếu tố nguy cơ cúm nặng (mục II.2.3; CDC 2026 tr. 4). Viêm phổi rất nặng khi ngủ li bì khó đánh thức hoặc không uống được (QĐ 708/2015 mục 4.4; WHO Pocket book 2013 Bảng 7, mục 4.2.1). Nhịp thở ≥ 50 l/p ở trẻ 2–12 tháng là thở nhanh (QĐ 708/2015 mục 3.1). Mất nước: thóp lõm, mắt trũng, miệng khô, tiểu ít (NICE NG143 2025 khuyến cáo 1.7.2)."
+    },
+    {
+     "t": "COVID-19",
+     "n": "Test nhanh SARS-CoV-2 âm tính; ca xác định cần lâm sàng cộng kháng nguyên dương hoặc RT-PCR (QĐ 2671/2023 mục 2.2). Kháng nguyên kém nhạy hơn PCR (mục 4.8.2b), nhưng đã có cúm A dương và giải thích đủ bệnh cảnh; nếu diễn tiến không như cúm thì làm RT-PCR."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue giai đoạn sớm",
+     "n": "Rất đáng loại trừ vì li bì, tiểu ít, khu phố có ca bệnh (QĐ 2760/2023 mục II.2.1b). Bạch cầu tăng, tiểu cầu 322 G/L, Hct 0,34, NS1 âm tính ngày 4, không phát ban, không xuất huyết, gan chỉ 1 cm; ho và rút lõm lồng ngực giải thích bằng viêm phổi. Tiểu cầu và Hct vẫn cần theo dõi nếu còn sốt sau ngày 5–7 (mục II.2.1b)."
+    },
+    {
+     "t": "Viêm tiểu phế quản do RSV hoặc virus hô hấp khác",
+     "n": "Cùng tuổi, cùng biểu hiện thở nhanh, rút lõm; khác ở chỗ có đông đặc thùy và cúm A dương. Điều trị hỗ trợ giống nhau; PCR đa mồi để xác định đồng nhiễm khi cần (QĐ 1840/2025 mục II.2.4.3). Phân biệt không đổi hướng xử trí lúc này."
+    },
+    {
+     "t": "Viêm màng não, nhiễm khuẩn huyết",
+     "n": "Trẻ sốt kèm ngủ li bì là nhóm phải nghĩ tới (NICE NG143 2025 khuyến cáo 1.2.5, 1.5.9). Hiện không thóp phồng, cổ mềm, không co giật, có nguồn nhiễm rõ ở phổi; lấy cấy máu và theo dõi sát, chọc dò tủy sống khi có dấu hiệu màng não."
+    },
+    {
+     "t": "Nhiễm khuẩn tiết niệu",
+     "n": "Trẻ sốt có cúm vẫn cân nhắc thử nước tiểu (NICE NG143 2025 khuyến cáo 1.5.13); tổng phân tích nước tiểu không có bạch cầu, nitrit."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Biến chứng thường gặp của cúm ở trẻ nhỏ nhưng màng nhĩ hai bên xám hồng, không phồng; không giải thích được ngủ li bì và thở nhanh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện ngay khoa Nhi của trung tâm y tế (không cho về, không chuyển tuyến vội)",
+     "v": "c",
+     "n": "Viêm phổi có dấu hiệu nguy hiểm (li bì, bỏ bú) là viêm phổi rất nặng: nhập viện (QĐ 708/2015 mục 4.4; WHO Pocket book 2013 Bảng 7). Trẻ có dấu đỏ phải chuyển ngay cho bác sĩ nhi (NICE NG143 2025 khuyến cáo 1.4.3). Cúm nặng cần điều trị ở nơi theo dõi, xử trí được suy hô hấp cấp (QĐ 1840/2025 mục III.2.4); khoa Nhi huyện có oxy, kháng sinh tiêm, theo dõi liên tục; SpO₂ 94% chưa cần hồi sức."
+    },
+    {
+     "t": "Oseltamivir uống 3 mg/kg/liều (22,5 mg) mỗi 12 giờ × 5 ngày, bắt đầu ngay, không chờ thêm xét nghiệm",
+     "v": "c",
+     "n": "Trẻ 0–8 tháng 3 mg/kg/liều × 2 lần/ngày × 5 ngày (QĐ 1840/2025 mục III.2.1; CDC 2026 Bảng 3 tr. 11). Bé đã ngày 4: QĐ 1840 'càng sớm càng tốt' không nêu mốc; WHO 2024 (TL-0133, BMJ 2026) nói cho cúm nặng ideally trong 48 giờ; CDC 2026 tr. 6–7 vẫn khuyến cáo điều trị cho người nhập viện kể cả sau 48 giờ. Cả ba đều dẫn tới dùng ngay."
+    },
+    {
+     "t": "Kháng sinh tĩnh mạch: ampicillin 100–150 mg/kg/ngày chia 4 lần (QĐ 708/2015 mục 5.3b) hoặc 50 mg/kg mỗi 6 giờ (WHO Pocket book 2013 mục 4.2.1), phối hợp gentamicin 5–7,5 mg/kg/ngày (QĐ 708) hoặc 7,5 mg/kg/ngày (Pocket book) một lần/ngày; lấy cấy máu trước liều đầu",
+     "v": "c",
+     "n": "Cúm nặng nghi bội nhiễm: kháng sinh kinh nghiệm được phép, lấy bệnh phẩm trước (QĐ 1840/2025 mục III.2.3). Viêm phổi rất nặng ở trẻ 2 tháng–5 tuổi: ampicillin kết hợp gentamicin (QĐ 708/2015 mục 5.3b; Pocket book mục 4.2.1). Hai nguồn khác liều ampicillin (QĐ 708 thấp hơn), gentamicin 7,5 mg/kg là mức cao của khoảng QĐ 708; cả hai đúng, QĐ 708 thận trọng hơn về độc thận ở bé đang mất nước. Ngừng amoxicillin tự mua."
+    },
+    {
+     "t": "Theo dõi SpO₂ liên tục, cho oxy gọng mũi khi SpO₂ < 92% (hoặc < 90%); tăng hỗ trợ hô hấp nếu thở gắng sức tăng",
+     "v": "c",
+     "n": "Oxy khi SpO₂ < 92% (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.12; NICE NG143 2025 khuyến cáo 1.5.21) hoặc < 90% (WHO Pocket book 2013 mục 4.2.1; nên giữ SpO₂ > 90%). Cúm nặng cần oxy từ gọng đến mask túi tuỳ mức hạ oxy (QĐ 1840/2025 mục III.2.3). Kiểm tra mỗi 3 giờ không tắc gọng mũi (Pocket book mục 4.2.1)."
+    },
+    {
+     "t": "Bù nước và dinh dưỡng: tiếp tục bú mẹ, đặt sonde dạ dày cho bú từng ít một nếu không bú được; dịch duy trì 100 mL/kg/ngày (760 mL), cộng 10% cho mỗi 1 °C sốt",
+     "v": "c",
+     "n": "Pocket book 2013 mục 4.2.1: khuyến khích bú, nếu không uống được đặt sonde dạ dày, tránh quá tải dịch; mục 10.2 và Bảng 32: 100 mL/kg/ngày cho 10 kg đầu, tăng 10% mỗi 1 °C sốt. QĐ 1840/2025 mục III.2.2 (bù nước, điện giải, đảm bảo dinh dưỡng ở trẻ nhỏ)."
+    },
+    {
+     "t": "Paracetamol 10–15 mg/kg/lần (80–110 mg) mỗi 4–6 giờ, chỉ khi sốt làm bé khó chịu; không quá 60 mg/kg/24 giờ",
+     "v": "c",
+     "n": "Paracetamol đơn chất 10–15 mg/kg/lần, cách 4–6 giờ, ≤ 60 mg/kg/24 giờ khi chưa loại hẳn sốt xuất huyết (QĐ 2760/2023 mục IV.A.1); dùng khi sốt gây khó chịu, không chỉ để hạ nhiệt (NICE NG143 2025 khuyến cáo 1.6.4–1.6.5; Pocket book mục 4.2.1: sốt ≥ 39 °C gây khó chịu)."
+    },
+    {
+     "t": "Giải thích riêng với mẹ vì sao ngủ li bì, bỏ bú, tiểu ít là dấu hiệu nặng; cho mẹ ở cùng bé và dặn che miệng, rửa tay vì mẹ và chị cũng nhiễm",
+     "v": "c",
+     "n": "Xử lý động cơ thật: mẹ tin 'ngoan là đỡ' và ngại nhập viện. Cúm cần phòng riêng hoặc biện pháp ngừa lây giọt bắn (QĐ 1840/2025 mục III.1, III.2.4, IV.2)."
+    },
+    {
+     "t": "Chuyển thẳng bệnh viện nhi tuyến tỉnh ngay từ phòng khám",
+     "v": "a",
+     "n": "Chấp nhận được nếu người nhà muốn; không bắt buộc vì chưa có suy hô hấp nặng (SpO₂ 94%, không tím, không thở rên) và khoa Nhi huyện xử trí được (QĐ 1840/2025 mục III.2.4). Chuyển khi SpO₂ < 90% dù đã thở oxy, thở gắng sức tăng hoặc li bì sâu hơn (cách quy định ngưỡng chuyển tuyến riêng: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Không dùng kháng sinh, chỉ oseltamivir và bù nước, theo dõi tại khoa",
+     "v": "a",
+     "n": "WHO 2024 (TL-0133) chống kháng sinh khi cúm không nặng và ít nghĩ bội nhiễm; ở bé này cúm nặng và có đông đặc thùy, CRP 38 mg/L. QĐ 708/2015 mục 5.1: WHO khuyến cáo kháng sinh cho mọi viêm phổi trẻ em vì khó phân biệt virus hay vi khuẩn; QĐ 1840 mục III.2.3 cho phép. Không bên nào nói bỏ kháng sinh gây hại nên chấm a."
+    },
+    {
+     "t": "Truyền dịch tĩnh mạch ngay thay cho cho bú",
+     "v": "a",
+     "n": "Pocket book 2013 mục 4.2.1 ưu tiên cho bú, sonde dạ dày khi không uống được, tránh quá tải dịch; truyền dịch được khi không bú, không đặt được sonde hoặc thở gắng sức nhiều (ngưỡng cụ thể: không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Cho về uống oseltamivir, đổi sang amoxicillin liều cao, hẹn tái khám sau 24 giờ",
+     "v": "w",
+     "n": "Bé có dấu hiệu nguy hiểm nên không thuộc nhóm điều trị ngoại trú: WHO 2024 (TL-0245) khuyến cáo 1, 2a chỉ áp dụng cho trẻ không có dấu nguy hiểm (li bì, không bú được); QĐ 708/2015 mục 4.4; Pocket book Bảng 7: nhập viện. Ở nhà bé tiếp tục mất nước, ngủ sâu hơn mà mẹ không nhận ra."
+    },
+    {
+     "t": "Corticoid toàn thân cho viêm phổi nặng",
+     "v": "w",
+     "n": "QĐ 1840/2025 mục III.2.3: không dùng corticoid thường quy cho người cúm; WHO 2024 (TL-0133) khuyến cáo có điều kiện chống corticoid ở cúm nặng."
+    },
+    {
+     "t": "Ibuprofen hoặc thuốc hạ sốt có aspirin",
+     "v": "w",
+     "n": "Aspirin ở người cúm có thể gây hội chứng Reye nguy hiểm tính mạng (QĐ 1840/2025 mục III.2.2). Khi chưa loại hẳn sốt xuất huyết chỉ dùng paracetamol đơn chất, không ibuprofen, aspirin (QĐ 2760/2023 mục IV.A.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Cúm A (test nhanh dương tính) thể nặng ở nhũ nhi 8 tháng",
+     "Viêm phổi rất nặng: thở nhanh 52 l/p (≥ 50), rút lõm lồng ngực, ngủ li bì khó đánh thức, bỏ bú; X-quang đông đặc thùy dưới phải kèm thâm nhiễm hai phổi; nghi bội nhiễm vi khuẩn (CRP 38 mg/L, bạch cầu 15,8 G/L) (QĐ 708/2015 mục 4.4)",
+     "Mất nước (thóp lõm, mắt trũng, môi khô, tiểu ít, sụt 0,4 kg), điện giải bình thường",
+     "Đã loại trừ hoặc ít nghĩ: COVID-19, sốt xuất huyết Dengue giai đoạn sớm, viêm màng não, nhiễm khuẩn tiết niệu"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao là cúm: ho, sổ mũi, sốt ngày 4, chị gái và mẹ cùng triệu chứng, lớp chị có nhiều bạn nghỉ vì cúm, test nhanh cúm A dương (QĐ 1840/2025 mục II.2.4.1–2.4.2). Khởi phát 'đột ngột' là điển hình ở người lớn (mục II.1.1) nhưng bé không kể được và paracetamol ngày 3 lần che cơn sốt nên mẹ thấy âm thầm.",
+     "Vì sao là thể nặng: trẻ < 2 tuổi là yếu tố nguy cơ (QĐ 1840 mục II.2.3; CDC 2026 tr. 4); thở nhanh, thở gắng sức và rối loạn tri giác đều thuộc cúm nặng (mục II.2.3). Dấu hiệu nguy hiểm toàn thân ở trẻ: không bú được, li bì (WHO 2024 TL-0245, chú thích khuyến cáo 6; Pocket book mục 4.2.1). NICE NG143 2025 xếp 'không thức, hoặc được đánh thức mà không tỉnh lâu' là nhóm đỏ (khuyến cáo 1.2.5); bé thở 52 l/p, thấp hơn ngưỡng đỏ > 60 nhưng cao hơn ngưỡng nhanh > 50 (Bảng 2).",
+     "Vì sao cơ đỏ ngụy trang: mẹ nói bé 'ngoan, ngủ ngoan', và sốt hạ nhờ paracetamol, kháng sinh tự mua cho cảm giác 'đang đỡ'. Câu hỏi cứu ca: bé thức chơi được bao lâu, có cười không, bú mấy cữ, tã ướt mấy lần, và đánh thức bé thử xem bé có tỉnh lâu không.",
+     "Vì sao phải loại sốt xuất huyết: li bì, tiểu ít và khu phố có dịch (QĐ 2760/2023 mục II.2.1b, giai đoạn nguy hiểm); NS1 âm tính ngày 4, tiểu cầu 322 G/L, Hct 0,34, không xuất huyết, bạch cầu tăng thay vì giảm (mục II.1.2, III.1.1). NS1 âm sớm chưa loại hẳn: dặn theo dõi ở ngày sốt 5–7.",
+     "Vì sao nghi bội nhiễm: đông đặc thùy dưới phải trên nền thâm nhiễm hai phổi, CRP 38 mg/L, bạch cầu 15,8 G/L; CRP không phân biệt chắc virus hay vi khuẩn (QĐ 708/2015 mục 5.1). Viêm phổi rất nặng thường do Gram âm hoặc tụ cầu hơn phế cầu (mục 5.2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí đúng là nhập viện khoa Nhi (QĐ 708/2015 mục 4.4; Pocket book Bảng 7; NICE NG143 khuyến cáo 1.4.3). SpO₂ 94%, không tím, không thở rên nên chưa cần hồi sức hay chuyển tuyến (QĐ 1840 mục III.2.4). Dấu hiệu nguy hiểm loại bé khỏi điều trị ngoại trú của WHO 2024 (khuyến cáo 2a chỉ áp cho trẻ không có dấu nguy hiểm).",
+     "Thứ tự: đặt đường truyền, lấy cấy máu, rồi liều kháng sinh đầu và oseltamivir ngay (QĐ 1840 mục III.2.3). Oseltamivir cho bé ngày 4: QĐ 1840 'càng sớm càng tốt', WHO 2024 ideally trong 48 giờ, CDC 2026 vẫn điều trị kể cả sau 48 giờ ở bệnh nhân nhập viện.",
+     "Kháng sinh: hai nguồn đều dùng ampicillin phối hợp gentamicin, khác liều: QĐ 708/2015 mục 5.3b 100–150 mg/kg/ngày và 5–7,5 mg/kg/ngày; Pocket book 2013 mục 4.2.1 50 mg/kg mỗi 6 giờ (200 mg/kg/ngày) và 7,5 mg/kg/ngày; theo dõi sau 2 ngày, không đỡ thì chuyển ceftriaxon 80 mg/kg một lần/ngày hoặc nghĩ tụ cầu (Pocket book mục 4.2.1; QĐ 708 mục 5.3b: đổi công thức, cefuroxim hoặc oxacilin + gentamicin).",
+     "Hỗ trợ: oxy theo SpO₂, bù nước bằng bú và sonde, paracetamol khi khó chịu (nguồn ở từng mục xử trí). Không corticoid, không aspirin (QĐ 1840 mục III.2.2–2.3).",
+     "Theo dõi: điều dưỡng mỗi 3 giờ và bác sĩ ít nhất 2 lần/ngày; trong 2 ngày phải thấy thở chậm hơn, ít rút lõm, bú tốt hơn, SpO₂ tốt hơn (Pocket book mục 4.2.1). Xấu đi thì tìm biến chứng, chụp lại X-quang; thiếu CT không cản trở vì X-quang và siêu âm đủ (QĐ 1840 mục II.2.2).",
+     "Những việc sai: cho về với thuốc uống (bỏ sót viêm phổi rất nặng); chuyển tuyến xa khi chưa cần (mất thời gian, chi phí, mẹ phải xa chị gái); tiếp tục amoxicillin tự mua; ibuprofen hoặc aspirin; corticoid."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oseltamivir",
+      "ham_luong": "Bột pha hỗn dịch uống (nồng độ mg/mL: không có trong tài liệu đã tải)",
+      "lieu": "3 mg/kg/liều = 22,5 mg mỗi 12 giờ",
+      "duong": "Uống hoặc qua sonde dạ dày",
+      "thoi_diem": "Liều đầu ngay khi nhập khoa",
+      "so_ngay": "5 ngày (có thể đến 10 ngày ở người cúm nặng và suy giảm miễn dịch; QĐ 1840 chú thích bảng)",
+      "ghi_chu": "QĐ 1840/2025 mục III.2.1 (0–8 tháng: 3 mg/kg/liều); CDC 2026 Bảng 3 (< 1 tuổi 3 mg/kg/liều; chú thích 2: 3,5 mg/kg cho 9–11 tháng theo AAP, bé 8 tháng giữ 3 mg/kg). Quá thời hạn 48 giờ vẫn cho (CDC 2026 tr. 6–7)."
+     },
+     {
+      "thuoc": "Ampicillin",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "100–150 mg/kg/ngày chia 4 lần (760–1140 mg/ngày; khoảng 190–285 mg/lần) theo QĐ 708/2015, hoặc 50 mg/kg/lần (380 mg) mỗi 6 giờ theo Pocket book 2013",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Liều đầu ngay sau khi lấy cấy máu",
+      "so_ngay": "Ít nhất 5 ngày (Pocket book); 5–10 ngày (QĐ 708), chuyển uống khi cải thiện nhiều và uống được (QĐ 708 mục 5.3b)",
+      "ghi_chu": "QĐ 708/2015 mục 5.3b (viêm phổi rất nặng: ampicillin 100–150 mg/kg/ngày + gentamicin); Pocket book 2013 mục 4.2.1. QĐ 708 thấp hơn, thận trọng hơn."
+     },
+     {
+      "thuoc": "Gentamicin",
+      "ham_luong": "Ống 80 mg/2 mL",
+      "lieu": "5–7,5 mg/kg/ngày (38–57 mg) theo QĐ 708/2015, hoặc 7,5 mg/kg/ngày (57 mg) theo Pocket book 2013",
+      "duong": "Tiêm tĩnh mạch hoặc bắp",
+      "thoi_diem": "Một lần/ngày, cùng giờ liều ampicillin đầu",
+      "so_ngay": "Ít nhất 5 ngày (Pocket book); theo dõi sau 2–3 ngày (QĐ 708)",
+      "ghi_chu": "QĐ 708/2015 mục 5.3b; Pocket book 2013 mục 4.2.1. Bé đang mất nước: bù đủ nước, theo dõi nước tiểu; ngưỡng chỉnh liều theo thận ở trẻ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói 80 mg hoặc hỗn dịch",
+      "lieu": "10–15 mg/kg/lần (80–110 mg)",
+      "duong": "Uống hoặc qua sonde",
+      "thoi_diem": "Khi sốt làm bé khó chịu, cách nhau ít nhất 4 giờ",
+      "so_ngay": "Khi cần; không quá 60 mg/kg/24 giờ (≈ 450 mg)",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1; NICE NG143 2025 khuyến cáo 1.6.4–1.6.6. Không aspirin, không ibuprofen."
+     },
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "",
+      "lieu": "Đủ để giữ SpO₂ > 90%",
+      "duong": "Gọng mũi",
+      "thoi_diem": "Khi SpO₂ < 92% (QĐ 708) hoặc < 90% (Pocket book)",
+      "so_ngay": "Theo SpO₂; thử ngưng mỗi ngày khi ổn (Pocket book mục 4.2.1)",
+      "ghi_chu": "QĐ 708/2015 Phụ lục 1 khuyến cáo 5.12; Pocket book 2013 mục 4.2.1; NICE NG143 2025 khuyến cáo 1.5.21."
+     }
+    ],
+    "dan_do": [
+     "Bé bị cúm A nặng kèm viêm phổi và mất nước nên phải nằm viện: dùng thuốc kháng virus, kháng sinh tiêm, theo dõi nhịp thở và oxy. Ngủ li bì, bỏ bú, ít tiểu ở trẻ nhỏ là dấu hiệu nặng chứ không phải bé 'ngoan' (QĐ 708/2015 mục 4.4).",
+     "Ngừng amoxicillin mua ở nhà thuốc: kháng sinh không có tác dụng với virus cúm; bé sẽ dùng kháng sinh tiêm theo chỉ định bác sĩ (QĐ 1840/2025 mục III.2.2–2.3).",
+     "Mẹ ở cùng bé, tiếp tục cho bú; đeo khẩu trang, rửa tay trước khi bế; chị gái và bà nội hạn chế vào thăm để tránh lây (QĐ 1840 mục IV.2). Người nhà ho sốt nên đi khám; tiêm vắc xin cúm theo hướng dẫn của Bộ Y tế (QĐ 1840 mục IV.1; lịch tiêm cho trẻ 6–12 tháng: không có trong tài liệu đã tải).",
+     "Báo ngay nhân viên y tế nếu bé thở nhanh hơn, rút lõm nhiều hơn, tím môi, rên khi thở, li bì sâu hơn, không bú, co giật, hoặc không có nước tiểu trên 8 giờ (QĐ 708 mục 4.4; NICE NG143 2025 khuyến cáo 1.7.3).",
+     "Sau ra viện: ho có thể kéo dài vài tuần, cần tái khám sau 2 tuần để xem dinh dưỡng và tiêm các mũi tiêm chủng còn thiếu (WHO Pocket book 2013 mục 4.2.1, phần Follow-up)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Biến chứng do bỏ sót đã xảy ra từ trước lần khám: ngày 2 mẹ mua amoxicillin ở nhà thuốc mà không ai đếm nhịp thở, ngày 3 bé ngủ nhiều bị gọi là 'ngoan', chỉ nhờ bà nội ép nên bé mới đến khám ở ngày 4. Bé nhập khoa Nhi, được cấy máu rồi oseltamivir và ampicillin kèm gentamicin ngay trong giờ đầu, bú sonde từng ít một. Đêm đầu SpO₂ tụt 90% khi ngủ, bé cần oxy gọng mũi 1 L/phút trong 2 ngày. Ngày 3 hết sốt, bé thức chơi và bú lại; cấy máu âm tính. Ngày 7 bé ra viện, sụt 0,2 kg, mẹ hẹn tái khám sau 2 tuần. Bài học: ở trẻ nhỏ, 'ngoan hơn mọi hôm, ngủ nhiều' là dấu hiệu nặng ẩn dưới vỏ lành tính của một cơn cảm.",
+ "nhieu": [
+  "Amoxicillin tự mua ở nhà thuốc cho mẹ cảm giác đã điều trị: kháng sinh không tác dụng trên virus cúm; QĐ 1840/2025 mục III.2.2 không khuyến cáo kháng sinh cho cúm nhẹ, chỉ dùng kinh nghiệm khi cúm nặng nghi bội nhiễm (mục III.2.3).",
+  "Paracetamol 3 lần/ngày làm sốt chỉ 37,9–38,3 °C nên mẹ không thấy sốt cao; sốt không phản ánh độ nặng. Sốt hạ không làm mất ý nghĩa của li bì, bỏ bú (NICE NG143 2025 khuyến cáo 1.4.8 nói không dựa vào sốt giảm sau hạ nhiệt để đánh giá mức nặng).",
+  "Bà nội ép đi khám là lý do duy nhất khiến bé đến; mẹ tự thấy bé 'bình thường'."
+ ],
+ "bai_hoc_bien": [
+  "Cơ đỏ ngụy trang: 'ngoan, ngủ nhiều, ít khóc' ở trẻ đang ốm là li bì, một dấu hiệu nguy hiểm (QĐ 708/2015 mục 4.4; NICE NG143 2025 khuyến cáo 1.2.5). Hỏi: bé thức chơi được bao lâu, cười không, bú mấy cữ, thay tã ướt mấy lần; rồi tự đánh thức bé để xem có tỉnh lâu không.",
+  "Dấu hiệu nguy hiểm đổi xử trí: viêm phổi thở nhanh, rút lõm mà không có dấu hiệu nguy hiểm có thể điều trị ngoại trú (WHO 2024 khuyến cáo 2a), nhưng chỉ cần thêm li bì hoặc bỏ bú thì phải nhập viện.",
+  "Đếm nhịp thở một phút khi bé nằm yên hoặc ngủ; ngưỡng thở nhanh 2–12 tháng ≥ 50 l/p (QĐ 708/2015 mục 3.1).",
+  "Trẻ < 2 tuổi bị cúm là nhóm nguy cơ nặng: cho oseltamivir sớm, kể cả khi đã quá 48 giờ nếu nhập viện (QĐ 1840/2025 mục II.2.3, III.2.1; CDC 2026 tr. 6–7).",
+  "Sốt xuất huyết cũng gây li bì, tiểu ít: ở vùng có dịch phải làm NS1, công thức máu để loại trừ, và chỉ dùng paracetamol đơn chất (QĐ 2760/2023 mục II.2.1b, IV.A.1).",
+  "Kháng sinh tự mua che dấu hiệu và tạo cảm giác an tâm giả; hỏi thuốc đã dùng, liều, giờ dùng paracetamol lần cuối."
+ ],
+ "diem_nho": [
+  "Cúm nặng: thở nhanh, thở gắng sức, rối loạn tri giác hoặc cần oxy để SpO₂ > 95%; trẻ < 2 tuổi là yếu tố nguy cơ (QĐ 1840/2025 mục II.2.3). Oseltamivir 5 ngày; trẻ 0–8 tháng 3 mg/kg/liều × 2 lần/ngày (mục III.2.1).",
+  "Viêm phổi trẻ 2–12 tháng: thở nhanh ≥ 50 l/p; viêm phổi rất nặng khi thêm không uống được, ngủ li bì khó đánh thức, tím tái nặng, co giật (QĐ 708/2015 mục 3.1, 4.4).",
+  "NICE NG143 2025: không thức hoặc được đánh thức mà không tỉnh lâu, thở > 60 l/p, rút lõm vừa–nặng, véo da trở lại chậm là nhóm đỏ (khuyến cáo 1.2.5); dấu đỏ phải chuyển bác sĩ nhi ngay (1.4.3).",
+  "Oxy khi SpO₂ < 92% (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.12; NICE NG143 1.5.21) hoặc < 90% (Pocket book 2013 mục 4.2.1). Dịch duy trì 100 mL/kg/ngày cho 10 kg đầu, thêm 10% mỗi 1 °C sốt (Pocket book mục 10.2).",
+  "Paracetamol 10–15 mg/kg/lần mỗi 4–6 giờ, tối đa 60 mg/kg/24 giờ (QĐ 2760/2023 mục IV.A.1). Không aspirin (QĐ 1840 mục III.2.2)."
+ ],
+ "nguon": [
+  "TL-0122 · QĐ 1840/QĐ-BYT 2025 – Hướng dẫn chẩn đoán và điều trị cúm mùa – mục I, II.1.1–1.2, II.2.1–2.4, III.1, III.2.1–2.4, IV.1–2",
+  "TL-0133 · WHO 2024 – Clinical practice guidelines for influenza (tóm tắt BMJ 2026;392:e087397) – phần Recommendations, Clinical vignette (cúm nặng), Key issues",
+  "TL-0139 · CDC 2026 – Influenza Antiviral Medications: Summary for Clinicians – tr. 4 (Bảng 2), tr. 6–7 (người nhập viện), tr. 9 (độ nhạy test nhanh), tr. 11 (Bảng 3 và chú thích 2)",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh – Viêm phổi cộng đồng ở trẻ em – mục 3.1–3.2, 4.2–4.4, 5.1–5.3b; Phụ lục 1 khuyến cáo 5.12",
+  "TL-0250 · WHO Pocket book of hospital care for children 2013 – mục 4.2.1 (Bảng 7), 10.2 (Bảng 32), Chart 10",
+  "TL-0245 · WHO 2024 – Guideline on management of pneumonia and diarrhoea in children up to 10 years of age – Bảng 1 (khuyến cáo 1, 2a), chú thích về dấu nguy hiểm",
+  "TL-0262 · NICE NG143 2025 – Fever in under 5s – khuyến cáo 1.2.5, 1.2.6, 1.2.22, 1.4.3, 1.4.8, 1.5.9, 1.5.13, 1.5.21, 1.6.4–1.6.6, 1.7.2–1.7.3; Bảng 2",
+  "TL-0029 · QĐ 2760/QĐ-BYT 2023 – Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue – mục II.1.2, II.2.1, III.1.1, IV.A.1",
+  "TL-0124 · QĐ 2671/QĐ-BYT 2023 – Hướng dẫn chẩn đoán và điều trị COVID-19 – mục 2.2, 4.8.2b",
+  "Không có trong tài liệu đã tải: nồng độ mg/mL của hỗn dịch oseltamivir; ngưỡng chỉnh liều gentamicin theo thận ở trẻ; lịch tiêm vắc xin cúm cho trẻ 6–12 tháng; khoảng tham chiếu công thức máu và creatinin nhũ nhi; cách lấy mẫu nước tiểu ở trẻ nhỏ; ngưỡng chuyển tuyến cho cúm nặng ở trẻ nhỏ"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-29: viết mới theo đặc tả sổ cái HH-0826. Tài liệu đã đọc: TL-0122 (QĐ 1840/2025) toàn văn; TL-0133 phần Recommendations; TL-0139 tr. 4–11; TL-0015 (QĐ 708/2015) mục 3–5; TL-0250 mục 4.2.1, 10.2, Chart 10; TL-0245 Bảng 1; TL-0262 (NICE NG143); TL-0029 (QĐ 2760); TL-0124 (QĐ 2671).",
+  "Chọn SpO₂ 94% (trên mọi ngưỡng oxy) và nhịp thở 52 l/p (trên 50 nhưng dưới 60) để nhập viện dựa vào dấu nguy hiểm li bì, bỏ bú chứ không dựa vào số đo; nên không dính mâu thuẫn ngưỡng SpO₂ (sổ HH-0735 mục 2). Trẻ ở nhà dùng paracetamol nên sốt chỉ 38,2 °C.",
+  "Mâu thuẫn dùng lại: oseltamivir cho trẻ < 5 tuổi (HH-0737 mục 1), thời điểm oseltamivir sau 48 giờ (HH-0746), hạ sốt khi chưa loại sốt xuất huyết (HH-0737 mục 2), ngưỡng oxy (HH-0735 mục 2), liều oseltamivir 0–8 tháng (HH-0735 mục 3). Mâu thuẫn mới: liều ampicillin/gentamicin ở trẻ 2–59 tháng viêm phổi rất nặng (xem HH-0826_mau_thuan.md).",
+  "Chỗ thiếu tài liệu: xem mục Không có trong tài liệu đã tải ở trên. Công thức máu và creatinin ghi dạng chữ vì kho chưa có khoảng tham chiếu nhũ nhi."
+ ]
+}

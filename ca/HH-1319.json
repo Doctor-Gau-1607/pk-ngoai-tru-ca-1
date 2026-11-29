@@ -1,0 +1,676 @@
+{
+ "ma_ca": "HH-1319",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn theo kho tài liệu (2026-11-29)",
+ "benh": "HH_lao_phoi",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Lao phổi",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi cộng đồng",
+   "Ung thư phổi"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Lập trình viên",
+  "yeu_to_khoi_phat": "Sau dùng NSAID (ibuprofen tự mua)",
+  "thuoc_dang_dung": "Thuốc bắc không rõ thành phần (đồng nghiệp biếu)",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn (đến vì phiếu hẹn của lượt 1, chỉ định xin thuốc ho; giấu chuyện ho ra máu vì sợ bị giữ lại, trễ dự án)",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Lê Quang Huy",
+  "tuoi": 27,
+  "gioi": "Nam",
+  "nghe": "Lập trình viên (backend) ở công ty phần mềm, ngồi văn phòng chung khoảng 25 người, thuê phòng trọ ở chung với anh họ",
+  "can_nang": 58,
+  "chieu_cao": 172,
+  "xung_ho": "Bác sĩ gọi anh là 'anh' hoặc 'anh Huy'; anh xưng 'em', gọi bác sĩ là 'bác sĩ'. Anh Tuấn (anh họ) gọi Huy là 'em', xưng 'anh', gọi bác sĩ là 'bác sĩ', xưng 'tôi'.",
+  "tinh_cach": "Thông minh, nói nhanh, hay tra cứu và tin vào cái mình đã đọc ('em có đọc rồi'). Sốt ruột vì dự án giao hàng thứ Sáu tuần sau, sợ nghỉ bệnh bị trừ lương, không thích nằm viện. Tỉnh táo, trả lời đúng khi được hỏi thẳng nhưng tự cho mình biết ý, ít khi kể thêm.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: lượt 1 tin mình bị 'hen do thuốc giảm đau' và xin ống xịt; lượt 2 quy ho ra máu cho 'thuốc bắc nóng' hoặc 'loét dạ dày do ibuprofen'. Gán sốt chiều, mồ hôi đêm cho 'phòng nóng, thức khuya'. Chỉ nói ra chuyện ho ra máu và anh họ ho lâu khi được hỏi đúng.",
+  "nguoi_nha": "Lượt 1 anh đi một mình. Lượt 2 có anh họ Tuấn, 35 tuổi, thợ điện nước, hút thuốc lá, ở chung phòng trọ 12 m² với Huy; ho dai dẳng khoảng 4 tháng, gầy đi, cho là 'viêm họng do hút thuốc', chưa đi khám; hay nói chen, hứa đi khám nếu bác sĩ bảo.",
+  "ten_nguoi_nha": "Anh Tuấn (anh họ)",
+  "ngoai_hinh": {
+   "da": "#e0b48c",
+   "toc": "#1c1714",
+   "kieuToc": "ngan",
+   "ao": "#4a5a6a",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#b98a62",
+    "toc": "#2a2018",
+    "kieuToc": "ngan",
+    "ao": "#7a6a4a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Ho hơn 10 ngày, tối nặng ngực, khò khè sau khi uống thuốc giảm đau",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chiều thứ Hai, 18 giờ 20, anh Lê Quang Huy, 27 tuổi, lập trình viên, tự đến phòng khám sau giờ làm vì ho hơn 10 ngày chưa hết, tối nặng ngực, khò khè 'từ khi uống thuốc giảm đau'. Sinh hiệu: nhiệt độ 37,6 °C, mạch 88 l/p, HA 118/72 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân nặng 58 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Anh Huy bị giữ nhập viện 'theo dõi hen do thuốc' dù SpO₂ 98%, thở 18 l/p, phổi nghe trong và không có dấu hiệu nặng nào. Viêm phế quản cấp đơn thuần có thể tự khỏi không cần điều trị (QĐ 4235/2012, Viêm phế quản cấp mục 3). Anh nghỉ làm nhiều ngày, tốn chi phí, trễ dự án giao hàng, và bị khẳng định thêm là mình có bệnh hen khi chưa có tiêu chuẩn (QĐ 1851/2020 mục 2.3.2), nên càng tin những gì đã đọc trên mạng.",
+    "chuyen_tuyen": "Anh Huy được chuyển lên bệnh viện tuyến trên 'khám hô hấp vì nghi hen do thuốc'. Khám phổi, X-quang, hô hấp ký đều làm được ở đây và đều bình thường nên chuyển không thêm gì (CHEST 2020 khuyến cáo 1: không xét nghiệm thường quy ở viêm phế quản cấp). Anh mất nửa ngày giữa tuần dự án, nhận lời dặn 'theo dõi' chung chung, không có mốc tái khám rõ nên dễ bỏ hẹn khi thấy ho đỡ ít."
+   },
+   "loi_mo": "Bác sĩ ơi, em ho hơn mười ngày rồi, từ hôm uống ibuprofen là thấy khò khè, nặng ngực. Em tra mạng thì giống hen do thuốc giảm đau. Bác sĩ cho em cái ống xịt hen với, em đang gấp dự án, không nằm viện được đâu.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "118/72",
+    "nhiet": "37,6",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho hơn 10 ngày chưa hết, tối nặng ngực, nghe khò khè. Anh nghĩ do thuốc giảm đau ibuprofen vì từ hôm uống thì thấy nặng hơn; tra mạng thấy 'hen do thuốc giảm đau' giống mình nên muốn xin ống xịt hen.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám và chẩn đoán tự tra",
+     "nhieu": 1
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Ngày 0 (12 ngày trước): đau họng, mỏi người, hắt hơi. Ngày 1: sốt 38,3 °C, tự mua ibuprofen 400 mg ở tiệm thuốc, uống mỗi lần 1 viên, 3 lần/ngày ngày 1 đến ngày 3. Tối ngày 3, sau viên cuối, nằm xuống thấy nặng ngực và khò khè nhẹ lần đầu. Ngày 4 xót thượng vị nên ngưng ibuprofen, sốt cao hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi ho bắt đầu từ lúc nào, từ đó tới nay diễn biến ra sao, có uống thuốc gì không. Hỏi chung 'có uống thuốc gì không' thì anh nói 'chỉ thuốc giảm đau'; hỏi tên thuốc, liều, ngày nào mới kể đủ.",
+     "y": "Khởi phát sau nhiễm virus; mốc uống NSAID"
+    },
+    {
+     "id": "nsaid_van_kho_khe",
+     "noi_dung": "Từ ngày 4 đến nay anh không uống ibuprofen hay thuốc giảm đau nào nữa (chỉ paracetamol 500 mg vài lần), nhưng vẫn ho nhiều về đêm và thỉnh thoảng nghe khò khè nhẹ khi nằm, không theo giờ uống thuốc. Không có cơn khó thở, đi lên 4 tầng chung cư vẫn bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi khò khè có còn từ lúc ngưng ibuprofen không, có xuất hiện sau mỗi lần uống thuốc không, có khó thở khi leo cầu thang không.",
+     "y": "Khò khè còn khi đã ngưng NSAID: không đúng kiểu hen do NSAID"
+    },
+    {
+     "id": "tinh_chat_ho",
+     "noi_dung": "Ho khan nhiều, nhất là đêm và sáng sớm, buổi sáng khạc ít đờm trắng trong, không đờm vàng xanh, không có máu. Không đau ngực rõ, không ho thành cơn rũ, không nôn sau ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi ho khan hay có đờm, màu đờm, có máu không, giờ nào ho nhiều.",
+     "y": "Tính chất ho: ho khan, đờm trắng, không máu"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Từ nhỏ chưa ai chẩn đoán hen, không viêm mũi dị ứng, không chàm, không dị ứng thuốc hay thức ăn. Gia đình ở quê không ai bị hen. Không hút thuốc lá, không vape; uống bia cuối tuần; cà phê 4 ly/ngày, ngủ khoảng 5 giờ. Không dị ứng thuốc, thức ăn nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi tiền sử hen, dị ứng, chàm, viêm mũi, hút thuốc.",
+     "y": "Tiền sử hen, dị ứng, hút thuốc"
+    },
+    {
+     "id": "sot_nhe",
+     "noi_dung": "Từ ngày 5 chiều tối hay thấy người hâm hấp, đo cổ tay mấy lần được 37,5–37,7 °C; anh tưởng do thức khuya. Không rét run, không sốt cao lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi từ khi hết sốt cao có còn nóng người buổi chiều không, đã đo nhiệt độ chưa. Hỏi chung 'có sốt không' thì anh trả lời 'hết rồi'.",
+     "y": "Sốt nhẹ chiều tối kéo dài sau khi hết sốt cao"
+    },
+    {
+     "id": "thuoc_bac",
+     "noi_dung": "Từ ngày 6 đến ngày 11, anh uống 6 thang thuốc bắc sắc 'bổ phế trừ ho' do đồng nghiệp biếu (đồng nghiệp mua của một ông thầy ở quê), không nhãn, không biết có những vị gì. Uống xong thấy ho không bớt. Đã hết, không còn.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' anh chỉ kể ibuprofen và paracetamol, cho là thuốc bắc không phải thuốc. Chỉ kể khi hỏi có uống thuốc nam, thuốc bắc, thuốc đông y, thực phẩm chức năng, thuốc của người khác cho không.",
+     "y": "Thuốc đang dùng: thuốc bắc không rõ thành phần"
+    },
+    {
+     "id": "mo_hoi_dem",
+     "noi_dung": "Hai ba đêm gần đây tỉnh dậy thấy áo hơi ướt, anh nghĩ phòng trọ nóng, quạt yếu. Bình thường anh 60 kg, hôm nay cân 58 kg, quần hơi rộng.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Chỉ nói khi hỏi thẳng 'có ra mồ hôi đêm, ướt áo khi ngủ không'. Hỏi 'có sốt hay ra mồ hôi không' thì nói 'phòng nóng thôi'. Hỏi cân nặng, quần áo rộng ra thì kể.",
+     "y": "Mồ hôi đêm (mới, nhẹ)",
+     "nhieu": 3
+    },
+    {
+     "id": "o_chung",
+     "noi_dung": "Anh ở trọ chung với anh họ Tuấn (35 tuổi, hút thuốc lá). Anh Tuấn ho dai dẳng mấy tháng nay, gầy đi, bảo là viêm họng do hút thuốc, chưa đi khám.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi người ở cùng nhà, cùng phòng, nơi làm việc có ai ho lâu không. Anh nói nhẹ nhàng, cho là chuyện bình thường của người hút thuốc.",
+     "y": "Người ở cùng phòng ho kéo dài"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói câu dài không hụt hơi. Gầy vừa (58 kg, cao 172 cm, BMI 19,6). Niêm hồng, không tím, không phù. Da khô, không ra mồ hôi trán.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Lồng ngực cân đối, di động đều hai bên. Gõ trong, rung thanh đều hai bên. Rì rào phế nang êm dịu hai phế trường, không ran rít, không ran ngáy, không ran ẩm, không ran nổ; thì thở ra không kéo dài.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực cân đối, di động đều hai bên. Gõ trong hai phế trường, rung thanh đều hai bên.",
+     "media": [
+      {
+       "vi_tri": "Vùng dưới đòn hai bên (phía trước)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Hai đáy phổi (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 88 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p."
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, thành sau họng có nhầy trong chảy xuống, amiđan không to, không mủ. Mũi: niêm mạc hơi phù, không polyp, không dịch mủ.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, thượng đòn, nách. Tuyến giáp bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "a",
+     "r": "X-quang ngực thẳng: hai phế trường sáng, vân phổi bình thường; không đám mờ, không hang, không tràn dịch màng phổi; rốn phổi, bóng tim, vòm hoành, góc sườn hoành bình thường. Vùng đỉnh và dưới đòn phải không thấy tổn thương rõ (xương đòn chồng lên, khó đánh giá kỹ).",
+     "n": "Không bắt buộc: CHEST 2020 khuyến cáo 1 không chụp thường quy; khuyến cáo 2: chụp khi ho kéo dài hoặc nặng thêm. Chụp để trấn an là chấp nhận (a). Phim bình thường không thay việc hẹn đúng mốc; độ nhạy X-quang giai đoạn sớm: không có trong tài liệu đã tải."
+    },
+    "ho_hap_ky": {
+     "v": "a",
+     "r": "FEV1 4,1 L (96% dự đoán) · FVC 4,8 L · FEV1/FVC 0,85. Sau salbutamol 400 µg: FEV1 tăng 3% (+120 mL), không đạt ngưỡng tăng hơn 12% và 200 mL.",
+     "n": "Trả lời nỗi lo 'hen': FEV1/FVC > 0,75–0,80, không tăng hơn 12% và 200 mL (QĐ 1851/2020 mục 2.3.2 Bảng 1). Hồi phục phế quản có thể không thấy khi đang nhiễm virus (cùng Bảng 1) nên một lần bình thường không loại hẳn hen; CHEST 2020 khuyến cáo 1 không đo hô hấp ký thường quy."
+    },
+    "xpert": {
+     "v": "a",
+     "r": "Anh ho khan, không khạc được đờm; mẫu mang đến là nước bọt trong, không đạt chất lượng nên không làm được Xpert MTB/RIF và AFB.",
+     "n": "Ho dưới 2 tuần chưa là người nghi lao (QĐ 162/2024 Phần II mục 1.1a Bảng 1) nên chưa bắt buộc; làm sớm là chấp nhận được (sổ HH-1355 số 2) nhưng cần mẫu đờm đạt, bệnh phẩm ưu tiên là đờm (Phần II Sơ đồ 2, chú thích 2)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "8 mg/L",
+     "bang": {
+      "crp": 8
+     },
+     "n": "Không cần: CHEST 2020 khuyến cáo 1 không làm CRP thường quy ở viêm phế quản cấp ngoại trú; kết quả thấp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phế quản cấp (nghĩ do virus) ngày thứ 12, thể nhẹ; khò khè nhẹ về đêm sau nhiễm virus; chưa có dấu hiệu viêm phổi",
+     "ok": 1,
+     "n": "Khởi phát bằng viêm long đường hô hấp trên rồi ho, khám phổi bình thường, X-quang (nếu chụp) bình thường (QĐ 4235/2012, Viêm phế quản cấp mục 2.1.1, 2.1.2). Ho chưa quá 3 tuần, không có mạch ≥ 100, thở ≥ 30, nhiệt ≥ 37,8 °C, tiếng bất thường ở phổi (CHEST 2020, định nghĩa viêm phế quản cấp; sổ mâu thuẫn HH-0671 số 4). Nhiệt 37,6 °C dưới ngưỡng."
+    },
+    {
+     "t": "Hen phế quản hoặc bệnh hô hấp kích phát bởi aspirin/NSAID (chẩn đoán tự tra)",
+     "n": "Chưa đủ: không tiền sử hen, dị ứng; khám không ran rít; hô hấp ký (nếu làm) bình thường (QĐ 1851/2020 mục 2.3.2 Bảng 1). Bệnh hô hấp kích phát bởi aspirin dựa vào cơn hen vài phút đến 1–2 giờ sau uống NSAID, thường ở người hen kèm polyp mũi (mục 3.4); anh còn khò khè khi đã ngưng NSAID, không polyp. Hen thể ho nghĩ lại nếu ho kéo dài (mục 2.6.1)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Không khởi phát cấp, không sốt cao, rét run, ho đờm mủ, không hội chứng đông đặc (QĐ 2147/2026 mục 3.1.1; QĐ 4235/2012, Viêm phổi mắc phải ở cộng đồng mục 2.1.1); sinh hiệu dưới các ngưỡng báo động, phổi không ran. Nghĩ lại nếu ho nặng thêm hoặc sốt cao."
+    },
+    {
+     "t": "Ung thư phổi",
+     "n": "Thường gặp ở người trên 50 tuổi, hút thuốc, gia đình có người ung thư (QĐ 2147/2026 mục 3.4.3); anh 27 tuổi, không hút thuốc, ho ngắn ngày, không ho máu. Loại trừ bằng lâm sàng. Tỉ lệ ở người dưới 30 tuổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Ho chưa quá 2 tuần nên chưa là người nghi lao (QĐ 162/2024 Phần II mục 1.1a Bảng 1); sốt nhẹ chiều và người ở cùng phòng ho lâu phải theo dõi: hẹn đúng mốc 2 tuần. Mốc ho khác nhau giữa QĐ 162 (> 2 tuần, nghi lao) và QĐ 4235 (> 3 tuần, ho kéo dài): khác mục đích (sổ HH-1368 số 3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích viêm phế quản cấp thường tự khỏi, ho có thể kéo dài tới khoảng 3 tuần; nghỉ ngơi, uống đủ nước, giữ ấm. Không kê kháng sinh hôm nay, hẹn tái khám đúng mốc; HOẶC kê amoxicilin 3 g/24 giờ vì ho trên 7 ngày",
+     "v": "c",
+     "n": "Hai nguồn đều đúng, khác bối cảnh: CHEST 2020 khuyến cáo 3 không kê thường quy kháng sinh cho viêm phế quản cấp người miễn dịch bình thường; QĐ 4235/2012 Viêm phế quản cấp mục 3: chỉ định kháng sinh khi ho kéo dài trên 7 ngày, đờm mủ rõ, hoặc có bệnh mạn tính nặng; amoxicilin 3 g/24 giờ. Ghi cả hai theo sổ mâu thuẫn HH-0692 số 1. Thời gian dùng amoxicilin: không có trong tài liệu đã tải. Anh đờm trắng, không mủ nên không kê hôm nay hợp lý hơn."
+    },
+    {
+     "t": "Không chẩn đoán hen và không kê ống xịt giãn phế quản; giải thích vì sao (khám không ran rít, khò khè còn khi ngưng NSAID, không tiền sử hen), hẹn đánh giá lại nếu ho kéo dài",
+     "v": "c",
+     "n": "QĐ 1851/2020 mục 2.3.2 Bảng 1 (tiêu chuẩn hen cần triệu chứng thay đổi và giới hạn luồng khí biến đổi), mục 3.4 (bệnh hô hấp kích phát bởi aspirin); QĐ 4235/2012 Viêm phế quản cấp mục 3: giãn phế quản khi có co thắt phế quản; CHEST 2020 khuyến cáo 3: không kê thường quy beta-2 hít. Chẩn đoán hen nên làm trước khi điều trị thử vì sau đó khó khẳng định (QĐ 1851/2020 mục 2.3.2, ghi chú)."
+    },
+    {
+     "t": "Không dùng tiếp ibuprofen/NSAID lúc này; khi sốt trên 38,5 °C hoặc đau thì dùng paracetamol 0,5 g/lần, không quá 4 viên/ngày",
+     "v": "c",
+     "n": "Lựa chọn thận trọng của ca vì anh từng nặng ngực sau uống và xót thượng vị; CHEST 2020 khuyến cáo 3 không kê thường quy NSAID uống cho viêm phế quản cấp. Không nguồn nào cấm ibuprofen ở người không hen (QĐ 1851/2020 mục 3.4 chỉ nêu tránh NSAID ở người đã được xác định AERD). Liều paracetamol: QĐ 4235/2012, Viêm phổi bệnh viện mục 3.4 (0,5 g/lần khi nhiệt > 38,5 °C, ngày không quá 4 viên)."
+    },
+    {
+     "t": "Hỏi thuốc đủ kể cả thuốc bắc không rõ thành phần; khuyên không uống lại thuốc không biết thành phần, mang gói thuốc lần sau",
+     "v": "c",
+     "n": "Khai thác thuốc đang dùng là bước đầu của ho kéo dài (QĐ 4235/2012, Ho kéo dài mục 2.3). Thành phần và độc tính của thang thuốc bắc không rõ: không có trong tài liệu đã tải; lý do ngưng là chưa biết thành phần và về sau khó phân biệt nếu có tổn thương gan do thuốc."
+    },
+    {
+     "t": "Hẹn tái khám sau 7–10 ngày (khi ho đã trên 2 tuần) và dặn quay lại sớm nếu ho ra máu, sốt trên 38,5 °C, khó thở, đau ngực, sụt cân, đổ mồ hôi đêm; nói rõ ho trên 2 tuần sẽ chụp X-quang và làm xét nghiệm đờm tìm lao",
+     "v": "c",
+     "n": "Ho trên 2 tuần là triệu chứng nghi lao quan trọng nhất, có thể kèm gầy sút, sốt nhẹ chiều, mồ hôi đêm (QĐ 162/2024 Phần II mục 1.1a Bảng 1); CHEST 2020 khuyến cáo 2: ho kéo dài hoặc nặng thêm thì khám lại và làm xét nghiệm đích; NICE NG237 khuyến cáo 1.1.2: dặn thời gian dự kiến và khi nào đi khám lại. Khoảng 7–10 ngày: lựa chọn của ca, không có số ngày trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê ống xịt salbutamol/corticoid hít 'xịt cho chắc', hoặc prednisolon uống vài ngày cho 'đỡ khò khè nhanh'",
+     "v": "w",
+     "n": "Không có co thắt phế quản; CHEST 2020 khuyến cáo 3 không kê thường quy beta-2, corticoid hít/uống; QĐ 4235/2012 Viêm phế quản cấp mục 3 chỉ dùng giãn phế quản khi có co thắt. Kê sẽ củng cố chẩn đoán 'hen' chưa có và làm khó khẳng định hen sau này (QĐ 1851/2020 mục 2.3.2, ghi chú); corticoid uống chấm w (sổ HH-0671 số 3)."
+    },
+    {
+     "t": "Kê levofloxacin hoặc moxifloxacin 'kháng sinh mạnh cho nhanh khỏi'",
+     "v": "w",
+     "n": "Không có chỉ định kháng sinh mạnh; khi còn nghi lao, QĐ 162/2024 Phần II mục 3.2.2 và Sơ đồ 1 yêu cầu không dùng nhóm fluoroquinolon khi thử kháng sinh ngoài lao. Lý do loại nhóm này: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển tuyến trên 'theo dõi hen do thuốc'",
+     "v": "w",
+     "n": "Viêm phế quản cấp đơn thuần có thể tự khỏi không cần điều trị (QĐ 4235/2012, Viêm phế quản cấp mục 3); SpO₂ 98%, thở 18, không có dấu hiệu nặng nên không có chỉ định nhập viện hay chuyển tuyến."
+    },
+    {
+     "t": "Chụp X-quang ngực hôm nay, hoặc đo hô hấp ký để trả lời nỗi lo hen, hoặc dextromethorphan 10–20 mg/24 giờ khi ho khan gây mất ngủ",
+     "v": "a",
+     "n": "CHEST 2020 khuyến cáo 1 không làm thường quy, khuyến cáo 3 không kê thường quy thuốc giảm ho; QĐ 4235/2012 Viêm phế quản cấp mục 3 (dextromethorphan 10–20 mg/24 giờ); QĐ 1851/2020 mục 2.3.2 (hô hấp ký). Làm hay không đều chấp nhận (sổ HH-1355 số 2, HH-0671 số 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phế quản cấp nghĩ do virus, ngày thứ 12, thể nhẹ (QĐ 4235/2012 Viêm phế quản cấp mục 2.1; CHEST 2020, định nghĩa)",
+     "Khò khè nhẹ về đêm sau nhiễm virus; chưa đủ tiêu chuẩn chẩn đoán hen; không có bằng chứng bệnh hô hấp kích phát bởi NSAID (QĐ 1851/2020 mục 2.3.2, 3.4)",
+     "Đã loại trừ ở thời điểm này: viêm phổi cộng đồng (sinh hiệu, khám phổi), ung thư phổi (tuổi, không hút thuốc, không ho máu)",
+     "Chưa đủ mốc nghi lao (ho chưa quá 2 tuần) nhưng phải hẹn đúng mốc 2 tuần và dặn dấu hiệu quay lại sớm (QĐ 162/2024 Phần II mục 1.1a Bảng 1)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: ho bắt đầu từ lúc nào, diễn tiến theo ngày; thuốc đã dùng (tên, liều, ngày; hỏi riêng thuốc bắc, thuốc nam, thuốc người khác cho); khò khè có theo giờ uống NSAID không, còn khi đã ngưng không; tính chất ho, đờm, máu; tiền sử hen, dị ứng, hút thuốc; sốt, mồ hôi đêm, cân nặng; người ở cùng, nơi làm việc có ai ho lâu không (QĐ 4235/2012, Ho kéo dài mục 2.3; QĐ 162/2024 Phần I mục 1.5).",
+     "Khám: sinh hiệu dưới mọi ngưỡng nghi viêm phổi (CHEST 2020, định nghĩa: mạch ≥ 100, thở ≥ 30, nhiệt ≥ 37,8 °C, tiếng bất thường ở phổi); phổi không ran; họng, mũi (nhầy sau họng, không polyp); không hạch.",
+     "Vì sao không phải hen do NSAID: bệnh hô hấp kích phát bởi aspirin chẩn đoán dựa vào cơn hen vài phút đến 1–2 giờ sau uống NSAID, thường ở người hen kèm polyp mũi (QĐ 1851/2020 mục 3.4). Anh không tiền sử hen, không polyp, khò khè còn kéo dài khi đã ngưng NSAID từ ngày 4.",
+     "Vì sao chưa nghĩ lao: ho mới 12 ngày, sốt nhẹ chiều và mồ hôi đêm nhẹ không đặc hiệu (QĐ 162/2024 Phần II mục 1.1a Bảng 1). Nhưng người ở cùng phòng ho lâu (QĐ 2147/2026 mục 3.4.1: tiền sử tiếp xúc người mắc lao) buộc phải hẹn đúng mốc 2 tuần.",
+     "Bẫy tư duy: neo vào 'thuốc giảm đau gây hen' do người bệnh gợi ý; hô hấp ký, X-quang bình thường khiến yên tâm quá sớm; sốt chiều bị nhiễu bởi 'thức khuya'. Diagnostic timeout: triệu chứng nào của lao đã nằm sẵn mà mình chưa hỏi?"
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là cho về, hẹn tái khám: viêm phế quản cấp thể nhẹ, tự khỏi không cần điều trị (QĐ 4235/2012, Viêm phế quản cấp mục 3). Hẹn có mốc rõ vì ho sẽ vượt 2 tuần vào ngày 14.",
+     "Kháng sinh: CHEST 2020 khuyến cáo 3 không kê thường quy; QĐ 4235/2012 mục 3 kê khi ho trên 7 ngày, đờm mủ rõ, hoặc bệnh mạn nặng: ghi cả hai (sổ HH-0692 số 1). Dù chọn cách nào, tránh fluoroquinolon vì còn phải theo dõi lao (QĐ 162/2024 Phần II mục 3.2.2, Sơ đồ 1).",
+     "Không ống xịt, không corticoid vì không có co thắt phế quản (QĐ 4235/2012 mục 3; CHEST 2020 khuyến cáo 3). Dừng NSAID, dùng paracetamol khi sốt trên 38,5 °C (QĐ 4235/2012, Viêm phổi bệnh viện mục 3.4).",
+     "Lưới an toàn (NICE NG237 khuyến cáo 1.1.2): dặn thời gian bệnh dự kiến và khi nào quay lại: ho ra máu, sốt trên 38,5 °C, khó thở, đau ngực, sụt cân, mồ hôi đêm; nói rõ ho trên 2 tuần sẽ chụp X-quang và làm xét nghiệm đờm (QĐ 162/2024 Phần II Sơ đồ 1).",
+     "Không làm CT ngực, IGRA, xét nghiệm máu thường quy: nguồn lực đủ nhưng chưa có chỉ định (CHEST 2020 khuyến cáo 1; QĐ 162/2024 Phần II mục 2.5, 3.2.2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên/lần khi sốt trên 38,5 °C hoặc đau, tối đa 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần, cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Khi còn sốt hoặc đau; thường vài ngày",
+      "ghi_chu": "QĐ 4235/2012, Viêm phổi bệnh viện mục 3.4 (0,5 g/lần khi nhiệt > 38,5 °C, ngày không quá 4 viên). Khoảng cách liều và số ngày: không có trong tài liệu đã tải, theo thiết kế của ca. Dextromethorphan 10–20 mg/24 giờ chỉ khi ho khan gây mất ngủ (QĐ 4235/2012 Viêm phế quản cấp mục 3): chấm a. Không dùng lại ibuprofen lúc này."
+     }
+    ],
+    "dan_do": [
+     "Anh bị viêm phế quản cấp sau cảm, thường tự khỏi; ho có thể còn tới khoảng 3 tuần (CHEST 2020, định nghĩa; QĐ 4235/2012 mục 3). Chưa thấy dấu hiệu hen: phổi nghe trong, khò khè còn cả khi anh không uống ibuprofen.",
+     "Tạm không uống ibuprofen hay thuốc giảm đau khác ngoài paracetamol; không uống lại thuốc bắc không rõ thành phần, mang gói thuốc lần sau.",
+     "Hẹn tái khám sau 7–10 ngày, lúc ho đã trên 2 tuần, để chụp X-quang và làm xét nghiệm đờm nếu còn ho (QĐ 162/2024 Phần II mục 1.1a Bảng 1, Sơ đồ 1).",
+     "Quay lại ngay nếu ho ra máu, sốt trên 38,5 °C, khó thở, đau ngực, sụt cân, đổ mồ hôi đêm (NICE NG237 khuyến cáo 1.1.2; QĐ 162/2024 Bảng 1).",
+     "Nhờ anh Tuấn đi khám phổi: người ho trên 2 tuần cần X-quang và xét nghiệm đờm (QĐ 162/2024 Phần II mục 1.1a Bảng 1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 11 ngày",
+   "tiep_don": "Chiều thứ Sáu, 17 giờ 50, mười một ngày sau lần khám đầu (ngày thứ 23 của bệnh), anh Lê Quang Huy quay lại 'theo hẹn', đi cùng anh họ Tuấn. Anh nói vẫn ho, hết khò khè, xin thuốc ho. Sinh hiệu: nhiệt độ 37,9 °C, mạch 96 l/p, HA 112/70 mmHg, nhịp thở 20 l/p, SpO₂ 97% khí trời, cân nặng 56 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh Huy được kê thuốc ho và thuốc dạ dày, hẹn lại 1–2 tuần vì 'chắc do trào ngược và ho nhiều'. Anh có Xpert MTB dương tính, AFB dương tính, ho ra máu; điều trị lao phải bắt đầu sớm ngay sau chẩn đoán và đăng ký trong tối đa 3 ngày (QĐ 162/2024 Phần III mục 7.1, 7.2.1). Hai tuần chờ, anh vẫn ngồi văn phòng chung, ngủ cùng phòng với anh Tuấn, làm lây thêm người xung quanh (Phần V mục 4.1); ho ra máu có thể nhiều hơn, sụt thêm cân (mục 4.3), và anh còn tin nỗi sợ 'ung thư phổi' của mình.",
+    "nhap_vien": "Anh Huy bị nhập viện nội trú cách ly nhiều tuần 'vì ho ra máu'. Anh chỉ có vài vệt máu, SpO₂ 97%, tổn thương dưới 1/3 trường phổi, chưa suy kiệt: không thuộc chỉ định nội trú, lao nhạy cảm điều trị ngoại trú có kiểm soát (QĐ 162/2024 Phần III mục 7.2.2, 7.2.3; Phần II mục 3.2.4). Anh nghỉ dài ngày, mất dự án, tốn chi phí, đồng nghiệp biết chuyện mà anh sợ nhất, dễ bỏ thuốc về sau."
+   },
+   "loi_mo": "Bác sĩ ơi, em đến tái khám theo hẹn thôi. Hết khò khè rồi, nhưng còn ho dai. Chắc do trào ngược dạ dày vì em thức khuya uống cà phê. Bác sĩ kê giúp em thuốc ho với thuốc dạ dày, hôm nay em phải về làm tiếp.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "112/70",
+    "nhiet": "37,9",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Anh đến vì phiếu hẹn của lượt trước, muốn xin thuốc ho. Ho vẫn còn (ngày thứ 23), nhất là đêm và sáng; hết khò khè từ mấy hôm nay; đờm đục ít. Anh làm theo dặn lượt 1 (không ibuprofen, không thuốc bắc, chỉ paracetamol), không được kê kháng sinh, ho không đỡ. Anh nghĩ 'chắc ho dai do trào ngược dạ dày vì thức khuya'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, ho trên 3 tuần"
+    },
+    {
+     "id": "ho_mau",
+     "noi_dung": "Hôm kia và sáng nay, hai lần đờm có vệt máu đỏ tươi, mỗi lần chừng một đầu đũa, khạc trong nhà vệ sinh công ty. Anh giấu vì sợ bị giữ lại, trễ dự án, và nghĩ do ho nhiều rách họng hoặc do thuốc bắc nóng. Anh tra mạng thấy máu có thể do ibuprofen làm loét dạ dày hoặc do thuốc bắc nóng; anh không nôn máu, không đau bụng.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'có gì mới không' anh nói 'ho thôi'. Chỉ nói khi bác sĩ hỏi thẳng về màu đờm, có máu trong đờm, ho ra máu. Anh ngập ngừng, xin đừng nhập viện, rồi kể.",
+     "y": "Ho ra máu (triệu chứng mới, cờ đỏ)",
+     "nhieu": 2
+    },
+    {
+     "id": "mo_hoi_dem",
+     "noi_dung": "Khoảng một tuần nay đêm nào cũng ướt áo, phải thay một lần; không do phòng nóng vì đã sửa quạt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi có ra mồ hôi đêm, ướt áo khi ngủ không. Hỏi 'có sốt, mồ hôi không' thì nói 'chắc do thức khuya'.",
+     "y": "Ra mồ hôi đêm",
+     "nhieu": 3
+    },
+    {
+     "id": "sot_chieu",
+     "noi_dung": "Từ tuần trước anh mua nhiệt kế điện tử: chiều tối nào cũng 37,8–38,0 °C, sáng 36,8.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi có đo nhiệt độ buổi chiều không, sốt giờ nào.",
+     "y": "Sốt về chiều"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Cân từ 60 xuống 56 kg trong khoảng 4–5 tuần; quần phải thắt dây lưng, ăn kém, mệt, ngồi máy cả ngày thấy hụt sức.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi cân nặng, quần áo rộng ra, ăn uống, sức làm việc.",
+     "y": "Sụt cân khoảng 4 kg"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Anh Tuấn ở chung phòng trọ 12 m² với anh 7 tháng nay, ngủ cách nhau 1 mét, cửa sổ nhỏ, hay bật điều hòa. Ho dai dẳng khoảng 4 tháng, gầy đi, có lần khạc ra máu. Anh Tuấn nói sẽ đi khám nếu bác sĩ bảo. Văn phòng anh khoảng 25 người, ngồi cạnh nhau, điều hòa, cửa kín; hai đồng nghiệp ngồi cạnh bắt đầu ho nhẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi người ở cùng phòng, cùng nhà, cùng nơi làm việc có ai ho lâu, gầy, ho ra máu không; hoặc hỏi anh Tuấn đứng bên cạnh.",
+     "y": "Tiếp xúc gần với người ho lâu"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hiện chỉ paracetamol 500 mg. Thang thuốc bắc đã hết từ ngày 11, không còn. Không corticoid, không thuốc ức chế miễn dịch. Chưa từng điều trị lao, chưa từng thử HIV, không tiêm chích, không đái tháo đường. Có sẹo BCG vai trái.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "lo_cong_viec",
+     "noi_dung": "Anh sợ nếu là bệnh phải nghỉ dài ngày thì mất dự án và bị trừ lương; sợ đồng nghiệp biết. Anh cũng sợ nhất là 'ung thư phổi' vì thức khuya.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "dieu_kien_lo": "Hỏi anh lo điều gì nhất, hoặc nói nhẹ nhàng về chuyện đi làm.",
+     "y": "Nỗi lo thật: công việc, dư luận, ung thư"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, gầy (56 kg, cao 172 cm, BMI 18,9), da xanh nhẹ, môi khô, mồ hôi lấm tấm trán. Không tím, không phù, không ngón tay dùi trống.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p. Lồng ngực cân đối, di động đều. Vùng dưới đòn phải và phía sau trên bả vai phải: gõ hơi đục, rung thanh tăng nhẹ, nghe ran nổ nhỏ hạt khu trú cuối thì hít vào, rõ hơn sau ho, không ran rít, không ran ngáy. Phổi trái và hai đáy phổi: rì rào phế nang êm dịu, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p. Lồng ngực cân đối, di động đều. Vùng dưới đòn phải: gõ hơi đục, rung thanh tăng nhẹ. Phổi trái: gõ trong, rung thanh bình thường.",
+     "media": [
+      {
+       "vi_tri": "Vùng dưới đòn phải (phía trước)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt khu trú vùng dưới đòn phải, không ran rít."
+      },
+      {
+       "vi_tri": "Hai đáy phổi (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 96 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p."
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, thượng đòn; hạch nách nhỏ, mềm, di động, không đau, hai bên. Tuyến giáp bình thường.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi bộ trong hành lang 3 phút: SpO₂ 97% → 96%, nhịp thở 24 l/p, mạch 108, hơi mệt, không tím.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "xpert": {
+     "v": "e",
+     "r": "Xpert MTB/RIF đờm (mẫu nhầy mủ lẫn vệt máu, đạt chất lượng): phát hiện MTB, mức trung bình; không phát hiện đột biến kháng rifampicin. Soi AFB đờm 2 mẫu cách nhau 2 giờ: dương tính cả hai mẫu.",
+     "ab": 1,
+     "n": "Người ho trên 2 tuần kèm sốt chiều, mồ hôi đêm, sụt cân, ho máu là người nghi lao (QĐ 162/2024 Phần II mục 1.1a Bảng 1); xét nghiệm sinh học phân tử là xét nghiệm ban đầu (mục 2.1a, Sơ đồ 2; WHO 2024 Module 3, khuyến cáo 1). Ngoại trú soi AFB 2 mẫu cách nhau ít nhất 2 giờ; MTB (+) gồm cả mức thấp (mục 3.2.2, Sơ đồ 2 chú thích 4). MTB (+) không kháng R: chẩn đoán xác định, phác đồ lao nhạy cảm (Sơ đồ 2, nhánh B)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "X-quang ngực thẳng: đám mờ không đồng nhất kèm đường mờ xơ kéo và vài nốt mờ nhỏ lân cận ở vùng đỉnh – dưới đòn phải (phân thùy 1, 2 thùy trên phải), chưa quá 1/3 trường phổi; không hang rõ, không tràn dịch màng phổi; phổi trái bình thường; bóng tim, trung thất bình thường. Tổn thương mới so với phim lượt 1 (nếu đã chụp).",
+     "ab": 1,
+     "n": "Đông đặc không đồng nhất, đường mờ xơ, nốt ở phân thùy 1, 2 thùy trên là vị trí và hình thái hay gặp của lao (QĐ 162/2024 Phần II mục 1.2 Bảng 2). Dưới 1/3 trường phổi, không hang hai bên: chưa là thể nặng (mục 3.2.4)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,9 G/L · Neutrophil 70% · Hb 128 g/L · TC 372 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 9.9,
+      "neu_pct": 70.0,
+      "neu": 6.93,
+      "lym_pct": 19.0,
+      "lym": 1.88,
+      "mono_pct": 8.0,
+      "mono": 0.79,
+      "eos_pct": 2.0,
+      "eos": 0.2,
+      "baso_pct": 1.0,
+      "baso": 0.1,
+      "rbc": 4.6,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 84.8,
+      "mch": 27.8,
+      "mchc": 328,
+      "rdw": 13.6,
+      "plt": 372
+     },
+     "n": "Đánh giá công thức máu trước điều trị lao (QĐ 162/2024 Phần III mục 5.1.1); thay đổi nhẹ, không đặc hiệu, không đổi quyết định hôm nay."
+    },
+    "crp": {
+     "v": "u",
+     "r": "31 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 31
+     },
+     "n": "Tăng vừa, không đặc hiệu, không quyết định chuyển. Ngưỡng CRP ở lao không HIV: không có trong tài liệu đã tải."
+    },
+    "liver": {
+     "v": "u",
+     "r": "ALT 34 U/L · AST 31 U/L (bình thường)",
+     "n": "Chức năng gan nền trước điều trị lao (QĐ 162/2024 Phần III mục 5.1.1); đặc biệt vì anh từng uống thuốc bắc không rõ thành phần."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,4 mmol/L · Creatinin 82 µmol/L · eGFR 116 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.4,
+      "creat": 82,
+      "egfr": 116
+     },
+     "n": "Chức năng thận nền trước điều trị lao (QĐ 162/2024 Phần III mục 5.1.1); bình thường."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "HBsAg âm tính · Anti-HCV âm tính · HIV âm tính",
+     "n": "Trước điều trị lao cần đánh giá HIV, viêm gan B, C (QĐ 162/2024 Phần III mục 5.1.1); HIV làm tăng nguy cơ lao (Phần II mục 1.3)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Không chụp.",
+     "n": "Không cần: đã có bằng chứng vi khuẩn (QĐ 162/2024 Phần II mục 3.2.2); CT khi nghi biến chứng hoặc chẩn đoán phân biệt (Phần III mục 5.1.3, Bảng 4 dòng 3). Anh sợ ung thư dễ đòi 'chụp CT cho chắc'."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Lao phổi mới, có bằng chứng vi khuẩn (Xpert MTB phát hiện mức trung bình, không kháng rifampicin; AFB đờm dương tính), tổn thương đỉnh – dưới đòn phải dưới 1/3 trường phổi, ho ra máu mức ít; HIV âm tính",
+     "ok": 1,
+     "n": "Ho trên 3 tuần, sốt chiều, mồ hôi đêm, sụt cân, ho ra máu (QĐ 162/2024 Phần II mục 1.1a Bảng 1, 3.2.1a); ran nổ khu trú (mục 3.2.1a thực thể); X-quang tổn thương phân thùy 1, 2 thùy trên (mục 1.2 Bảng 2); Xpert MTB (+) và AFB (+): chẩn đoán xác định có bằng chứng vi khuẩn (mục 3.2.2). Mới điều trị lần đầu."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Không khởi phát cấp tính vài ngày, sốt cao, rét run, ho đờm mủ (QĐ 2147/2026 mục 3.1.1); ho trên 3 tuần, tổn thương thùy trên, Xpert dương tính là lao (QĐ 2147/2026 mục 3.4.1 xếp lao là chẩn đoán phân biệt; QĐ 4235/2012: viêm phổi cộng đồng không do trực khuẩn lao). Thử kháng sinh ngoài lao chỉ dùng khi chưa có bằng chứng vi khuẩn (QĐ 162/2024 Sơ đồ 1)."
+    },
+    {
+     "t": "Ung thư phổi",
+     "n": "27 tuổi, không hút thuốc (QĐ 2147/2026 mục 3.4.3: thường gặp ở người trên 50 tuổi, nghiện thuốc lá); ho máu và sụt cân cũng gặp trong lao. Xpert MTB (+), AFB (+) giải thích bệnh cảnh; chỉ nghĩ lại nếu tổn thương không cải thiện sau điều trị (QĐ 2147/2026 mục 3.4.3: không cải thiện sau 1 tháng). Lao và ung thư cùng tồn tại: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chảy máu do loét dạ dày (do ibuprofen) hoặc rách họng do ho",
+     "n": "Anh không nôn máu, không đau thượng vị, không phân đen, bụng mềm; máu lẫn trong đờm sau ho, kèm tổn thương đỉnh phổi. Ho ra máu là biểu hiện của lao phổi (QĐ 162/2024 Phần II mục 3.2.1a)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển trong ngày (hôm nay) sang đơn vị chống lao tuyến huyện hoặc tương đương nơi anh ở để đăng ký và điều trị lao nhạy cảm ngoại trú có kiểm soát; viết phiếu chuyển; không giữ lại điều trị tại phòng khám",
+     "v": "c",
+     "n": "Lao nhạy cảm đăng ký ngay sau chẩn đoán hoặc tối đa 3 ngày, tại tuyến huyện hoặc đơn vị tương đương (QĐ 162/2024 Phần III mục 7.2.1); điều trị sớm ngay sau chẩn đoán, phác đồ chuẩn, kiểm soát trực tiếp (mục 7.1, 1.3); phiếu chuyển/phản hồi (mục 7.2.4). Quy định chuyển người bệnh lao từ phòng khám không thuộc chương trình chống lao: không có trong tài liệu đã tải, theo thiết kế của ca (sổ mâu thuẫn HH-1305, ghi nhận 3)."
+    },
+    {
+     "t": "Chuẩn bị trước chuyển: phiếu chuyển ghi chẩn đoán, kết quả Xpert, AFB, X-quang (đưa phim), công thức máu, men gan, creatinin, HIV, viêm gan B, C, cân nặng 56 kg, thuốc đã dùng kể cả thuốc bắc; đeo khẩu trang, không đi xe khách, taxi cửa mở; gọi báo đơn vị nhận",
+     "v": "c",
+     "n": "Công thức máu, gan, thận, HIV, viêm gan B, C trước điều trị lao (QĐ 162/2024 Phần III mục 5.1.1); phiếu chuyển/phản hồi (mục 7.2.4); khẩu trang, tránh phương tiện công cộng (Phần V mục 4.1). Gọi báo trước: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích phác đồ sẽ nhận: uống hằng ngày một lần, xa bữa ăn, có người giám sát; 2 tháng HRZE rồi 4 tháng HR (WHO 2025) hoặc 4 tháng RHE (QĐ 162/2024); thuốc do đơn vị chống lao cấp, không tự mua",
+     "v": "c",
+     "n": "2HRZE/4RHE (QĐ 162/2024 Phần III mục 2.1.2, phác đồ A1) hoặc 2HRZE/4HR (WHO 2025 Module 4, khuyến cáo 1.1, hằng ngày theo 1.2): khác ở thuốc giai đoạn duy trì, đều đúng (sổ mâu thuẫn HH-1338). Một lần, xa bữa ăn (mục 1.3); giám sát trực tiếp hằng ngày (mục 1.3, 7.2.3). Phác đồ 4 tháng 2HPMZ/2HPM cho người từ 40 kg (A1a) do đơn vị quyết định, chấm a."
+    },
+    {
+     "t": "Đưa anh Tuấn cùng đi khám tại đơn vị chống lao (ho 4 tháng, gầy, có ho máu: người nghi lao: X-quang, Xpert); đơn vị chống lao sẽ khám người ở cùng phòng và đồng nghiệp ngồi cạnh theo quy trình",
+     "v": "c",
+     "n": "Người ho trên 2 tuần là người nghi lao (QĐ 162/2024 Phần II mục 1.1a Bảng 1). Người tiếp xúc gồm người làm việc cùng phòng ở cơ quan và người ngủ cùng phòng ít nhất 1 đêm/tuần trong 3 tháng (Phần I mục 1.5); khám loại trừ lao hoạt động rồi xét lao tiềm ẩn (Phần IV mục 1.2.2). Số người, thứ tự, thông báo công ty: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn phòng lây: che miệng khi ho, bỏ khăn giấy đúng cách, đeo khẩu trang khi ra khỏi nhà, mở cửa thông khí, tạm không ngồi chung phòng kín với người khác; nhắn đồng nghiệp ngồi cạnh nên đi khám",
+     "v": "c",
+     "n": "Vệ sinh ho khạc, khẩu trang, hạn chế giao tiếp trực tiếp khi còn lây, tránh nơi đông người (QĐ 162/2024 Phần V mục 4.1); thông khí phòng ở (mục 4.2). Thời gian nghỉ làm, giấy nghỉ ốm: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dinh dưỡng đủ đạm, bỏ rượu, không uống lại thuốc bắc; hẹn gặp đơn vị chống lao hằng tháng; báo ngay nếu vàng da, nôn, đau hạ sườn phải; đi cấp cứu nếu ho ra máu nhiều hơn vài vệt, khó thở, tím môi",
+     "v": "c",
+     "n": "Sút cân: đánh giá, tư vấn dinh dưỡng (QĐ 162/2024 Phần III mục 4.3a); rượu tăng nguy cơ (Phần V mục 1.5đ); tái khám hằng tháng (Phần III mục 5.1.2a, 7.2.3); triệu chứng tổn thương gan: chán ăn, nôn, đau hạ sườn phải, vàng da (mục 5.3.4a); ho ra máu, suy hô hấp là chỉ định nội trú (mục 7.2.2). Ngưỡng lượng máu đi cấp cứu: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Trả lời nỗi lo và chẩn đoán tự tra: máu trong đờm do tổn thương ở phổi, không phải loét dạ dày; bệnh chữa khỏi nếu uống đủ thuốc; nói rõ việc kế tiếp trong ngày; hứa giữ kín thông tin với công ty",
+     "v": "c",
+     "n": "Ho ra máu là biểu hiện của lao phổi (QĐ 162/2024 Phần II mục 3.2.1a); tư vấn đầy đủ, hỗ trợ tâm lý xã hội (Phần III mục 7.1); dùng đủ liều, đủ thời gian (mục 1.2, 1.4). Kỹ thuật trấn an: không có trong tài liệu đã tải, theo thiết kế của ca."
+    },
+    {
+     "t": "Cho về với thuốc ho, thuốc dạ dày, hoặc đổi kháng sinh/corticoid, hẹn lại 1–2 tuần",
+     "v": "w",
+     "n": "Đã có bằng chứng vi khuẩn lao; chậm đăng ký quá 3 ngày (QĐ 162/2024 Phần III mục 7.2.1), tiếp tục làm lây (Phần V mục 4.1); fluoroquinolon còn che lấp lao (Phần II mục 3.2.2, Sơ đồ 1); corticoid không có chỉ định ở lao phổi (Phần III mục 3.3)."
+    },
+    {
+     "t": "Tự kê và bán thuốc lao (2HRZE) tại phòng khám rồi cho anh về uống",
+     "v": "w",
+     "n": "Điều trị lao theo phác đồ chuẩn, kiểm soát trực tiếp hằng ngày, đăng ký hệ thống chống lao; dùng liều không đúng dễ tạo chủng kháng thuốc (QĐ 162/2024 Phần III mục 1.2, 1.3, 7.1, 7.2.1)."
+    },
+    {
+     "t": "Nhập viện nội trú cách ly hoặc gọi cấp cứu vì ho ra máu",
+     "v": "w",
+     "n": "Chỉ vài vệt máu, SpO₂ 97%, tổn thương dưới 1/3 trường phổi, chưa suy kiệt: không thuộc chỉ định nội trú (QĐ 162/2024 Phần III mục 7.2.2; Phần II mục 3.2.4); lao nhạy cảm điều trị ngoại trú có kiểm soát (mục 7.2.3)."
+    },
+    {
+     "t": "Cho anh về đi làm bình thường, ngồi văn phòng chung, không cần khẩu trang vì 'mới ho nhẹ'",
+     "v": "h",
+     "n": "Anh có AFB đờm dương tính, đang trong giai đoạn còn lây; người bệnh cần hạn chế tiếp xúc, đeo khẩu trang, tránh nơi đông người (QĐ 162/2024 Phần V mục 4.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Lao phổi mới, thể thông thường: đỉnh – dưới đòn phải dưới 1/3 trường phổi, không hang hai bên (QĐ 162/2024 Phần II mục 3.2.4)",
+     "Có bằng chứng vi khuẩn: Xpert MTB/RIF phát hiện MTB mức trung bình, không kháng rifampicin; AFB đờm 2 mẫu dương tính (mục 3.2.2)",
+     "Triệu chứng mới ở lượt này: ho ra máu mức ít, mồ hôi đêm, sốt chiều, sụt cân khoảng 4 kg (Phần II mục 1.1a Bảng 1)",
+     "HIV, viêm gan B, C âm tính; chức năng gan, thận bình thường (xét nghiệm trước điều trị, Phần III mục 5.1.1)",
+     "Đã loại trừ: viêm phổi cộng đồng (không khởi phát cấp, tổn thương thùy trên, Xpert dương), ung thư phổi (27 tuổi, không hút thuốc, Xpert dương), hen/bệnh hô hấp do NSAID, chảy máu tiêu hóa"
+    ],
+    "phan_tich_chan_doan": [
+     "Điều gì buộc mở lại hồ sơ: ho đã trên 3 tuần dù hết khò khè, không đáp ứng sau ngưng NSAID; xuất hiện ho ra máu, mồ hôi đêm, sốt chiều, sụt cân; người ở cùng phòng ho 4 tháng (QĐ 162/2024 Phần II mục 1.1a Bảng 1; QĐ 2147/2026 mục 3.4.1). 'Viêm phế quản cấp' ở lượt 1 hợp lý với dữ kiện lúc đó; dữ kiện mới không còn khớp.",
+     "Thứ tự hỏi: ho so với lượt 1; hỏi thẳng màu đờm, có máu; mồ hôi đêm, nhiệt độ chiều, cân nặng; người ở cùng phòng, nơi làm việc; anh lo điều gì; thuốc đã dùng.",
+     "Khám: vùng dưới đòn phải gõ hơi đục, rung thanh tăng, ran nổ khu trú (nghe phổi có thể có ran ẩm, ran nổ; triệu chứng có thể nghèo nàn: QĐ 162/2024 Phần II mục 3.2.1a). Hạch nách nhỏ mềm không đặc hiệu.",
+     "Cận lâm sàng: X-quang đám mờ phân thùy 1, 2 thùy trên phải (mục 1.2 Bảng 2); Xpert MTB (+), AFB (+): bằng chứng vi khuẩn phù hợp lâm sàng là đủ chẩn đoán (mục 3.1, 3.2.2). Không cần CT, nội soi phế quản, IGRA.",
+     "Người trẻ vẫn mắc lao; tuổi thấp làm giảm xác suất ung thư phổi (QĐ 2147/2026 mục 3.4.3) nhưng không loại lao. Cờ đỏ ho ra máu, sụt cân: anh chỉ ho máu ít, chưa suy hô hấp, chưa suy kiệt nên điều trị ngoại trú (QĐ 162/2024 Phần III mục 7.2.2, 4.3)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là chuyển tuyến kịp thời, trong ngày, sang đơn vị chống lao: đăng ký ngay sau chẩn đoán hoặc tối đa 3 ngày, tại tuyến huyện hoặc đơn vị tương đương (QĐ 162/2024 Phần III mục 7.2.1); điều trị sớm, phác đồ chuẩn, kiểm soát trực tiếp (mục 7.1). Phòng khám không tự điều trị lao (mục 1.2, 1.3).",
+     "Chuyển có chuẩn bị: phiếu chuyển, kết quả Xpert, AFB, phim, xét nghiệm trước điều trị, thuốc đã dùng kể cả thuốc bắc, khẩu trang, phương tiện riêng (QĐ 162/2024 Phần III mục 5.1.1, 7.2.4; Phần V mục 4.1). Anh lo mất dự án, bị biết chuyện nên cần hứa giữ kín và nói rõ việc kế tiếp.",
+     "Phác đồ dự kiến do đơn vị chống lao cấp: 2HRZE/4RHE (QĐ 162/2024) hoặc 2HRZE/4HR (WHO 2025), đều đúng (sổ HH-1338). Anh 56 kg, nhóm 55–70 kg: HRZE 4 viên cố định liều (Phụ lục 6 Bảng 3). Chỉ nêu để giải thích.",
+     "Người tiếp xúc: anh Tuấn (ho 4 tháng) và đồng nghiệp ngồi cạnh được khám loại trừ lao hoạt động rồi xét lao tiềm ẩn (QĐ 162/2024 Phần I mục 1.5; Phần IV mục 1.2.2). Dặn phòng lây theo Phần V mục 4.1, 4.2.",
+     "Không nhập viện (không suy hô hấp, tổn thương dưới 1/3, ho máu ít: Phần III mục 7.2.2). Không kháng sinh khác, thuốc ho, thuốc dạ dày, CT, nội soi phế quản."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Thuốc chống lao (HRZE cố định liều, giai đoạn tấn công) - KHÔNG kê tại phòng khám, do đơn vị chống lao cấp",
+      "ham_luong": "HRZE viên 75 mg + 150 mg + 400 mg + 275 mg",
+      "lieu": "4 viên mỗi ngày cho cân nặng 55–70 kg",
+      "duong": "Uống một lần, buổi sáng, xa bữa ăn",
+      "thoi_diem": "Bắt đầu ngay sau khi đăng ký tại đơn vị chống lao (tối đa 3 ngày sau chẩn đoán)",
+      "so_ngay": "Giai đoạn tấn công 2 tháng; sau đó 4 tháng HR hoặc RHE tùy nguồn",
+      "ghi_chu": "Liều: QĐ 162/2024 Phụ lục 6 Bảng 3 (nhóm 55–70 kg), phác đồ A1 Phần III mục 2.1.2; WHO 2025 Module 4 khuyến cáo 1.1 (2HRZE/4HR). Giai đoạn duy trì: HR 4 viên (75 mg + 150 mg); QĐ 162 thêm ethambutol 400 mg 3 viên (Phụ lục 6 Bảng 2), WHO không thêm. Thuốc do chương trình chống lao cấp, giám sát trực tiếp (mục 7.2.3)."
+     }
+    ],
+    "dan_do": [
+     "Anh bị lao phổi: đã thấy vi khuẩn lao trong đờm; chữa khỏi được nếu uống đủ thuốc, đủ 6 tháng, không tự bỏ (QĐ 162/2024 Phần III mục 1.2, 1.4, 7.1). Ho ra máu là do tổn thương ở phổi, không phải do loét dạ dày hay thuốc bắc.",
+     "Hôm nay đi ngay đến đơn vị chống lao quận/huyện nơi anh ở, mang phiếu chuyển, phim, kết quả; đăng ký trong tối đa 3 ngày, thuốc do đơn vị cấp, uống mỗi ngày có người giám sát, tái khám hằng tháng (QĐ 162/2024 Phần III mục 7.2.1, 7.2.3).",
+     "Che miệng khi ho, bỏ khăn giấy đúng cách, đeo khẩu trang khi ra khỏi nhà, mở cửa thông khí phòng trọ, tạm tránh nơi đông người, đi bằng xe riêng (QĐ 162/2024 Phần V mục 4.1, 4.2).",
+     "Anh Tuấn, người ở cùng và đồng nghiệp ngồi cạnh nên đi khám sàng lọc ở đơn vị chống lao (QĐ 162/2024 Phần II mục 1.1a Bảng 1; Phần IV mục 1.2.2).",
+     "Ăn đủ đạm, bỏ rượu, không uống lại thuốc bắc; báo ngay nếu vàng da, buồn nôn, nôn, đau hạ sườn phải, đờm máu nhiều, khó thở (QĐ 162/2024 Phần III mục 4.3, 5.3.4a, 7.2.2; Phần V mục 1.5đ). Nghỉ làm, thông báo công ty: không có trong tài liệu đã tải; thông tin bệnh của anh được giữ kín."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Lượt 1: anh về, ngưng ibuprofen và thuốc bắc, hẹn 7–10 ngày; anh trễ một ngày vì dự án. Lượt 2: Xpert MTB dương tính không kháng rifampicin, AFB dương tính; anh được chuyển trong ngày sang đơn vị chống lao quận, đăng ký ngày hôm sau, bắt đầu 2HRZE hằng ngày có người giám sát. Anh Tuấn khám cùng đơn vị: AFB dương tính, cũng được đăng ký điều trị; hai đồng nghiệp ngồi cạnh được sàng lọc, một người có test nhiễm lao dương tính, chưa mắc bệnh. Cuối tháng thứ 2 anh hết sốt, hết mồ hôi đêm, tăng 3 kg; thời điểm đi làm lại: không có trong tài liệu đã tải. Chuyển trong ngày, đúng hạn đăng ký 3 ngày làm nên kết cục tốt: phòng khám không tự điều trị, không để mất dấu người bệnh, cắt chuỗi lây trong phòng trọ lẫn văn phòng (QĐ 162/2024 Phần III mục 7.2.1, Phần IV mục 1.1.1).",
+ "nhieu": [
+  "Chẩn đoán tự tra 'hen do thuốc giảm đau' (lượt 1): bệnh hô hấp kích phát bởi aspirin có cơn vài phút đến 1–2 giờ sau NSAID, thường ở người hen kèm polyp mũi (QĐ 1851/2020 mục 3.4); anh không hen, không polyp, khò khè còn khi ngưng NSAID. Không hạ thấp anh: ghi nhận anh đã tìm hiểu rồi giải thích bằng tiêu chuẩn.",
+  "Ho ra máu quy cho 'thuốc bắc nóng', 'ibuprofen gây loét dạ dày' (lượt 2): không nôn máu, không đau thượng vị, máu lẫn trong đờm, kèm ran nổ đỉnh phổi phải (QĐ 162/2024 Phần II mục 1.1a Bảng 1, 3.2.1a)."
+ ],
+ "bai_hoc_bien": [
+  "Mở lại chẩn đoán đúng lúc: viêm phế quản cấp ngày 12 là hợp lý; buộc mở lại khi ho vượt 2 tuần, thêm ho ra máu, mồ hôi đêm, sốt chiều, sụt cân và người ở cùng ho 4 tháng (QĐ 162/2024 Phần II mục 1.1a Bảng 1). Mốc 'điều gì buộc tôi mở lại hồ sơ' nên viết ra ngay lượt 1 bằng hẹn có ngày.",
+  "Khi người bệnh mang sẵn chẩn đoán từ mạng: ghi nhận họ đã tìm hiểu, rồi kiểm từng tiêu chuẩn (QĐ 1851/2020 mục 2.3.2 Bảng 1, 3.4); đừng kê ống xịt để chiều lòng vì sẽ làm khó khẳng định hen sau này (mục 2.3.2 ghi chú) và củng cố chẩn đoán sai.",
+  "Phim X-quang và hô hấp ký bình thường ở ngày 12 không loại trừ lao (QĐ 1851/2020 mục 2.3.2 Bảng 1: hồi phục phế quản có thể không thấy khi nhiễm virus; độ nhạy X-quang giai đoạn sớm: không có trong tài liệu đã tải). Cái giữ an toàn là hẹn có mốc và lưới an toàn (NICE NG237 khuyến cáo 1.1.2).",
+  "Hỏi thuốc có câu riêng về thuốc bắc, thuốc nam, thuốc người khác cho. Hỏi người ở cùng phòng, nơi làm việc: một câu hỏi đổi chẩn đoán và mở điều tra tiếp xúc (QĐ 162/2024 Phần I mục 1.5)."
+ ],
+ "diem_nho": [
+  "Ho trên 2 tuần là triệu chứng nghi lao quan trọng nhất (QĐ 162/2024 Phần II mục 1.1a Bảng 1); QĐ 4235 gọi ho kéo dài là > 3 tuần: khác mục đích. Không fluoroquinolon khi còn nghi lao (mục 3.2.2, Sơ đồ 1).",
+  "Chẩn đoán xác định lao phổi: bằng chứng vi khuẩn phù hợp lâm sàng; ngoại trú AFB 2 mẫu cách nhau ít nhất 2 giờ; Xpert MTB (+) gồm cả mức thấp, rất thấp (mục 3.1, 3.2.2, Sơ đồ 2 chú thích 4). Thể nặng: tổn thương trên 1/3 một trường phổi hoặc hang hai bên (mục 3.2.4).",
+  "Đăng ký lao nhạy cảm ngay sau chẩn đoán hoặc tối đa 3 ngày, tại tuyến huyện hoặc đơn vị tương đương (QĐ 162/2024 Phần III mục 7.2.1); xét nghiệm trước điều trị: công thức máu, gan, thận, HIV, viêm gan B, C (mục 5.1.1)."
+ ],
+ "nguon": [
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Bệnh lao – Phần I mục 1.5; Phần II mục 1.1a Bảng 1, 1.2 Bảng 2, 1.3, 2.1a, 2.3, 2.5, 3.1, 3.2.1–3.2.4, Sơ đồ 1, 2; Phần III mục 1.2–1.4, 2.1.2, 3.3, 4.3, 5.1.1–5.1.3, 5.3.4a, 7.1, 7.2.1–7.2.4; Phụ lục 6 Bảng 2, 3; Phần IV mục 1.1.1, 1.2.2; Phần V mục 1.5đ, 4.1, 4.2",
+  "TL-0132 · WHO consolidated guidelines on tuberculosis, Module 4: treatment and care (2025) – khuyến cáo 1.1, 1.2",
+  "TL-0134 · WHO consolidated guidelines on tuberculosis, Module 3: diagnosis (2024) – mục 2.1 khuyến cáo 1 (Xpert là xét nghiệm ban đầu)",
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012 – Bệnh hô hấp – bài Ho kéo dài mục 2.1–2.3; bài Viêm phế quản cấp mục 2.1, 2.2, 3; bài Viêm phổi mắc phải ở cộng đồng mục 2.1.1; bài Viêm phổi bệnh viện mục 3.4",
+  "TL-0151 · CHEST 2020 – Acute cough due to acute bronchitis in immunocompetent adult outpatients – định nghĩa, khuyến cáo 1, 2, 3",
+  "TL-0146 · NICE NG237 – Suspected acute respiratory infection in over 16s – khuyến cáo 1.1.2",
+  "TL-0127 · QĐ 1851/QĐ-BYT 2020 – Hen phế quản người lớn và trẻ em ≥ 12 tuổi – mục 2.1, 2.2, 2.3.2 (Bảng 1, ghi chú), 2.6.1, 3.4 (bệnh hô hấp kích phát bởi aspirin)",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 – Viêm phổi mắc phải cộng đồng người lớn – mục 3.1.1, 3.4.1, 3.4.3",
+  "Không có trong tài liệu đã tải: quy định chuyển người bệnh lao từ phòng khám tư sang đơn vị chống lao; thời gian dùng amoxicilin trong viêm phế quản cấp; độ nhạy X-quang giai đoạn sớm; ngưỡng CRP ở lao không HIV; thành phần/độc tính thuốc bắc không rõ; ngưỡng lượng máu cần cấp cứu; thời điểm đi làm lại, giấy nghỉ ốm; kỹ thuật trấn an; tỉ lệ ung thư phổi ở người dưới 30 tuổi; khoảng cách liều paracetamol"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-11-29): HH-1319, 2 lượt, lao phổi nam 27 tuổi lập trình viên. Lượt 1 (ngày 12): viêm phế quản cấp, cho về hẹn 7–10 ngày. Lượt 2 (ngày 23): ho máu, mồ hôi đêm, sụt cân, Xpert (+), chuyển đơn vị chống lao trong ngày.",
+  "Tài liệu đã đọc (mở lại bằng rg): TL-0123 (Phần I mục 1.5; Phần II mục 1.1–3.2.4, Sơ đồ 1, 2; Phần III mục 1.2–1.4, 2.1.2, 3.3, 4.3, 5.1.1–5.1.3, 5.3.4, 7.1–7.2.4; Phụ lục 6; Phần IV mục 1.1–1.2; Phần V mục 1.5, 4.1, 4.2); TL-0132 khuyến cáo 1.1, 1.2; TL-0134 mục 2.1; TL-0131 (Ho kéo dài, Viêm phế quản cấp, Viêm phổi bệnh viện mục 3.4); TL-0151; TL-0146 khuyến cáo 1.1.2; TL-0127 mục 2.1–2.3.3, 2.6.1, 3.4; TL-0121 mục 3.1.1, 3.4.1, 3.4.3.",
+  "Mâu thuẫn đã có trong sổ và áp dụng: 4HR/4RHE (HH-1338); kháng sinh viêm phế quản cấp (HH-0692 số 1); thuốc ho, giãn phế quản, corticoid, ngưỡng sinh hiệu (HH-0671 số 3, 4); X-quang, Xpert khi ho (HH-1355 số 2); mốc ho 2 tuần so với 3 tuần (HH-1368 số 3); đăng ký lao ở tuyến huyện, không có quy định chuyển từ phòng khám tư (HH-1305 ghi nhận 3). Không có mâu thuẫn thật mới.",
+  "Thiết kế: lượt 1 X-quang bình thường để bẫy 'phim sạch nên không phải lao' có thể xảy ra; khoảng hẹn 7–10 ngày và cách 11 ngày là lựa chọn của ca; khoa_cls = null vì nguồn lực đầy đủ, xét nghiệm không cần có lý do ở trường n. Không dùng ảnh da. Âm thanh: AT-PHOI-BT-NL-01, AT-PHOI-RAN-NO-01 (lượt 2, dưới đòn phải)."
+ ]
+}

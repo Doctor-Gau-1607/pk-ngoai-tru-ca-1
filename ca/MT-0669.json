@@ -1,0 +1,900 @@
+{
+ "ma_ca": "MT-0669",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_benh_than_man",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Bệnh thận mạn",
+  "chan_doan_phai_loai_tru": [
+   "Tổn thương thận cấp",
+   "Hẹp ĐM thận"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thị Sáu",
+  "tuoi": 68,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ (bán dưa muối, cá khô, mắm ở chợ huyện)",
+  "can_nang": 58,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nói nhanh, hay lo, tin 'kháng sinh uống vào là hết'. Bận quầy nên muốn xong sớm, tiếc tiền xét nghiệm và tiền xe. Cứng đầu lúc đầu nhưng nghe lọt khi được giải thích cụ thể, được công nhận nỗi lo. Hiểu biết y khoa ít.",
+  "kieu_nhieu": "Đòi kháng sinh. Lần đầu: 'Bác sĩ cho tôi kháng sinh nào mạnh mạnh, uống mấy bữa là hết liền'; bị từ chối thì nói 'tiệm thuốc bán không cần toa', 'hồi trước tôi uống mấy viên là hết'. Chỉ chịu khi bác sĩ (1) nhắc nỗi lo của bà, (2) chỉ chân không nóng, không đau, không sốt, (3) nói kháng sinh không chữa ngứa, phù và có thể hại thận, (4) cho cách khác và dấu hiệu quay lại. Lượt 2 đòi lại; lượt 3 xin 'thuốc bổ thận'.",
+  "nguoi_nha": "chồng",
+  "ten_nguoi_nha": "ông Trần Văn Tư",
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#b8b4ae",
+   "kieuToc": "bui",
+   "ao": "#8a5a6b",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#b98a66",
+    "toc": "#d5d2cc",
+    "kieuToc": "ngan",
+    "ao": "#4c6a52",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 3,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Đỏ ngứa, phù cẳng chân, xin thuốc kháng sinh",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (không máu, nước tiểu, que thử, đường huyết mao mạch) và không có siêu âm, điện tim; vì vậy cũng không có X-quang, CT. Chỉ có nhiệt kế, huyết áp kế, máy đo SpO₂, cân, ống nghe. Bệnh viện huyện cách 20 km có xét nghiệm trong ngày; bệnh viện tỉnh có khoa Thận cách 55 km. Quyết định dựa vào hỏi bệnh, khám và sổ khám cũ."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · phù, ngứa cẳng chân, xin kháng sinh",
+   "tiep_don": "Bà Phạm Thị Sáu, 68 tuổi, bán dưa muối, cá khô ở chợ huyện, tăng huyết áp nhiều năm. Đến vì cẳng chân phải đỏ ngứa, hai cẳng chân sưng, xin thuốc kháng sinh. Sinh hiệu: HA 158/92 mmHg, mạch 80 l/p, nhiệt 36,8 °C, SpO₂ 97%, cân nặng 58 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Sáu bị giữ lại bệnh viện huyện vài ngày 'chữa nhiễm trùng chân' dù không sốt, vùng đỏ không nóng đau, SpO₂ 97%. Bà mất ngày bán hàng, tốn tiền, có thể nhận kháng sinh truyền không cần thiết (tác dụng phụ, kháng thuốc: WHO AWaRe 2022 mục 2, tr. 6) trên nền eGFR 38. Nguyên nhân thật của phù (thận, ăn mặn, amlodipin 10 mg) vẫn chưa ai xử trí.",
+    "chuyen_tuyen": "Bà Sáu bị chuyển ngay bệnh viện tỉnh 55 km khi chưa có creatinin, kali, albumin niệu hiện tại. Tuyến trên phải làm lại đúng các xét nghiệm mà bệnh viện huyện 20 km làm được (KDIGO 2024 PP 1.1.1.1, 1.1.3.2). Bà tốn nửa ngày công, tiền xe, dễ bỏ dở và tin hơn vào cách 'ra tiệm mua kháng sinh'."
+   },
+   "loi_mo": "Chào bác sĩ. Cái chân tôi đỏ ngứa với sưng hơn mười hôm nay, tôi lấy mấy viên kháng sinh ở nhà uống ba bữa mà không bớt. Bác sĩ cho tôi thuốc kháng sinh nào mạnh mạnh, uống mấy bữa là hết liền. Tôi còn phải về coi quầy.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "158/92",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "HA tăng"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cẳng chân phải đỏ ngứa khoảng 10 ngày, hai cẳng chân sưng, sợ bị nhiễm trùng, muốn xin kháng sinh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ba ngày nay uống amoxicillin 500 mg do chồng còn dư từ đơn viêm họng tháng trước, mỗi ngày 3 viên, được 9 viên, không đỡ. Còn lại 6 viên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự uống kháng sinh (yếu tố khởi phát)"
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Mười ngày nay bôi một tuýp kem mua ở chợ lên chân, nhãn mòn không đọc được, 'bôi vô thì dịu rồi lại ngứa'. Không nhớ tên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang dùng thuốc gì' thì bà chỉ kể amlodipin và amoxicillin. Chỉ kể tuýp kem khi bác sĩ hỏi bôi gì lên chân, thuốc bôi, thuốc tự mua, thuốc nam, hoặc bảo mang thuốc ra xem.",
+     "k": 1,
+     "y": "Thuốc bôi không rõ thành phần"
+    },
+    {
+     "id": "thuoc_ha",
+     "noi_dung": "Uống amlodipin 10 mg mỗi sáng hơn một năm (trước đó 5 mg), uống đều. Chân hay sưng chiều từ lúc lên 10 mg, bà nghĩ do đứng lâu. Không uống thuốc giảm đau xương khớp, thuốc nam, thuốc bổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: amlodipin; không NSAID"
+    },
+    {
+     "id": "phu",
+     "noi_dung": "Phù hai cẳng chân tăng dần về chiều, sáng đỡ, khoảng một tháng nay; sáng mắt hơi húp. Không khó thở nằm hay gắng sức, không đau ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm phù, loại trừ suy tim"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Tiểu đêm 1–2 lần, nước tiểu hơi nhiều bọt. Lượng tiểu bình thường, không ít đi. Không tiểu buốt, không tiểu máu, không nôn, không tiêu chảy, uống nước như mọi ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng tiểu, mất nước (loại trừ tổn thương thận cấp)"
+    },
+    {
+     "id": "nhiem_trung",
+     "noi_dung": "Không sốt, không ớn lạnh. Chỗ đỏ không đau, không nóng, không lan ra, không có mủ; chỉ ngứa nên hay gãi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu nhiễm trùng da"
+    },
+    {
+     "id": "so_kham",
+     "noi_dung": "Có sổ khám bệnh viện huyện. 5 tháng trước (khám vì mệt, HA 160/90): creatinin 128 µmol/L (eGFR 39), nước tiểu protein 2+, hồng cầu âm tính. 6 tuần trước: creatinin 131 µmol/L (eGFR 38), kali 4,7 mmol/L, protein niệu 2+, glucose đói 5,2 mmol/L. Bác sĩ ghi 'tăng huyết áp, tăng creatinin', dặn 'thận yếu, tránh thuốc giảm đau, tái khám sau 4 tuần ở phòng khám gần nhà' (đã quá hẹn 2 tuần). Không siêu âm vì tiếc tiền.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ lấy sổ ra khi bác sĩ hỏi đã khám hay xét nghiệm ở đâu, có sổ khám bệnh, giấy hẹn, kết quả cũ, hoặc hỏi vì sao hôm nay bà đến.",
+     "k": 1,
+     "y": "Kết quả cũ: bằng chứng mạn tính > 3 tháng, nền creatinin"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật: đến theo giấy hẹn của bác sĩ huyện nhưng bà quên nói, vì lo cái chân. Bà cũng sợ nghe 'thận nặng' sẽ phải chạy thận, tốn tiền, bỏ quầy.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi hôm nay bà còn lo gì, vì sao đến đúng ngày này, hoặc hỏi bà hiểu bác sĩ huyện nói gì về thận.",
+     "k": 1,
+     "y": "Động cơ thật: tái khám theo hẹn, sợ chạy thận"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Bán dưa muối, cá khô, mắm nên ăn cơm với mắm, dưa, cá khô mỗi ngày, nêm nước mắm đậm, nếm hàng suốt buổi. Đứng bán 9–10 tiếng, ít kê chân. Không đái tháo đường, không sỏi thận, không gút; gia đình không ai bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Muối ăn vào (nghề nghiệp)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói nhanh. Cân 58 kg, cao 152 cm, BMI 25,1. Mi mắt hơi phù nhẹ.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 160/92, tay trái 156/90 mmHg; hai tay chênh dưới 10 mmHg.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 158/92, mạch 80. Đứng 3 phút: 152/90, mạch 84; không chóng mặt, không tụt huyết áp tư thế.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 80 l/p, T1 T2 rõ, không âm thổi, không T3. Tĩnh mạch cổ không nổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 80 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Thông khí đều hai phổi, không ran.",
+     "k": 1,
+     "hien": "Hai phổi thông khí đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không báng, gan lách không to. Nghe vùng thượng vị và hai mạn sườn: không có âm thổi.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Phù ấn lõm mức 1+ từ mắt cá tới nửa cẳng chân, hai bên đối xứng. Da cẳng chân không căng bóng, không giãn tĩnh mạch nổi rõ. Bắp chân mềm, không đau, hai bên bằng nhau.",
+     "k": 1
+    },
+    "da": {
+     "a": "Cẳng chân phải, 1/3 dưới: mảng đỏ sẫm bờ không rõ, rải chấm đỏ nhỏ và vết xước, khoảng 8×6 cm, da khô. Không nóng, không đau khi ấn, không mủ, không bọng nước, không đường đỏ lan lên đùi, hạch bẹn không to. Cẳng chân trái: da khô, vài vết gãi. Viêm da khô, ứ trệ trên nền phù, không nhiễm trùng.",
+     "k": 1,
+     "hien": "Vùng đỏ ở cẳng chân phải, khoảng 8×6 cm; da hai cẳng chân khô, có vết gãi."
+    },
+    "tiet_nieu": {
+     "a": "Không đau hố thắt lưng hai bên; không có cầu bàng quang.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "n": "Cơ sở không làm được; làm ở bệnh viện huyện. Cần để loại trừ tổn thương thận cấp (tăng ≥ 0,3 mg/dL trong 48 giờ hoặc ≥ 1,5 lần nền: KDIGO 2012 KC 2.1.1; QĐ 2388 mục 4.11.1) và làm mốc nền trước ức chế RAS (KDIGO 2024 PP 3.6.2)."
+    },
+    "uacr": {
+     "n": "Cơ sở không làm được; làm ở bệnh viện huyện. Cần để xếp A và quyết định chuyển bác sĩ thận (KDIGO 2024 PP 1.1.1.1, Bảng 3, Hình 48: UACR > 700 mg/g)."
+    },
+    "ua": {
+     "n": "Cơ sở không làm được. Tổng phân tích nước tiểu và cặn giúp tìm nguyên nhân (KDIGO 2024 Hình 8, Bảng 6); làm cùng đợt ở bệnh viện huyện."
+    },
+    "lyte": {
+     "n": "Cơ sở không làm được. Kali cần có trước khi khởi ức chế RAS (QĐ 5904/2019 Phần 3 mục G; QĐ 2388 Bảng 12). Kali 6 tuần trước 4,7 mmol/L."
+    },
+    "abdus": {
+     "n": "Cơ sở không có siêu âm. Cho biết kích thước, đối xứng, ứ nước (KDIGO 2024 Bảng 6); không khẩn, để bác sĩ thận chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh thận mạn G3b (eGFR 38–39), protein niệu 2+ chưa định lượng; kèm THA chưa kiểm soát, phù hai chân (bệnh thận, amlodipin 10 mg, ăn mặn) và viêm da cẳng chân không nhiễm trùng",
+     "ok": 1,
+     "n": "Sổ cũ: creatinin 128 rồi 131 µmol/L, eGFR 39 rồi 38, cách nhau khoảng 3,5 tháng (5 tháng tới nay), protein niệu 2+: eGFR < 60 trên 3 tháng (KDIGO 2024 Bảng 1, PP 1.1.3.1; QĐ 2388 mục 3.3, Bảng 6); G3b = 30–44 (QĐ 2388 Bảng 7). Phù đối xứng, mi mắt phù, tiểu bọt."
+    },
+    {
+     "t": "Tổn thương thận cấp sau tự uống amoxicillin",
+     "n": "Nền ổn định 5 tháng, tiểu bình thường, không nôn, tiêu chảy, mới uống 3 ngày. Chưa loại hẳn nếu không có creatinin hiện tại (KDIGO 2012 KC 2.1.1; QĐ 2388 mục 4.11.1); không dựa một giá trị bất thường (KDIGO 2024 PP 1.1.3.2)."
+    },
+    {
+     "t": "Viêm mô tế bào / viêm quầng cẳng chân phải",
+     "n": "Nhiễm khuẩn điển hình có đỏ, sưng, nóng, đau, có thể sốt (WHO AWaRe 2022 chương 16, tr. 200–201). Bà không sốt, vùng đỏ không nóng đau, bờ không rõ, không lan; đỏ đơn thuần chưa chắc nhiễm trùng, nhất là ứ trệ (tr. 200)."
+    },
+    {
+     "t": "Hẹp ĐM thận",
+     "n": "Không âm thổi bụng, chưa dùng ức chế RAS, không phù phổi cấp, THA mức vừa. Dấu gợi ý: THA nặng sau 55 tuổi kèm BTM, âm thổi bụng, creatinin tăng sau ức chế RAS, thận teo (ESC 2024 bệnh động mạch, Bảng 13); cần theo dõi creatinin sau ức chế RAS (KDIGO 2024 Hình 21)."
+    },
+    {
+     "t": "Suy tim gây phù",
+     "n": "Không khó thở nằm hay gắng sức, phổi sạch, không T3, tĩnh mạch cổ không nổi, phù đối xứng 1+. Không có siêu âm tim ở đây; tiêu chuẩn chẩn đoán suy tim không nằm trong tài liệu đã tải cho ca này."
+    },
+    {
+     "t": "Bệnh cầu thận (thận hư, viêm cầu thận)",
+     "n": "Protein niệu 2+ chưa định lượng, không tiểu máu, phù nhẹ: chưa đủ nghĩ thận hư; cần UACR, cặn nước tiểu; chuyển chuyên khoa nếu UACR > 700 hoặc nguyên nhân chưa rõ (KDIGO 2024 Hình 48; QĐ 2388 mục 4.2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không kê kháng sinh; giải thích có cấu trúc: nhắc nỗi lo của bà, chỉ cho bà thấy chân không nóng, không đau, không sốt; kháng sinh không chữa ngứa hay phù và có thể hại thận; nêu dấu hiệu quay lại",
+     "v": "c",
+     "n": "Phần lớn nhiễm khuẩn nhẹ không cần kháng sinh; dùng không cần thiết gây tác dụng phụ, dị ứng, C. difficile, kháng thuốc; người không dùng kháng sinh phải biết dấu hiệu nguy hiểm (WHO AWaRe 2022 mục 2, tr. 6); người bệnh tránh đòi kháng sinh, tránh thuốc dư (Bảng 2.3, tr. 15–16); BTM nhạy với độc thận (KDIGO 2024 PP 4.1.1)."
+    },
+    {
+     "t": "Kê kháng sinh uống 'cho yên tâm' hoặc dùng nốt amoxicillin dư",
+     "v": "w",
+     "n": "Không có chỉ định; tác hại nêu rõ ở WHO AWaRe 2022 mục 2, tr. 6; thuốc thải qua thận phải chỉnh liều ở BTM (QĐ 2388 mục 7.4.2, Bảng 42)."
+    },
+    {
+     "t": "Dùng sổ cũ xác định bệnh thận mạn G3b (hai creatinin cách nhau > 3 tháng), giải thích 'thận yếu mức vừa, chưa phải chạy thận', hỏi bà đã nghe bác sĩ huyện nói gì",
+     "v": "c",
+     "n": "KDIGO 2024 PP 1.1.3.1, Bảng 1; QĐ 2388 mục 3.3, Bảng 7. Hỏi nỗi sợ là kỹ năng giao tiếp."
+    },
+    {
+     "t": "Ngưng tuýp kem không rõ, tránh gãi, cắt móng tay; dưỡng ẩm",
+     "v": "c",
+     "n": "Hạn chế thuốc không rõ nguồn gốc ở BTM (KDIGO 2024 PP 4.1.3; QĐ 2388 mục 7.4.2). Thành phần tuýp kem và thuốc bôi viêm da ứ trệ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn xét nghiệm ở bệnh viện huyện: creatinin/eGFR, kali, UACR, tổng phân tích nước tiểu và cặn; tái khám sau 2 tuần mang kết quả",
+     "v": "c",
+     "n": "Đánh giá cả albumin niệu và GFR (KDIGO 2024 PP 1.1.1.1), lặp lại để xác nhận (PP 1.1.3.2), cặn nước tiểu và UACR tìm nguyên nhân (Hình 8, Bảng 6). Mốc 2 tuần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm muối < 5 g NaCl (< 2 g natri)/ngày, bớt mắm, dưa, cá khô; kê chân khi nghỉ",
+     "v": "c",
+     "n": "KDIGO 2024 KC 3.3.2.1 (2C); ESC 2026 mục 5.1.2, Bảng KC 8 (I, B); QĐ 2388 mục 4.1.1 (có đoạn 'giảm muối còn 6 g' và đoạn < 5 g NaCl: ghi cả hai, 5 g thận trọng hơn)."
+    },
+    {
+     "t": "Tránh NSAID, thuốc nam, thuốc bắc, thực phẩm chức năng; nếu cần giảm đau dùng paracetamol; hỏi bác sĩ trước khi dùng thuốc mới",
+     "v": "c",
+     "n": "KDIGO 2024 PP 4.1.1–4.1.3, Bảng 31; QĐ 2388 mục 7.4.2 (1B). Paracetamol tối đa < 3 g/ngày (QĐ 361/2014 Phụ lục NSAID, nhóm nguy cơ cao) hoặc ≤ 4 g/ngày (QĐ 361 Phụ lục giảm đau mục 3.1; AHA/ACC 2025 Bảng 11); < 3 g thận trọng hơn."
+    },
+    {
+     "t": "Giữ amlodipin 10 mg, chưa thêm ức chế RAS cho tới khi có creatinin và kali hiện tại",
+     "v": "c",
+     "n": "Ức chế RAS cần kiểm creatinin, kali trước và 2–4 tuần sau (QĐ 5904/2019 Phần 3 mục G; KDIGO 2024 PP 3.6.2; AHA/ACC 2025 mục 5.2.8). Chưa loại trừ tổn thương thận cấp; HA 158/92 chưa cấp cứu."
+    },
+    {
+     "t": "Khởi ngay losartan và giảm amlodipin hôm nay",
+     "v": "a",
+     "n": "Có chỉ định lâu dài nếu A3 (KDIGO 2024 KC 3.6.1) nhưng chưa có creatinin, kali sau 3 ngày amoxicillin; không nguồn nào nói làm ngay là có hại."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại sớm: đỏ lan nhanh, nóng đau, sốt; tiểu ít, phù tăng nhanh, khó thở, nôn nhiều",
+     "v": "c",
+     "n": "Người không dùng kháng sinh phải biết dấu hiệu nguy hiểm (WHO AWaRe 2022 mục 2, tr. 6); tiểu ít là tiêu chuẩn tổn thương thận cấp (KDIGO 2012 KC 2.1.1). Danh sách cụ thể là thiết kế của ca."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh thận mạn G3b (eGFR 38–39 mL/ph/1,73 m² trong 5 tháng), protein niệu 2+ chưa định lượng albumin niệu, nguyên nhân chưa rõ",
+     "Tăng huyết áp chưa kiểm soát (158/92 mmHg khi đang uống amlodipin 10 mg)",
+     "Phù hai cẳng chân: do bệnh thận, amlodipin liều cao và ăn mặn (chưa nghĩ suy tim)",
+     "Viêm da cẳng chân phải do khô da, gãi và ứ trệ, không nhiễm trùng, không chỉ định kháng sinh",
+     "Chưa loại trừ hẳn tổn thương thận cấp sau 3 ngày tự uống amoxicillin: cần creatinin hiện tại",
+     "Yếu tố làm nặng: ăn mặn do nghề, đứng lâu, tự dùng kháng sinh dư, tuýp kem không rõ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: lý do, thuốc đã dùng (hỏi cụ thể kháng sinh, thuốc bôi, thuốc nam), tiền sử THA, lượng tiểu và mất nước, dấu nhiễm trùng, rồi sổ khám cũ và vì sao hôm nay đến. Hỏi chung 'đang uống thuốc gì' chỉ ra amlodipin và amoxicillin.",
+     "Bệnh thận mạn: eGFR < 60 hoặc albumin niệu ≥ 30 mg/g kéo dài ≥ 3 tháng; dùng kết quả cũ làm bằng chứng, không dựa một lần (KDIGO 2024 Bảng 1, PP 1.1.3.1–1.1.3.2; QĐ 2388 mục 3.3). Creatinin 128 và 131 µmol/L, eGFR 39 và 38, cách nhau khoảng 3,5 tháng: G3b (QĐ 2388 Bảng 7). Albumin niệu chưa định lượng nên chưa xếp A.",
+     "Tổn thương thận cấp: ít nghĩ (tiểu bình thường, không mất nước, nền ổn định) nhưng muốn chắc cần creatinin hiện tại (KDIGO 2012 KC 2.1.1; QĐ 2388 mục 4.11.1).",
+     "Chân đỏ ngứa không phải nhiễm trùng: không sốt, nóng, đau, bờ không rõ, phù hai bên (WHO AWaRe 2022 chương 16, tr. 200–201). Phù do bệnh thận, amlodipin 10 mg (phù phụ thuộc liều, hay gặp ở nữ: AHA/ACC 2025 Bảng 13), ăn mặn, đứng lâu; thêm lợi tiểu là 'chuỗi kê đơn' cần tránh (KDIGO 2024 mục 4.3).",
+     "Hẹp ĐM thận: chưa có dấu gợi ý rõ (ESC 2024 bệnh động mạch, Bảng 13); theo dõi creatinin sau ức chế RAS (KDIGO 2024 Hình 21)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không kê kháng sinh (không nhiễm trùng, thận yếu): bốn bước từ chối ở mục Lời dặn; bỏ 6 viên amoxicillin dư (WHO AWaRe 2022 Bảng 2.3, tr. 15–16). Chẩn đoán dựa sổ cũ rồi xét nghiệm ở bệnh viện huyện (KDIGO 2024 PP 1.1.1.1, 1.1.3.2): phòng khám không làm được nên là việc bắt buộc.",
+     "Muối < 5 g NaCl/ngày (KDIGO 2024 KC 3.3.2.1; ESC 2026 mục 5.1.2); tránh NSAID, thuốc nam (KDIGO PP 4.1.3; QĐ 2388 mục 7.4.2); giữ amlodipin 10 mg đến khi có creatinin, kali."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, mỗi ngày cùng giờ",
+      "so_ngay": "Đến khi tái khám sau 2 tuần",
+      "ghi_chu": "Giữ nguyên liều đang dùng, chưa đổi khi chưa có creatinin, kali. Liều amlodipin 5–10 mg, tác dụng phụ phù mắt cá (QĐ 5904/2019 Phần 3 mục G); phù phụ thuộc liều (AHA/ACC 2025 Bảng 13). Dự kiến hạ về 5 mg khi thêm ức chế RAS."
+     },
+     {
+      "thuoc": "Kem làm ẩm da không mùi",
+      "ham_luong": "Tuýp/hộp thông thường",
+      "lieu": "Thoa mỏng hai cẳng chân sau tắm và buổi tối",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sau tắm và trước ngủ",
+      "so_ngay": "Đến khi da hết khô, ngứa",
+      "ghi_chu": "Thay tuýp kem không rõ. Loại kem, cách dùng: không có trong tài liệu đã tải; chấp nhận như xử trí hỗ trợ."
+     }
+    ],
+    "dan_do": [
+     "Lời thoại từ chối kháng sinh: 'Tôi hiểu bà lo cái chân bị nhiễm trùng, ai cũng lo vậy. Tôi đã khám kỹ: chân bà không nóng, không đau, không sốt, vùng đỏ không lan; đây là da khô và ngứa, gãi nhiều trên cái chân đang phù, chưa phải nhiễm trùng. Kháng sinh không làm hết ngứa hay hết phù, mà thận bà đang yếu nên thuốc không cần thiết có thể làm hại thêm. Cái bà cần là làm cho chân hết phù thật sự: bớt mặn và đi xét nghiệm thận. Nếu chân đỏ nóng đau lan nhanh hoặc sốt thì bà quay lại ngay hôm đó, tôi sẽ xem lại chuyện kháng sinh.'",
+     "Đi xét nghiệm ở bệnh viện huyện vài ngày tới: creatinin, kali, UACR, tổng phân tích nước tiểu (KDIGO 2024 PP 1.1.1.1); mang sổ và kết quả quay lại sau 2 tuần.",
+     "Ăn nhạt: dưới 5 g muối (NaCl) mỗi ngày, tính cả nước mắm, dưa, cá khô; quy đổi ra muỗng: không có trong tài liệu đã tải. Không nếm hàng bằng thìa lớn, nhổ ra sau khi nếm, nêm nhạt phần ăn của nhà. Kê chân cao khi nghỉ.",
+     "Không tự mua kháng sinh, thuốc giảm đau, thuốc nam, thuốc bổ; vứt 6 viên amoxicillin dư và tuýp kem không rõ. Quay lại ngay khi đỏ nóng đau lan nhanh, sốt, tiểu rất ít, phù tăng nhanh, khó thở, nôn nhiều."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau 2 tuần, phù không đỡ, có kết quả xét nghiệm",
+   "tiep_don": "Bà Sáu tái khám sau 2 tuần theo hẹn, mang tờ xét nghiệm làm ở bệnh viện huyện. Cẳng chân vẫn phù, sáng mắt húp, bà xin kháng sinh lần nữa. Sinh hiệu: HA 164/94 mmHg, mạch 82 l/p, nhiệt 36,7 °C, SpO₂ 97%, cân nặng 59,5 kg (tăng 1,5 kg).",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Sáu được cho về, hẹn 2 tuần ở phòng khám dù UACR 860 mg/g và nguyên nhân chưa rõ, đúng tiêu chí chuyển khám thận (KDIGO 2024 Hình 48; QĐ 2388/2024 mục 4.2). Bà vẫn ăn mặn, phù tăng, HA 164/94 kéo dài, thuốc bảo vệ thận chưa ai chỉnh. Bà nghĩ 'thuốc ở đây yếu' và ra tiệm mua kháng sinh, thêm nguy cơ hại thận.",
+    "nhap_vien": "Bà Sáu nhập viện huyện 'để lợi tiểu cho hết phù' dù SpO₂ 97%, phổi sạch, tiểu bình thường, creatinin ổn định: không có chỉ định nội trú. Bà mất cả tuần bán hàng, tốn tiền, có thể nhận lợi tiểu mạnh khi chưa rõ kali, thêm nguy cơ tổn thương thận cấp trên nền BTM (QĐ 2388 mục 4.11.1). Phù giảm tạm thời nhưng nguyên nhân bệnh thận vẫn chưa được đánh giá."
+   },
+   "loi_mo": "Bác sĩ coi, chân tôi có bớt đâu, càng chiều càng sưng. Chắc thuốc hôm trước yếu, bác sĩ cho kháng sinh khác đi. Tôi làm xét nghiệm rồi đây, tốn gần hai trăm ngàn đó.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "164/94",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "HA tăng"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Phù chân không giảm, chiều nặng hơn, sáng mắt húp. Chỗ đỏ ngứa ở chân phải đã nhạt dần, ngứa ít. Bà muốn kháng sinh khác vì nghĩ thuốc trước yếu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Phù không đỡ; yêu cầu kháng sinh lần 2"
+    },
+    {
+     "id": "ket_qua",
+     "noi_dung": "Tờ kết quả bệnh viện huyện, làm 5 ngày trước: creatinin 133 µmol/L, eGFR 38 mL/ph/1,73 m², kali 4,8 mmol/L, natri 138 mmol/L, glucose đói 5,3 mmol/L; albumin/creatinin niệu (UACR) 860 mg/g; tổng phân tích nước tiểu: protein 3+, hồng cầu âm tính, bạch cầu âm tính, nitrit âm tính, glucose âm tính; soi cặn không thấy trụ hồng cầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả hiện tại: loại trừ AKI, xác định A3"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Không uống thêm kháng sinh, đã bỏ tuýp kem. Còn 6 viên amoxicillin bà cất trong tủ 'để dành lúc cần'. Uống amlodipin 10 mg đều mỗi sáng, không quên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ; kháng sinh dư; amlodipin 10 mg"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Có nghe dặn bớt mặn nhưng ở quầy vẫn nếm hàng cả buổi, cơm vẫn chan nước mắm, 'nhạt nuốt không vô'. Chiều đứng bán, ít kê chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không tuân thủ ăn nhạt do nghề"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Lượng tiểu bình thường, tiểu đêm 1–2 lần, vẫn nhiều bọt. Không tiểu máu, không nôn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ AKI trên lâm sàng"
+    },
+    {
+     "id": "khac",
+     "noi_dung": "Không khó thở nằm, không đau ngực, không đau đầu dữ, không nhìn mờ. Thỉnh thoảng đau gối nhưng chịu được, không uống thuốc đau, không thuốc nam hay thuốc bổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không NSAID, không dấu hiệu nặng"
+    },
+    {
+     "id": "nhiem_trung",
+     "noi_dung": "Không sốt, không ớn lạnh; chỗ đỏ nhạt dần dù không uống kháng sinh nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xác nhận không nhiễm trùng"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Bà đọc tờ kết quả thấy 'protein 3+' và 'eGFR 38' nên rất sợ phải chạy thận, nhưng không dám nói. Bà ngại đi tỉnh vì xa (55 km), tốn ngày bán, tốn tiền.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà hiểu tờ kết quả thế nào, còn lo gì, hoặc nhắc chuyện gửi lên bệnh viện tỉnh.",
+     "k": 1,
+     "y": "Nỗi sợ chạy thận, ngại đi tuyến trên"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh. Cân 59,5 kg (tăng 1,5 kg). Mi mắt phù rõ hơn lượt trước. Không khó thở khi nói.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 166/94, tay trái 162/92 mmHg.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 164/94, mạch 82. Đứng 3 phút 158/92, mạch 86; không chóng mặt, không tụt huyết áp tư thế.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Hai phổi thông khí đều, không ran.",
+     "k": 1,
+     "hien": "Hai phổi thông khí đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Phù ấn lõm mức 2+ tới dưới gối, hai bên đối xứng; da không căng bóng, bắp chân mềm không đau.",
+     "k": 1
+    },
+    "da": {
+     "a": "Cẳng chân phải: vùng đỏ đã nhạt, còn khô, bong vảy nhẹ, không nóng, không đau, không mủ. Cẳng chân trái da khô.",
+     "k": 0,
+     "hien": "Vùng da cẳng chân phải đã nhạt, còn khô, bong vảy nhẹ."
+    }
+   },
+   "cls": {
+    "creat": {
+     "n": "Cơ sở không làm được; dùng kết quả bệnh viện huyện trong tờ (creatinin 133, eGFR 38)."
+    },
+    "uacr": {
+     "n": "Cơ sở không làm được; dùng kết quả bệnh viện huyện (UACR 860 mg/g, A3)."
+    },
+    "doppler_than": {
+     "n": "Cơ sở không có. Do bác sĩ thận quyết định; PSV > 200 cm/s gợi ý hẹp > 50% (ESC 2024 bệnh động mạch, mục 8.3.2.1.3)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh thận mạn G3b A3 (eGFR 38, UACR 860 mg/g), nguyên nhân chưa rõ; THA chưa kiểm soát; phù do protein niệu, amlodipin 10 mg và ăn mặn",
+     "ok": 1,
+     "n": "eGFR 39 → 38 → 38 trong 5 tháng (QĐ 2388 Bảng 7); UACR > 300 là A3 (KDIGO 2024 Bảng 3); G3b A3 là nhóm rất cao, cần bác sĩ thận theo dõi (QĐ 2388 mục 3.4.2, Bảng 9). Phù không đỡ vì chưa xử trí nguyên nhân (muối, amlodipin liều cao, protein niệu), không phải vì thiếu kháng sinh."
+    },
+    {
+     "t": "Tổn thương thận cấp",
+     "n": "Creatinin 133 so với 131 (6 tuần trước) và 128 (5 tháng trước): tăng 2 µmol/L, thấp xa ngưỡng ≥ 26,5 µmol/L/48 giờ hay ≥ 1,5 lần nền; tiểu bình thường (KDIGO 2012 KC 2.1.1; QĐ 2388 mục 4.11.1). Đã loại trừ."
+    },
+    {
+     "t": "Viêm mô tế bào / nhiễm trùng da cẳng chân",
+     "n": "Vùng đỏ nhạt dần mà không dùng kháng sinh, không sốt, không nóng đau: không nhiễm trùng (WHO AWaRe 2022 chương 16, tr. 200–201)."
+    },
+    {
+     "t": "Hẹp ĐM thận",
+     "n": "Chưa loại hẳn: THA kèm BTM sau 55 tuổi là dấu gợi ý (ESC 2024 bệnh động mạch, Bảng 13) nhưng không âm thổi bụng, chưa dùng ức chế RAS. Theo dõi creatinin sau ức chế RAS, tụt eGFR ≥ 30% thì nghĩ tới (KDIGO 2024 Hình 21); Doppler thận ở tuyến trên."
+    },
+    {
+     "t": "Bệnh cầu thận nguyên phát hoặc thứ phát",
+     "n": "UACR 860 (> 700) không hồng cầu niệu, nguyên nhân chưa rõ: tiêu chí chuyển khám thận (KDIGO 2024 Hình 48; QĐ 2388 mục 4.2); cần chuyên khoa (cặn nước tiểu, siêu âm, có thể sinh thiết: KDIGO Hình 8, Bảng 6, KC 1.1.4.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Rà vì sao không đỡ và nói thẳng: phù không đỡ vì chưa xử trí nguyên nhân (muối, amlodipin liều cao, protein niệu), không phải thiếu kháng sinh; giải thích 'thận yếu mức 3b, chưa phải chạy thận', hỏi bà hiểu tờ kết quả thế nào",
+     "v": "c",
+     "n": "Thất bại điều trị: kiểm lại chẩn đoán, thuốc, tuân thủ. Chạy thận thường bàn khi eGFR còn 5–7, cá thể hóa (QĐ 2388 mục 5.1.2; giai đoạn 5 < 15: Bảng 7)."
+    },
+    {
+     "t": "Không kê kháng sinh lần nữa; bỏ 6 viên amoxicillin dư; nhắc dấu hiệu quay lại",
+     "v": "c",
+     "n": "Vùng đỏ nhạt dần không cần kháng sinh; không dùng thuốc dư; tránh đòi kháng sinh (WHO AWaRe 2022 mục 2, tr. 6; Bảng 2.3, tr. 15–16)."
+    },
+    {
+     "t": "Kê kháng sinh khác vì bà yêu cầu",
+     "v": "w",
+     "n": "Không có nhiễm trùng; tác hại (WHO AWaRe 2022 mục 2, tr. 6); thuốc độc thận, chỉnh liều theo eGFR (KDIGO 2024 PP 4.1.1; QĐ 2388 Bảng 42)."
+    },
+    {
+     "t": "Gửi khám Thận ngoại trú ở bệnh viện tỉnh kèm thư giới thiệu (BTM G3b A3, UACR 860, nguyên nhân chưa rõ, HA 164/94), nhờ siêu âm thận, tìm nguyên nhân, quyết định thuốc bảo vệ thận; nói rõ là khám ngoại trú, không nhập viện",
+     "v": "c",
+     "n": "UACR > 700 mg/g, nguyên nhân chưa rõ: KDIGO 2024 Hình 48, PP 5.1.1; QĐ 2388 mục 4.2 (albumin niệu > 300 mg/g; UACR > 700; nguyên nhân chưa rõ). G3b A3 là nhóm đỏ, A3 cần bác sĩ thận (QĐ 2388 mục 3.4.2, Bảng 9). QĐ 2388 ngưỡng rộng hơn KDIGO, ca thỏa cả hai."
+    },
+    {
+     "t": "Khởi ức chế RAS liều thấp và hạ amlodipin 10 → 5 mg: losartan 25 mg hoặc 50 mg × 1 lần/ngày; kiểm creatinin, kali sau 2–4 tuần",
+     "v": "c",
+     "n": "A3 không ĐTĐ: khởi ức chế RAS (KDIGO 2024 KC 3.6.1, 1B; QĐ 2388 mục 4.3.2.2); kiểm sau 2–4 tuần (PP 3.6.2). Losartan 25 mg (QĐ 5904/2019 Phần 3 mục G) hoặc 50 mg (QĐ 2388 Bảng 12); 25 mg thận trọng hơn; tối đa 100 mg. Hạ amlodipin 5 mg: phù phụ thuộc liều, phối hợp ức chế RAS giảm phù (AHA/ACC 2025 Bảng 13, mục 5.2.6); QĐ 5904: 5–10 mg."
+    },
+    {
+     "t": "Khởi thêm SGLT2i (dapagliflozin hoặc empagliflozin 10 mg/ngày)",
+     "v": "a",
+     "n": "Có chỉ định: eGFR ≥ 20 và UACR ≥ 200 mg/g (KDIGO 2024 KC 3.7.2, 1A; QĐ 2388 mục 4.1.2.1). Chưa khởi cùng ức chế RAS vì cả hai làm eGFR tụt thoáng qua và chưa theo dõi được (PP 3.7.3); để bác sĩ thận quyết. Giá, bảo hiểm: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Mục tiêu HA tâm thu < 120 mmHg (KDIGO 2024) hoặc 120–129 mmHg (ESC 2026), đo chuẩn hóa, đạt dần, theo dõi chóng mặt và HA tư thế",
+     "v": "c",
+     "n": "KDIGO 2024 KC 3.4.1 (2B) < 120 khi dung nạp; ESC 2026 mục 5.2.1, Bảng KC 9 (I, A) 120–129 khi eGFR ≥ 30; QĐ 2388 mục 4.3.2.1 Bảng 11 liệt kê cả hai. Khác nhau do cách đo trong thử nghiệm và nguy cơ giảm eGFR; cả hai đều đúng."
+    },
+    {
+     "t": "Ăn nhạt < 5 g NaCl/ngày theo cách làm được ở quầy bán mắm dưa (không nếm bằng thìa lớn, thay bớt nước mắm bằng chanh tỏi tiêu); không dùng muối thay thế chứa kali",
+     "v": "c",
+     "n": "KDIGO 2024 KC 3.3.2.1; ESC 2026 mục 5.1.2, Bảng KC 8: < 2 g natri giảm HA, albumin niệu; muối kali chưa rõ an toàn ở BTM do nguy cơ tăng kali (ESC 2026 mục 5.1.2). Mẹo cụ thể là thiết kế của ca."
+    },
+    {
+     "t": "Dùng thuốc nam, thuốc 'bổ thận', NSAID để 'tống nước phù, giảm đau gối'",
+     "v": "w",
+     "n": "Không dùng bài thuốc dân gian ở BTM (1B), tránh NSAID (QĐ 2388 mục 7.4.2); NSAID độc thận (KDIGO 2024 Bảng 31)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh thận mạn G3b A3 (eGFR 38 mL/ph/1,73 m², UACR 860 mg/g), nguyên nhân chưa rõ",
+     "Tăng huyết áp chưa kiểm soát (164/94 mmHg khi dùng amlodipin 10 mg)",
+     "Phù hai chân do protein niệu, amlodipin liều cao và ăn mặn",
+     "Đã loại trừ: tổn thương thận cấp (creatinin ổn định), nhiễm trùng da (đỏ nhạt dần không kháng sinh)",
+     "Chưa loại trừ: bệnh cầu thận, hẹp ĐM thận (cần siêu âm, khám chuyên khoa)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi xét nghiệm đã làm, lượng tiểu, ăn nhạt, thuốc tự mua, dấu hiệu nặng; khám cân, phù, phổi, HA hai tay và tư thế; đọc kết quả rồi đối chiếu sổ cũ.",
+     "Creatinin 128, 131, 133 µmol/L (eGFR 39, 38, 38) trong 5 tháng: ổn định, không phải tổn thương thận cấp (KDIGO 2012 KC 2.1.1; QĐ 2388 mục 4.11.1); > 3 tháng nên đúng bệnh thận mạn (KDIGO 2024 Bảng 1).",
+     "UACR 860 mg/g là A3 (> 300), kèm G3b: nhóm rất cao (QĐ 2388 Bảng 9). Không hồng cầu niệu, không trụ hồng cầu nên chưa nghĩ viêm cầu thận tiến triển, nhưng nguyên nhân chưa rõ.",
+     "Vì sao không đỡ: chưa bớt muối (nghề), amlodipin vẫn 10 mg (AHA/ACC 2025 Bảng 13), protein niệu còn; không vì nhiễm trùng. Đòi kháng sinh lần hai là nỗi lo, trả lời bằng giải thích chứ không bằng thuốc.",
+     "Hẹp ĐM thận: cân nhắc vì THA kèm BTM sau 55 tuổi (ESC 2024 bệnh động mạch, Bảng 13), nhưng không âm thổi, chưa dùng ức chế RAS; phân biệt bằng theo dõi creatinin (KDIGO 2024 Hình 21) và Doppler thận ở tuyến trên."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển khám thận ngoại trú: UACR > 700, nguyên nhân chưa rõ, G3b A3 (KDIGO 2024 Hình 48; QĐ 2388 mục 4.2, 3.4.2). Trước khi đi, khởi losartan 25 mg (QĐ 5904) hoặc 50 mg (QĐ 2388 Bảng 12), hạ amlodipin 5 mg; kiểm creatinin, kali sau 2–4 tuần; tăng creatinin > 30% (KDIGO PP 3.6.4) hoặc > 25% (QĐ 2388 mục 7.4.2) thì xem xét giảm hoặc ngưng, 25% thận trọng hơn.",
+     "SGLT2i chỉ định 1A (KDIGO 2024 KC 3.7.2), để bác sĩ thận khởi sau; khởi cùng lúc chấm a. Mục tiêu HA tâm thu < 120 (KDIGO) hoặc 120–129 (ESC 2026), cả hai đều đúng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "25 mg hoặc 50 mg",
+      "lieu": "25 mg (QĐ 5904/2019) hoặc 50 mg (QĐ 2388/2024 Bảng 12) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài; kiểm creatinin, kali sau 2–4 tuần",
+      "ghi_chu": "25 mg thận trọng hơn cho người 68 tuổi chưa có kali sau thuốc; tối đa 100 mg. Mục đích giảm albumin niệu (KDIGO 2024 KC 3.6.1). Không phối hợp với ức chế men chuyển (KC 3.6.4). Ngưng tạm khi tiêu chảy, nôn, ăn uống kém rồi dùng lại (KDIGO 2024 PP 4.3.2)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày (giảm từ 10 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài, chỉnh theo HA",
+      "ghi_chu": "Giảm liều để bớt phù khi đã thêm ức chế RAS (AHA/ACC 2025 Bảng 13, mục 5.2.6); liều 5–10 mg (QĐ 5904/2019 Phần 3 mục G)."
+     }
+    ],
+    "dan_do": [
+     "Giải thích kết quả: 'Thận bà yếu mức vừa (3b), có đạm trong nước tiểu nhiều nên chân phù. Bà chưa phải chạy thận; chạy thận bàn tới khi thận còn rất ít, bây giờ việc là giữ phần thận còn lại: thuốc bảo vệ thận, ăn nhạt, theo dõi huyết áp.'",
+     "Lời thoại khi bà đòi kháng sinh lần hai: 'Tôi hiểu bà sốt ruột vì chân chưa hết sưng. Chỗ đỏ đã nhạt dần mà bà không uống kháng sinh nào, tức là nó không phải nhiễm trùng. Phù là do thận và do ăn mặn, kháng sinh không chữa được. Tôi sẽ cho thuốc đúng bệnh và gửi bà lên bác sĩ chuyên khoa thận.'",
+     "Đi khám Thận ngoại trú tại bệnh viện tỉnh: mang sổ, tờ kết quả, thư giới thiệu, thuốc đang dùng; đi cùng ông Tư; khám theo hẹn, thường trong ngày.",
+     "Uống losartan sáng, amlodipin còn 5 mg; xét nghiệm creatinin, kali sau 2–4 tuần (KDIGO 2024 PP 3.6.2). Tiêu chảy, nôn, ăn uống kém: dừng losartan, đi khám. Ăn nhạt, thay bớt nước mắm bằng chanh tỏi tiêu, không muối kali. Vứt amoxicillin dư; đau gối dùng paracetamol < 3 g/ngày (QĐ 361/2014) hoặc ≤ 4 g/ngày, < 3 g thận trọng hơn. Quay lại ngay khi tiểu rất ít, phù tăng nhanh, khó thở, nôn nhiều, ngất, sốt."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · tái khám sau khi khám bác sĩ thận, ổn định",
+   "tiep_don": "Bà Sáu tái khám theo hẹn khoảng 2 tháng sau lượt 2, đã khám chuyên khoa Thận ở bệnh viện tỉnh, mang thư bác sĩ thận và tờ xét nghiệm mới. Chân hết phù gần hết, hết ngứa. Bà hỏi xin thêm 'thuốc bổ thận'. Sinh hiệu: HA 128/78 mmHg, mạch 76 l/p, nhiệt 36,7 °C, SpO₂ 98%, cân nặng 57 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Sáu nhập viện huyện 'theo dõi thận' vì creatinin 148 và kali 5,1, dù không triệu chứng và chưa tới ngưỡng nặng (kali > 5,5: KDIGO 2024 Hình 32; creatinin tăng 11% < 30%: PP 3.6.4). Bà mất ngày bán hàng, tốn tiền, có nguy cơ bị ngưng losartan hoặc dapagliflozin không cần thiết, mà ngưng ức chế RAS liên quan tăng biến cố tim mạch (Hình 32).",
+    "chuyen_tuyen": "Bà Sáu bị gửi lại bệnh viện tỉnh khẩn trong khi mới khám bác sĩ thận 5 tuần trước, đã có siêu âm, Doppler và kế hoạch thuốc, hẹn lại sau 3 tháng. Bà tốn thêm một ngày bán hàng và tiền xe, bắt đầu tin 'đi khám chỉ tốn tiền' và có nguy cơ bỏ tái khám lần sau (QĐ 2388 mục 3.4.2: theo dõi đều ≥ 3 lần/năm)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi lên bệnh viện tỉnh khám rồi, bác sĩ bên đó cho thêm thuốc. Chân tôi hết sưng rồi. Mấy người trong chợ bảo uống thuốc bổ thận thì thận mới khỏe, bác sĩ cho tôi mua nghe?",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/78",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn sau khi đi bệnh viện tỉnh; chân hết phù, hết ngứa; muốn xem kết quả và xin thêm thuốc bổ thận.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "thu_bs_than",
+     "noi_dung": "Thư bác sĩ thận (3 tuần sau lượt 2): BTM G3b A3. Xét nghiệm lúc đó, sau 3 tuần losartan 25 mg: creatinin 142 µmol/L, kali 5,0 mmol/L, UACR 790 mg/g, albumin máu 38 g/L. Siêu âm: thận phải 98 mm, trái 96 mm, vỏ hơi mỏng, tăng âm nhẹ, không ứ nước, không sỏi. Doppler động mạch thận hai bên: PSV dưới 200 cm/s, không dấu hẹp đáng kể. Nghĩ nhiều do tăng huyết áp lâu năm, chưa chỉ định sinh thiết. Chỉnh thuốc: losartan 50 mg sáng, thêm dapagliflozin 10 mg sáng, amlodipin giữ 5 mg. Kiểm creatinin, kali sau 4 tuần. Hẹn khám thận lại sau 3 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả chuyên khoa: siêu âm, Doppler, kế hoạch thuốc"
+    },
+    {
+     "id": "ket_qua",
+     "noi_dung": "Tờ bệnh viện huyện làm 3 ngày trước, sau 4 tuần uống losartan 50 mg và dapagliflozin: creatinin 148 µmol/L, eGFR 33 mL/ph/1,73 m², kali 5,1 mmol/L, natri 139 mmol/L, UACR 520 mg/g.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xét nghiệm sau chỉnh thuốc: creatinin, kali"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống đều losartan 50 mg, dapagliflozin 10 mg, amlodipin 5 mg mỗi sáng. Đã vứt amoxicillin dư. Bớt mắm: nếm một chút rồi nhổ, nêm chanh tỏi, ông Tư nhắc. Kê chân buổi tối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ thuốc và ăn nhạt"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không chóng mặt khi đứng dậy, không ho khan. Tiểu nhiều hơn chút ban ngày. Không ngứa hay rát vùng kín, không nôn, không tiêu chảy, ăn uống bình thường. Vẫn đau gối thỉnh thoảng, không uống thuốc đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ ức chế RAS, SGLT2i; không NSAID"
+    },
+    {
+     "id": "thuoc_bo",
+     "noi_dung": "Bà nghe hàng xóm uống 'thuốc bổ thận' (gói bột thảo dược) 300 nghìn một hộp, 'thải độc thận'. Bà muốn mua vì sợ thận hỏng thêm, ngại nói vì sợ bác sĩ chê.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói chi tiết khi bác sĩ hỏi bà nghe ai nói gì về thuốc cho thận, bà còn muốn hỏi gì, hoặc hỏi về thuốc bổ, thuốc nam.",
+     "k": 1,
+     "y": "Động cơ thật: muốn thuốc bổ thận; ngại nói"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vui hơn. Cân 57 kg (giảm 2,5 kg so với lượt 2). Mi mắt hết phù.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 128/78, tay trái 126/76 mmHg.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 126/76, mạch 76. Đứng 3 phút 120/74, mạch 80; không chóng mặt.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Hai phổi thông khí đều, không ran.",
+     "k": 0,
+     "hien": "Hai phổi thông khí đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Phù vết ấn nhẹ ở mắt cá, hai bên như nhau; bắp chân mềm, không đau.",
+     "k": 1
+    },
+    "da": {
+     "a": "Cẳng chân phải: vùng đỏ đã thành vết sạm nhẹ, da bớt khô, không xước, không dấu nhiễm trùng.",
+     "k": 0,
+     "hien": "Vết sạm nhẹ ở cẳng chân phải, da hết đỏ."
+    }
+   },
+   "cls": {
+    "creat": {
+     "n": "Cơ sở không làm được; dùng tờ (creatinin 148, eGFR 33): +11% so với trước ức chế RAS (133), +4% so với trước tăng liều (142); dưới 30% (KDIGO 2024 PP 3.6.4) và 25% (QĐ 2388 mục 7.4.2)."
+    },
+    "lyte": {
+     "n": "Cơ sở không làm được; dùng tờ (kali 5,1). Kali > 5,5 mới vào bước xử trí (KDIGO 2024 Hình 32)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh thận mạn G3b A3 (eGFR 33, UACR 520 mg/g), nghĩ do THA lâu năm; THA đã kiểm soát (126/76) trên losartan 50 mg + amlodipin 5 mg + dapagliflozin; kali 5,1 (cao nhẹ); creatinin tăng 11% trong giới hạn chấp nhận",
+     "ok": 1,
+     "n": "eGFR 38 → 33 sau ức chế RAS và SGLT2i: tụt thoáng qua, không phải lý do ngưng (KDIGO 2024 PP 3.7.3); creatinin +11% < 30% (PP 3.6.4; QĐ 2388 mục 4.3.2.2) và < 25% (QĐ 2388 mục 7.4.2); kali 5,1 < 5,5 (Hình 32). UACR giảm 860 → 520. Nguyên nhân 'nghĩ do THA' là nhận định của bác sĩ thận, chưa có sinh thiết."
+    },
+    {
+     "t": "Tổn thương thận cấp",
+     "n": "Creatinin 133 → 148 (+11%) trong 2 tháng, không đạt ngưỡng; tiểu bình thường, không nôn, tiêu chảy (KDIGO 2012 KC 2.1.1; QĐ 2388 mục 4.11.1). Đã loại trừ."
+    },
+    {
+     "t": "Hẹp ĐM thận",
+     "n": "Loại trừ ở mức thực tế: thận cân đối (98 và 96 mm), Doppler PSV < 200 cm/s (ESC 2024 bệnh động mạch, mục 8.3.2.1.3), creatinin tăng < 30% sau ức chế RAS (KDIGO 2024 Hình 21), không âm thổi bụng."
+    },
+    {
+     "t": "Tăng kali máu cần ngưng ức chế RAS",
+     "n": "Kali 5,1 dưới ngưỡng xử trí 5,5; trước hết xét lại thuốc, ăn kali, không muối kali; ngưng ức chế RAS là biện pháp cuối (KDIGO 2024 PP 3.6.3, Hình 32; QĐ 2388 mục 4.1.2.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục losartan 50 mg, không giảm liều hay ngưng: creatinin +11%, kali 5,1",
+     "v": "c",
+     "n": "Tiếp tục trừ khi creatinin tăng > 30% trong 4 tuần (KDIGO 2024 PP 3.6.4) hoặc > 25% (QĐ 2388 mục 7.4.2); tăng kali xử trí bằng giảm kali trước (PP 3.6.3; QĐ 2388 mục 4.1.2.1). Liều tối đa dung nạp (PP 3.6.1; QĐ 2388 Bảng 12: tối đa 100 mg): tăng thêm do bác sĩ thận quyết khi kali cho phép."
+    },
+    {
+     "t": "Ngưng losartan vì creatinin tăng và kali 5,1",
+     "v": "w",
+     "n": "Chưa đạt ngưỡng ngưng; ngưng ức chế RAS liên quan tăng biến cố tim mạch và tử vong (KDIGO 2024 Hình 32 chú thích, mục 4.3)."
+    },
+    {
+     "t": "Tiếp tục dapagliflozin 10 mg/ngày; eGFR tụt thoáng qua không phải lý do ngưng; tạm ngưng khi nhịn ăn kéo dài, phẫu thuật, bệnh nặng",
+     "v": "c",
+     "n": "KDIGO 2024 KC 3.7.2 (1A), PP 3.7.2, 3.7.3; QĐ 2388 mục 4.1.2.1 (10 mg/ngày; tạm ngừng khi nhịn ăn kéo dài, phẫu thuật, nguy kịch)."
+    },
+    {
+     "t": "Giữ amlodipin 5 mg; HA 126/76 đạt mức tâm thu 120–129 (ESC 2026), gần < 120 (KDIGO 2024); theo dõi HA tư thế, không hạ thêm khi chóng mặt",
+     "v": "c",
+     "n": "ESC 2026 mục 5.2.1, Bảng KC 9 (I, A); KDIGO 2024 KC 3.4.1 (2B), PP 3.4.1 (giảm cường độ ở người dễ té ngã); QĐ 2388 mục 4.3.2.1 Bảng 11 liệt kê cả hai. Cả hai đều đúng."
+    },
+    {
+     "t": "Giải thích kali 5,1 cao nhẹ: không muối thay thế chứa kali, tránh NSAID, không thuốc bổ thận; không cần kiêng hẳn rau quả; kiểm kali mỗi lần xét nghiệm",
+     "v": "c",
+     "n": "KDIGO 2024 Hình 32 (bước 1: xem lại thuốc, ăn kali), mục 3.11, PP 4.1.3; ESC 2026 mục 5.1.2; QĐ 2388 mục 4.1.1 (cân nhắc hạn chế rau quả vì chế độ ăn giàu kali có lợi cho thận)."
+    },
+    {
+     "t": "Thêm statin: atorvastatin 20 mg/ngày",
+     "v": "c",
+     "n": "≥ 50 tuổi, eGFR < 60 chưa lọc máu: statin hoặc statin + ezetimib (KDIGO 2024 KC 3.15.1.1, 1A); QĐ 2388 mục 4.6.3.2, Bảng 20: atorvastatin 20 mg/ngày. Không có xét nghiệm lipid; mục tiêu LDL-C: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn 'ngày ốm': khi tiêu chảy, nôn, sốt cao, ăn uống kém thì tạm ngưng losartan và dapagliflozin (và NSAID nếu có), đi khám, dùng lại khi ăn uống bình thường; ghi vào sổ",
+     "v": "c",
+     "n": "KDIGO 2024 PP 4.3.2, 4.3.3, Hình 47: kế hoạch dừng và dùng lại rõ ràng; sai sót thường gặp là quên dùng lại; bằng chứng ngăn tổn thương thận cấp còn ít."
+    },
+    {
+     "t": "Không mua 'thuốc bổ thận', thuốc nam, thực phẩm chức năng; giải thích thuốc đang uống chính là thuốc bảo vệ thận",
+     "v": "c",
+     "n": "Không dùng bài thuốc dân gian ở BTM (1B); hỏi bác sĩ trước khi dùng thuốc không kê đơn, thực phẩm chức năng (QĐ 2388 mục 7.4.2); KDIGO 2024 PP 4.1.3. Thành phần gói bột: không biết."
+    },
+    {
+     "t": "Đồng ý cho bà mua 'thuốc bổ thận' để bà yên tâm",
+     "v": "w",
+     "n": "Không dùng thuốc thảo dược ở BTM (QĐ 2388 mục 7.4.2, 1B); KDIGO 2024 PP 4.1.3."
+    },
+    {
+     "t": "Hẹn tái khám tại phòng khám mỗi 3–4 tháng cùng khám bác sĩ thận mỗi 3 tháng; mang tờ creatinin, kali, UACR làm trước ở bệnh viện huyện",
+     "v": "c",
+     "n": "G3b A3 là nhóm đỏ: ≥ 3 lần/năm, chuyên khoa Thận theo dõi (QĐ 2388 mục 3.4.2, Bảng 9); KDIGO 2024 PP 5.1.1. Mốc 3–4 tháng suy từ ≥ 3 lần/năm. Kiểm creatinin, kali sau mỗi lần đổi liều (PP 3.6.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh thận mạn G3b A3 (eGFR 33, UACR 520 mg/g), nghĩ do THA lâu năm, đang bảo tồn tốt",
+     "THA đã kiểm soát (126/76) trên losartan 50 mg + amlodipin 5 mg + dapagliflozin 10 mg",
+     "Kali 5,1 mmol/L (cao nhẹ), creatinin tăng 11% sau ức chế RAS và SGLT2i: chấp nhận được",
+     "Đã loại trừ: tổn thương thận cấp; hẹp ĐM thận (thận cân đối, Doppler bình thường)",
+     "Nguy cơ tim mạch cao của BTM: cần statin"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi tuân thủ, tác dụng phụ (chóng mặt, ho, tiểu nhiều, ngứa vùng kín), thuốc tự mua; khám cân, phù, HA nằm và đứng; đọc thư bác sĩ thận và tờ xét nghiệm.",
+     "Creatinin 133 → 142 → 148 µmol/L sau khởi ức chế RAS và thêm SGLT2i: tăng tổng 11%, dưới 30% và 25%; eGFR 38 → 33 tụt thoáng qua (KDIGO 2024 PP 3.6.4, 3.7.3; QĐ 2388 mục 4.3.2.2, 7.4.2). Không phải tổn thương thận cấp.",
+     "Hẹp ĐM thận loại trừ: thận 98 và 96 mm, Doppler PSV < 200 cm/s, creatinin không tụt ≥ 30% (ESC 2024 bệnh động mạch, mục 8.3.2.1.3; KDIGO 2024 Hình 21). Kali 5,1 chưa tới 5,5 nên không đổi thuốc (KDIGO 2024 Hình 32).",
+     "Nguyên nhân 'nghĩ do THA' chưa có sinh thiết: ghi là nhận định, không khẳng định."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ losartan 50 mg, dapagliflozin 10 mg, amlodipin 5 mg; ngưng ức chế RAS vì creatinin +11% hay kali 5,1 là sai (KDIGO 2024 Hình 32; PP 3.6.3, 3.6.4). Thêm atorvastatin 20 mg (KC 3.15.1.1; QĐ 2388 Bảng 20); dặn 'ngày ốm' (PP 4.3.2); tái khám 3–4 tháng cùng bác sĩ thận (QĐ 2388 Bảng 9)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài (kê đủ 3 tháng)",
+      "ghi_chu": "Tiếp tục theo bác sĩ thận; tối đa 100 mg (QĐ 2388 Bảng 12); chỉ tăng khi bác sĩ thận quyết. Dừng tạm ngày ốm (KDIGO 2024 PP 4.3.2)."
+     },
+     {
+      "thuoc": "Dapagliflozin",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "KDIGO 2024 KC 3.7.2; QĐ 2388 mục 4.1.2.1. Tạm ngưng khi nhịn ăn kéo dài, phẫu thuật, bệnh nặng. Giờ uống: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ 5 mg để không tái phù (AHA/ACC 2025 Bảng 13)."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định mỗi ngày",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "KDIGO 2024 KC 3.15.1.1; QĐ 2388 Bảng 20 (20 mg/ngày ở BTM G3a–5). Giờ uống: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Lời thoại với 'thuốc bổ thận': 'Bà lo cho thận là đúng, và bà đang uống đúng thuốc bảo vệ thận rồi: losartan và dapagliflozin làm đạm trong nước tiểu giảm từ 860 xuống 520. Thuốc bổ thận, thuốc nam không rõ thành phần có thể làm thận yếu thêm và tăng kali. Bà cứ uống đều thuốc này, ăn nhạt, và mua gì thêm thì hỏi tôi trước.'",
+     "Ngày ốm: nếu bị tiêu chảy, nôn, sốt cao, ăn uống kém thì tạm ngưng losartan và dapagliflozin và đến khám; khi ăn uống lại bình thường, dùng lại. Ghi lên sổ. Đừng quên dùng lại.",
+     "Ăn nhạt < 5 g muối/ngày; không muối thay thế chứa kali; vẫn ăn rau quả bình thường. Đạm: 0,8 g/kg/ngày (KDIGO 2024 KC 3.3.1.1) hoặc ăn ít đạm hơn 0,55–0,60 g/kg/ngày chỉ khi bác sĩ thận chỉ định (QĐ 2388 mục 4.1.1).",
+     "Đi bộ ≥ 150 phút/tuần mức vừa nếu thể lực cho phép (KDIGO 2024 KC 3.2.2.1). Đau gối: paracetamol, không NSAID. Không tự mua kháng sinh.",
+     "Xét nghiệm creatinin, kali, UACR ở bệnh viện huyện trước mỗi lần tái khám 3–4 tháng; khám bác sĩ thận mỗi 3 tháng (QĐ 2388 Bảng 9)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba tháng sau: phù hết, cân 56,5 kg, HA 124/74 mmHg, creatinin 146 µmol/L (eGFR 33), kali 5,0 mmol/L, UACR 380 mg/g (giảm hơn một nửa so với 860). Bà uống đều losartan, dapagliflozin, amlodipin 5 mg, atorvastatin; không còn tự mua kháng sinh hay thuốc bổ thận; khám bác sĩ thận ở bệnh viện tỉnh mỗi 3 tháng, bán hàng bình thường, ăn nhạt bằng cách nêm chanh tỏi.",
+ "nhieu": [
+  "Đòi kháng sinh (lượt 1, lượt 2): từ chối kê mà giữ lòng tin bằng bốn bước (nhắc nỗi lo, chỉ bằng chứng không nhiễm trùng, nói kháng sinh vô ích và có hại thận, cho cách làm khác kèm dấu hiệu quay lại); lượt 3 chuyển thành 'thuốc bổ thận', cùng cách trả lời.",
+  "Lý do thật là tái khám theo giấy hẹn nhưng bà chỉ nhớ xin kháng sinh; sổ cũ chỉ lộ khi hỏi 'đã khám, xét nghiệm ở đâu', kèm nỗi sợ chạy thận.",
+  "Nhiễu về thuốc: hỏi chung chỉ kể amlodipin và amoxicillin; tuýp kem không rõ thành phần chỉ lộ khi hỏi 'bôi gì lên chân'."
+ ],
+ "bai_hoc_bien": [
+  "Người bệnh đòi kháng sinh: không chỉ nói 'không'; nhắc nỗi lo, chỉ bằng chứng không nhiễm trùng (không sốt, nóng, đau, bờ không rõ, đối xứng), nói kháng sinh vô ích và hại thận, cho cách khác và dấu hiệu quay lại (WHO AWaRe 2022 mục 2 tr. 6, chương 16 tr. 200–201).",
+  "Phòng khám không có xét nghiệm vẫn chẩn đoán được BTM nếu hỏi sổ cũ: hai creatinin cách nhau > 3 tháng là bằng chứng mạn tính và là mốc nền loại trừ tổn thương thận cấp (KDIGO 2024 Bảng 1, PP 1.1.3.1; KDIGO 2012 KC 2.1.1).",
+  "Hỏi cụ thể thuốc tự mua, thuốc bôi, thuốc dư: hỏi chung 'đang uống thuốc gì' bỏ sót kháng sinh dư và tuýp kem (KDIGO 2024 PP 4.1.3).",
+  "Phù không đỡ: tìm nguyên nhân thật (protein niệu, amlodipin liều cao, muối, đứng lâu); đừng thêm kháng sinh hay lợi tiểu theo phản xạ ('chuỗi kê đơn', KDIGO 2024 mục 4.3; AHA/ACC 2025 Bảng 13).",
+  "UACR > 700 mg/g hoặc nguyên nhân chưa rõ: chuyển khám thận ngoại trú (KDIGO 2024 Hình 48; QĐ 2388 mục 3.4.2, 4.2). Khởi ức chế RAS cần mốc creatinin, kali và kiểm sau 2–4 tuần; creatinin tăng < 30% thì tiếp tục (PP 3.6.2–3.6.4).",
+  "Nỗi sợ ẩn 'chạy thận' và ngại đi tuyến trên làm bà im lặng: hỏi 'bà hiểu tờ kết quả thế nào'; chạy thận bàn khi eGFR còn 5–7 (QĐ 2388 mục 5.1.2)."
+ ],
+ "diem_nho": [
+  "BTM: eGFR < 60 hoặc UACR ≥ 30 mg/g ≥ 3 tháng; G3b = 30–44; A3 > 300 mg/g (KDIGO 2024 Bảng 1, 3; QĐ 2388 Bảng 7). AKI: creatinin tăng ≥ 0,3 mg/dL/48 giờ, hoặc ≥ 1,5 lần nền/7 ngày, hoặc tiểu < 0,5 mL/kg/giờ/6 giờ (KDIGO 2012 KC 2.1.1).",
+  "Ức chế RAS: giữ nếu creatinin tăng < 30% trong 4 tuần (KDIGO 2024 PP 3.6.4; QĐ 2388 mục 7.4.2 dùng 25%); kiểm HA, creatinin, kali sau 2–4 tuần (PP 3.6.2). SGLT2i khi eGFR ≥ 20 và UACR ≥ 200 mg/g (KC 3.7.2, 1A).",
+  "Muối < 5 g NaCl/ngày (KDIGO 2024 KC 3.3.2.1; ESC 2026 mục 5.1.2); HATT < 120 (KDIGO) hoặc 120–129 (ESC 2026). Chuyển khám thận: nguyên nhân chưa rõ, UACR > 700, eGFR < 30... (KDIGO 2024 Hình 48; QĐ 2388 mục 4.2)."
+ ],
+ "nguon": [
+  "KDIGO 2024 CKD (TL-0308) – ĐÃ ĐỌC Bảng 1, 3, 6, 31; PP 1.1.1.1, 1.1.3.1–2, 3.4.1, 3.6.1–7, 3.7.2–3, 4.1.1–3, 4.3.2–3, 5.1.1; KC 3.2.2.1, 3.3.1.1, 3.3.2.1, 3.4.1, 3.6.1, 3.7.2, 3.15.1.1; Hình 8, 21, 32, 47, 48; mục 3.11, 4.3.",
+  "Bộ Y tế – QĐ 2388/2024 (TL-0280) – mục 3.3, 3.4 (Bảng 7, 9), 4.1.1, 4.1.2.1, 4.2, 4.3.2 (Bảng 11, 12), 4.6.3.2 (Bảng 20), 4.11.1, 5.1.2, 7.4.2, Bảng 42. QĐ 5904/2019 (TL-0284) Phần 3 mục G. QĐ 361/2014 (TL-0286) Phụ lục NSAID, Phụ lục giảm đau mục 3.1.",
+  "KDIGO 2012 AKI (TL-0329) KC 2.1.1. ESC 2026 tim mạch–thận (TL-0293) mục 5.1.2, 5.2.1. ESC 2024 bệnh động mạch (TL-0058) mục 8.3.2.1, Bảng 13. WHO AWaRe 2022 (TL-0018) mục 2, chương 16. AHA/ACC 2025 (TL-0297) Bảng 11, 13, mục 5.2.6, 5.2.8.",
+  "Không có trong tài liệu đã tải: thành phần tuýp kem và thuốc bôi viêm da ứ trệ; quy đổi gam muối ra muỗng; mốc tái khám 2 tuần; mục tiêu LDL-C ở BTM; giờ uống statin, SGLT2i; chi phí SGLT2i."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-11-30: viết mới ca 3 lượt. Tài liệu đã đọc: TL-0308 (KDIGO 2024), TL-0280 (QĐ 2388), TL-0329, TL-0293, TL-0058, TL-0018, TL-0297, TL-0284, TL-0286 (mục ghi trong nguon). Chỗ thiếu: xem mục cuối của nguon.",
+  "Không có xét nghiệm (khóa xn, sieu_am): lượt 1 quyết định bằng hỏi, khám, sổ cũ; kết quả lượt 2, 3 là tờ bệnh viện huyện hoặc thư bác sĩ thận trong lời khai. Mâu thuẫn đã có trong sổ ghi cả hai cách: HATT mục tiêu, losartan 25/50 mg, ngưỡng creatinin 30%/25%, ngưỡng chuyển khám thận, muối, paracetamol.",
+  "Ảnh da HA-DA-0511, 0512 (SCIN, Stasis Dermatitis) đã xem trước và chọn, CHƯA đưa lên web (lệnh bị từ chối quyền); nếu bỏ ảnh thì giữ chữ ở kham.da. Nguyên nhân 'nghĩ do THA' là nhận định của bác sĩ thận trong tình huống.",
+  "30/11/2026 – trưởng nhóm (Opus) bỏ ảnh SCIN HA-DA-0511/0512 (chưa đưa lên được; da trong ảnh trẻ hơn người 68 tuổi); khám da dùng mô tả chữ, không khai báo media."
+ ]
+}

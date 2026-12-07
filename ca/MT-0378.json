@@ -1,0 +1,826 @@
+{
+ "ma_ca": "MT-0378",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết 07/12/2026, soát nguồn theo kho tài liệu đã tải",
+ "benh": "MT_dtd_tip2_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Đái tháo đường type 2 (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "ĐTĐ type 1/LADA",
+   "ĐTĐ thứ phát"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Giáo viên",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thị Hòa",
+  "tuoi": 52,
+  "gioi": "Nữ",
+  "nghe": "Giáo viên tiểu học (trường xã vùng cao)",
+  "can_nang": 58,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'cô'. Bà tự xưng 'cô' hoặc 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Nghiêm túc, chỉn chu, quen giữ hình ảnh mẫu mực trước học sinh và phụ huynh nên nói nhỏ nhẹ, rất ngại bàn chuyện cơ thể và chuyện đi vệ sinh. Sợ làm phiền người khác, sợ bị trách. Sợ kim tiêm sau một lần ngất khi lấy máu. Luôn liếc đồng hồ vì phải về kịp chuyến xe khách. Hiểu biết y khoa vừa phải: biết mình bị 'tiểu đường', nhưng không nhớ tên thuốc.",
+  "kieu_nhieu": "Giấu triệu chứng thật vì ngại ngùng: chỉ kể 'mệt, ho, khát nước'. Ngứa rát vùng kín chỉ nói khi bác sĩ hỏi riêng, cụ thể, giọng nhẹ nhàng và hứa giữ kín. Lượt 2 giấu tác dụng phụ tiêu hóa (đi ngoài lỏng, đi gấp) và nói 'uống đều' cho đến khi bác sĩ đếm viên thuốc còn lại rồi hỏi không phán xét.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e3b896",
+   "toc": "#4a4038",
+   "kieuToc": "bui",
+   "ao": "#6f8fa8",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Mệt, ho nhẹ, khát nước sau đợt rét; xin thuốc cảm và lấy thêm thuốc tiểu đường",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 52 tuổi, giáo viên tiểu học ở xã vùng cao cách phòng khám khoảng 85 km (mỗi ngày một chuyến xe khách, chuyến về 13 giờ 30), đến một mình vì mệt, ho nhẹ, khát nước sau đợt rét tuần trước; xin thuốc cảm và lấy thêm thuốc tiểu đường uống. Sinh hiệu lúc tiếp đón: HA 126/78 mmHg, mạch 84 l/p, SpO₂ 98%, nhiệt 36,8 °C.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cô Hòa bị giữ lại bệnh viện huyện 'để làm đủ xét nghiệm và chỉnh đường huyết' dù tỉnh táo, không nôn, không đau bụng, không thở sâu, ceton niệu âm: không có nhiễm toan ceton hay tăng áp lực thẩm thấu (QĐ 5481 Phần 7 mục 2.1). lần sau cô ngại đến khám.",
+    "chuyen_tuyen": "Cô Hòa bị chuyển lên bệnh viện tỉnh khám nội tiết 'vì không đạt mục tiêu' (QĐ 5481 Phần 4 mục 9) khi mới dùng metformin 1 g/ngày, chưa tăng đủ liều và chưa phối hợp thuốc nào. Cô về với tờ giấy hẹn mà không đi, thuốc vẫn như cũ và ngứa rát vùng kín chưa ai khám.",
+    "theo_doi": "Cô Hòa chỉ nhận thuốc cảm và thuốc tiểu đường cũ, không hẹn tái khám rõ ràng vì 'xa quá, cô tự lo'. điều trị không được tăng cường khi chưa đạt mục tiêu là quán tính điều trị (ADA 2026 KC 9.15; Nấm âm hộ không ai hỏi nên ngứa rát kéo dài, càng khiến cô ngại và càng ít dám đến khám."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy bữa nay cô mệt, ho ho, uống nước nhiều lắm, chắc tại đợt rét vừa rồi. Bác sĩ cho cô ít thuốc cảm, với lấy thuốc tiểu đường uống tiếp. Cô phải về kịp chuyến xe 13 giờ rưỡi, ở xa lắm.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "126/78",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, ho nhẹ và khát nước nhiều từ đợt rét tuần trước. Muốn xin thuốc cảm, tiện lấy thuốc tiểu đường uống vì còn thuốc được vài ngày. Nhà ở xã vùng cao, đi xe khách khoảng hai tiếng rưỡi mới tới.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "tien_su_dtd",
+     "noi_dung": "Bị tiểu đường típ 2 khoảng 4 năm, trạm y tế xã quản lý và cấp thuốc mỗi tháng. Có tờ giấy xét nghiệm gấp trong túi, làm ở bệnh viện huyện cách đây 10 tháng: HbA1c 8,1%, glucose đói 9,8 mmol/L, creatinin 66 µmol/L, eGFR 96 mL/ph/1,73m². Từ đó không đi thử lại vì xa và bận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian bệnh, kết quả xét nghiệm gần nhất"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không nhớ tên thuốc, chỉ nói 'viên trắng uống sau ăn sáng và tối'. Lục túi đưa vỉ thuốc: nhãn còn đọc được 'Metformin 500 mg', mỗi lần một viên, hai lần mỗi ngày (1000 mg/ngày), còn đủ vài ngày. Không có thuốc tiểu đường nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng (không rõ loại): phải xem vỉ thuốc"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Khoảng ba tuần nay khát nhiều, mỗi ngày uống hơn hai lít nước, đi tiểu nhiều, đêm dậy 2–3 lần, mệt. Cân nặng không đổi, vẫn ăn được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tăng đường huyết"
+    },
+    {
+     "id": "cap_cuu_am",
+     "noi_dung": "Không buồn nôn, không nôn, không đau bụng, không thở nhanh sâu, không lơ mơ. Không sốt. Ho nhẹ còn lại, không khạc đờm, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ biến chứng cấp (nhiễm toan ceton, tăng áp lực thẩm thấu)"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đợt không khí lạnh tuần trước: ho, sổ mũi bốn ngày, giờ gần hết. Trời rét nên ngồi nhà, bỏ đi bộ buổi chiều; ăn nhiều xôi, bánh nếp, uống nước đường gừng nóng cho ấm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: nhiễm lạnh, ít vận động, ăn nhiều tinh bột và đường"
+    },
+    {
+     "id": "ngua_vung_kin",
+     "noi_dung": "Gần ba tuần nay ngứa rát vùng kín, khí hư trắng đặc như sữa đông, tiểu có cảm giác rát ở ngoài. Tự rửa nước lá, không đỡ. Rất ngại, chưa nói với ai, định bỏ qua; đây mới là điều làm cô khó chịu và lo nhất.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng, nhẹ nhàng và cụ thể về ngứa, khí hư, tiểu rát vùng kín, hoặc hỏi về các nhiễm trùng hay gặp ở người tiểu đường; càng nói thêm khi bác sĩ hứa giữ kín. Hỏi chung 'còn khó chịu gì không' thì trả lời 'không'.",
+     "k": 1,
+     "y": "Triệu chứng thật bị giấu: nhiễm nấm âm hộ – âm đạo do đường huyết cao"
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Nghe nói thử máu thì từ chối: 'Cô sợ lắm, lần trước ngất, bầm tím cả tuần'; cũng không thể chờ kết quả vì phải kịp chuyến xe. Chịu chích đầu ngón tay, thử nước tiểu, khám và soi dịch. Bác sĩ giải thích HbA1c quyết định đổi thuốc thế nào thì cô nghe nhưng vẫn không đồng ý hôm nay; có thể hẹn lấy máu sau, ở trạm y tế xã, nằm xuống và báo trước rằng cô từng ngất.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối lấy máu tĩnh mạch; điều kiện chấp nhận làm lần sau"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Mỗi ngày một chuyến xe khách, chuyến về 13 giờ 30. Nhà cách trạm y tế xã 2 km, trạm có máy đo đường huyết và y sĩ quen biết. Điện thoại có Zalo, sóng yếu ban ngày, gọi được buổi tối. Trường thiếu giáo viên nên nghỉ dạy rất khó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khó tái khám: giờ xe, trạm y tế xã, điện thoại"
+    },
+    {
+     "id": "bien_chung",
+     "noi_dung": "Không tê bì chân tay, không mờ mắt. Chưa bao giờ khám đáy mắt từ khi bị bệnh. Không phù, tiểu không bọt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Biến chứng mạn; chưa khám mắt"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Không hút thuốc, không uống rượu. Ngày đứng lớp, tối chấm bài; vận động ít. Ăn cơm khoảng hai chén mỗi bữa, hay ăn bù đồ ngọt khi ho.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ bị tiểu đường, mù một mắt khi 70 tuổi. Cha bị huyết áp cao.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "kinh_nguyet",
+     "noi_dung": "Kinh thưa dần, lần cuối cách đây 4 tháng. Không có ý định sinh, không dùng thuốc ngừa thai.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không dùng thuốc nam, thuốc bổ, corticoid hay thuốc tiêm. Chỉ uống vài viên paracetamol khi ho mệt. Không bị dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Chưa từng run tay, vã mồ hôi hay xây xẩm vì đói. Chưa nằm viện vì tiểu đường.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh táo, thể trạng trung bình, 58 kg, cao 152 cm (BMI 25,1), vòng eo 84 cm. Môi hơi khô, nếp véo da bình thường.",
+     "k": 1
+    },
+    "da": {
+     "a": "Gai đen nhẹ ở gáy và nách hai bên. Không nhọt, không loét, không hăm nấm vùng nếp lằn.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, không mủ, amidan không to. Mũi ít dịch trong.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai phổi, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 18 lần/phút, thở êm.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không to.",
+     "k": 0
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đau, không đau trên xương mu.",
+     "k": 0
+    },
+    "phu_khoa": {
+     "a": "Âm hộ đỏ, phù nhẹ, vài vết xước do gãi ở môi lớn. Khí hư trắng đặc, dính thành mảng như sữa đông, không mùi hôi. Âm đạo đỏ, cổ tử cung nhẵn không tổn thương, lắc cổ tử cung không đau, hai phần phụ không sờ thấy gì.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Bàn chân ấm, khô, không loét, không chai. Mạch mu chân, chày sau rõ. Monofilament 10 g: cảm nhận đủ ba vị trí mỗi bàn chân. Âm thoa 128 Hz: rung cảm bình thường.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Không giãn đồng tử nên chỉ quan sát vùng gần trung tâm: không thấy xuất huyết hay xuất tiết; chưa loại trừ được bệnh võng mạc ở chu biên.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "14,6 mmol/L (đo lúc 10 giờ, ăn sáng lúc 7 giờ)",
+     "ab": 1,
+     "n": "Rẻ, không cần lấy máu tĩnh mạch nên cô đồng ý. Mục tiêu đỉnh sau ăn 1–2 giờ < 10,0 mmol/L (QĐ 5481 Phần 4 Bảng 4). Dưới 16,7 mmol/L (300 mg/dL) và chưa có dị hóa: chưa đến ngưỡng glucose rất cao (QĐ 5481 Phần 4 mục 4.2f; ADA 2026 KC 9.20)."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Glucose 3+ · Ceton âm tính · Protein âm tính · Hồng cầu âm tính · Bạch cầu âm tính · Nitrit âm tính.",
+     "ab": 1,
+     "n": "Ceton âm loại trừ nhiễm toan ceton khi không có triệu chứng nặng (QĐ 5481 Phần 7 mục 2.1). Không cần lấy máu nên cô đồng ý."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Glucose 3+, ceton âm, protein âm, không hồng cầu, không trụ; ít tế bào biểu mô vảy.",
+     "n": "Tổng phân tích nước tiểu mỗi lần khám (QĐ 5481 Phần 3 Bảng 2); que thử tại giường đã đủ."
+    },
+    "uacr": {
+     "v": "u",
+     "r": "18 mg/g (một mẫu, bình thường)",
+     "n": "Không cần lấy máu nên cô đồng ý; đây là xét nghiệm duy nhất của thận làm được hôm nay. UACR 3–6 tháng/lần (QĐ 5481 Phần 3 Bảng 2), ít nhất hằng năm (ADA 2026 KC 11.1a). Một mẫu bình thường chưa loại trừ hoàn toàn."
+    },
+    "soi_huyet_trang": {
+     "v": "e",
+     "r": "Thấy bào tử nấm men nảy chồi và sợi giả nấm trên KOH 10%; ít bạch cầu; không thấy Trichomonas, không thấy tế bào đầu mối.",
+     "ab": 1,
+     "n": "Chẩn đoán viêm âm hộ – âm đạo do Candida khi có triệu chứng kèm bào tử, sợi nấm trên tiêu bản KOH (CDC STI 2021 tr. 91–92; QĐ 315/2015 bài Viêm âm đạo mục 2.3: xét nghiệm có sợi nấm). Cần khi cô chịu nói ra triệu chứng."
+    },
+    "hba1c": {
+     "v": "e",
+     "r": "Cô Hòa không đồng ý lấy máu tĩnh mạch hôm nay (sợ kim, từng ngất, phải kịp chuyến xe 13 giờ 30). Đã được nghe giải thích; không có kết quả.",
+     "n": "Xét nghiệm quan trọng nhất: HbA1c mỗi 3 tháng khi chưa đạt mục tiêu (QĐ 5481 Phần 4 mục 2; ADA 2026 KC 6.2). Cô từ chối; ghi nhận từ chối, giải thích rủi ro, hẹn lấy ở trạm y tế xã (Luật KBCB 2023 Điều 11 khoản 1, Điều 13 khoản 1). Tờ giấy 10 tháng trước (8,1%) không còn phản ánh hiện tại."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Cô Hòa không đồng ý lấy máu tĩnh mạch hôm nay (sợ kim, từng ngất, phải kịp chuyến xe 13 giờ 30). Đã được nghe giải thích; không có kết quả.",
+     "n": "Cần để chỉnh metformin (chống chỉ định eGFR < 30, giảm liều 30–45: QĐ 5481 PL01 mục 2). Đã có eGFR 96 cách 10 tháng, không có yếu tố nguy cơ thận: chấp nhận tăng metformin, chờ lấy máu sau."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cô Hòa không đồng ý lấy máu tĩnh mạch hôm nay (sợ kim, từng ngất, phải kịp chuyến xe 13 giờ 30). Đã được nghe giải thích; không có kết quả.",
+     "n": "Lipid ở lần đánh giá đầu và hằng năm (QĐ 5481 Phần 3 Bảng 2); khởi statin không phụ thuộc kết quả ở tuổi 40–75 (ADA 2026 KC 10.18). Gộp lần lấy máu sau."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Từ chối lấy máu tĩnh mạch, không có kết quả.",
+     "n": "Đã có đường huyết mao mạch."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Từ chối lấy máu tĩnh mạch, không có kết quả.",
+     "n": "Không đổi xử trí hôm nay (QĐ 5481 Phần 3 Bảng 2: 3–6 tháng/lần)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "Từ chối lấy máu tĩnh mạch, không có kết quả."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Từ chối lấy máu tĩnh mạch, không có kết quả."
+    },
+    "b12": {
+     "v": "a",
+     "r": "Từ chối lấy máu tĩnh mạch, không có kết quả.",
+     "n": "Theo dõi B12 khi dùng metformin lâu năm (ADA 2026 Bảng 9.2); chưa gấp."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 84 l/p, không bất thường.",
+     "n": "QĐ 5481 Phần 3 Bảng 2: điện tim ở lần đánh giá đầu; ADA 2026 KC 10.37a: không tầm soát bệnh mạch vành thường quy khi không triệu chứng. Chấp nhận làm hay không."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim, phổi chưa thấy bất thường.",
+     "n": "QĐ 5481 Bảng 2 có (lần đầu), ADA 2026 Bảng 4.1 không có: chấp nhận (sổ MT-0333)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan tăng âm nhẹ lan tỏa; thận chưa thấy bất thường.",
+     "n": "QĐ 5481 Bảng 2 có (lần đầu); ADA 2026 dùng FIB-4 (KC 4.22a): chấp nhận (sổ MT-0333)."
+    },
+    "gad_cpep": {
+     "n": "Không có đặc điểm chồng lấn típ 1: 52 tuổi, thừa cân, mẹ bị tiểu đường, không sụt cân, ceton âm, đáp ứng thuốc uống 4 năm (QĐ 5481 Bảng 1; ADA 2026 KC 2.10). Cô cũng từ chối lấy máu."
+    },
+    "ct_bung": {
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "ĐTĐ típ 2 kiểm soát kém (đường huyết ngẫu nhiên 14,6 mmol/L kèm khát, tiểu nhiều; HbA1c 8,1% cách 10 tháng, chưa có kết quả mới vì cô từ chối lấy máu), đang dùng metformin 1000 mg/ngày; đợt này nặng thêm sau nhiễm lạnh, ít vận động, ăn nhiều tinh bột và đường; kèm viêm âm hộ – âm đạo do Candida (thể có biến chứng vì đái tháo đường kiểm soát kém)",
+     "ok": 1,
+     "n": "Triệu chứng kinh điển kèm glucose ngẫu nhiên ≥ 11,1 mmol/L (QĐ 5481 Phần 2 mục 1.1d); mục tiêu HbA1c < 7% (QĐ 5481 Bảng 4; đái đường là yếu tố thuận lợi (QĐ 315/2015 mục 2.3);"
+    },
+    {
+     "t": "ĐTĐ típ 1 / LADA",
+     "n": "Khởi phát tuổi trưởng thành, thừa cân, gai đen, mẹ bị tiểu đường, đáp ứng thuốc uống 4 năm, không sụt cân, ceton niệu âm: nghiêng típ 2 (QĐ 5481 Bảng 1). Kháng thể đảo tụy chỉ làm khi có đặc điểm chồng lấn típ 1 (ADA 2026 KC 2.10), chưa có."
+    },
+    {
+     "t": "ĐTĐ thứ phát (do thuốc, bệnh tụy, bệnh nội tiết khác)",
+     "n": "Không corticoid, thuốc nam, thuốc bổ; không viêm tụy hay bệnh tụy; không dạng Cushing, không cường giáp (QĐ 5481 Phần 2 mục 2.4e–g). Tăng đường huyết có từ 4 năm trước, đợt này chỉ nặng thêm."
+    },
+    {
+     "t": "Nhiễm toan ceton do ĐTĐ / tăng áp lực thẩm thấu",
+     "n": "Không nôn, đau bụng, thở sâu, lơ mơ, mất nước nặng; ceton niệu âm (QĐ 5481 Phần 7 mục 2.1)."
+    },
+    {
+     "t": "Viêm âm đạo do vi khuẩn hoặc Trichomonas",
+     "n": "Khí hư đặc như sữa đông, không mùi hôi; tiêu bản không có tế bào đầu mối, không có Trichomonas (QĐ 315/2015 mục 2.1–2.3 mô tả khác: khí hư hôi, nốt đỏ ở thành âm đạo)."
+    },
+    {
+     "t": "Nhiễm trùng tiết niệu",
+     "n": "Que nước tiểu bạch cầu và nitrit âm tính, không đau hố thắt lưng hay trên xương mu; cảm giác rát khi tiểu là rát ngoài do viêm âm hộ."
+    },
+    {
+     "t": "Viêm hô hấp trên do virus (cảm lạnh), đang hồi phục",
+     "n": "Ho nhẹ, họng đỏ nhẹ, không sốt, phổi sạch: tự khỏi, không dùng kháng sinh (NICE NG237 2024 khuyến cáo 1.3.1; ACP/CDC 2016 tr. 427, 431). Nhiễm virus và ít vận động góp phần làm đường huyết tăng thêm."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích vì sao cần HbA1c, creatinin, mỡ máu, tôn trọng việc cô từ chối, ghi nhận vào hồ sơ; hôm nay dùng xét nghiệm không cần máu tĩnh mạch (đường huyết đầu ngón tay, que nước tiểu, UACR, soi dịch âm đạo); hẹn lấy máu một lần ở trạm y tế xã trước lần tái khám",
+     "v": "c",
+     "n": "Người bệnh được lựa chọn sau khi nghe giải thích, không bị ép buộc, từ chối thì cam kết bằng văn bản sau tư vấn (Luật KBCB 15/2023 Điều 10 khoản 4, Điều 11 khoản 1, Điều 13 khoản 1; Kế hoạch phải khả thi (QĐ 5481 Phần 4 mục 1b). HbA1c mỗi 3 tháng khi chưa đạt (QĐ 5481 Phần 4 mục 2;"
+    },
+    {
+     "t": "Hỏi riêng, nhẹ nhàng, hứa giữ kín để tìm triệu chứng vùng kín; khám phụ khoa và soi dịch âm đạo",
+     "v": "c",
+     "n": "Triệu chứng nấm hay bị giấu: ngứa, khí hư, rát khi tiểu (CDC STI 2021 tr. 91); bí mật đời tư được bảo vệ (Luật KBCB 2023 Điều 10 khoản 2). Hỏi bệnh sử gồm cả rào cản (QĐ 5481 Phần 3 mục 2.1)."
+    },
+    {
+     "t": "Điều trị viêm âm hộ – âm đạo do Candida: miconazol 100 mg đặt âm đạo mỗi tối 7–14 ngày (CDC 2021 tr. 92, 94) hoặc nystatin 100 mg đặt mỗi tối / miconazol 100 mg mỗi tối trong 3 tối (QĐ 315/2015 mục 2.3)",
+     "v": "c",
+     "n": "Sổ mâu thuẫn MT-0240: CDC 2021 xếp đái tháo đường vào thể có biến chứng, kiểm soát kém đáp ứng kém đợt ngắn nên cần 7–14 ngày (tr. 94); QĐ 315/2015 chỉ nêu 3 tối. Ghi cả hai; 14 ngày thận trọng hơn."
+    },
+    {
+     "t": "Fluconazol 150 mg uống một liều (hoặc hai liều cách 72 giờ)",
+     "v": "a",
+     "n": "CDC 2021 tr. 92 (một liều, thể không biến chứng), tr."
+    },
+    {
+     "t": "Tăng metformin lên đủ liều (mỗi 5–7 ngày đến 2000 mg/ngày, sau ăn) và (A) khám lại sau 4 tuần rồi thêm thuốc thứ hai nếu còn cao, hoặc (B) thêm ngay thuốc thứ hai ít hạ đường huyết (sitagliptin 100 mg/ngày)",
+     "v": "c",
+     "n": "Sổ MT-0741, MT-0264: QĐ 5481 PL01 mục 2 (mỗi 5–7 ngày; Bảng 14: 1–2,5 g/ngày), QĐ 5904/2019 Phụ lục 2.3 Bước 2–4 (khám lại mỗi 4 tuần rồi mới thêm gliclazid), QĐ 5481 mục 1b so với ADA 2026 KC 9.6, 9.15 (phối hợp sớm, không trì hoãn). DPP-4i hợp khi lo nguy cơ hạ đường huyết (QĐ 5481 mục 4.2e;"
+    },
+    {
+     "t": "Thêm ngay gliclazid MR 30 mg trước ăn sáng",
+     "v": "a",
+     "n": "QĐ 5904/2019 Phụ lục 2.3 Bước 4; QĐ 5481 Bảng 14;"
+    },
+    {
+     "t": "Bắt đầu insulin nền ngay",
+     "v": "a",
+     "n": "Cân nhắc khi có triệu chứng (QĐ 5481 mục 4.2f; ADA 2026 KC 9.20), nhưng chưa dị hóa, ceton âm, glucose < 16,7 mmol/L;"
+    },
+    {
+     "t": "Dùng thuốc ức chế SGLT2 (empagliflozin, dapagliflozin)",
+     "v": "w",
+     "n": "Đang nhiễm nấm sinh dục: ADA 2026 Bảng 9.2 tránh dùng ở người nguy cơ cao; QĐ 5481 PL01 mục 7: tác dụng phụ nhiễm nấm sinh dục."
+    },
+    {
+     "t": "Chưa tập thể dục gắng sức khi đường huyết trên 14,0 mmol/L, vận động nhẹ hằng ngày; ăn đủ bữa, bỏ nước đường, giảm xôi, bánh nếp",
+     "v": "c",
+     "n": "QĐ 5481 Phần 4 mục 5.1a (không tập nếu glucose > 14,0 hoặc < 5,5 mmol/L), mục 5.2.1 (không đổi quá nhanh cơ cấu bữa ăn). Chưa thấy ngưỡng tương đương trong ADA 2026 mục 5."
+    },
+    {
+     "t": "Không kê kháng sinh cho cảm lạnh, điều trị triệu chứng",
+     "v": "c",
+     "n": "NICE NG237 2024 khuyến cáo 1.3.1; ACP/CDC 2016 tr. 427, 431."
+    },
+    {
+     "t": "Hẹn khám đáy mắt chuyên khoa (chưa từng khám); khám bàn chân mỗi lần khám",
+     "v": "c",
+     "n": "ADA 2026 KC 12.4; QĐ 5481 Phần 4 mục 9 (khi chẩn đoán rồi 1–2 năm/lần); QĐ 2558/2022 Bảng 5 (3–6 tháng; sổ MT-0333). Bàn chân: QĐ 5481 Phần 3 mục 2.2g."
+    },
+    {
+     "t": "Cấp thuốc đủ 8 tuần; lịch tăng thuốc viết tay; đo đường huyết ở trạm xã 2–3 lần/tuần ghi sổ; số điện thoại phòng khám và trạm xã; dặn dấu hiệu phải đến ngay; tái khám sau 4 tuần",
+     "v": "c",
+     "n": "QĐ 5481 Phần 10 mục 2 (2–3 lần/tuần); Phần 3 mục 2.3 (0,5–1 tháng/lần khi đang chỉnh thuốc); QĐ 5904/2019 Phụ lục 2.3 (4 tuần); dấu hiệu nặng: QĐ 5481 Phần 7 mục 2.1, nhiễm trùng thúc đẩy: mục 1. Thời gian cấp thuốc tối đa mỗi lần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Từ chối kê thuốc tiểu đường hoặc không khám tiếp nếu cô không chịu lấy máu",
+     "v": "w",
+     "n": "Không ép buộc khám chữa bệnh (Luật KBCB 2023 Điều 10 khoản 4); quyết định theo điều kiện thực hiện của người bệnh (QĐ 5481 Phần 4 mục 1b)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "ĐTĐ típ 2 kiểm soát kém, đang có triệu chứng (glucose ngẫu nhiên 14,6 mmol/L); HbA1c gần nhất 8,1% cách 10 tháng, chưa có kết quả mới vì từ chối lấy máu",
+     "Yếu tố làm nặng: nhiễm lạnh, ít vận động, ăn nhiều tinh bột và đường; metformin mới 1000 mg/ngày",
+     "Chưa có biến chứng cấp (ceton niệu âm); UACR 18 mg/g, bàn chân bình thường; chưa khám đáy mắt chuyên khoa",
+     "Viêm âm hộ – âm đạo do Candida (có biến chứng vì đái tháo đường kiểm soát kém), bị giấu vì ngại",
+     "Không phải típ 1/LADA, không phải ĐTĐ thứ phát; viêm hô hấp trên do virus đang hồi phục"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: cô nói 'mệt, ho, khát' và xin thuốc cảm. Khai thác đủ thuốc đang dùng, tuân thủ, rào cản, thuốc cổ truyền (QĐ 5481 Phần 3 mục 2.1);",
+     "Hỏi riêng, nhẹ nhàng về vùng kín mới lộ ra ngứa rát, khí hư đặc 3 tuần: lý do thật làm cô khó chịu và là biểu hiện của đường huyết cao. Đái tháo đường là yếu tố thuận lợi (QĐ 315/2015 mục 2.3), thuộc thể nhiễm nấm có biến chứng (CDC 2021 Box 4, tr. 92).",
+     "Khám: thừa cân (BMI 25,1; vòng eo 84 cm, mục tiêu < 80 cm ở nữ: QĐ 5481 Phần 4 mục 5.2.2), gai đen, môi hơi khô. Phụ khoa: âm hộ đỏ, khí hư như sữa đông. Bàn chân và monofilament bình thường; họng đỏ nhẹ, phổi sạch.",
+     "Cận lâm sàng: cô từ chối lấy máu nên chỉ có đường huyết mao mạch 14,6 mmol/L, que nước tiểu glucose 3+ ceton âm, UACR 18 mg/g, soi dịch thấy bào tử và sợi giả nấm. quyết định hôm nay không được chờ chúng (QĐ 5481/2020 Phần 4 Bảng 4;",
+     "Chẩn đoán: ĐTĐ típ 2 kiểm soát kém, có triệu chứng, chưa biến chứng cấp, kèm viêm âm hộ – âm đạo do Candida. Loại trừ típ 1/LADA (ADA 2026 KC 2.10), ĐTĐ thứ phát (QĐ 5481 Phần 2 mục 2.4), nhiễm toan ceton, nhiễm trùng tiết niệu, viêm âm đạo vi khuẩn/Trichomonas.",
+     "Vì sao ve_hen: tỉnh, ăn uống được, ceton âm, glucose < 16,7 mmol/L, không dị hóa nên không có chỉ định nhập viện hay chuyển tuyến (QĐ 5481 Phần 7; Vì cô ở xa và từ chối xét nghiệm nên phải xử trí trọn gói: thuốc đủ liều và đủ lâu, hướng dẫn viết tay, điểm đo ở trạm xã, số điện thoại."
+    ],
+    "phan_tich_xu_tri": [
+     "Nấm: miconazol đặt 14 đêm (CDC 2021 tr. 92: 7 ngày; tr. 94: 7–14 ngày ở đái tháo đường kiểm soát kém; QĐ 315/2015 mục 2.3: 3 tối). Hạ đường huyết cũng là điều trị nấm: sửa yếu tố thuận lợi (CDC tr. 94). Không dùng SGLT2i lúc này (ADA 2026 Bảng 9.2).",
+     "Đường huyết: metformin lên 2000 mg/ngày (QĐ 5481 PL01 mục 2, Bảng 14); Thêm sitagliptin 100 mg/ngày ngay vì cô khó tái khám và thuốc không gây hạ đường huyết (QĐ 5481 PL01 mục 6a, mục 4.2e);",
+     "Không vội insulin hay GLP-1 RA (QĐ 5481 mục 4.2f; ADA 2026 KC 9.20, 9.21). Gliclazid, GLP-1 RA, insulin nền chấp nhận được nhưng có chi phí hoặc nguy cơ hạ đường huyết khó theo dõi ở người ở xa."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "500 mg (viên thường)",
+      "lieu": "Tuần 1: 500 mg × 3 lần/ngày (1500 mg/ngày). Từ tuần 2: 1000 mg (2 viên) × 2 lần/ngày (2000 mg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Ngay sau ăn sáng, trưa, tối (tuần 1); sau ăn sáng và tối (từ tuần 2)",
+      "so_ngay": "56 ngày (đến lần hẹn 4 tuần và dư 4 tuần vì nhà ở xa); dùng lâu dài",
+      "ghi_chu": "Tăng mỗi 5–7 ngày, uống sau ăn để giảm tác dụng phụ tiêu hóa (QĐ 5481 PL01 mục 2); liều 1–2,5 g/ngày (Bảng 14). Cách khác: QĐ 5904/2019 Phụ lục 2.3 tăng mỗi bậc sau 4 tuần (500 mg × 2, rồi 2000 mg/ngày), thận trọng hơn;"
+     },
+     {
+      "thuoc": "Sitagliptin",
+      "ham_luong": "100 mg",
+      "lieu": "100 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng cùng giờ",
+      "so_ngay": "56 ngày; dùng lâu dài",
+      "ghi_chu": "Cách B (thêm ngay thuốc thứ hai ít hạ đường huyết). Biệt dược, giá ở Việt Nam: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Miconazol",
+      "ham_luong": "Viên đặt âm đạo 100 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Đặt âm đạo",
+      "thoi_diem": "Mỗi tối trước khi ngủ",
+      "so_ngay": "14 tối (CDC 2021 tr. 94: 7–14 ngày; tr. 92: 7 ngày; QĐ 315/2015 mục 2.3: 3 tối); con số thận trọng hơn là 14 ngày",
+      "ghi_chu": "Thuốc đặt dạng dầu có thể làm yếu bao cao su (CDC 2021 tr. 92). Thuốc có ở Việt Nam hay không, liều nystatin: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Lịch thuốc viết tay (tuần 1, từ tuần 2); uống sau ăn; không bỏ thuốc dù thấy khỏe hơn.",
+     "Metformin có thể gây đầy bụng, đi ngoài lỏng. Nếu bị, báo ngay y sĩ trạm xã hoặc gọi điện buổi tối, không tự giảm liều: có cách xử lý (tăng chậm hơn, uống sau ăn, đổi dạng phóng thích chậm một lần/ngày) (QĐ 5481 PL01 mục 2; ADA 2026 Bảng 9.2).",
+     "Đặt thuốc âm đạo đủ 14 đêm. Chuyện vùng kín bác sĩ giữ kín (Luật KBCB 2023 Điều 10 khoản 2). Mặc đồ lót cotton, giữ khô thoáng.",
+     "Đo đường huyết ở trạm y tế xã 2–3 lần/tuần, ghi sổ; mục tiêu lúc đói 4,4–7,2, sau ăn 1–2 giờ < 10,0 mmol/L (QĐ 5481 Phần 10 mục 2; Phần 4 Bảng 4).",
+     "Chưa tập gắng sức khi đường huyết trên 14,0 mmol/L (QĐ 5481 Phần 4 mục 5.1a); đi lại, làm việc bình thường. Ăn đủ bữa, bỏ nước đường gừng, nước ngọt, giảm xôi, bánh nếp.",
+     "Đến cơ sở y tế ngay trong ngày: khát và tiểu nhiều tăng nhanh, buồn nôn hoặc nôn, đau bụng, thở sâu nhanh, hơi thở mùi ceton, lơ mơ (QĐ 5481 Phần 7 mục 2.1); sốt hoặc nhiễm trùng bất kỳ nơi nào, vì nhiễm trùng làm tăng đường huyết cấp (Phần 7 mục 1). Không đợi đến ngày hẹn.",
+     "Số điện thoại phòng khám (gọi buổi tối) và trạm xã viết trên tờ hướng dẫn. Lấy máu HbA1c, creatinin, mỡ máu một lần ở trạm xã trước kỳ tái khám sau, báo trước là từng bị ngất, nằm khi lấy.",
+     "Đi khám đáy mắt ở bệnh viện huyện (ADA 2026 KC 12.4)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 6 tuần",
+   "tiep_don": "Tái khám sau 6 tuần (hẹn 4 tuần nhưng kẹt kiểm tra cuối kỳ và có chuyến xe bị hủy vì sạt đường). Cô Hòa nói thuốc uống đều mà vẫn khát, tiểu nhiều; mang theo túi thuốc và sổ đo đường huyết của trạm y tế xã. Sinh hiệu lúc tiếp đón: HA 124/76 mmHg, mạch 86 l/p, SpO₂ 98%, nhiệt 36,7 °C.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cô Hòa bị giữ lại bệnh viện huyện vì đường huyết 15,2 mmol/L, dù tỉnh táo, ăn uống được, không nôn, ceton niệu âm: không có chỉ định nhập viện (QĐ 5481 Phần 7 mục 2.1). Ra viện cô vẫn sợ tác dụng phụ của thuốc và càng ngại kể.",
+    "theo_doi": "Cô Hòa nghe 'uống đều thêm đi, tháng sau khám lại', thuốc không đổi, không ai đếm viên hay hỏi tác dụng phụ. không điều chỉnh khi chưa đạt mục tiêu là quán tính điều trị (ADA 2026 KC 9.15; Đường huyết cao kéo dài làm nhiễm trùng dễ khởi phát và nặng hơn (QĐ 5481 Phần 7 mục 1)."
+   },
+   "loi_mo": "Chào bác sĩ. Cô uống thuốc đều lắm mà vẫn khát, tiểu hoài, mệt nữa. Đường huyết ở trạm vẫn mười mấy. Chắc phải đổi thuốc mạnh hơn bác sĩ ơi. Cô chỉ có đến chiều là phải ra xe.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "124/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Vẫn khát, tiểu nhiều, đêm dậy 2–3 lần, mệt, chưa đỡ so với 6 tuần trước. Sổ trạm xã (đo 2 lần mỗi tuần): lúc đói 10,8–12,6 mmol/L, sau ăn 2 giờ 14,2–16,0 mmol/L. Cân nặng 57 kg (giảm 1 kg).",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, số đo ở trạm xã"
+    },
+    {
+     "id": "thuoc_dem_vien",
+     "noi_dung": "Cô nói 'uống đều theo tờ bác sĩ viết'. Mang túi thuốc: sitagliptin còn 14 viên trên 56 viên đã cấp (đúng liều, mỗi sáng một viên). Metformin 500 mg còn khoảng 125 viên trên 217 viên đã cấp; nếu uống đúng lịch thì chỉ còn khoảng 55 viên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đếm viên: sitagliptin đều, metformin dư nhiều"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Từ tuần thứ hai, khi lên bốn viên mỗi ngày, bị sôi bụng, đầy hơi, đi ngoài lỏng 3–4 lần/ngày, có hôm buồn đi gấp suýt không kịp lúc đang đứng lớp. Xấu hổ, sợ học sinh và đồng nghiệp biết, sợ bị bác sĩ trách nên tự giảm còn một viên sáng, một viên tối, tuần gần đây có hôm bỏ bữa tối. Nói 'uống đều' vì không dám nói chuyện đi ngoài.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ đếm viên thuốc còn lại rồi hỏi nhẹ nhàng, không phán xét, về cách cô uống thuốc, tác dụng phụ, đầy bụng, đi tiêu, hoặc khó chịu gì sau khi tăng thuốc. Hỏi chung 'uống đều không' thì trả lời 'đều'. Nếu bị trách thì im.",
+     "k": 1,
+     "y": "Nguyên nhân thật không đỡ: tự giảm metformin vì tác dụng phụ tiêu hóa"
+    },
+    {
+     "id": "cap_cuu_am",
+     "noi_dung": "Không nôn, không đau bụng, không thở sâu, không lơ mơ. Không sốt, không ho, tiểu không buốt, không đau hông lưng, không ngứa hay khí hư.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ biến chứng cấp và nhiễm trùng mới"
+    },
+    {
+     "id": "nam_am_dao",
+     "noi_dung": "Đặt thuốc đủ 14 đêm, ngứa hết sau khoảng 10 ngày, từ đó không ngứa, không khí hư.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Đã bỏ nước đường gừng, ăn cơm hai chén mỗi bữa, nhưng vẫn ăn bánh kẹo ở trường khi liên hoan. Đi bộ nhẹ quanh sân trường khoảng 15 phút buổi chiều khi trời đỡ rét.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tu_choi_xn",
+     "noi_dung": "Vẫn rất sợ lấy máu ('đêm nào cũng mơ lần ngất'), không đồng ý hôm nay; vẫn chịu chích đầu ngón tay và thử nước tiểu. Nếu bác sĩ nói HbA1c cho biết ba tháng qua và giúp quyết định có phải tiêm hay không, cô hứa nhờ y sĩ Hà ở trạm xã lấy sau kỳ thi, nằm xuống, kim nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn từ chối lấy máu; điều kiện chấp nhận lần sau"
+    },
+    {
+     "id": "o_xa",
+     "noi_dung": "Vẫn mỗi ngày một chuyến xe, chuyến về 13 giờ 30; gọi điện được buổi tối. Trạm y tế xã có máy đo đường huyết, y sĩ Hà nhắc cô đi đo. Sắp nghỉ Tết, trường thêm nhiều việc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Chưa đi khám đáy mắt vì xa và bận.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không dùng thuốc nam, thuốc bổ hay thuốc giảm đau nào; không corticoid.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh táo, 57 kg, vòng eo 83 cm. Môi hơi khô, nếp véo da bình thường.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng nhẹ, nhu động ruột tăng nhẹ, không điểm đau, không phản ứng.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Hố thắt lưng hai bên không đau, không đau trên xương mu.",
+     "k": 0
+    },
+    "phu_khoa": {
+     "a": "Âm hộ hết đỏ, không xước; khí hư ít, trong.",
+     "k": 0
+    },
+    "da": {
+     "a": "Gai đen nhẹ ở gáy. Không nhọt, không hăm nấm.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Bàn chân khô, không loét. Mạch mu chân rõ. Monofilament 10 g: cảm nhận đủ.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "15,2 mmol/L (đo lúc 10 giờ 30, ăn sáng lúc 7 giờ 30)",
+     "ab": 1,
+     "n": "Khớp sổ trạm xã. Mục tiêu 4,4–7,2 mmol/L lúc đói và < 10,0 sau ăn 1–2 giờ (QĐ 5481 Phần 4 Bảng 4). Dưới ngưỡng 16,7 mmol/L (ADA 2026 KC 9.20; QĐ 5481 mục 4.2f)."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Glucose 3+ · Ceton âm tính · Protein âm tính · Bạch cầu âm tính · Nitrit âm tính.",
+     "ab": 1,
+     "n": "Ceton âm: không nhiễm toan ceton (QĐ 5481 Phần 7 mục 2.1); bạch cầu, nitrit âm: không nhiễm trùng tiết niệu."
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "Cô Hòa vẫn không đồng ý lấy máu tĩnh mạch hôm nay. Đã được nghe giải thích; không có kết quả.",
+     "n": "Chưa có HbA1c từ lần 8,1% cách 10 tháng; HbA1c mỗi 3 tháng khi chưa đạt mục tiêu (QĐ 5481 Phần 4 mục 2; ADA 2026 KC 6.2). Mới 6 tuần sau đổi thuốc nên chưa phản ánh đủ; hẹn lấy ở trạm xã sau 3 tháng. Ghi nhận từ chối lần 2."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Cô Hòa vẫn không đồng ý lấy máu tĩnh mạch hôm nay. Đã được nghe giải thích; không có kết quả.",
+     "n": "Không đổi xử trí hôm nay; hẹn gộp lần lấy máu sau (QĐ 5481 Phần 3 Bảng 2: hằng năm)."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cô Hòa vẫn không đồng ý lấy máu tĩnh mạch hôm nay. Đã được nghe giải thích; không có kết quả.",
+     "n": "Hẹn gộp lần lấy máu sau."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Cô Hòa vẫn không đồng ý lấy máu tĩnh mạch hôm nay. Đã được nghe giải thích; không có kết quả.",
+     "n": "Đã có đường huyết mao mạch."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Cô Hòa vẫn không đồng ý lấy máu tĩnh mạch hôm nay. Đã được nghe giải thích; không có kết quả.",
+     "n": "Không đổi xử trí hôm nay."
+    },
+    "b12": {
+     "v": "a",
+     "r": "Cô Hòa vẫn không đồng ý lấy máu tĩnh mạch hôm nay. Đã được nghe giải thích; không có kết quả.",
+     "n": "Theo dõi B12 khi dùng metformin lâu năm (ADA 2026 Bảng 9.2); không gấp."
+    },
+    "soi_huyet_trang": {
+     "v": "a",
+     "r": "Không thấy bào tử hay sợi nấm; ít bạch cầu.",
+     "n": "Hết triệu chứng nên không cần làm lại (CDC STI 2021 tr. 93: thường không cần tái khám nếu hết triệu chứng)."
+    },
+    "gad_cpep": {
+     "n": "Chưa dùng đủ liều thuốc uống và không có đặc điểm chồng lấn típ 1 (sụt cân không chủ ý đáng kể, ceton, trẻ tuổi); ADA 2026 KC 2.10. Nghĩ tới nếu đã dùng thuốc đủ liều, tuân thủ tốt mà đường huyết vẫn cao."
+    },
+    "ct_bung": {
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "ĐTĐ típ 2 chưa đạt mục tiêu (đường huyết 15,2 mmol/L) do dùng metformin dưới liều chỉ định: tự giảm liều vì tác dụng phụ tiêu hóa (đi ngoài lỏng, đi gấp) và giấu vì ngại; sitagliptin dùng đều; viêm nấm âm hộ – âm đạo đã khỏi; chưa phải thất bại điều trị thật sự",
+     "ok": 1,
+     "n": "Đếm viên: metformin còn 125 viên so với 55 dự kiến, sitagliptin đúng liều; tác dụng phụ xuất hiện khi tăng liều, đúng với tác dụng phụ thường gặp của metformin (QĐ 5481 PL01 mục 2; Cần kiểm tra tuân thủ và tác dụng phụ thuốc cũ trước khi kê thuốc mới (QĐ 5481 Phần 4 mục 1b;"
+    },
+    {
+     "t": "Thất bại điều trị thật sự do tế bào beta suy giảm tiến triển hoặc đề kháng",
+     "n": "Chưa kết luận được khi chưa dùng đủ liều thuốc (metformin thực uống khoảng 1000 mg/ngày). Nghĩ tới sau khi tuân thủ đủ liều mà vẫn không đạt (QĐ 5904/2019 Phụ lục 2.3 Bước 4–5; QĐ 5481 mục 4.2h)."
+    },
+    {
+     "t": "ĐTĐ típ 1 / LADA",
+     "n": "Không sụt cân đáng kể (1 kg), ceton âm, không có đặc điểm chồng lấn típ 1; kháng thể chỉ làm khi có (ADA 2026 KC 2.10)."
+    },
+    {
+     "t": "ĐTĐ thứ phát (thuốc, bệnh tụy, nội tiết)",
+     "n": "Không corticoid, thuốc nam, bệnh tụy hay nội tiết khác (QĐ 5481 Phần 2 mục 2.4)."
+    },
+    {
+     "t": "Nhiễm toan ceton / tăng áp lực thẩm thấu",
+     "n": "Không nôn, đau bụng, thở sâu, lơ mơ; ceton niệu âm (QĐ 5481 Phần 7 mục 2.1)."
+    },
+    {
+     "t": "Tiêu chảy nhiễm khuẩn",
+     "n": "Phân lỏng bắt đầu đúng khi tăng metformin, không sốt, không đau quặn dữ dội, không máu, kéo dài nhiều tuần; hợp tác dụng phụ thuốc hơn nhiễm khuẩn."
+    },
+    {
+     "t": "Nhiễm trùng tiết niệu hoặc ổ nhiễm khác làm tăng đường huyết",
+     "n": "Không sốt, không tiểu buốt, không đau hông lưng; que nước tiểu bạch cầu, nitrit âm (QĐ 5481 Phần 7 mục 1: nhiễm trùng là yếu tố thúc đẩy)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kiểm tra nguyên nhân không đỡ trước khi tăng thuốc: xem túi thuốc, đếm viên, hỏi từng thuốc và tác dụng phụ bằng giọng không phán xét; xác định tự giảm metformin vì đi ngoài lỏng, đi gấp",
+     "v": "c",
+     "n": "QĐ 5481 Phần 4 mục 1b: định kỳ kiểm tra tác dụng và tuân thủ thuốc cũ trước khi kê đơn mới; Phần 3 mục 2.1: đánh giá tuân thủ và các rào cản; ADA 2026 KC 9.14: xem lại kế hoạch thuốc và hành vi dùng thuốc."
+    },
+    {
+     "t": "Khôi phục dung nạp metformin: đổi sang dạng phóng thích chậm (XR) uống một lần buổi tối sau ăn, bắt đầu 1000 mg rồi tăng mỗi tuần 500 mg đến 2000 mg hoặc liều cao nhất không gây tiêu chảy, giữ sitagliptin, khám lại sau 4 tuần và thêm thuốc nếu còn cao (A); hoặc (B) tăng cường ngay: thay sitagliptin bằng GLP-1 RA (liraglutid)",
+     "v": "c",
+     "n": "Sổ mâu thuẫn MT-0264. So với ADA 2026 KC 9.15 (không trì hoãn tăng cường), KC 9.18 (không dùng DPP-4i cùng GLP-1 RA), KC 9.21 (GLP-1 ưu tiên hơn insulin). liều metformin thực tế chưa đủ nên cách A hợp lý."
+    },
+    {
+     "t": "Thêm gliclazid MR 30 mg trước ăn sáng",
+     "v": "a",
+     "n": "QĐ 5904/2019 Phụ lục 2.3 Bước 4 (thêm sau khi metformin đạt 2000 mg/ngày và còn cao); nguy cơ hạ đường huyết khi cô ăn thất thường, ở xa (QĐ 5481 mục 4.2j;"
+    },
+    {
+     "t": "Bắt đầu insulin nền ngay (0,1–0,2 đơn vị/kg)",
+     "v": "a",
+     "n": "QĐ 5481 Phần 4 mục 4.2f và mục 4 (khởi đầu 0,1–0,2 đơn vị/kg); ADA 2026 KC 9.20: cân nhắc khi có triệu chứng, nhưng glucose 15,2 < 16,7 mmol/L, ceton âm, chưa có HbA1c;"
+    },
+    {
+     "t": "Dùng thuốc ức chế SGLT2 (empagliflozin, dapagliflozin)",
+     "v": "w",
+     "n": "Cô vừa bị viêm nấm âm hộ có biến chứng cách 6 tuần, đường huyết còn cao: ADA 2026 Bảng 9.2 'tránh dùng ở người nguy cơ cao nhiễm nấm sinh dục'; QĐ 5481 PL01 mục 7 liệt kê nhiễm nấm sinh dục là tác dụng phụ chính."
+    },
+    {
+     "t": "Ghi nhận từ chối lấy máu lần hai, thương lượng lấy máu một lần ở trạm xã sau ít nhất 3 tháng kể từ lúc đổi thuốc (HbA1c, creatinin, mỡ máu), nằm khi lấy",
+     "v": "c",
+     "n": "ADA 2026 KC 6.2: HbA1c mỗi 3 tháng khi chưa đạt hoặc mới đổi thuốc; QĐ 5481 Phần 4 mục 2. Từ chối: Luật KBCB 2023 Điều 11 khoản 1, Điều 13 khoản 1, Điều 10 khoản 4."
+    },
+    {
+     "t": "Hẹn khám đáy mắt chuyên khoa ở bệnh viện huyện (chưa đi)",
+     "v": "c",
+     "n": "ADA 2026 KC 12.4; QĐ 5481 Phần 4 mục 9; QĐ 2558/2022 Bảng 5 (sổ MT-0333)."
+    },
+    {
+     "t": "Viết tay lịch tăng XR; đo đường huyết ở trạm xã 2–3 lần/tuần; gọi điện sau 2 tuần hỏi tác dụng phụ; dặn dấu hiệu phải đến khám ngay; tái khám sau 4 tuần",
+     "v": "c",
+     "n": "QĐ 5481 Phần 10 mục 2 (2–3 lần/tuần); Phần 3 mục 2.3 (0,5–1 tháng/lần khi đang chỉnh thuốc); Phần 7 mục 1, 2.1 (nhiễm trùng và dấu hiệu nặng); ADA 2026 KC 5.6, 5.9 (hỗ trợ từ xa, yếu tố xã hội). Tư vấn qua điện thoại: không có hướng dẫn riêng trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục ăn đủ bữa, bỏ nước đường, đi bộ nhẹ khi đường huyết < 14,0 mmol/L",
+     "v": "c",
+     "n": "QĐ 5481 Phần 4 mục 5.1a, 5.2.1."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường típ 2 chưa đạt mục tiêu (glucose mao mạch 15,2 mmol/L), đang có triệu chứng nhẹ, chưa có biến chứng cấp",
+     "Nguyên nhân chính: tự giảm metformin còn khoảng 1000 mg/ngày vì tác dụng phụ tiêu hóa (đi ngoài lỏng, đi gấp), giấu vì ngại; sitagliptin dùng đều",
+     "Không phải thất bại điều trị thật sự khi chưa dùng đủ liều; không phải típ 1/LADA, không phải ĐTĐ thứ phát",
+     "Viêm nấm âm hộ – âm đạo đã khỏi",
+     "Vẫn chưa có HbA1c, creatinin, mỡ máu mới (từ chối lần hai); chưa khám đáy mắt chuyên khoa"
+    ],
+    "phan_tich_chan_doan": [
+     "Câu hỏi của lượt này là 'vì sao không đỡ', không phải 'bệnh gì'. Sai chẩn đoán không hợp lý (không sụt cân, ceton âm, ADA 2026 KC 2.10).",
+     "Hỏi chung 'uống đều không' cô trả lời 'đều'. Phải xem túi thuốc và đếm viên: sitagliptin còn 14/56 (đúng), metformin còn khoảng 125/217 (dự kiến 55): cô chỉ uống khoảng hai viên mỗi ngày.",
+     "Khám: bụng chướng nhẹ, nhu động tăng; phải ghi nhận.",
+     "Loại trừ: nhiễm khuẩn tiêu hóa (không sốt, bắt đầu đúng khi tăng thuốc), nhiễm trùng làm tăng đường huyết (không ổ nhiễm), típ 1/LADA, ĐTĐ thứ phát. Chưa gọi là kháng thuốc khi liều thực uống chỉ bằng nửa liều mục tiêu.",
+     "Vì sao ve_hen: đường huyết 15,2 < 16,7 mmol/L, ceton âm, không mất nước nặng, ăn uống được; không có chỉ định nhập viện (QĐ 5481 Phần 7 mục 2.1). Chuyển nội tiết chưa cần vì chưa dùng đủ liều (QĐ 5481 mục 9; QĐ 5904 Phụ lục 2.3 Bước 5)."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa nguyên nhân trước: đổi sang metformin XR một lần buổi tối, bắt đầu bằng liều cô dung nạp (1000 mg) rồi tăng mỗi tuần (QĐ 5481 PL01 mục 2: tăng mỗi 5–7 ngày; Duy trì metformin khi còn dung nạp (QĐ 5481 mục 4.2d).",
+     "Hai cách đều đúng (sổ MT-0264): (A) khôi phục tuân thủ rồi khám lại 4 tuần, thêm thuốc nếu chưa đạt (QĐ 5481 mục 1b; QĐ 5904 Phụ lục 2.3), hoặc (B) tăng cường ngay, thay sitagliptin bằng GLP-1 RA (ADA 2026 KC 9.15, 9.18, 9.21)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin phóng thích chậm (XR)",
+      "ham_luong": "500 mg",
+      "lieu": "Tuần 1–2: 1000 mg (2 viên) × 1 lần/ngày. Tuần 3: 1500 mg (3 viên). Từ tuần 4: 2000 mg (4 viên) × 1 lần/ngày, hoặc dừng ở liều cao nhất không gây tiêu chảy",
+      "duong": "Uống",
+      "thoi_diem": "Một lần buổi tối, ngay sau ăn",
+      "so_ngay": "56 ngày; dùng lâu dài (thay vỉ metformin thường còn lại)",
+      "ghi_chu": "QĐ 5481 Bảng 14: XR 500–2000 mg/ngày uống 1 lần; Lấy thêm metformin thường còn lại thì hỏi người kê đơn, không tự uống trùng."
+     },
+     {
+      "thuoc": "Sitagliptin",
+      "ham_luong": "100 mg",
+      "lieu": "100 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Mỗi sáng cùng giờ",
+      "so_ngay": "Còn 14 viên; cấp thêm 56 ngày, dùng lâu dài",
+      "ghi_chu": "Giữ nguyên: đang dùng đều, không gây hạ glucose máu khi dùng đơn độc (QĐ 5481 PL01 mục 6a, Bảng 14: 100 mg/ngày). Nếu theo cách B thì ngưng sitagliptin khi bắt đầu GLP-1 RA (ADA 2026 KC 9.18: không dùng cùng nhau)."
+     }
+    ],
+    "dan_do": [
+     "Nếu thuốc làm đi ngoài lỏng, đi gấp, đầy bụng: báo ngay y sĩ trạm xã hoặc gọi điện buổi tối, không phải xấu hổ và không tự giảm hay bỏ thuốc; có cách đổi thuốc (QĐ 5481 PL01 mục 2; ADA 2026 Bảng 9.2). Thông tin này bác sĩ giữ kín (Luật KBCB 2023 Điều 10 khoản 2).",
+     "Uống metformin XR một lần buổi tối ngay sau ăn theo tờ lịch viết tay; ngừng tăng ở liều cao nhất không bị tiêu chảy.",
+     "Đo đường huyết ở trạm y tế xã 2–3 lần/tuần và ghi sổ (QĐ 5481 Phần 10 mục 2). Bác sĩ gọi điện hỏi thăm sau 2 tuần, cô cũng có thể gọi buổi tối.",
+     "Đến cơ sở y tế ngay trong ngày (không chờ hẹn, không tự chữa): sốt, tiểu buốt hoặc đau hông lưng, nhiễm trùng da, ngứa rát vùng kín quay lại, buồn nôn hoặc nôn, đau bụng, thở sâu nhanh, lơ mơ (QĐ 5481 Phần 7 mục 1 và 2.1).",
+     "Lấy máu HbA1c, creatinin, mỡ máu một lần ở trạm xã sau kỳ thi, báo trước là từng bị ngất, nằm khi lấy.",
+     "Đi khám đáy mắt ở bệnh viện huyện (ADA 2026 KC 12.4).",
+     "Chưa tập gắng sức khi đường huyết trên 14,0 mmol/L; đi bộ nhẹ khi thấp hơn (QĐ 5481 Phần 4 mục 5.1a). Ăn đủ bữa, bớt bánh kẹo khi liên hoan."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Cô Hòa làm đúng hướng dẫn: sau ba tuần đổi sang metformin XR, hết tiêu chảy, lên đủ 2000 mg; lần đầu sau ba năm cô đồng ý lấy máu (HbA1c 10,4%, creatinin 88 µmol/L) và không ngất. Mọi quyết định ở hai lượt đều đúng theo dữ kiện lúc đó (không nhập viện, không insulin ngay khi glucose < 16,7 và ceton âm, sửa nguyên nhân thật của việc không đỡ, dặn dấu hiệu nhiễm trùng bằng văn bản). Diễn tiến xấu đến từ nhiễm khuẩn tiết niệu trên nền đường huyết cao kéo dài và việc cô chờ vì ngại: đánh giá quyết định theo dữ kiện lúc ra quyết định, không theo kết cục.",
+ "nhieu": [
+  "Ho nhẹ sau đợt rét: cảm lạnh do virus, tự khỏi, không kháng sinh. Cô cho rằng mệt, khát là do cảm; thật ra đường huyết cao mới là nguyên nhân chính.",
+  "Tờ xét nghiệm 10 tháng trước (HbA1c 8,1%, eGFR 96): dùng làm mốc nền, không thay xét nghiệm mới; dễ chủ quan 'vẫn ổn'.",
+  "Gai đen ở gáy và nách: dấu kháng insulin hợp típ 2 (QĐ 5481 Bảng 1), không phải bệnh nội tiết khác.",
+  "Lượt 2: thuốc còn dư nhiều không phải do 'thuốc dỏm' hay 'kháng thuốc' mà do tự giảm liều vì đi ngoài lỏng."
+ ],
+ "bai_hoc_bien": [
+  "Giấu triệu chứng vì ngại: hỏi chung thì cô nói 'không'. Hỏi riêng, cụ thể, nhẹ nhàng và hứa giữ kín (Luật KBCB 2023 Điều 10 khoản 2) mới ra ngứa rát vùng kín (lượt 1) và đi ngoài lỏng (lượt 2).",
+  "Từ chối xét nghiệm: giải thích, tôn trọng, ghi nhận vào hồ sơ, dùng phương án B (đường huyết đầu ngón tay, que nước tiểu, soi dịch, đếm viên, lâm sàng), hẹn lấy máu ở nơi cô thấy an toàn. Từ chối không phải lý do ngưng điều trị.",
+  "Ở xa, khó tái khám: xử trí trọn gói. Thuốc đủ lâu, lịch viết tay, điểm đo ở trạm xã, số điện thoại, dấu hiệu phải đến ngay, hẹn khám có mốc.",
+  "Thuốc 'không rõ loại': bảo cô lục túi, xem vỉ; không đoán tên thuốc.",
+  "Không đỡ ở lượt 2: chạy quy trình thất bại điều trị trước khi tăng thuốc. Đếm viên và hỏi tác dụng phụ cho ra nguyên nhân; hỏi chung 'có uống đều không' thì không.",
+  "Xử trí đúng nhưng diễn tiến xấu: không đánh giá quyết định theo kết cục. Bài học còn lại là dặn dấu hiệu nhiễm trùng thật rõ và cho cô cách liên lạc không ngại."
+ ],
+ "diem_nho": [
+  "Chưa đạt mục tiêu: kiểm tra tuân thủ và tác dụng phụ thuốc cũ trước khi kê thuốc mới (QĐ 5481 Phần 4 mục 1b), nhưng không trì hoãn tăng cường điều trị (ADA 2026 KC 9.15; QĐ 5481 mục 4.2h).",
+  "Metformin: tăng từ từ mỗi 5–7 ngày, uống sau ăn hoặc dùng XR để giảm tác dụng phụ tiêu hóa (QĐ 5481 PL01 mục 2; ADA 2026 Bảng 9.2); XR 500–2000 mg/ngày một lần (Bảng 14).",
+  "Viêm nấm âm hộ – âm đạo ở đái tháo đường là thể có biến chứng: điều trị 7–14 ngày và sửa đường huyết (CDC 2021 tr. 94); tránh SGLT2i ở người nguy cơ cao (ADA 2026 Bảng 9.2).",
+  "Insulin được cân nhắc khi có triệu chứng, HbA1c ≥ 9% (QĐ 5481 mục 4.2f) hoặc > 10% (ADA 2026 KC 9.20), hoặc glucose ≥ 16,7 mmol/L; chưa tăng đường huyết nặng thì GLP-1 RA ưu tiên hơn insulin (KC 9.21; QĐ 5481 mục 4.2g).",
+  "Người bệnh được từ chối sau khi được tư vấn, cam kết bằng văn bản; không bị ép buộc (Luật KBCB 15/2023 Điều 10 khoản 4, Điều 11 khoản 1, Điều 13 khoản 1)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5481/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2 – TL-0031 – Phần 2 mục 1.1, 2.4, Bảng 1; Phần 3 mục 2.1, 2.2g, 2.3, Bảng 2; Phần 4 mục 1b, 2 (Bảng 4), 4.1–4.2 (e, f, g, h, j), 5.1a, 5.2.1–5.2.2, 9; Phần 7 mục 1, 2.1; Phần 10 mục 2; PL01 mục 1c, 2, 6a, 6b, 7, Bảng 14.",
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phụ lục 2.3 (Bước 1–5); Phần 3 Bước 1 (hỏi bệnh).",
+  "ADA 2026 Standards of Care in Diabetes – TL-0296 – KC 2.5, 2.10; 5.6, 5.9; 6.1–6.3a; 9.5, 9.6, 9.14–9.18, 9.20, 9.21; Bảng 9.2; KC 10.18; 11.1a; 12.4, 12.5.",
+  "BYT – QĐ 315/QĐ-BYT 2015, Các bệnh sản phụ khoa – TL-0036 – Viêm âm đạo mục 2.1–2.3.",
+  "CDC STI Treatment Guidelines 2021 (kho cũ tltk-10000-ca, 08 Tiết niệu – nam khoa) – Vulvovaginal Candidiasis: Box 4, tr. 91–94.",
+  "Luật Khám bệnh, chữa bệnh 15/2023/QH15 – TL-0007 – Điều 10 khoản 2, 4; Điều 11 khoản 1; Điều 13 khoản 1.",
+  "NICE NG237 2024 (TL-0146) khuyến cáo 1.3.1; ACP/CDC 2016 (TL-0156) tr. 427, 431 – cảm lạnh không dùng kháng sinh.",
+  "BYT – QĐ 2558/QĐ-BYT 2022 (TL-0543), Bảng 5 – khoảng cách khám đáy mắt (theo sổ mâu thuẫn MT-0333)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (07/12/2026): viết theo kho tài liệu đã tải. Đã đọc lại bằng rg các đoạn: QĐ 5481 (Phần 2 mục 1.1, 2.4, 2.5 Bảng 1; Phần 3 mục 2.1–2.3, Bảng 2; Phần 4 mục 1, 2, 4.1, 4.2, 5.1, 5.2, 9; Phần 6; Phần 7 mục 1–2.1; Phần 10 mục 2; PL01 mục 1, 2, 6, 7, Bảng 14), QĐ 5904 Phụ lục 2.3, ADA 2026 KC 2.5/2.10/5.6/5.9/6.1–6.3a/9.5–9.21/Bảng 9.2/10.18/11.1a/12.4–12.5, QĐ 315/2015 mục 2.1–2.3, CDC STI 2021 tr. 91–94, Luật KBCB 2023 Điều 10, 11, 13.",
+  "Đã tra sổ mâu thuẫn và ghi cả hai cách: tốc độ tăng metformin (MT-0741), ngưỡng insulin (MT-0333), thêm thuốc hay làm lại tuân thủ (MT-0264, MT-1061), thời gian điều trị nấm âm hộ ở đái tháo đường và SGLT2i khi nhiễm nấm (MT-0240), khám đáy mắt, X-quang/siêu âm lần đầu (MT-0333), cách xử trí khi từ chối xét nghiệm (MT-0166, MT-0370).",
+  "Thiếu tài liệu (đã ghi trong ca): mẫu cam kết từ chối; thời gian cấp thuốc tối đa mỗi lần; tương tác fluconazol/miconazol với thuốc đang dùng; biệt dược và giá ở Việt Nam; bước tăng liều riêng cho metformin XR; tư vấn qua điện thoại; ngưỡng tập thể dục theo glucose của ADA 2026 (chỉ QĐ 5481 có).",
+  "Mục ket_cuc (viêm thận – bể thận cấp, số liệu nhập viện) là tình huống minh họa cho 'xử trí đúng nhưng diễn tiến xấu'; không có số liệu nguồn."
+ ]
+}

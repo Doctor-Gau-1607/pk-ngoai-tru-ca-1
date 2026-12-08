@@ -1,0 +1,822 @@
+{
+ "ma_ca": "HH-0976",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo kho tài liệu (2026-12-09)",
+ "benh": "HH_viem_mui_xoang_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm mũi xoang cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm mô tế bào ổ mắt",
+   "Nấm xoang xâm lấn"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Nhân viên ngân hàng",
+  "yeu_to_khoi_phat": "Sau dùng thực phẩm chức năng",
+  "thuoc_dang_dung": "Kháng sinh đã dùng 3 ngày",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Lê Quốc Thịnh",
+  "tuoi": 49,
+  "gioi": "Nam",
+  "nghe": "Nhân viên giao dịch tại một chi nhánh ngân hàng, ngồi quầy tiếp khách cả ngày",
+  "can_nang": 71,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi anh Thịnh. Anh tự xưng \"tôi\", gọi bác sĩ là \"bác sĩ\".",
+  "tinh_cach": "Cẩn thận, thích con số, hay tra mạng và đọc diễn đàn. Nói gọn, coi nhẹ bản thân (\"chưa tới mức đó\"), sợ trễ kỳ chốt sổ cuối quý. Hỏi theo chức năng (ngủ, số viên thuốc, làm việc) thì trả lời thật.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: nói \"chỉ hơi âm ấm\", \"đau chút xíu\", \"vẫn đi làm bình thường\" dù sốt 38,4 °C, mất ngủ vì đau má và uống paracetamol 5–6 viên mỗi ngày để đi làm. Chỉ lộ mức thật khi bác sĩ hỏi theo chức năng: đêm ngủ ra sao, thức dậy lúc mấy giờ, số viên paracetamol, cúi xuống ký giấy có đau không.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e3b896",
+   "toc": "#1f1a17",
+   "kieuToc": "ngan",
+   "ao": "#f2f2ee",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Nghẹt mũi, chảy mũi vàng, nhức má trái, đã uống kháng sinh 3 ngày chưa hết; tự nhận \"chỉ hơi âm ấm\"",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (gần 19 giờ): kỹ thuật viên xét nghiệm và chẩn đoán hình ảnh đã về nên phòng khám không làm được xét nghiệm máu (công thức máu, CRP), X-quang, siêu âm; CT và nội soi cũng không có. Mẫu gửi đi (nếu có) chỉ có kết quả sáng hôm sau, không kịp cho quyết định tối nay. Còn dùng được: nhiệt kế, ống nghe, đèn soi tai–mũi–họng, máy đo SpO₂, máy đo đường huyết mao mạch. Phải quyết định trước khi có kết quả."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Lê Quốc Thịnh, 49 tuổi, nhân viên ngân hàng, tan làm ghé phòng khám lúc gần 19 giờ vì nghẹt mũi, chảy mũi vàng, nhức má trái; đã tự mua kháng sinh uống 3 ngày (viên cuối sáng nay) mà chưa hết. Sinh hiệu: nhiệt độ 38,4 °C, mạch 94 l/p, HA 126/80 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân nặng 71 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện anh Thịnh tối nay chỉ vì sốt 38,4 °C sau 3 ngày uống kháng sinh là quá tay: mắt và thần kinh bình thường, SpO₂ 98%, chưa có dấu hiệu nào trong bảng cảnh báo biến chứng (phù/đỏ quanh mắt, lồi mắt, nhìn đôi, đau đầu trán dữ dội, dấu màng não; EPOS 2020 Bảng 4.5.1); viêm xoang không biến chứng chủ yếu điều trị nội khoa ngoại trú (QĐ 5643/2015, Viêm mũi xoang cấp tính, mục 4.1). Anh nghỉ làm giữa kỳ chốt sổ và càng tin mình bị bệnh nặng như đã đọc trên mạng.",
+    "chuyen_tuyen": "Chuyển anh Thịnh lên tuyến trên chụp CT xoang ngay tối nay không đổi được xử trí: không chụp hình khi chưa nghi biến chứng (AAO-HNSF 2015 Statement 1B; IDSA 2012 khuyến cáo 24 chỉ cho nghi biến chứng mủ). Azithromycin không phải kháng sinh đầu tay nên 3 ngày vừa qua chưa tính là thất bại của phác đồ chuẩn (IDSA 2012 khuyến cáo 7 và 19). Anh mất cả buổi tối, tốn tiền, và vẫn chưa có kháng sinh phù hợp."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi nghẹt mũi, chảy mũi vàng với nhức má bên trái mấy hôm nay, tự mua kháng sinh uống ba ngày rồi mà chưa hết hẳn. Chắc cũng chưa nặng lắm, chỉ hơi âm ấm thôi. Bác sĩ cho tôi chụp CT xoang cho chắc, để biết có bị gì không.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "126/80",
+    "nhiet": "38,4",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nghẹt mũi, chảy mũi vàng, nhức má trái, đã uống kháng sinh 3 ngày chưa hết. Anh nói mình \"chỉ hơi âm ấm\", xin chụp CT xoang cho chắc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám nêu ra"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đồng nghiệp giới thiệu viên \"tăng đề kháng\" (vitamin C, kẽm, chiết xuất thảo mộc theo hộp) mua qua mạng, anh uống 2 viên mỗi ngày; đến ngày thứ 4 thì bắt đầu hắt hơi, rát họng nên anh nghĩ do thực phẩm chức năng \"làm nóng người\". Không nổi ban, không ngứa, không phù môi mặt.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi bệnh khởi đầu thế nào, trước đó có dùng gì mới không (thực phẩm chức năng, thuốc bổ).",
+     "k": 1,
+     "y": "Khởi phát sau dùng thực phẩm chức năng (không có ban, không dấu hiệu dị ứng)"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Ngày 1–4: hắt hơi, sổ mũi trong, rát họng. Ngày 5: đỡ nhiều, tưởng sắp khỏi. Ngày 6: sốt lại, nhức má trái, mũi trái tắc, chảy mũi vàng xanh. Đến nay là ngày 9.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi diễn tiến từng ngày, có lúc nào đỡ rồi nặng lại không.",
+     "k": 1,
+     "y": "Đỡ rồi nặng lại (hai pha) sau cảm"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ngày 7 anh mua azithromycin 500 mg ở nhà thuốc không có đơn, uống 1 viên mỗi ngày trong 3 ngày (ngày 7, 8, 9; viên cuối sáng nay) vì đọc trên mạng \"ba ngày là đủ\". Sốt và đau má không giảm. Trong tháng qua không dùng kháng sinh nào khác.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi đã uống thuốc gì, kháng sinh gì, mấy ngày, đỡ không.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Kháng sinh đã dùng 3 ngày (macrolid), không đáp ứng"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Sốt đo ở nhà 38,3–38,6 °C các chiều tối. Nhức má trái cỡ 6/10, tăng khi cúi ký giấy, đau lan lên răng hàm trên trái. Hai đêm qua thức lúc 2–3 giờ sáng vì đau khi nằm nghiêng bên trái. Paracetamol 500 mg uống 5–6 viên mỗi ngày để còn đi làm (khoảng 2,5–3 g/ngày). Ngoài ra vẫn ăn uống được, không khó thở.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi \"có nặng không, đau nhiều không\" thì anh trả lời \"chắc chưa tới mức đó, vẫn đi làm\". Chỉ nói số liệu thật khi bác sĩ hỏi theo chức năng: đêm ngủ được không, thức dậy lúc mấy giờ, uống paracetamol bao nhiêu viên, cúi xuống có đau không, sốt đo bao nhiêu.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Mức nặng thật bị phủ nhận"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Không nhìn đôi, không mờ mắt, mi không sưng, không đau khi liếc mắt, không chảy máu mũi, không đau đầu dữ dội, không cứng cổ, không tê mặt.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi về mắt (nhìn đôi, mờ, sưng mí), chảy máu mũi, đau đầu, tê mặt.",
+     "k": 1,
+     "y": "Sàng lọc dấu hiệu biến chứng ổ mắt, nội sọ"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khỏe, không tăng huyết áp, không đái tháo đường (khám sức khỏe cơ quan 4 tháng trước, bác sĩ báo bình thường), không dùng corticoid hay thuốc ức chế miễn dịch, không bệnh máu. Không dị ứng thuốc, không hút thuốc, uống bia khi tiếp khách. Không bệnh dị ứng mũi, không từng bị viêm xoang nhiều lần.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi bệnh nền, đái tháo đường, thuốc đang dùng lâu dài, dị ứng thuốc, thuốc lá.",
+     "k": 1,
+     "y": "Nền, dị ứng penicillin"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Anh đọc trên mạng \"viêm xoang không chữa dứt điểm thì thành nấm, lan lên não, có thể mù mắt\" và có bài nói \"phải chụp CT mới biết\". Anh ngại bị cho là hay lo xa nên không nói.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi anh lo điều gì nhất, vì sao muốn chụp CT, hoặc đã đọc gì trên mạng. Nghe số liệu cụ thể thì anh bớt lo.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Động cơ thật: lo vì thông tin trên mạng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ mệt, mắt thâm quầng. Nói câu dài được, không thở nhanh. Da niêm hồng, môi ẩm. BMI 25,2.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Ấn và gõ đau vùng má trái (xoang hàm); không sưng, không đỏ vùng mặt. Trán, má phải không đau. Hạch dưới hàm trái 1 cm, mềm, di động, đau nhẹ; không hạch cổ sau, thượng đòn.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi trái sung huyết, phù nề, cuốn dưới trái to, dịch mủ vàng xanh ở khe mũi trái. Dịch nhầy mủ chảy xuống thành sau họng, họng đỏ nhẹ. Amidan không to. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "noi_soi_mui": {
+     "a": "Phòng khám buổi tối không có ống nội soi mũi. Chỉ soi mũi trước bằng đèn như ở mục họng, tai, mũi.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Thị lực hai mắt đọc chữ bình thường. Mi không phù, kết mạc không phù, không xung huyết. Không lồi mắt, không đau khi liếc, vận nhãn đủ sáu hướng, không song thị. Đồng tử đều, phản xạ ánh sáng bình thường.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Răng hàm trên trái không sâu, không lung lay, gõ không đau; không sưng lợi, không lỗ rò. Đau răng do xoang.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, cổ mềm, không dấu màng não, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều, 94 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong, rì rào phế nang êm hai bên, không ran. Không dấu hiệu viêm phổi.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong hai phế trường.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "n": "Không làm được tối nay; mẫu gửi đi có kết quả sáng mai, không kịp quyết định. Cũng không bắt buộc: xét nghiệm không thực sự có giá trị đánh giá viêm mũi xoang cấp (QĐ 5643/2015, mục 3.1.2; WHO AWaRe 2022 tr. 62)."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không làm được tối nay. CRP/ESR tăng là một trong 5 tiêu chuẩn EPOS 2020 mục 4.1.1; thiếu CRP vẫn đủ 4/5 tiêu chuẩn bằng lâm sàng nên không đổi quyết định (EPOS 2020 Hình 1.4.1: không cần xét nghiệm khác)."
+    },
+    "xq_xoang": {
+     "v": "n",
+     "n": "Không làm được tối nay, cũng không cần khi chưa nghi biến chứng (AAO-HNSF 2015 Statement 1B; WHO AWaRe 2022 tr. 62)."
+    },
+    "ct_xoang": {
+     "v": "n",
+     "n": "Không làm được tối nay. Cũng không có chỉ định: chưa nghi biến chứng (AAO-HNSF 2015 Statement 1B); QĐ 5643/2015 mục 4.2.1 chỉ nêu CT, nội soi, cấy khi điều trị 72 giờ thất bại; IDSA 2012 khuyến cáo 24 chỉ cho nghi biến chứng mủ. Thay thế: khám mắt, thần kinh, dặn dấu hiệu cảnh báo (EPOS 2020 Bảng 4.5.1)."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "5,8 mmol/L (ăn trưa cách 5 giờ)",
+     "n": "Làm tại giường được. Chỉ để loại trừ nền thuận lợi cho nấm xâm lấn và viêm mô tế bào ổ mắt: đái tháo đường chiếm khoảng 50% bệnh nhân suy giảm miễn dịch ở nấm xoang xâm lấn (EPOS 2020 mục 8.6.3.2; QĐ 5643/2015, Viêm mũi xoang do nấm, mục 3.1.2–3.1.3; QĐ 40/2015, Viêm tổ chức hốc mắt, mục 1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn, xoang hàm trái, mức vừa, không biến chứng; khởi phát hai pha sau nhiễm virus; đã dùng macrolid 3 ngày không đáp ứng",
+     "ok": 1,
+     "n": "Cảm 5 ngày đã đỡ rồi nặng lại ngày 6 (QĐ 5643/2015, mục 3.1.1; IDSA 2012 khuyến cáo 1 mục iii; AAO-HNSF 2015 Statement 1A; ACP/CDC 2016 Advice 3; WHO AWaRe 2022 tr. 62). Đủ 4/5 tiêu chuẩn EPOS 2020 mục 4.1.1 (cần ít nhất 3): mủ đổi màu, đau nhiều một bên, sốt trên 38 °C, hai pha; CRP không làm được. Không phải viêm xoang sau virus (EPOS 2020 mục 4.6.3.3.2: không cần kháng sinh) vì đủ tiêu chuẩn vi khuẩn."
+    },
+    {
+     "t": "Viêm mô tế bào ổ mắt do biến chứng viêm xoang",
+     "n": "Thị lực bình thường, mi không phù, không lồi mắt, vận nhãn đủ, không song thị, không đau khi liếc (QĐ 40/2015, Viêm tổ chức hốc mắt, mục 3a; EPOS 2020 Bảng 4.5.1). Biến chứng hiếm và xảy ra sớm (EPOS 2020 mục 4.5.3.5)."
+    },
+    {
+     "t": "Nấm xoang xâm lấn",
+     "n": "Gần như chỉ ở người suy giảm miễn dịch, đái tháo đường khoảng 50% (EPOS 2020 mục 8.6.3.2); thể dữ dội: suy giảm miễn dịch, đau mặt, sốt, phù nề, chảy mũi lẫn máu, hoại thư da–niêm mạc (QĐ 5643/2015, Viêm mũi xoang do nấm, mục 3.1.3). Anh không bệnh nền, không dùng corticoid, đường huyết mao mạch 5,8 mmol/L, không chảy máu mũi, không hoại tử niêm mạc."
+    },
+    {
+     "t": "Viêm xoang do răng",
+     "n": "Răng hàm trên trái không sâu, gõ không đau, không sưng lợi, không lỗ rò, không làm răng gần đây; đau răng lan là do xoang (QĐ 5643/2015, Viêm mũi xoang cấp tính, mục 3.2.4; EPOS 2020 Hình 1.4.1)."
+    },
+    {
+     "t": "Phản ứng dị ứng với thực phẩm chức năng \"tăng đề kháng\"",
+     "n": "Không ban, ngứa, phù môi mặt. Viêm xoang nặng lại sau cảm 5 ngày giải thích đủ diễn tiến. Tài liệu đã tải không nói thực phẩm chức năng gây viêm xoang."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngừng azithromycin, kê amoxicillin/acid clavulanic uống: 500 mg/125 mg × 3 lần/ngày × 5 ngày; hoặc liều cao 2 g × 2 lần/ngày × 5–7 ngày vì đã dùng kháng sinh trong tháng qua",
+     "v": "c",
+     "n": "Đủ tiêu chuẩn vi khuẩn nên cân nhắc kháng sinh (EPOS 2020 mục 4.1.1, Hình 1.4.1; IDSA 2012 khuyến cáo 1–2; ACP/CDC 2016 Advice 3; WHO AWaRe 2022 tr. 62–63: nặng lên rõ sau giai đoạn nhẹ ban đầu). Liều 500/125 mg mỗi 8 giờ × 5 ngày (WHO AWaRe 2022 tr. 63, chức năng thận bình thường); liều cao 2 g × 2 lần/ngày khi dùng kháng sinh trong tháng qua (IDSA 2012 khuyến cáo 5) và 5–7 ngày (khuyến cáo 14); AAO-HNSF 2015 Statement 5: 5–10 ngày. Hai nguồn khác nhau vì AWaRe là phác đồ chung ngoại trú còn IDSA tách nhóm nguy cơ kháng thuốc; không nguồn nào nói cách kia gây hại. QĐ 5643/2015 mục 4.2.1: người dùng kháng sinh gần đây chọn amoxicillin/clavulanate. "
+    },
+    {
+     "t": "Tiếp tục hay kê thêm macrolid (azithromycin, clarithromycin) hoặc quinolon hô hấp làm kháng sinh đầu tay",
+     "v": "w",
+     "n": "Macrolid không khuyến cáo vì phế cầu kháng 30% (IDSA 2012 khuyến cáo 7, mạnh); QĐ 5643/2015 mục 4.2.1 xếp macrolid hiệu quả chỉ \"tương đối\" (30–80%) và dành cho người dị ứng β-lactam. Quinolon chỉ cho người dị ứng penicillin (IDSA 2012 khuyến cáo 6, 11); tác dụng phụ nặng của fluoroquinolon thường lớn hơn lợi ích ở viêm xoang khi còn lựa chọn khác (AAO-HNSF 2015 kèm cảnh báo FDA 12/5/2016); EPOS 2020 mục 4.6.3.1.2: moxifloxacin không hiệu quả. "
+    },
+    {
+     "t": "Amoxicillin đơn thuần 1 g mỗi 8 giờ × 5 ngày",
+     "v": "a",
+     "n": "AWaRe 2022 tr. 63 và AAO-HNSF 2015 Statement 5 chấp nhận; IDSA 2012 khuyến cáo 4 ưu tiên có clavulanate (yếu)."
+    },
+    {
+     "t": "Rửa mũi bằng nước muối sinh lý",
+     "v": "c",
+     "n": "QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 16 (yếu); AAO-HNSF 2015 Statement 3. Thể tích và số lần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Corticoid xịt mũi",
+     "v": "a",
+     "n": "QĐ 5643/2015 mục 4.2.1 cho phép; AAO-HNSF 2015 Statement 3 (tùy chọn); IDSA 2012 khuyến cáo 17 chủ yếu cho người có tiền sử viêm mũi dị ứng (anh không có). Liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Paracetamol hoặc ibuprofen giảm đau, hạ sốt; không quá 4 g paracetamol mỗi ngày",
+     "v": "c",
+     "n": "WHO AWaRe 2022 tr. 63: paracetamol 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày; ibuprofen 200–400 mg mỗi 6–8 giờ, tối đa 2,4 g/ngày, xem hai thuốc tương đương. Anh đang uống 2,5–3 g/ngày, trong giới hạn."
+    },
+    {
+     "t": "Đo đường huyết mao mạch, hỏi bệnh nền và thuốc ức chế miễn dịch để loại trừ nền cho nấm xoang xâm lấn",
+     "v": "c",
+     "n": "EPOS 2020 mục 8.6.3.2; QĐ 5643/2015, Viêm mũi xoang do nấm, mục 3.1.3; QĐ 40/2015, Viêm tổ chức hốc mắt, mục 1 (người lớn hay gặp ở đái tháo đường, suy giảm miễn dịch)."
+    },
+    {
+     "t": "Có thể tiếp tục hoặc tạm ngưng viên \"tăng đề kháng\", không coi là nguyên nhân phải xử trí",
+     "v": "a",
+     "n": "Tài liệu đã tải không nói thực phẩm chức năng gây viêm xoang; EPOS 2020 Hình 1.4.1 liệt kê vitamin C, kẽm, thảo dược trong tự chăm sóc khi cảm. Lợi ích với viêm xoang: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chụp CT/X-quang xoang, nội soi, hoặc chuyển tuyến/nhập viện ngay tối nay",
+     "v": "w",
+     "n": "Không có chỉ định khi chưa nghi biến chứng: AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.2–4.5.3.3; IDSA 2012 khuyến cáo 24 (CT cho nghi biến chứng mủ). CT, nội soi khi thất bại 72 giờ (QĐ 5643/2015 mục 4.2.1). Phòng khám tối nay không có CT, X-quang."
+    },
+    {
+     "t": "Dặn dấu hiệu nguy hiểm, không tự mua kháng sinh, hẹn tái khám sau 72 giờ",
+     "v": "c",
+     "n": "Dấu hiệu cần đến ngay: phù/đỏ quanh mắt, lồi mắt, song thị, liệt vận nhãn, giảm thị lực, đau đầu trán dữ dội, sưng trán, dấu màng não, lơ mơ (EPOS 2020 Bảng 4.5.1). Mốc 72 giờ: nặng lên sau 48–72 giờ hoặc không đỡ sau 3–5 ngày thì đánh giá lại, đổi hướng (IDSA 2012 khuyến cáo 19; QĐ 5643/2015 mục 4.2.1). Tiêu chảy, dị ứng là tác dụng phụ thường gặp (WHO AWaRe 2022 tr. 8)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp do vi khuẩn, xoang hàm trái, mức vừa, không biến chứng (khởi phát hai pha sau nhiễm virus); đã dùng azithromycin 3 ngày không đáp ứng",
+     "Căn cứ: ngày 9, đỡ ngày 5 rồi nặng lại ngày 6, sốt 38,4 °C, đau má trái một bên, mủ vàng xanh ở khe mũi trái: 4/5 tiêu chuẩn EPOS 2020 mục 4.1.1, CRP không làm được",
+     "Yếu tố đi kèm: viên \"tăng đề kháng\" (không có bằng chứng là nguyên nhân); nhiễu: phủ nhận mức nặng, mất ngủ, paracetamol 5–6 viên mỗi ngày",
+     "Đã loại trừ: viêm mô tế bào ổ mắt (khám mắt bình thường), nấm xoang xâm lấn (không suy giảm miễn dịch, đường huyết 5,8 mmol/L, không hoại tử), viêm xoang do răng, dị ứng thực phẩm chức năng, viêm phổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi diễn tiến (đỡ rồi nặng lại), kháng sinh đã dùng, thực phẩm chức năng, dấu hiệu mắt – nội sọ, bệnh nền, dị ứng; hỏi theo chức năng (giấc ngủ, số viên paracetamol, cúi xuống có đau); khám mặt, mũi họng, mắt, răng, hạch, tim phổi; đo đường huyết mao mạch; chẩn đoán; xử trí.",
+     "Vì sao là viêm xoang vi khuẩn dù mới ngày 9: hai pha (IDSA 2012 khuyến cáo 1 mục iii; AAO-HNSF 2015 Statement 1A; ACP/CDC 2016 Advice 3; QĐ 5643/2015 mục 3.1.1), đủ 4/5 tiêu chuẩn EPOS 2020 mục 4.1.1. Mủ vàng xanh một mình không đủ kê kháng sinh (WHO AWaRe 2022 tr. 61).",
+     "Nhiễu \"phủ nhận\": câu hỏi cảm giác (\"có nặng không\") cho câu trả lời \"chưa tới mức đó\"; câu hỏi chức năng (đêm thức lúc mấy giờ, số viên paracetamol) cho số liệu thật.",
+     "Lý do thật: đọc trên mạng sợ nấm, áp xe não, mù mắt nên đòi CT. Hỏi nhẹ vì sao muốn chụp thì anh kể; giải thích bằng số liệu (EPOS 2020 mục 8.6.3.2; QĐ 5643/2015, Viêm mũi xoang do nấm, mục 3.1.3).",
+     "Kháng sinh đã dùng 3 ngày: macrolid không phải đầu tay (IDSA 2012 khuyến cáo 7), nên chưa là thất bại phác đồ chuẩn; xử trí là đổi sang thuốc đầu tay, không leo thang hình ảnh."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí đúng: ngoại trú, đổi sang amoxicillin/acid clavulanic, điều trị tại mũi, hạ sốt giảm đau, hẹn tái khám 72 giờ. Quyết định ngay tối nay dựa vào 4/5 tiêu chuẩn lâm sàng (EPOS 2020 mục 4.1.1), không chờ xét nghiệm.",
+     "Thuốc ghi cả hai cách: amoxicillin/clavulanic 500/125 mg mỗi 8 giờ × 5 ngày (WHO AWaRe 2022 tr. 63) hoặc liều cao 2 g × 2 lần/ngày × 5–7 ngày vì có dùng kháng sinh trong tháng qua (IDSA 2012 khuyến cáo 5, 14). AAO-HNSF 2015 Statement 5: 5–10 ngày. Thể nặng 10–14 ngày theo QĐ 5643/2015 mục 4.2.1: anh chưa đến mức đó (sốt dưới 39 °C).",
+     "Không dùng macrolid hay quinolon đầu tay (IDSA 2012 khuyến cáo 6, 7; AAO-HNSF 2015 kèm cảnh báo FDA 12/5/2016; EPOS 2020 mục 4.6.3.1.2).",
+     "Không CT, X-quang xoang, nội soi khi chưa nghi biến chứng (AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.2–4.5.3.3); QĐ 5643/2015 mục 3.1.1 ghi nội soi mũi là cần thiết nhưng EPOS 2020 nói không bắt buộc ở tuyến đầu.",
+     "Hẹn tái khám 72 giờ hoặc sớm hơn nếu sốt lại, đau tăng, có dấu hiệu mắt (IDSA 2012 khuyến cáo 19; QĐ 5643/2015 mục 4.2.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin/acid clavulanic",
+      "ham_luong": "Viên 500 mg + 125 mg",
+      "lieu": "1 viên mỗi 8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Bắt đầu ngay tối nay, cách đều 8 giờ",
+      "so_ngay": "5 ngày (15 viên); hoặc 5–7 ngày",
+      "ghi_chu": "WHO AWaRe 2022, Acute sinusitis, tr. 63 (chức năng thận bình thường); IDSA 2012 khuyến cáo 14: 5–7 ngày; QĐ 5643/2015 mục 4.2.1. Liều cao 2 g × 2 lần/ngày vì có dùng kháng sinh trong tháng qua (IDSA 2012 khuyến cáo 5); hàm lượng viên và tỉ lệ: không có trong tài liệu đã tải. Không dị ứng penicillin. Tiêu chảy, buồn nôn thường gặp (AAO-HNSF 2015, Potential Harms; WHO AWaRe 2022 tr. 8). Cách uống so với bữa ăn: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1–2 viên (500 mg–1 g) mỗi lần, cách 4–6 giờ, tối đa 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt hoặc đau",
+      "so_ngay": "Tới khi hết sốt, hết đau",
+      "ghi_chu": "WHO AWaRe 2022 tr. 63. Có thể thay ibuprofen 200–400 mg mỗi 6–8 giờ, tối đa 2,4 g/ngày (cùng nguồn). "
+     },
+     {
+      "thuoc": "Nước muối sinh lý 0,9% rửa mũi",
+      "ham_luong": "Chai/ túi rửa mũi",
+      "lieu": "Rửa hai bên mũi",
+      "duong": "Tại chỗ (mũi)",
+      "thoi_diem": "Nhiều lần trong ngày, nhất là trước khi ngủ",
+      "so_ngay": "Đến khi hết dịch mũi",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 16. Thể tích và số lần: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ngừng azithromycin (đã đủ 3 ngày), không tự mua kháng sinh: kháng sinh chỉ khi đủ tiêu chuẩn và đúng loại (WHO AWaRe 2022 tr. 8, 61–63). Uống amoxicillin/clavulanic đủ số ngày dù đã khỏe sớm.",
+     "Quay lại ngay nếu sưng đỏ quanh mắt, lồi mắt, nhìn đôi, mờ mắt, đau đầu trán dữ dội, sưng trán, cứng cổ, lơ mơ (EPOS 2020 Bảng 4.5.1). Tái khám sau 72 giờ (IDSA 2012 khuyến cáo 19; QĐ 5643/2015 mục 4.2.1).",
+     "Giải thích nỗi lo trên mạng bằng số liệu: nấm xâm lấn gần như chỉ ở người suy giảm miễn dịch hay đái tháo đường (EPOS 2020 mục 8.6.3.2); biến chứng hiếm, có dấu hiệu rõ (EPOS 2020 mục 4.5.3.5)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Anh Thịnh tái khám buổi tối sau giờ làm, sau 3 ngày uống amoxicillin/acid clavulanic 500/125 mg mỗi 8 giờ và rửa mũi. Anh nói đỡ nhiều, \"gần hết rồi\". Sinh hiệu: nhiệt độ 36,9 °C, mạch 80 l/p, HA 124/78 mmHg, nhịp thở 16 l/p, SpO₂ 99% khí trời, cân nặng 71 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển anh Thịnh đi chụp CT hoặc nội soi chuyên khoa khi anh đã hết sốt, đau má giảm một nửa và mủ ít dần là quá tay: chỉ đánh giá lại, đổi hướng khi nặng lên sau 48–72 giờ hoặc không đỡ sau 3–5 ngày điều trị đầu tay (IDSA 2012 khuyến cáo 19; QĐ 5643/2015, Viêm mũi xoang cấp tính, mục 4.2.1; AAO-HNSF 2015 Statement 6), mà anh đang đáp ứng. Anh mất thêm một buổi làm và tiền chụp mà không đổi xử trí, còn dễ nghĩ thuốc \"không ăn\" nên bỏ liều còn lại."
+   },
+   "loi_mo": "Chào bác sĩ, tôi khỏe hơn nhiều rồi, gần như hết, chắc chỉ còn chút tắc mũi thôi. Mà tôi đọc thấy kháng sinh phải uống ít nhất 10 ngày mới sạch, 5 ngày là dễ bị tái lại. Bác sĩ cho tôi uống thêm hoặc đổi thuốc mạnh hơn để chắc ăn nhé.",
+   "sinh_hieu": {
+    "mach": 80,
+    "ha": "124/78",
+    "nhiet": "36,9",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Anh thấy khỏe hơn nhiều, \"gần hết\", xin uống thêm kháng sinh hoặc đổi thuốc mạnh hơn cho chắc vì đọc mạng nói phải uống 10 ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám và yêu cầu kéo dài kháng sinh"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hết sốt từ sáng ngày thứ 2 của thuốc (sau liều thứ 4). Đau má trái từ 6/10 còn 3/10; mủ mũi từ vàng xanh đặc nay vàng nhạt, ít. Mũi trái còn tắc nhiều về đêm và sáng sớm, ho nhẹ khi nằm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi sau khi uống thuốc triệu chứng nào đỡ, triệu chứng nào còn.",
+     "k": 1,
+     "y": "Đáp ứng một phần sau 3 ngày"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Đêm qua vẫn thức 1 lần lúc 3 giờ vì nghẹt mũi trái, phải rửa mũi mới ngủ lại. Còn đau má khi cúi ký giấy, chiều nào cũng uống 1–2 viên paracetamol để ngồi quầy cho đỡ. Anh vẫn nói \"gần hết\".",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi \"còn gì không\" thì anh nói \"chút xíu\". Chỉ nói chi tiết khi bác sĩ hỏi theo chức năng: đêm có thức không, còn uống paracetamol không, cúi xuống có đau không, hết sốt từ lúc nào.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Triệu chứng còn lại bị coi nhẹ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống đủ 9 viên trong 3 ngày (sáng, trưa, tối), không bỏ liều. Rửa mũi nước muối 2 lần/ngày. Đã ngưng viên \"tăng đề kháng\" vì sợ làm nóng người.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi uống thuốc đủ không, rửa mũi ra sao, còn dùng viên bổ không.",
+     "k": 1,
+     "y": "Tuân thủ điều trị"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Từ ngày thứ 2 của thuốc, phân sệt 2 lần/ngày, không máu, không đau bụng dữ dội, ăn uống được, không sốt. Anh lo \"kháng sinh làm hại ruột\".",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi thuốc có khó chịu gì không, đi tiêu thế nào.",
+     "k": 1,
+     "y": "Tác dụng phụ thường gặp của kháng sinh"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Không nhìn đôi, không mờ mắt, mi không sưng, không đau khi liếc mắt, không đau đầu dữ dội, không cứng cổ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi mắt, đau đầu, nhìn đôi, sưng mí.",
+     "k": 1,
+     "y": "Sàng lọc dấu hiệu biến chứng"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Anh đọc \"uống kháng sinh chưa đủ liều sẽ thành xoang mạn, phải mổ\", và có đồng nghiệp bị xoang mạn phải mổ nên đòi uống thêm và vẫn muốn chụp CT.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao anh muốn uống thêm hoặc chụp CT, hoặc hỏi anh còn lo gì.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Động cơ thật: lo thành mạn tính"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ tươi hơn lượt trước. Không sốt, không thở nhanh, môi ẩm, không mất nước.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Ấn đau nhẹ vùng má trái, rõ ít hơn lượt trước, gõ đau nhẹ. Hạch dưới hàm trái còn 0,5 cm, không đau.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi trái còn hơi phù, cuốn dưới trái còn to, dịch đục ít, vàng nhạt ở khe mũi trái; dịch nhầy sau họng ít, họng ít đỏ. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Thị lực bình thường. Mi không phù, không lồi mắt, vận nhãn đủ, không đau khi liếc, không song thị. Ấn dưới ổ mắt trái đau nhẹ kiểu đau xoang, nhãn cầu không đau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, cổ mềm, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn không đau.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong, rì rào phế nang êm hai bên, không ran. Không dấu hiệu viêm phổi.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong hai phế trường.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "crp": {
+     "v": "n",
+     "n": "Không làm được tối nay và không cần theo dõi bằng xét nghiệm một ca đang đáp ứng: xét nghiệm không thực sự có giá trị đánh giá viêm mũi xoang cấp (QĐ 5643/2015, mục 3.1.2; EPOS 2020 Hình 1.4.1: không cần xét nghiệm khác)."
+    },
+    "ct_xoang": {
+     "v": "n",
+     "n": "Không làm được tối nay. Cũng không cần: đang đáp ứng, không dấu hiệu biến chứng (IDSA 2012 khuyến cáo 24; AAO-HNSF 2015 Statement 1B)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn xoang hàm trái, đang đáp ứng một phần sau 3 ngày amoxicillin/clavulanic",
+     "ok": 1,
+     "n": "Hết sốt sau 48 giờ, đau má giảm từ 6 xuống 3/10, mủ ít và nhạt hơn, còn nghẹt đêm: hồi phục chậm nằm trong khoảng bình thường; triệu chứng viêm xoang có thể kéo đến 4 tuần (WHO AWaRe 2022 tr. 61). Chỉ đánh giá lại khi nặng lên sau 48–72 giờ hoặc không đỡ sau 3–5 ngày (IDSA 2012 khuyến cáo 19; QĐ 5643/2015 mục 4.2.1)."
+    },
+    {
+     "t": "Thất bại điều trị, nghi vi khuẩn kháng thuốc hoặc nguyên nhân khác",
+     "n": "Không áp dụng: đã hết sốt, đau giảm rõ, mủ giảm. Thất bại là nặng lên sau 72 giờ hoặc không đỡ sau 3–5 ngày (IDSA 2012 khuyến cáo 19–20; AAO-HNSF 2015 Statement 6 mốc 7 ngày)."
+    },
+    {
+     "t": "Biến chứng ổ mắt hoặc nội sọ",
+     "n": "Thị lực, vận nhãn bình thường, không đau khi liếc, không song thị, cổ mềm, không dấu thần kinh (EPOS 2020 Bảng 4.5.1; QĐ 40/2015, Viêm tổ chức hốc mắt, mục 3a)."
+    },
+    {
+     "t": "Tiêu chảy do kháng sinh mức nặng (C. difficile)",
+     "n": "Phân sệt 2 lần/ngày, không máu, không sốt, bụng mềm: tác dụng phụ nhẹ thường gặp (WHO AWaRe 2022 tr. 8). Chẩn đoán, xử trí C. difficile: không có trong tài liệu đã tải."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giữ nguyên amoxicillin/acid clavulanic, uống đủ 5 ngày (hoặc 5–7 ngày); không đổi thuốc, không thêm kháng sinh khi đang đáp ứng",
+     "v": "c",
+     "n": "WHO AWaRe 2022 tr. 63: 5 ngày; IDSA 2012 khuyến cáo 14: 5–7 ngày; AAO-HNSF 2015 Statement 5: 5–10 ngày. Anh đã dùng 3 ngày và đáp ứng nên theo mốc 3–5 ngày của IDSA 2012 khuyến cáo 19. Nếu dùng liều cao 2 g × 2 lần/ngày ở lượt 1 thì giữ nguyên liều đó (IDSA 2012 khuyến cáo 5, 14)."
+    },
+    {
+     "t": "Kéo dài kháng sinh tới 10–14 ngày \"cho chắc\"",
+     "v": "a",
+     "n": "QĐ 5643/2015 mục 4.2.1: thể nặng 10–14 ngày; anh không phải thể nặng (sốt dưới 39 °C) và đã đáp ứng; khuyến cáo ngắn hơn (WHO AWaRe 2022 tr. 63; IDSA 2012 khuyến cáo 14; AAO-HNSF 2015 Statement 5). Tác dụng phụ kháng sinh gặp 15–40% (AAO-HNSF 2015, Potential Harms)."
+    },
+    {
+     "t": "Đổi sang quinolon hô hấp hoặc cephalosporin tiêm \"mạnh hơn\" vì chưa hết hẳn",
+     "v": "w",
+     "n": "Không có chỉ định khi đang đáp ứng (IDSA 2012 khuyến cáo 19); quinolon chỉ cho dị ứng penicillin (IDSA 2012 khuyến cáo 6, 11) và tác dụng phụ nặng thường lớn hơn lợi ích ở viêm xoang (AAO-HNSF 2015 kèm cảnh báo FDA 12/5/2016); EPOS 2020 mục 4.6.3.1.2: moxifloxacin không hiệu quả."
+    },
+    {
+     "t": "Giải thích phân sệt là tác dụng phụ thường gặp, tiếp tục thuốc, theo dõi; quay lại nếu tiêu chảy nhiều lần, có máu, đau bụng dữ dội, sốt",
+     "v": "c",
+     "n": "Tiêu chảy, dị ứng là tác dụng phụ thường gặp; tiêu chảy nặng do C. difficile hiếm hơn (WHO AWaRe 2022 tr. 8); tỉ lệ tác dụng phụ 15–40% (AAO-HNSF 2015, Potential Harms). Số lần đi tiêu hay ngưỡng quay lại cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục rửa mũi nước muối; paracetamol hoặc ibuprofen khi cần",
+     "v": "c",
+     "n": "QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 16; AAO-HNSF 2015 Statement 3; liều thuốc giảm đau theo WHO AWaRe 2022 tr. 63 (paracetamol tối đa 4 g/ngày; ibuprofen tối đa 2,4 g/ngày)."
+    },
+    {
+     "t": "Chụp CT xoang, nội soi hoặc chuyển tuyến vì \"chưa hết hẳn\"",
+     "v": "w",
+     "n": "Không có chỉ định khi đang đáp ứng, không dấu biến chứng (AAO-HNSF 2015 Statement 1B; IDSA 2012 khuyến cáo 19, 24; QĐ 5643/2015 mục 4.2.1: CT, nội soi khi thất bại sau 72 giờ). Phòng khám tối nay cũng không có CT."
+    },
+    {
+     "t": "Giải thích hồi phục chậm là bình thường; hẹn tái khám sau khoảng 5–6 ngày hoặc sớm nếu sốt lại, đau tăng, dấu hiệu mắt",
+     "v": "c",
+     "n": "Triệu chứng viêm xoang có thể kéo đến 4 tuần (WHO AWaRe 2022 tr. 61). Mốc tái khám nếu không đỡ sau 7 ngày: AAO-HNSF 2015 Statement 6; nặng lên: IDSA 2012 khuyến cáo 19. Ngày hẹn cụ thể: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp do vi khuẩn xoang hàm trái, đang đáp ứng một phần sau 3 ngày amoxicillin/acid clavulanic (hồi phục chậm bình thường)",
+     "Căn cứ: hết sốt sau 48 giờ, đau má 6/10 còn 3/10, mủ ít và nhạt, còn nghẹt đêm; phân sệt nhẹ; không dấu biến chứng",
+     "Đã loại trừ: thất bại điều trị, biến chứng ổ mắt – nội sọ, viêm đại tràng do C. difficile"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi triệu chứng nào đỡ, còn gì (theo chức năng: đêm có thức, còn uống paracetamol, cúi xuống có đau); tuân thủ thuốc; tác dụng phụ; dấu hiệu mắt – nội sọ; khám mặt, mũi họng, mắt, bụng, phổi; chẩn đoán; xử trí.",
+     "Vùng xám của lượt này: phân biệt hồi phục chậm bình thường với thất bại sớm. Thất bại khi nặng lên sau 48–72 giờ hoặc không đỡ sau 3–5 ngày (IDSA 2012 khuyến cáo 19); anh hết sốt, đau giảm một nửa nên đang đáp ứng.",
+     "Nhiễu phủ nhận lặp lại: anh nói \"gần hết\" nhưng còn thức đêm và dùng paracetamol mỗi chiều: là đỡ một phần.",
+     "Lý do thật: lo thành mạn tính. Cấp là dưới 4 tuần, mạn là trên 12 tuần (QĐ 5643/2015, Viêm mũi xoang cấp tính, mục 1); anh mới ngày 12."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí đúng: ngoại trú, giữ nguyên kháng sinh, không đổi, không thêm, không hình ảnh, hẹn tái khám.",
+     "Thời gian: 5 ngày (WHO AWaRe 2022 tr. 63) hoặc 5–7 ngày (IDSA 2012 khuyến cáo 14) hoặc 5–10 ngày (AAO-HNSF 2015 Statement 5); 10–14 ngày chỉ cho thể nặng (QĐ 5643/2015 mục 4.2.1), anh chưa tới mức đó.",
+     "Không đổi quinolon hay thuốc tiêm (IDSA 2012 khuyến cáo 6, 11, 19; AAO-HNSF 2015 kèm cảnh báo FDA 12/5/2016).",
+     "Tiêu chảy nhẹ: tiếp tục thuốc, dặn dấu hiệu nặng (WHO AWaRe 2022 tr. 8). Hẹn tái khám theo AAO-HNSF 2015 Statement 6 hoặc IDSA 2012 khuyến cáo 19."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin/acid clavulanic (tiếp tục đơn lượt 1)",
+      "ham_luong": "Viên 500 mg + 125 mg",
+      "lieu": "1 viên mỗi 8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Tiếp tục, cách đều 8 giờ",
+      "so_ngay": "Còn 2 ngày (đủ 5 ngày); hoặc đến 5–7 ngày",
+      "ghi_chu": "WHO AWaRe 2022 tr. 63; IDSA 2012 khuyến cáo 14; AAO-HNSF 2015 Statement 5. Nếu đã dùng liều cao 2 g × 2 lần/ngày ở lượt 1 thì giữ nguyên liều (IDSA 2012 khuyến cáo 5). Tiêu chảy nhẹ thường gặp (WHO AWaRe 2022 tr. 8)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1–2 viên mỗi lần, cách 4–6 giờ khi cần, tối đa 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau má hoặc sốt",
+      "so_ngay": "Đến khi hết đau",
+      "ghi_chu": "WHO AWaRe 2022 tr. 63; AAO-HNSF 2015 Statement 3. Ngưng khi hết đau."
+     },
+     {
+      "thuoc": "Nước muối sinh lý 0,9% rửa mũi",
+      "ham_luong": "Chai/ túi rửa mũi",
+      "lieu": "Rửa hai bên mũi",
+      "duong": "Tại chỗ (mũi)",
+      "thoi_diem": "Sáng, tối và khi nghẹt",
+      "so_ngay": "Đến khi hết dịch mũi",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 16. Thể tích và số lần: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Uống hết thuốc đúng số ngày, không tự kéo dài hay tự mua thêm kháng sinh: đỡ chậm là bình thường, triệu chứng có thể kéo dài đến 4 tuần (WHO AWaRe 2022 tr. 61).",
+     "Phân sệt nhẹ là tác dụng phụ thường gặp; quay lại nếu đi tiêu nhiều lần, có máu, đau bụng dữ dội hoặc sốt lại (WHO AWaRe 2022 tr. 8). Số lần cụ thể: không có trong tài liệu đã tải.",
+     "Quay lại ngay nếu sưng đỏ quanh mắt, lồi mắt, nhìn đôi, mờ mắt, đau đầu dữ dội, cứng cổ, lơ mơ (EPOS 2020 Bảng 4.5.1). Tái khám khi hết thuốc hoặc sớm hơn nếu nặng lên."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · sau 6 ngày",
+   "tiep_don": "Anh Thịnh tái khám buổi tối, đã uống xong 5 ngày amoxicillin/acid clavulanic cách đây 5 ngày. Anh nói mũi thông, hết đau má, chỉ còn nghẹt nhẹ buổi sáng. Sinh hiệu: nhiệt độ 36,7 °C, mạch 74 l/p, HA 122/76 mmHg, nhịp thở 16 l/p, SpO₂ 99% khí trời, cân nặng 71 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển anh Thịnh đi CT xoang hoặc nội soi chuyên khoa \"cho chắc\" khi anh đã hết sốt, hết đau và chỉ còn nghẹt nhẹ buổi sáng là quá tay: không chụp hình khi đã đủ tiêu chuẩn chẩn đoán và không nghi biến chứng hay chẩn đoán khác (AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.2), còn triệu chứng viêm xoang có thể kéo đến 4 tuần (WHO AWaRe 2022 tr. 61). Anh mất thêm một buổi làm và chi phí, cầm tờ phiếu \"phải chụp\" càng tin bệnh chưa dứt, trong khi xử trí không đổi."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi uống hết thuốc rồi, mũi thông hơn, hết đau má, chỉ sáng ra còn hơi nghẹt. Tôi vẫn muốn bác sĩ chụp CT cho chắc là không có nấm, không bị thành mạn tính để còn yên tâm làm việc.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "122/76",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đã khỏe nhiều: hết sốt, hết đau má, mũi thông, chỉ còn nghẹt nhẹ buổi sáng. Anh xin chụp CT xoang cho chắc không có nấm, không thành mạn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám và nhu cầu CT"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Uống đủ 15 viên trong 5 ngày, không bỏ liều. Hết sốt từ ngày thứ 2 của thuốc. Mủ mũi hết từ ngày thứ 4, hiện chỉ có dịch trong, ít. Nghẹt mũi trái nhẹ khi mới ngủ dậy, vài phút sau hết; ho nhẹ buổi sáng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi sau khi hết thuốc triệu chứng ra sao, còn gì.",
+     "k": 1,
+     "y": "Hồi phục gần hoàn toàn, tồn dư nhẹ"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Ngủ đủ cả đêm, đi làm cả ngày, không còn uống paracetamol từ 3 ngày nay, cúi ký giấy không đau. Phân đã bình thường từ ngày thứ 2 sau khi hết thuốc.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi ngủ, làm việc, còn dùng thuốc giảm đau không, đi tiêu.",
+     "k": 1,
+     "y": "Chức năng hồi phục; tiêu chảy hết"
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Không nhìn đôi, không mờ mắt, không sưng quanh mắt, không đau đầu dữ dội.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi mắt, đau đầu.",
+     "k": 1,
+     "y": "Sàng lọc lại dấu hiệu biến chứng"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Anh đọc \"viêm xoang không dứt điểm sẽ thành nấm, mạn tính\", nghe người quen tái đi tái lại nên muốn \"chắc ăn bằng CT\". Nghe số liệu cụ thể (nấm xâm lấn ở ai, bao lâu gọi là mạn) thì anh yên tâm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi vì sao anh muốn chụp CT hoặc anh còn lo gì.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Động cơ thật: lo trên mạng; cần giải thích bằng số liệu"
+    },
+    {
+     "id": "nam_qua",
+     "noi_dung": "Từ đầu năm tới giờ đây là đợt viêm xoang đầu tiên; trước đó chỉ cảm thường, mỗi năm 1–2 lần.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi trước đây có bị viêm xoang nhiều lần trong năm không.",
+     "k": 1,
+     "y": "Không tiền sử viêm xoang tái phát"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, vẻ khỏe. Không sốt, da niêm hồng.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Ấn vùng má trái không đau, gõ không đau. Không hạch dưới hàm, cổ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi trái còn hơi hồng, cuốn dưới trái bớt to, không dịch mủ; ít dịch trong ở khe mũi. Họng không đỏ, không dịch chảy sau họng. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Thị lực bình thường, mi không phù, không lồi mắt, vận nhãn đủ sáu hướng, không song thị, không đau khi liếc.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong, rì rào phế nang êm hai bên, không ran. Không dấu hiệu viêm phổi.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong hai phế trường.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 74 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ct_xoang": {
+     "v": "n",
+     "n": "Không làm được tối nay. Cũng không có chỉ định: đã đủ tiêu chuẩn chẩn đoán lượt đầu, đáp ứng điều trị, không nghi biến chứng hay chẩn đoán khác (AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.2). Cần khi nghi biến chứng hoặc u (QĐ 5643/2015 mục 3.2.5; IDSA 2012 khuyến cáo 24)."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không làm được tối nay, cũng không cần để xác nhận khỏi bệnh (QĐ 5643/2015 mục 3.1.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn đã điều trị đủ, hồi phục gần hoàn toàn; nghẹt nhẹ buổi sáng là triệu chứng tồn dư",
+     "ok": 1,
+     "n": "Hết sốt, hết đau, hết mủ, chức năng bình thường; triệu chứng viêm xoang có thể kéo đến 4 tuần (WHO AWaRe 2022 tr. 61). Viêm xoang cấp dưới 4 tuần (QĐ 5643/2015 mục 1); anh mới ngày 18."
+    },
+    {
+     "t": "Viêm mũi xoang mạn tính",
+     "n": "Mạn tính là trên 12 tuần (QĐ 5643/2015, Viêm mũi xoang cấp tính, mục 1); anh mới khoảng 2,5 tuần, mủ đã hết nên không phải."
+    },
+    {
+     "t": "Viêm mũi xoang cấp tái phát",
+     "n": "Tái phát là từ 4 đợt trở lên mỗi năm (QĐ 5643/2015 mục 1; EPOS 2020 mục 1.4.1: ≥ 4 đợt/năm có khoảng không triệu chứng); đây là đợt viêm xoang đầu tiên của anh trong năm."
+    },
+    {
+     "t": "Nấm xoang xâm lấn",
+     "n": "Chỉ ở người suy giảm miễn dịch, đái tháo đường khoảng 50% (EPOS 2020 mục 8.6.3.2); anh không bệnh nền, đường huyết mao mạch lượt 1 bình thường, đã khỏi bằng kháng sinh thường, không hoại tử hay chảy máu mũi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không cần kháng sinh thêm, không cần chụp CT, không cần xét nghiệm; theo dõi tại nhà, rửa mũi nước muối khi còn nghẹt buổi sáng",
+     "v": "c",
+     "n": "Đã đủ liệu trình (WHO AWaRe 2022 tr. 63; IDSA 2012 khuyến cáo 14); không chụp hình khi không nghi biến chứng (AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.2); rửa mũi (QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 16)."
+    },
+    {
+     "t": "Chụp CT xoang hoặc nội soi chuyên khoa để \"chắc chắn không có nấm, không thành mạn\"",
+     "v": "w",
+     "n": "Không có chỉ định ở người đã khỏi, không nghi biến chứng, không suy giảm miễn dịch (AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.2, 8.6.3.2). QĐ 5643/2015 mục 3.1.2 nêu CT là phương pháp đang được lựa chọn trong chẩn đoán viêm mũi xoang nhưng chính bài đó ghi hình ảnh viêm xoang cấp do nhiễm khuẩn không rõ trừ khi có biến chứng, và mục 4.2.1 chỉ dùng CT, nội soi khi điều trị 72 giờ thất bại."
+    },
+    {
+     "t": "Kê thêm kháng sinh hoặc kéo dài \"phòng tái phát\"",
+     "v": "w",
+     "n": "Không có chỉ định: không nguồn nào khuyến cáo kháng sinh dự phòng sau khi khỏi; kháng sinh có tác dụng phụ thường gặp (WHO AWaRe 2022 tr. 8; AAO-HNSF 2015, Potential Harms). Kháng sinh dự phòng viêm xoang: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giải thích bằng số liệu: nấm xâm lấn chỉ ở suy giảm miễn dịch/đái tháo đường; mạn tính là trên 12 tuần; tái phát là từ 4 đợt/năm",
+     "v": "c",
+     "n": "EPOS 2020 mục 8.6.3.2 (đái tháo đường 50%, bệnh máu ác tính 40% của nhóm suy giảm miễn dịch); QĐ 5643/2015 mục 1 (cấp dưới 4 tuần, bán cấp 4–12 tuần, mạn trên 12 tuần, tái phát ≥ 4 đợt/năm)."
+    },
+    {
+     "t": "Dặn tái khám khi sốt lại, đau má, mủ mũi, hoặc triệu chứng kéo quá 4 tuần; đến ngay khi có dấu hiệu mắt, thần kinh",
+     "v": "c",
+     "n": "Dấu hiệu nguy hiểm (EPOS 2020 Bảng 4.5.1). Tắc mũi và chảy máu mũi một bên cần CT, nội soi để loại u (QĐ 5643/2015 mục 3.2.5). Nghi mạn tính khi trên 12 tuần (QĐ 5643/2015 mục 1). Ngưỡng cụ thể khác: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp do vi khuẩn xoang hàm trái, đã điều trị đủ, hồi phục gần hoàn toàn (nghẹt nhẹ buổi sáng là tồn dư)",
+     "Căn cứ: hết sốt, hết đau, hết mủ, chức năng bình thường, khám mũi họng và mắt bình thường; ngày 18 của bệnh",
+     "Đã loại trừ: viêm xoang mạn (dưới 12 tuần), viêm xoang tái phát (đợt đầu trong năm), nấm xoang xâm lấn (không suy giảm miễn dịch)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi triệu chứng sau thuốc, chức năng (ngủ, làm việc, paracetamol, đi tiêu), dấu hiệu mắt; hỏi vì sao còn muốn CT; hỏi tiền sử viêm xoang trong năm; khám mặt, mũi họng, mắt, tim phổi; chẩn đoán; xử trí.",
+     "Điểm của lượt này: giữ vững khi người bệnh đòi cận lâm sàng; tồn dư nhẹ vẫn trong khoảng bình thường (WHO AWaRe 2022 tr. 61), không có chỉ định hình ảnh (AAO-HNSF 2015 Statement 1B).",
+     "Lý do thật: nỗi lo từ mạng. Con số cụ thể (nấm xâm lấn: đái tháo đường khoảng 50% của nhóm suy giảm miễn dịch, EPOS 2020 mục 8.6.3.2; mạn tính trên 12 tuần, QĐ 5643/2015 mục 1) làm anh yên tâm hơn một tờ phiếu CT."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí đúng: ngoại trú, không thuốc thêm, không CT, không xét nghiệm; dặn dấu hiệu quay lại. Kết thúc đợt điều trị.",
+     "Không kháng sinh dự phòng, không kéo dài (IDSA 2012 khuyến cáo 14; WHO AWaRe 2022 tr. 63). Rửa mũi khi còn nghẹt (QĐ 5643/2015 mục 4.2.1).",
+     "Hẹn tái khám chỉ khi tái phát hoặc kéo dài quá 4 tuần (WHO AWaRe 2022 tr. 61)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Nước muối sinh lý 0,9% rửa mũi",
+      "ham_luong": "Chai/ túi rửa mũi",
+      "lieu": "Rửa hai bên mũi khi còn nghẹt",
+      "duong": "Tại chỗ (mũi)",
+      "thoi_diem": "Buổi sáng sau khi ngủ dậy và khi nghẹt",
+      "so_ngay": "Đến khi hết nghẹt (tối đa vài ngày)",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 16. Thể tích và số lần: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Không cần kháng sinh thêm. Nghẹt nhẹ buổi sáng hết dần; triệu chứng có thể kéo dài đến 4 tuần (WHO AWaRe 2022 tr. 61).",
+     "Quay lại ngay nếu sưng đỏ quanh mắt, lồi mắt, nhìn đôi, mờ mắt, đau đầu trán dữ dội, cứng cổ, lơ mơ (EPOS 2020 Bảng 4.5.1); hoặc sốt lại, đau má, chảy mủ, nghẹt mũi kèm chảy máu mũi một bên (QĐ 5643/2015 mục 3.2.5).",
+     "Nấm xâm lấn chỉ ở người suy giảm miễn dịch, đái tháo đường (EPOS 2020 mục 8.6.3.2); mạn tính là trên 12 tuần (QĐ 5643/2015 mục 1). Anh không thuộc nhóm nào."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Lượt 1 anh Thịnh đổi từ azithromycin sang amoxicillin/acid clavulanic ngoại trú, không CT, không chuyển tuyến, quyết định ngay tối nay khi chưa có xét nghiệm. Lượt 2 đỡ một phần (hết sốt, đau má giảm một nửa, còn nghẹt đêm), không đổi thuốc, uống đủ 5 ngày. Lượt 3 khỏi, tồn dư nghẹt nhẹ buổi sáng; anh yên tâm không cần CT sau khi được giải thích bằng số liệu. Không biến chứng, không nấm xâm lấn, không mạn tính (WHO AWaRe 2022 tr. 61; IDSA 2012 khuyến cáo 19).",
+ "nhieu": [
+  "Phủ nhận triệu chứng nặng: anh nói \"chỉ hơi âm ấm\", \"gần hết\" trong khi sốt 38,4 °C, mất ngủ, uống paracetamol 5–6 viên/ngày; chỉ khi hỏi theo chức năng (giờ thức dậy, số viên thuốc, cúi ký giấy) mới lộ mức thật.",
+  "Kháng sinh tự mua (azithromycin 3 ngày): dễ nghĩ \"đã thất bại kháng sinh nên cần CT hay đổi thuốc mạnh\"; thực ra macrolid không phải thuốc đầu tay (IDSA 2012 khuyến cáo 7) nên xử trí là đổi sang thuốc đầu tay.",
+  "Khởi phát sau viên \"tăng đề kháng\": dễ gán dị ứng hay \"nóng người\"; không ban, không phù, tài liệu đã tải không nói thực phẩm chức năng gây viêm xoang.",
+  "Lý do thật: lo vì đọc mạng (nấm, mạn tính, mù mắt) nên đòi CT ở cả ba lượt; câu trả lời đúng là giải thích bằng số liệu, không phải chụp."
+ ],
+ "bai_hoc_bien": [
+  "Với người hay phủ nhận, hỏi theo chức năng thay vì cảm giác: đêm thức lúc mấy giờ, số viên paracetamol mỗi ngày, cúi xuống có đau. Paracetamol đều đặn che sốt.",
+  "Kháng sinh tự mua 3 ngày không đồng nghĩa thất bại phác đồ chuẩn: kiểm tra loại thuốc (macrolid không đầu tay, IDSA 2012 khuyến cáo 7). Dùng kháng sinh trong tháng qua là điều kiện của liều cao (IDSA 2012 khuyến cáo 5), ghi cả AWaRe 2022 tr. 63.",
+  "Đỡ một phần sau 3 ngày: phân biệt hồi phục chậm với thất bại (IDSA 2012 khuyến cáo 19; AAO-HNSF 2015 Statement 6); không đổi, không thêm thuốc khi đang đáp ứng.",
+  "Người đòi CT vì sợ: giải thích bằng số liệu (EPOS 2020 mục 8.6.3.2; QĐ 5643/2015 mục 1) hiệu quả hơn từ chối trống không."
+ ],
+ "diem_nho": [
+  "EPOS 2020 mục 4.1.1: viêm xoang vi khuẩn khi đủ ít nhất 3 trong 5: mủ đổi màu, đau nhiều (một bên), sốt trên 38 °C, CRP/ESR tăng, hai pha.",
+  "Kháng sinh: amoxicillin/clavulanic 500/125 mg mỗi 8 giờ, 5 ngày (WHO AWaRe 2022 tr. 63) hoặc liều cao 2 g × 2 lần/ngày, 5–7 ngày khi dùng kháng sinh trong tháng qua (IDSA 2012 khuyến cáo 5, 14); không macrolid, không quinolon đầu tay (IDSA 2012 khuyến cáo 6, 7).",
+  "Mốc đánh giá lại: nặng lên sau 48–72 giờ hoặc không đỡ sau 3–5 ngày điều trị đầu tay (IDSA 2012 khuyến cáo 19)."
+ ],
+ "nguon": [
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 – Viêm mũi xoang cấp tính (mục 1, 3.1.1, 3.1.2, 3.2.4, 3.2.5, 4.1, 4.2.1); Viêm mũi xoang do nấm (mục 3.1.2, 3.1.3)",
+  "TL-0087 · EPOS 2020 – mục 1.4.1 (Hình 1.4.1), 4.1.1, 4.5.3.2–4.5.3.3, 4.5.3.5, 4.6.3.1.2, 4.6.3.3.2, 8.6.3.2; Bảng 4.5.1",
+  "TL-0157 · AAO-HNSF 2015 – Adult Sinusitis – Statement 1A, 1B, 3, 4, 5, 6; phần Potential Harms (thuốc co mạch, tác dụng phụ kháng sinh, cảnh báo FDA 12/5/2016)",
+  "TL-0159 · IDSA 2012 – Acute Bacterial Rhinosinusitis (Executive summary) – khuyến cáo 1, 2, 4, 5, 6, 7, 11, 14, 16, 17, 18, 19, 20, 24",
+  "TL-0156 · ACP/CDC 2016 – Appropriate Antibiotic Use for ARTI in Adults – Advice 3",
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – 7. Acute sinusitis (tr. 61–63); phần mở đầu (tr. 8, tác dụng phụ thường gặp của kháng sinh, C. difficile)",
+  "TL-0242 · QĐ 40/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị các bệnh về mắt – Viêm tổ chức hốc mắt (mục 1, 3a)",
+  "Không có trong tài liệu đã tải: liều và thể tích rửa nước muối; liều corticoid xịt; hàm lượng viên liều cao amoxicillin/clavulanic; lợi ích hay tác hại của thực phẩm chức năng 'tăng đề kháng' với viêm xoang; kháng sinh dự phòng viêm xoang; số lần đi tiêu ngưỡng quay lại; xử trí chi tiết tiêu chảy do C. difficile; lịch tái khám cụ thể (72 giờ, 5–6 ngày)"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-09 (bản 1): viết theo đặc tả sổ cái HH-0976. Tài liệu đã đọc: TL-0130 (Viêm mũi xoang cấp tính mục 1–4; do nấm 3.1.2–3.1.3), TL-0087 (Hình 1.4.1, 4.1.1, 4.5.3.2–4.5.3.5, Bảng 4.5.1, 4.6.3.3.2, 8.6.3.2), TL-0157, TL-0159 (khuyến cáo 1–24), TL-0156, TL-0018 (tr. 8, 61–63), TL-0242.",
+  "Mâu thuẫn nguồn: áp dụng các mục sổ có sẵn (HH-1012 mục 1–4 và ghi nhận; HH-1035 mục 1: liều amoxicillin/clavulanic AWaRe 2022 hoặc liều cao IDSA 2012 khuyến cáo 5; ở ca này điều kiện liều cao là 'dùng kháng sinh trong tháng qua', giống HH-1016/HH-0972). Không có mâu thuẫn mới.",
+  "Ràng buộc 'ngoài giờ' áp dụng cả ba lượt (bệnh nhân tan làm nên đến buổi tối): không xét nghiệm, X-quang, siêu âm (kéo theo CT, nội soi); đường huyết mao mạch vẫn làm được.",
+  "Biến 'khởi phát sau thực phẩm chức năng': yếu tố gây nhiễu (người bệnh tự quy cho viên uống), không phải nguyên nhân. Biến 'kháng sinh đã dùng 3 ngày': azithromycin tự mua.",
+  "Đường huyết 5,8 mmol/L, sinh hiệu, nghề nghiệp, kỳ chốt sổ, nội dung các bài trên mạng là tình tiết do biên soạn. Không dùng ảnh da."
+ ]
+}

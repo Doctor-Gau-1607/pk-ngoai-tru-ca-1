@@ -1,0 +1,896 @@
+{
+ "ma_ca": "HH-1496",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn theo kho tài liệu (2026-12-08)",
+ "benh": "HH_thuyen_tac_phoi",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Thuyên tắc phổi",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Nhồi máu cơ tim",
+   "Bóc tách ĐMC"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 3,
+  "nghe_nghiep": "Thợ sơn",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe"
+ },
+ "benh_nhan": {
+  "ten": "Lương Thị Mận",
+  "tuoi": 49,
+  "gioi": "Nữ",
+  "nghe": "Thợ sơn nhà theo đội của chủ thầu (sơn tường, sơn ngoài trời trên giàn giáo)",
+  "can_nang": 58,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi chị. Chị tự xưng 'tôi' hoặc 'em'. Chồng gọi vợ là 'bả', tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Hiền, chịu khó, nói nhỏ, hay cười trừ 'không sao đâu bác sĩ'. Làm khoán theo ngày công nên rất ngại nghỉ; chủ thầu bắt có giấy khám sức khỏe mới cho leo giàn giáo công trình mới. Nghe lời bác sĩ ngay lúc đó nhưng dễ bỏ thuốc khi thấy khỏe, tin 'hết đau là hết bệnh'. Tỉnh táo, trả lời đúng.",
+  "kieu_nhieu": "Tự uống ibuprofen và amoxicillin 5 ngày, coi là 'thuốc cảm' nên không kể. Hỏi chung 'có uống thuốc gì không' thì chỉ nói 'thuốc loãng máu thôi'; chỉ khai khi hỏi từng loại hoặc khi anh Quyết đưa túi thuốc. Hỏi 'đau ngực không' thì nói 'tức chút xíu, chắc hít hơi sơn'. Giảm nhẹ triệu chứng vì sợ không được cấp giấy.",
+  "nguoi_nha": "Chồng, anh Quyết, 52 tuổi, thợ hồ cùng tổ, hiền, ít nói, lo cho vợ. Biết vợ uống 'thuốc cảm' mấy ngày, chân trái sưng lại; KHÔNG biết chị định bỏ thuốc loãng máu khi hết đau chân. Anh đưa túi thuốc khi bác sĩ hỏi thuốc; trả lời thay về sinh hoạt, đi lại, nhà xa gần (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Anh Quyết (chồng)",
+  "ngoai_hinh": {
+   "da": "#c58f66",
+   "toc": "#241c18",
+   "kieuToc": "bui",
+   "ao": "#5b7f95",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#b98458",
+    "toc": "#3a342f",
+    "kieuToc": "ngan",
+    "ao": "#6b6f4a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Xin giấy chứng nhận sức khỏe để nhận công trình mới; nhân tiện nói hơi tức ngực, mệt mấy hôm nay",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám huyện không có máy CT (kể cả CT động mạch phổi) và không có xạ hình thông khí – tưới máu phổi. Có xét nghiệm máu, điện tim, X-quang ngực, siêu âm tim và siêu âm Doppler mạch. Bệnh viện tỉnh cách 70 km có CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · xin giấy khám sức khỏe",
+   "tiep_don": "Chị Lương Thị Mận, 49 tuổi, thợ sơn, đi cùng chồng là anh Quyết, đến xin giấy khám sức khỏe để nhận công trình mới và nói 'hơi tức ngực, mệt mấy hôm'. Sinh hiệu: nhiệt độ 37,2 °C, mạch 96 l/p, HA 118/74 mmHg, nhịp thở 20 l/p, SpO₂ 94% khí trời, cân nặng 58 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị được cấp giấy 'bình thường', đổi thuốc giảm đau khác rồi về, mai leo giàn. Huyết khối chân trái đã lan lên tĩnh mạch đùi chung khi warfarin mới INR 1,3, nên cục máu có thể lan và bong lên phổi; cần chống đông ngay khi xác suất cao (ESC 2019 mục 4.11, I C). Ibuprofen tăng nguy cơ chảy máu (ESC 2019 mục 8.2). Chị có thể ngất hoặc ngã khỏi giàn giáo.",
+    "nhap_vien": "Nhập viện bệnh viện huyện. ESC 2019 mục 4.11 (I A) chấp nhận khi siêu âm ép thấy huyết khối gần, nhưng AHA/ACC 2026 mục 3.1.2 KC 1–3 khuyến cáo hình ảnh phổi mà tuyến huyện không có CT hay V/Q. Chị không có hình ảnh để so sánh về sau và không ai đánh giá nguyên nhân chống đông thất bại (AHA/ACC 2026 mục 5.2.1 KC 2–3); nếu xấu đi phải chuyển muộn."
+   },
+   "loi_mo": "Bác sĩ khám giùm tôi tờ giấy sức khỏe, mai chủ thầu cho leo giàn giáo công trình mới. Tôi hơi tức ngực chút xíu, chắc hít hơi sơn thôi.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "118/74",
+    "nhiet": "37,2",
+    "nhip_tho": 20,
+    "spo2": 94,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến xin giấy chứng nhận sức khỏe: ngày mai nhận công trình mới, chủ thầu bắt có giấy mới cho leo giàn giáo. Nói thêm 'hơi tức ngực, mệt mấy hôm'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (động cơ ẩn: xin giấy)"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "5 ngày nay đau nhói ngực phải phía dưới mỗi khi hít sâu hoặc ho; không đau đè nặng giữa ngực, không lan vai lưng, không đau xé, không vã mồ hôi. Chị nghĩ do hít hơi sơn (sơn nước nhà trong, đeo khẩu trang vải, đồng nghiệp không ai bị).",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chung thì chị nói 'tức chút xíu'. Chỉ tả đúng khi hỏi vị trí, đau khi hít sâu hay ho, có lan không.",
+     "k": 1,
+     "y": "Đau ngực kiểu màng phổi",
+     "nhieu": 4
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Leo hai tầng giàn giáo phải dừng thở, trước leo bốn tầng không sao; hôm qua đi chợ cũng thở hụt. Nằm ngủ được. Ho khan vài tiếng, không đờm, không ho ra máu; ngày đầu nóng nhẹ, uống thuốc hết, không rét run.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'có khó thở không' thì nói 'không, chỉ mệt'. Chỉ kể khi hỏi theo công việc: leo giàn, bưng thùng sơn, đi chợ.",
+     "k": 1,
+     "y": "Khó thở khi gắng sức, ho, sốt"
+    },
+    {
+     "id": "tu_thuoc",
+     "noi_dung": "5 ngày qua tự uống ibuprofen 400 mg ngày 2 lần cho đỡ đau và amoxicillin 500 mg ngày 3 lần (thuốc thừa từ đợt viêm họng cũ, uống 14 viên); gọi là 'thuốc cảm' nên không nói. Đỡ đau, hết nóng nhưng vẫn mệt, vẫn đau khi hít sâu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có uống thuốc gì' chị chỉ nói 'thuốc loãng máu thôi'. Chỉ kể khi bác sĩ hỏi từng loại (giảm đau, kháng sinh, thuốc cảm) hoặc anh Quyết đưa túi thuốc.",
+     "k": 1,
+     "y": "Tự dùng ibuprofen, amoxicillin 5 ngày",
+     "nhieu": 1
+    },
+    {
+     "id": "khang_dong",
+     "noi_dung": "Uống warfarin 3 mg mỗi tối từ 10 ngày nay. Trước đó uống rivaroxaban, trạm y tế xã hết thuốc nên đổi sang warfarin. Không tiêm heparin, chưa thử INR lần nào; quên thuốc 1 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc kháng đông mới đổi 10 ngày"
+    },
+    {
+     "id": "dvt_cu",
+     "noi_dung": "7 tuần trước ngã thang khi sơn trần, bong gân cổ chân trái (X-quang không gãy), bó nẹp 10 ngày, nằm nhà nhiều. 6 tuần trước bắp chân trái sưng đau; siêu âm Doppler bệnh viện huyện: huyết khối tĩnh mạch khoeo và đùi nông trái. Uống rivaroxaban 15 mg × 2 lần/ngày 21 ngày rồi 20 mg mỗi ngày. Có mang phiếu siêu âm cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết khối tĩnh mạch sâu 6 tuần trước"
+    },
+    {
+     "id": "chan_trai",
+     "noi_dung": "Bắp chân trái lại sưng căng, đau khi đi từ 3 ngày nay; chị nghĩ do 'chân cũ chưa lành'. Chân phải bình thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi về hai chân, sưng đau, hoặc cục máu ở chân.",
+     "k": 1,
+     "y": "Chân trái sưng lại"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Không chảy máu cam, chân răng, tiểu máu, phân đen; kinh đều; chưa loét dạ dày. Không ngất, hồi hộp, ho ra máu. Không tăng huyết áp, tiểu đường, bệnh tim phổi, hút thuốc, ung thư, thuốc nội tiết; không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ chảy máu trước khi chống đông"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chị sợ nói bệnh thì chủ thầu giao việc cho người khác; làm khoán theo ngày, nghỉ là mất tiền, nhà đang trả nợ xây. Vì vậy xin giấy cho nhanh và nói giảm triệu chứng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao gấp lấy giấy, chị lo điều gì nhất, hoặc nói chưa thể cấp giấy 'bình thường' hôm nay.",
+     "k": 1,
+     "y": "Động cơ thật: sợ mất công trình",
+     "nhieu": 3
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "(Anh Quyết kể) Nhà cách bệnh viện huyện 12 km, bệnh viện tỉnh 70 km. Có xe máy, điện thoại, thẻ BHYT.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Điều kiện chuyển tuyến"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói được câu dài, đứng dậy thì thở hơi nhanh. Không tím, da niêm hồng. BMI 24,1.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p. Gõ trong hai phổi, rung thanh đều. Đáy phổi phải phía sau: tiếng cọ cuối thì hít vào, đau nhói khi hít sâu. Đáy trái êm. Không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p. Gõ trong hai phổi, rung thanh đều. Hít sâu thì chị nhăn mặt vì đau nhói ở đáy phải.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-CO-MP-01",
+       "chu": "Tiếng cọ màng phổi ở đáy phải, cuối thì hít vào."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 96 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Bắp chân trái to hơn phải: đo dưới lồi củ chày 10 cm, trái 36,5 cm, phải 34 cm. Ấn đau dọc bắp chân trái, phù lõm nhẹ mu chân, da ấm, không đỏ. Chân phải bình thường.",
+     "k": 1,
+     "hien": "Bắp chân trái to hơn phải, ấn đau, phù nhẹ mu chân. Chân phải bình thường."
+    },
+    "di_bo_spo2": {
+     "a": "Đi bộ hành lang 150 m thì phải dừng vì mệt. SpO₂ 94% → 91%, mạch 96 → 118, nhịp thở 26. Nghỉ 3 phút về 94%.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 96 l/p, trục trung gian. Không ST chênh, không T đảo, không S1Q3T3, không block nhánh phải.",
+     "n": "ECG 12 chuyển đạo trong 10 phút khi đau ngực (ESC 2023 ACS mục 3.2). Bình thường không loại trừ TTP (ESC 2019 mục 4.1)."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Hai phổi sáng, không đông đặc, không tràn khí màng phổi. Góc sườn hoành phải hơi tù. Bóng tim không to, trung thất không rộng.",
+     "ab": 1,
+     "n": "Không đặc hiệu trong TTP nhưng loại viêm phổi, tràn khí, trung thất rộng (ESC 2019 mục 4.1); không đông đặc nên không thỏa tiêu chuẩn viêm phổi (QĐ 2147/2026 mục 3.1)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 9,6 G/L · Neutrophil 66% · Hb 128 g/L · TC 262 G/L",
+     "bang": {
+      "wbc": 9.6,
+      "neu_pct": 66.0,
+      "neu": 6.3,
+      "lym_pct": 24.0,
+      "lym": 2.3,
+      "mono_pct": 7.0,
+      "mono": 0.67,
+      "eos_pct": 2.0,
+      "eos": 0.19,
+      "baso_pct": 1.0,
+      "baso": 0.1,
+      "rbc": 4.5,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 86.7,
+      "mch": 28.4,
+      "mchc": 328,
+      "rdw": 13.5,
+      "plt": 262
+     },
+     "n": "Hb, tiểu cầu nền trước chống đông; bạch cầu không nghiêng về nhiễm khuẩn."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,6 mmol/L · Creatinin 70 µmol/L · eGFR 95 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.6,
+      "creat": 70,
+      "egfr": 95
+     },
+     "n": "Clcr Cockcroft–Gault ≈ 79 mL/ph, trên 30 (Hestia, AHA/ACC 2026 Bảng 6); không hạn chế rivaroxaban (ESC 2019 mục 6.7 chú thích d)."
+    },
+    "inr": {
+     "v": "e",
+     "r": "INR 1,3",
+     "ab": 1,
+     "n": "Dưới 2,0 sau 10 ngày warfarin. Warfarin phải chồng heparin ≥ 5 ngày đến INR 2,0–3,0 hai ngày liên tiếp (ESC 2019 mục 6.2.3, 6.7); AHA/ACC 2026 mục 5.2: INR ≥ 2. Nguyên nhân dược lý của chống đông thất bại (mục 5.2.1 KC 2)."
+    },
+    "trop": {
+     "v": "u",
+     "r": "Troponin T hs 6 ng/L (ngưỡng < 14)",
+     "n": "Bình thường: loại nhồi máu cơ tim (ESC 2023 ACS mục 3.3.4.1, Hình 6) và tổn thương cơ tim do quá tải thất phải (ESC 2019 mục 5.3)."
+    },
+    "doppler_tm_chi": {
+     "v": "e",
+     "r": "Tĩnh mạch đùi chung trái không xẹp khi ép, lòng có huyết khối echo kém; đoạn này phiếu 6 tuần trước chưa có. Tĩnh mạch đùi nông và khoeo trái không xẹp, huyết khối còn. Hai bẹn và khoeo phải xẹp hoàn toàn, dòng chảy bình thường.",
+     "ab": 1,
+     "n": "Siêu âm ép thấy huyết khối gần mới đủ chẩn đoán TTP (ESC 2019 mục 4.10, 4.11, I A; đặc hiệu 96%, nhạy 41%); ý nghĩa nằm ở đoạn mới bị (AHA/ACC 2026 mục 5.2.1 văn bản hỗ trợ KC 1). AHA/ACC 2026 mục 3.1.2 KC 7: siêu âm tĩnh mạch chỉ hợp lý sau khi đã xác nhận TTP."
+    },
+    "echo": {
+     "v": "u",
+     "r": "Thất phải không giãn (RV/LV 0,7), TAPSE 22 mm, vách liên thất không dẹt, tĩnh mạch chủ dưới 17 mm xẹp trên 50%. EF thất trái 63%, van bình thường, không tràn dịch màng tim, áp lực động mạch phổi bình thường.",
+     "n": "Không xác nhận hay loại trừ TTP (AHA/ACC 2026 mục 3.1.2 KC 9); phân tầng: bất thường khi RV/LV > 0,9 hoặc TAPSE < 1,7 cm (Bảng 4). Cùng sPESI 0, troponin bình thường: nguy cơ thấp (ESC 2019 mục 5.4, Bảng 8)."
+    },
+    "ct_nguc": {
+     "v": "e",
+     "r": "CT động mạch phổi (tại bệnh viện tỉnh, nếu chuyển): khuyết thuốc ở động mạch phân thùy đáy sau thùy dưới phải, không ở nhánh chính; RV/LV 0,8; vùng đông đặc nhỏ hình chêm dưới màng phổi. Động mạch chủ bình thường.",
+     "ab": 1,
+     "thay_the": "doppler_tm_chi",
+     "n": "Cơ sở không có CT. CT động mạch phổi ưu tiên (AHA/ACC 2026 mục 3.1.2 KC 3; ESC 2019 mục 4.11); thay bằng siêu âm ép (ESC 2019 mục 4.10); tuyến trên chụp CT làm mốc so sánh về sau (AHA/ACC 2026 mục 5.2.1 văn bản hỗ trợ KC 1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thuyên tắc phổi cấp, xác suất lâm sàng cao, nguy cơ thấp theo ESC 2019, xảy ra khi đang chống đông dưới liều (warfarin INR 1,3, mới đổi từ rivaroxaban 10 ngày), kèm huyết khối tĩnh mạch sâu chân trái lan lên tĩnh mạch đùi chung; chưa có hình ảnh động mạch phổi vì không có CT",
+     "ok": 1,
+     "n": "Wells (AHA/ACC 2026 Bảng 3): dấu huyết khối chân 3 + TTP có khả năng nhất 3 + tiền sử huyết khối 1,5 = 7,5, cao (> 6). Geneva bản gốc (ESC 2019 Bảng 5): 3 + 5 + 3 + 4 = 15, cao (≥ 11). Siêu âm ép thấy huyết khối mới: chấp nhận chẩn đoán (ESC 2019 mục 4.11, I A). sPESI 0 (Bảng 7); ESC 2019 nguy cơ thấp (Bảng 8); AHA/ACC 2026 Category C1 vì Hestia dương tính (mục 3.2, Hình 2, Bảng 6)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Chỉ nóng nhẹ ngày đầu, ho khan, X-quang không đông đặc, BC 9,6 G/L, uống amoxicillin 5 ngày không đỡ đau (QĐ 2147/2026 mục 3.1); đau màng phổi kèm sưng chân nghiêng về TTP."
+    },
+    {
+     "t": "Nhồi máu cơ tim / hội chứng vành cấp",
+     "n": "Đau nhói theo nhịp thở, ECG không biến đổi, troponin T hs 6 ng/L (ESC 2023 ACS mục 3.2, 3.3.4.1). ESC 2019 mục 4.1: đau ngực của TTP trung tâm có thể giống đau thắt ngực."
+    },
+    {
+     "t": "Kích ứng hô hấp do hơi sơn",
+     "n": "Sơn nước nhà trong, đồng nghiệp không ai bị, X-quang sạch; tài liệu đã tải không có nội dung về hơi sơn; không giải thích được chân sưng và SpO₂ tụt khi đi bộ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến trong ngày đến bệnh viện tỉnh có CT động mạch phổi; xe có nhân viên y tế, anh Quyết đi cùng, kèm giấy chuyển tuyến BHYT và tóm tắt (INR, siêu âm ép, troponin, ECG, siêu âm tim, phiếu siêu âm cũ); báo rõ nguyên nhân dược lý của chống đông thất bại (warfarin 3 mg không heparin, INR 1,3, kèm ibuprofen), không gọi là kháng thuốc",
+     "v": "c",
+     "n": "Hestia dương tính (TTP chẩn đoán khi đang chống đông) nên nhập viện (AHA/ACC 2026 Bảng 6, mục 4.1.1 KC 2: ngoại trú chỉ cho Category A–B); cần hình ảnh phổi (mục 3.1.2 KC 1, 3, 6; mục 5.2.1 KC 1) và đánh giá nguyên nhân thất bại chống đông (mục 5.2.1 KC 2–3). Cơ sở không có CT."
+    },
+    {
+     "t": "Nhập viện bệnh viện huyện, chống đông ngay theo chẩn đoán dựa trên siêu âm ép dương tính",
+     "v": "a",
+     "n": "ESC 2019 mục 4.11, 6.7 (I A, I C). AHA/ACC 2026 vẫn khuyến cáo hình ảnh phổi; không nguồn nào nói cách kia gây hại (sổ mâu thuẫn: siêu âm ép khi không có CT)."
+    },
+    {
+     "t": "Cho liều chống đông đầu trước chuyển (enoxaparin 60 mg tiêm dưới da, hoặc rivaroxaban 15 mg uống cùng bữa ăn) sau khi hỏi chảy máu và có creatinin, công thức máu, hoặc chuyển ngay không cho thuốc",
+     "v": "a",
+     "n": "ESC 2019 mục 4.11, 6.7 (I C); AHA/ACC 2026 mục 4.2.1 KC 4 (2a, C-EO) chỉ nêu từ Category C2. Sổ mâu thuẫn HH-1494 mục A: cho liều đầu hay chuyển ngay đều đúng."
+    },
+    {
+     "t": "Ngừng ibuprofen và amoxicillin",
+     "v": "c",
+     "n": "NSAID cần tránh khi chống đông (ESC 2019 mục 8.2; QĐ 3908/2023 Bảng 39, HAS-BLED: NSAID 1 điểm); không có viêm phổi nên không có chỉ định kháng sinh (QĐ 2147/2026 mục 3.1)."
+    },
+    {
+     "t": "Chưa cấp giấy 'đủ sức khỏe' hôm nay; giải thích bệnh cần điều trị, ghi trung thực, hẹn hoàn thiện giấy sau điều trị; nói riêng với chị về nỗi sợ mất công trình",
+     "v": "c",
+     "n": "TT 25/2026/TT-BYT (TL-0668), Mẫu số 03, mục IV (ghi tình trạng sức khỏe, bệnh tật mắc phải) và phần tiền sử (khó thở, thuốc đang dùng) phải khai thật; cấp 'bình thường' là sai (sổ mâu thuẫn MT-1033 mục 3)."
+    },
+    {
+     "t": "Cấp giấy sức khỏe 'bình thường', cho thuốc giảm đau rồi cho về đi làm",
+     "v": "w",
+     "n": "Huyết khối mới ở chân, nghi TTP, SpO₂ 94 → 91% khi đi bộ; chống đông ngay (ESC 2019 mục 4.11)."
+    },
+    {
+     "t": "Tiêm tiêu sợi huyết hoặc truyền dịch nhanh tại phòng khám",
+     "v": "h",
+     "n": "Không tiêu sợi huyết thường quy ở nguy cơ trung bình hoặc thấp (ESC 2019 mục 6.7, III B); huyết động ổn."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Thuyên tắc phổi cấp, xác suất cao (Wells 7,5; Geneva 15), chưa có hình ảnh động mạch phổi vì không có CT; xác nhận gián tiếp bằng huyết khối tĩnh mạch gần mới ở đùi chung trái",
+     "Phân tầng: nguy cơ thấp theo ESC 2019 (sPESI 0, RV/LV 0,7, TAPSE 22 mm, troponin T hs 6 ng/L); Category C1 theo AHA/ACC 2026 vì Hestia dương tính",
+     "Huyết khối tĩnh mạch sâu chân trái tiến triển; nguyên nhân thất bại: warfarin dưới liều sau đổi thuốc (INR 1,3), kèm ibuprofen; yếu tố khởi phát cũ: chấn thương chân hạn chế vận động (ESC 2019 Bảng 11)",
+     "Đã loại: viêm phổi, nhồi máu cơ tim; tức ngực không do hơi sơn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi (động cơ xin giấy; tính chất đau ngực; khó thở theo công việc; thuốc đang dùng hỏi từng loại; huyết khối chân 6 tuần trước; đổi thuốc 10 ngày) → khám (chân trái to hơn 2,5 cm, SpO₂ 94 → 91% khi đi bộ, tiếng cọ màng phổi) → CLS (INR, siêu âm ép thay CT, ECG, troponin, X-quang, siêu âm tim) → chẩn đoán → xử trí. Đau nhói theo hô hấp và khó thở gắng sức không đặc hiệu (ESC 2019 mục 4.1); ibuprofen và amoxicillin làm hết sốt nên giống viêm phổi nhẹ.",
+     "Không có CT: ESC 2019 mục 4.10, 4.11 (I A): siêu âm ép thấy huyết khối tĩnh mạch gần ở người nghi TTP đủ để chẩn đoán. AHA/ACC 2026 mục 3.1.2 KC 1, 3, 6, 7, 9: khuyến cáo CT động mạch phổi (V/Q khi không chụp được CT); siêu âm tĩnh mạch và siêu âm tim không dùng để xác nhận hay loại trừ. Khác năm và bối cảnh (ESC 2019 dựa vào độ đặc hiệu 96%; AHA/ACC 2026 mới hơn, coi CT phổ biến); không nguồn nào nói cách kia gây hại, ca ghi cả hai.",
+     "Phân tầng: ESC 2019 Bảng 8: nguy cơ thấp (sPESI 0, thất phải và troponin bình thường). AHA/ACC 2026: Hestia dương tính (TTP khi đang chống đông) nên Category C1; ngưỡng giảm oxy máu cho hậu tố 'R' không có trong bản chữ đã tải. Nguyên nhân thất bại (AHA/ACC 2026 mục 5.2.1 KC 2): warfarin 3 mg không heparin chồng, INR 1,3, thêm ibuprofen (ESC 2019 mục 8.2); chưa đủ chứng cứ kháng thuốc nên chưa cần đổi nhóm."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến trong ngày vì: (1) Hestia dương tính nên nhập viện (AHA/ACC 2026 Bảng 6, mục 4.1.1 KC 2); (2) cần hình ảnh phổi, cơ sở không có CT (mục 3.1.2 KC 1, 3; mục 5.2.1 KC 1); (3) cần đánh giá nguyên nhân và chọn lại thuốc (mục 5.2.1 KC 2–3). Nhập viện tại chỗ theo ESC 2019 mục 4.11 cũng được chấp nhận (mục a).",
+     "Chống đông trước hình ảnh: liều đầu trước chuyển hoặc chuyển ngay đều đúng (ESC 2019 mục 4.11, 6.7: I C; AHA/ACC 2026 mục 4.2.1 KC 4). DOAC ưu tiên hơn VKA (ESC 2019 mục 6.7, I A; AHA/ACC 2026 mục 4.2.1 KC 3); chị dung nạp rivaroxaban nên bệnh viện có thể dùng 15 mg × 2 lần/ngày × 21 ngày (AHA/ACC 2026 mục 5.2) cùng bữa ăn (mục 5.2.1). Cách chuyển warfarin sang DOAC (ngưỡng INR): không có trong tài liệu đã tải. Không tiêu sợi huyết (ESC 2019 mục 6.7, III B).",
+     "Ngừng ibuprofen và amoxicillin. Giấy khám sức khỏe: không cấp 'bình thường'; mức nguy cơ chảy máu do ngã giàn: không có trong tài liệu đã tải. Thời gian chống đông bàn ở lượt sau (ESC 2019 mục 8.4: ≥ 3 tháng, I A)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Enoxaparin (liều đầu trước chuyển, mục a)",
+      "ham_luong": "Ống tiêm 60 mg/0,6 mL",
+      "lieu": "60 mg (1 mg/kg × 58 kg)",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Một liều trước khi chuyển, sau khi hỏi chảy máu và có creatinin, công thức máu",
+      "so_ngay": "Bệnh viện tiếp tục",
+      "ghi_chu": "ESC 2019 mục 6.2.1, 6.7 (I A): LMWH theo cân nặng, không cần theo dõi anti-Xa (AHA/ACC 2026 mục 4.2.1 KC 26). Liều 1 mg/kg × 2 lần/ngày: QĐ 3908/2023 Bảng 13 (bối cảnh COVID-19) và AHA/ACC 2026 mục 4.2.1 văn bản hỗ trợ KC 6; liều"
+     },
+     {
+      "thuoc": "Ibuprofen và amoxicillin",
+      "ham_luong": "—",
+      "lieu": "NGỪNG",
+      "duong": "—",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng",
+      "ghi_chu": "ESC 2019 mục 8.2; QĐ 3908/2023 Bảng 39; QĐ 2147/2026 mục 3.1. Thuốc giảm đau thay thế khi dùng chống đông: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh ngay hôm nay bằng xe có nhân viên y tế, không tự lái xe máy, anh Quyết đi cùng; không leo giàn, không đi bộ nhanh. Mang túi thuốc (warfarin, ibuprofen, amoxicillin) và phiếu siêu âm cũ.",
+     "Chị bị cục máu từ chân trái, một phần có thể đã lên phổi; hơi sơn không phải nguyên nhân. Warfarin chưa đủ mạnh vì mới đổi và chưa có thuốc tiêm kèm.",
+     "Gọi 115 ngay nếu ngất, đau ngực tăng nhanh, khó thở tăng, ho ra máu trong lúc chờ xe. Không tự mua thuốc giảm đau chống viêm (ESC 2019 mục 8.2); không tự bỏ hay đổi thuốc loãng máu (AHA/ACC 2026 mục 5.1.1 KC 1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám sau ra viện 7 ngày (ngày thứ 11)",
+   "tiep_don": "Chị Mận tái khám theo hẹn, ngày thứ 11 từ lúc chẩn đoán, anh Quyết đi cùng. Lượt trước chị được chuyển bệnh viện tỉnh: CT động mạch phổi thấy khuyết thuốc ở động mạch phân thùy đáy sau thùy dưới phải, RV/LV 0,8, troponin lặp bình thường; nằm viện 4 ngày, ngừng warfarin, ra viện với rivaroxaban 15 mg × 2 lần/ngày × 21 ngày rồi liều duy trì ghi trong giấy ra viện, hẹn tuyến tỉnh khám sau 3 tháng. Sinh hiệu: nhiệt độ 36,8 °C, mạch 88 l/p, HA 120/76 mmHg, nhịp thở 18 l/p, SpO₂ 96% khí trời, cân nặng 58 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho chị nhập viện lại 'cho chắc vì còn hụt hơi'. Chị không có dấu hiệu thất bại điều trị: mạch giảm 96 → 88, SpO₂ tăng 94 → 96%, hết đau ngực, không chảy máu; tái phát khi đang chống đông chỉ khoảng 2% (AHA/ACC 2026 mục 5.2.1). Nằm viện không gỡ được điều cần sửa là chuyện uống thuốc đủ thời gian; chị mất thêm ngày công, thêm sợ mất việc và dễ giấu chuyện bỏ liều.",
+    "chuyen_tuyen": "Chuyển chị lên bệnh viện tỉnh chụp lại CT 'xem cục máu tan chưa'. Mới ngày 11, chưa có chỉ định đánh giá tăng áp huyết khối mạn, chỉ đặt ra khi còn khó thở sau ≥ 3 tháng chống đông đủ (AHA/ACC 2026 mục 6.1 KC 1). Chị thêm tia xạ và thuốc cản quang, tốn tiền và ngày nghỉ trong khi hồi phục chậm đúng như dự kiến."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi đỡ nhiều rồi, hết đau ngực, hết ho. Còn hụt hơi khi leo cầu thang, chân trái còn nặng. Chủ thầu hối giấy sức khỏe, tuần sau tôi đi làm lại được không?",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "120/76",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn sau ra viện, và xin giấy sức khỏe cho chủ thầu để tuần sau đi làm lại. Chủ thầu nói nếu không có giấy sẽ giao việc cho người khác; chị sợ mất công trình.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, động cơ xin giấy"
+    },
+    {
+     "id": "do_phan",
+     "noi_dung": "Hết đau nhói ngực và hết ho từ ngày 5. Còn hụt hơi khi leo hai tầng cầu thang phải dừng một lần (trước leo bốn tầng giàn không sao). Ngủ nằm bằng phẳng được. Bắp chân trái còn nặng, sưng nhẹ buổi chiều, đỡ nhiều so với lúc nhập viện. Chân phải bình thường. Không đau ngực lại, không ho ra máu, không ngất, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ một phần: triệu chứng nào hết, nào còn; không dấu hiệu mới"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống rivaroxaban 15 mg ngày 2 lần ngay sau bữa cơm sáng và tối, đủ 10 ngày, quên một liều tối hôm kia (uống bù sáng hôm sau). Còn thuốc đến hết ngày 21; giấy ra viện ghi sau đó 20 mg mỗi ngày. Không chảy máu cam, chân răng, tiểu máu, phân đen. Đã bỏ ibuprofen và amoxicillin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, cách uống thuốc, chảy máu"
+    },
+    {
+     "id": "y_dinh_bo_thuoc",
+     "noi_dung": "Chị định khi hết đau chân sẽ ngưng thuốc 'cho đỡ tốn tiền', vì mỗi lần lấy thuốc phải đi bệnh viện huyện 12 km. Chưa nói với ai kể cả anh Quyết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị có khó khăn gì khi uống thuốc, chuyện lấy thuốc, hoặc chị định uống đến bao giờ.",
+     "k": 1,
+     "y": "Rào cản tuân thủ, nguy cơ bỏ thuốc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói chuyện bình thường, da niêm hồng, không tím, không bầm tím da.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Hai phổi thông khí đều, không ran, không còn tiếng cọ màng phổi.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Gõ trong hai phổi. Hít sâu không đau.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran, không tiếng cọ."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Bắp chân trái to hơn phải 1,5 cm (dưới lồi củ chày 10 cm: trái 35,5 cm, phải 34 cm), ấn đau nhẹ, phù lõm nhẹ quanh mắt cá, da không đỏ. Chân phải bình thường.",
+     "k": 1,
+     "hien": "Bắp chân trái hơi to hơn phải, ấn đau nhẹ, phù nhẹ quanh mắt cá. Chân phải bình thường."
+    },
+    "di_bo_spo2": {
+     "a": "Đi 6 phút được 280 m, dừng một lần vì mệt nhẹ. SpO₂ 96% → 94%, mạch 88 → 106, nhịp thở 22; nghỉ 2 phút về 96%.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 7,8 G/L · Hb 126 g/L · TC 288 G/L",
+     "bang": {
+      "wbc": 7.8,
+      "neu_pct": 60.0,
+      "neu": 4.7,
+      "lym_pct": 30.0,
+      "lym": 2.3,
+      "mono_pct": 7.0,
+      "mono": 0.55,
+      "eos_pct": 2.0,
+      "eos": 0.16,
+      "baso_pct": 1.0,
+      "baso": 0.08,
+      "rbc": 4.4,
+      "hgb": 126,
+      "hct": 0.38,
+      "mcv": 86.4,
+      "mch": 28.6,
+      "mchc": 332,
+      "rdw": 13.4,
+      "plt": 288
+     },
+     "n": "Không chảy máu, Hb ổn định (128 → 126 g/L). Không bắt buộc: nguồn đã tải không nêu tần suất xét nghiệm trong 3 tháng đầu."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 4,4 mmol/L · Creatinin 68 µmol/L · eGFR 96 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.4,
+      "creat": 68,
+      "egfr": 96
+     },
+     "n": "Thận bình thường, không chỉnh rivaroxaban (ESC 2019 mục 6.7 chú thích d). Đánh giá lại chức năng thận, gan, tuân thủ, nguy cơ chảy máu định kỳ (ESC 2019 mục 8.4, I C)."
+    },
+    "doppler_tm_chi": {
+     "v": "n",
+     "r": "Tĩnh mạch đùi chung trái xẹp gần hoàn toàn khi ép; đoạn khoeo – đùi nông trái còn huyết khối echo sáng hơn, tái thông một phần, không lan thêm. Bên phải bình thường.",
+     "n": "Không cần: chân đỡ dần, không dấu hiệu mới, không đổi xử trí; tài liệu đã tải không nêu chỉ định lặp siêu âm tĩnh mạch thường quy."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Cơ sở không có CT.",
+     "n": "Không có chỉ định chụp lại: tăng áp phổi huyết khối mạn chỉ đặt ra khi còn khó thở sau ≥ 3 tháng chống đông đủ (AHA/ACC 2026 mục 6.1 KC 1)."
+    },
+    "echo": {
+     "v": "n",
+     "r": "RV/LV 0,7, TAPSE 23 mm, áp lực động mạch phổi bình thường.",
+     "n": "Không cần ở ngày 11 khi thất phải đã bình thường; siêu âm tim kèm xạ hình tưới máu dành cho đánh giá sau ≥ 3 tháng (AHA/ACC 2026 mục 6.1 KC 2)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "D-dimer 740 µg/L FEU",
+     "n": "Không dùng để theo dõi: D-dimer không dùng độc lập để chẩn đoán tái phát khi đang chống đông (AHA/ACC 2026 mục 5.2.1 văn bản hỗ trợ KC 1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thuyên tắc phổi cấp đang điều trị ngày 11 (CT bệnh viện tỉnh: phân thùy đáy sau thùy dưới phải), hồi phục chậm bình thường, chưa có dấu thất bại điều trị; huyết khối tĩnh mạch sâu chân trái đang tái thông",
+     "ok": 1,
+     "n": "Hết đau ngực, ho; SpO₂ 94 → 96%, mạch 96 → 88; chân trái giảm 2,5 → 1,5 cm; không chảy máu; đúng liều. Hụt hơi gắng sức còn là bình thường lúc này; hỏi triệu chứng ở mỗi lần khám (AHA/ACC 2026 mục 5.1.1 KC 3)."
+    },
+    {
+     "t": "Thuyên tắc phổi tái phát hoặc chống đông thất bại",
+     "n": "Không đau ngực mới, mạch không tăng, chân không to thêm. Tái phát khi đang chống đông khoảng 2% (AHA/ACC 2026 mục 5.2.1 văn bản hỗ trợ KC 1); chị uống đúng liều."
+    },
+    {
+     "t": "Tăng áp phổi do huyết khối mạn (CTEPD/CTEPH)",
+     "n": "Chưa nghĩ ở ngày 11: chỉ đánh giá khi còn khó thở sau ≥ 3 tháng chống đông đủ (AHA/ACC 2026 mục 6.1 KC 1)."
+    },
+    {
+     "t": "Chảy máu do thuốc chống đông",
+     "n": "Không chảy máu, Hb ổn định, không dùng NSAID (ESC 2019 mục 8.2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về, tiếp tục rivaroxaban 15 mg × 2 lần/ngày cùng bữa ăn đủ 21 ngày rồi liều duy trì theo giấy ra viện; không tự đổi, không tự ngừng",
+     "v": "c",
+     "n": "AHA/ACC 2026 mục 5.2 (15 mg × 2 lần/ngày × 21 ngày), mục 5.2.1 (cùng bữa ăn); ESC 2019 mục 6.7 (I A: DOAC ưu tiên hơn VKA). Liều duy trì sau 21 ngày: không nêu trong bản chữ đã tải."
+    },
+    {
+     "t": "Nhận định 'đỡ một phần' là hồi phục chậm bình thường, chưa phải thất bại: không chụp lại CT, không nhập viện lại, không đổi thuốc",
+     "v": "c",
+     "n": "AHA/ACC 2026 mục 5.2.1 KC 2–3: chỉ đổi nhóm thuốc khi tái phát dù chống đông đúng liều; mục 6.1 KC 1: tăng áp huyết khối mạn chỉ đánh giá sau ≥ 3 tháng."
+    },
+    {
+     "t": "Nói riêng về chuyện lấy thuốc xa và tiền, tìm cách giúp chị uống đủ thời gian (cấp thuốc đủ mỗi lần, hẹn lấy thuốc khi tái khám)",
+     "v": "c",
+     "n": "AHA/ACC 2026 mục 5.1.1 KC 1 (I, C-LD): giáo dục, tìm rào cản dùng thuốc, bảo đảm tuân thủ. Quy định số ngày thuốc cấp mỗi lần: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nói rõ phải uống ít nhất 3 tháng, không bỏ khi hết đau; hẹn tái khám khi hết 21 ngày và đủ 3 tháng để bàn thời gian chống đông tiếp",
+     "v": "c",
+     "n": "ESC 2019 mục 8.4 (I A): chống đông ≥ 3 tháng; kéo dài khi yếu tố thoáng qua mức vừa: IIa C. AHA/ACC 2026 mục 5.1.1 KC 2 (khám ≤ 3 tháng sau chẩn đoán), mục 5.2 KC 8 (2a, B-NR: cùng quyết định). Hai nguồn cùng hướng. Ngày tái khám lúc hết 21 ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chưa cấp giấy 'đủ sức khỏe làm việc trên cao'; ghi trung thực đang điều trị thuyên tắc phổi, hẹn xem lại sau 3 tháng; chị có thể làm việc nhẹ dưới đất nếu chủ thầu đồng ý",
+     "v": "c",
+     "n": "TT 25/2026/TT-BYT Mẫu số 03 mục IV; sổ mâu thuẫn MT-1033 mục 3: cấp 'bình thường' chấm w. Tiêu chí làm việc trên cao khi dùng chống đông: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay; tránh thuốc giảm đau chống viêm",
+     "v": "c",
+     "n": "ESC 2019 mục 8.2 (tránh NSAID khi chống đông)."
+    },
+    {
+     "t": "Giảm liều rivaroxaban xuống 10 mg hoặc ngừng thuốc khi hết đau chân",
+     "v": "w",
+     "n": "Giảm liều chỉ xét sau 6 tháng chống đông đủ liều (ESC 2019 mục 8.4, IIa A; AHA/ACC 2026 mục 5.2 KC 7); ngừng trước 3 tháng trái ESC 2019 mục 8.4 (I A)."
+    },
+    {
+     "t": "Cho ibuprofen hoặc aspirin giảm đau chân",
+     "v": "w",
+     "n": "NSAID và thuốc kháng tiểu cầu tăng nguy cơ chảy máu (ESC 2019 mục 8.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Thuyên tắc phổi cấp đang điều trị ngày 11 bằng rivaroxaban, hồi phục chậm bình thường; chưa có tái phát hay thất bại điều trị",
+     "Huyết khối tĩnh mạch sâu chân trái đang tái thông một phần",
+     "Rào cản tuân thủ: lấy thuốc xa, sợ tốn tiền, định bỏ thuốc khi hết đau"
+    ],
+    "phan_tich_chan_doan": [
+     "Dấu hiệu hồi phục: hết đau ngực và ho, mạch 96 → 88, SpO₂ 94 → 96%, chân trái giảm 2,5 → 1,5 cm. Thất bại sẽ là đau ngực mới, mạch tăng, SpO₂ tụt, chân to thêm hoặc chảy máu; không có dấu nào. Chống đông thất bại thật hiếm (khoảng 2%, AHA/ACC 2026 mục 5.2.1 văn bản hỗ trợ KC 1); 'thất bại' lượt trước do dưới liều, đã được sửa."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, tiếp tục rivaroxaban 15 mg × 2 lần/ngày × 21 ngày cùng bữa ăn (AHA/ACC 2026 mục 5.2, 5.2.1); tổng ít nhất 3 tháng (ESC 2019 mục 8.4, I A); khám ≤ 3 tháng sau chẩn đoán để bàn tiếp (AHA/ACC 2026 mục 5.1.1 KC 2).",
+     "Rào cản thật là lấy thuốc xa và tiền: nếu không hỏi, chị sẽ bỏ thuốc sớm. Giúp, không dọa (AHA/ACC 2026 mục 5.1.1 KC 1).",
+     "Giấy khám sức khỏe: không cấp 'bình thường' (TT 25/2026 Mẫu số 03 mục IV); ghi trung thực, hẹn lại. Không chụp lại CT, không nhập viện lại (AHA/ACC 2026 mục 6.1 KC 1); không giảm liều hay ngừng sớm (ESC 2019 mục 8.4)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Rivaroxaban",
+      "ham_luong": "Viên 15 mg",
+      "lieu": "15 mg × 2 lần/ngày",
+      "duong": "Uống, ngay sau bữa ăn",
+      "thoi_diem": "Sáng và tối, sau cơm",
+      "so_ngay": "Đến hết ngày 21 (còn 10 ngày); sau đó theo giấy ra viện; tổng ≥ 3 tháng",
+      "ghi_chu": "AHA/ACC 2026 mục 5.2, 5.2.1. Liều duy trì (giấy ra viện 20 mg mỗi ngày) và xử trí quên liều: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Uống thuốc loãng máu đủ ít nhất 3 tháng, đúng giờ, cùng bữa ăn; không bỏ khi hết đau chân, vì hết đau không có nghĩa cục máu đã hết (ESC 2019 mục 8.4). Quay lại lấy thuốc tiếp trước khi hết, không để đứt thuốc.",
+     "Không dùng ibuprofen, aspirin, thuốc đông y lạ (ESC 2019 mục 8.2).",
+     "Quay lại hoặc gọi 115 ngay nếu đau ngực tăng, khó thở tăng, ho ra máu, ngất, chân sưng đau tăng, chảy máu không cầm hoặc phân đen.",
+     "Chưa làm trên giàn cao; giấy sức khỏe hoàn thiện sau khi bàn thời gian điều trị ở lần khám ba tháng."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 3 · khoảng 10 tuần sau chẩn đoán",
+   "tiep_don": "Chị Mận trở lại ngày thứ 72 kể từ lúc chẩn đoán, anh Quyết đi cùng, nói đến 'xin giấy sức khỏe cho chủ thầu mới' vì sắp ký hợp đồng 3 tháng. Các lượt trước: chuyển bệnh viện tỉnh (CT xác nhận thuyên tắc phổi), ra viện với rivaroxaban; ngày 11 phòng khám cho về tiếp tục thuốc, không cấp giấy 'bình thường'. Sinh hiệu: nhiệt độ 36,9 °C, mạch 98 l/p, HA 122/78 mmHg, nhịp thở 20 l/p, SpO₂ 95% khí trời, cân nặng 58 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho chị rivaroxaban lại, hẹn tái khám sau một tuần rồi về. Chị đã bỏ thuốc 4 tuần, nay có huyết khối chân phải mới và nghi tái phát thuyên tắc phổi, nhưng chưa có hình ảnh phổi (AHA/ACC 2026 mục 5.2.1 KC 1), chưa ai xét nghiệm kháng phospholipid, kết quả quyết định chọn VKA hay DOAC (AHA/ACC 2026 mục 4.2.1 KC 7; ESC 2019 mục 6.7). Chị có tiền sử bỏ thuốc nên ngoại trú không bảo đảm 'theo dõi đáng tin cậy' (AHA/ACC 2026 mục 4.1.1 KC 2, chú thích); tử vong khi tái phát sau thuyên tắc phổi cao gấp đôi sau huyết khối chân (ESC 2019 mục 8.1).",
+    "nhap_vien": "Cho chị nhập viện bệnh viện huyện. Nơi đó không có CT hay xạ hình để xác nhận tái phát và so với phim cũ (AHA/ACC 2026 mục 5.2.1 KC 1), không có chuyên khoa huyết học để xét nghiệm kháng phospholipid và quyết định thời gian chống đông dài hạn (AHA/ACC 2026 Bảng 8: chống đông thất bại, tiền sử VTE tái phát nên chuyển phòng khám chuyên khoa). Chị mất ngày giường mà chưa giải quyết được nguyên nhân tái phát."
+   },
+   "loi_mo": "Tôi khỏe rồi bác sĩ, nhờ bác sĩ ký giấy sức khỏe cho tôi, mai ký hợp đồng. Chỉ có chân phải hơi nặng, lâu lâu tức ngực chút thôi.",
+   "sinh_hieu": {
+    "mach": 98,
+    "ha": "122/78",
+    "nhiet": "36,9",
+    "nhip_tho": 20,
+    "spo2": 95,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến xin giấy sức khỏe cho chủ thầu mới, ký hợp đồng 3 tháng làm sơn ngoài trời; chủ thầu đòi giấy 'đủ sức khỏe làm việc trên cao', không có thì mất hợp đồng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, động cơ xin giấy"
+    },
+    {
+     "id": "bo_thuoc",
+     "noi_dung": "Khoảng ngày 40, khi đi làm lại và hết đau chân trái, chị ngưng rivaroxaban 'cho khỏi tốn tiền, khỏi đi lấy thuốc xa'. Đã 4 tuần không uống, còn 12 viên 20 mg trong tủ. Không nói với ai kể cả anh Quyết, sợ bị mắng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có uống thuốc đều không' chị nói 'đều'. Chỉ kể khi bác sĩ hỏi lần cuối uống thuốc là khi nào, còn thuốc không, nhìn túi thuốc, hoặc hỏi nhẹ nhàng 'nhiều người khỏe rồi hay bỏ thuốc'.",
+     "k": 1,
+     "y": "Bỏ thuốc 4 tuần (nguyên nhân tái phát)"
+    },
+    {
+     "id": "trieu_chung_moi",
+     "noi_dung": "3 ngày nay đau nhói ngực phải khi hít sâu; leo một tầng giàn phải dừng thở. 2 ngày nay bắp chân phải sưng căng đau. Chân trái đỡ hơn. Không ngất, không ho ra máu, không khó thở lúc nghỉ, không sốt, không chảy máu bất thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chung thì chị nói 'chân hơi nặng, tức chút'. Kể rõ khi hỏi về đau khi hít sâu, leo giàn, so sánh hai chân.",
+     "k": 1,
+     "y": "Triệu chứng tái phát: đau ngực màng phổi, khó thở gắng sức, chân phải sưng"
+    },
+    {
+     "id": "nen_benh",
+     "noi_dung": "Ba lần sinh thường, không sảy thai hay thai chết lưu. Không đau khớp, phát ban, lupus; không sụt cân, u cục, ra máu âm đạo bất thường; tầm soát cổ tử cung 1 năm trước bình thường. Không ai trong họ bị cục máu đông.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gợi ý hội chứng kháng phospholipid, ung thư"
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "(Anh Quyết kể) Có xe máy, điện thoại, BHYT; nhà cách bệnh viện tỉnh 70 km.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Điều kiện chuyển tuyến"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói được câu dài, thở hơi nhanh khi đứng dậy. Không tím, da niêm hồng.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p. Gõ trong hai phổi. Đáy phổi phải phía sau: tiếng cọ nhẹ cuối thì hít vào, đau nhói khi hít sâu. Đáy trái êm. Không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p. Gõ trong hai phổi. Hít sâu thì chị nhăn mặt vì đau nhói ở đáy phải.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-CO-MP-01",
+       "chu": "Tiếng cọ màng phổi ở đáy phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 98 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 98 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Bắp chân phải to hơn trái 3 cm (dưới lồi củ chày 10 cm: phải 37 cm, trái 34 cm), ấn đau dọc đường tĩnh mạch, phù lõm nhẹ quanh mắt cá phải, da ấm. Chân trái hết sưng, da hơi sạm nâu vùng cẳng chân dưới.",
+     "k": 1,
+     "hien": "Bắp chân phải to hơn trái, ấn đau, phù nhẹ quanh mắt cá phải. Chân trái không sưng."
+    },
+    "di_bo_spo2": {
+     "a": "Đi 150 m thì phải dừng vì mệt. SpO₂ 95% → 91%, mạch 98 → 116, nhịp thở 26. Nghỉ 3 phút về 95%.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "trop": {
+     "v": "u",
+     "r": "Troponin T hs 7 ng/L (ngưỡng < 14)",
+     "n": "Bình thường: không tổn thương cơ tim (ESC 2019 mục 5.3; ESC 2023 ACS mục 3.3.4.1, Hình 6)."
+    },
+    "doppler_tm_chi": {
+     "v": "e",
+     "r": "Tĩnh mạch đùi chung, đùi nông và khoeo phải không xẹp khi ép, lòng có huyết khối echo kém: mới, bên này lần trước bình thường. Bên trái: dày thành, hẹp lòng nhẹ ở đoạn khoeo, xẹp gần hoàn toàn, không huyết khối mới.",
+     "ab": 1,
+     "n": "Huyết khối mới ở mạch chưa bị trước đó (AHA/ACC 2026 mục 5.2.1 văn bản hỗ trợ KC 1). ESC 2019 mục 4.11 (I A) chấp nhận chẩn đoán khi siêu âm ép thấy huyết khối gần; AHA/ACC 2026 mục 3.1.2 KC 7 chỉ cho siêu âm tĩnh mạch sau khi đã xác nhận TTP."
+    },
+    "echo": {
+     "v": "u",
+     "r": "RV/LV 0,7, TAPSE 23 mm, vách liên thất không dẹt, tĩnh mạch chủ dưới 16 mm xẹp. EF thất trái 62%. Áp lực động mạch phổi bình thường.",
+     "n": "Không giãn thất phải: nguy cơ thấp (ESC 2019 Bảng 8; AHA/ACC 2026 Bảng 4: RV/LV ≤ 0,9, TAPSE ≥ 1,7 cm). Không dùng để xác nhận hay loại trừ TTP (AHA/ACC 2026 mục 3.1.2 KC 9)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,5 mmol/L · Creatinin 69 µmol/L · eGFR 96 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.5,
+      "creat": 69,
+      "egfr": 96
+     },
+     "n": "Clcr > 30 mL/ph (Hestia, AHA/ACC 2026 Bảng 6); đủ để dùng enoxaparin hay rivaroxaban."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "D-dimer 1.480 µg/L FEU",
+     "n": "Không dùng khi xác suất cao (ESC 2019 mục 4.11, III A); không dùng độc lập để chẩn đoán tái phát (AHA/ACC 2026 mục 5.2.1 văn bản hỗ trợ KC 1)."
+    },
+    "ct_nguc": {
+     "v": "e",
+     "r": "CT động mạch phổi (tại bệnh viện tỉnh, nếu chuyển): khuyết thuốc mới ở động mạch phân thùy thùy giữa phải và thùy dưới trái (vùng chưa bị lần trước); huyết khối cũ thùy dưới phải đã tái thông gần hoàn toàn. RV/LV 0,8.",
+     "ab": 1,
+     "thay_the": "doppler_tm_chi",
+     "n": "Cơ sở không có CT. AHA/ACC 2026 mục 5.2.1 KC 1 (I, C-EO): người có tiền sử TTP và triệu chứng nghi tái phát cần CT động mạch phổi hoặc V/Q; so với phim cũ. Thay bằng siêu âm ép ở phòng khám."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thuyên tắc phổi tái phát (nghi, chưa có hình ảnh phổi vì không có CT), nguy cơ thấp theo ESC 2019, kèm huyết khối tĩnh mạch sâu mới ở chân phải (đùi chung, đùi nông, khoeo), sau tự ngừng rivaroxaban 4 tuần (mới 6 tuần điều trị)",
+     "ok": 1,
+     "n": "Wells (AHA/ACC 2026 Bảng 3): 3 + 3 + 1,5 = 7,5, cao. sPESI 0 (ESC 2019 Bảng 7); RV/LV 0,7, troponin 7 ng/L: nguy cơ thấp (ESC 2019 Bảng 8). Hestia âm tính vì không đang dùng chống đông; AHA/ACC 2026 Category B, ngoại trú hợp lý khi bảo đảm thuốc và theo dõi đáng tin cậy (mục 4.1.1 KC 2, chú thích), chị có tiền sử bỏ thuốc. Lần VTE thứ hai: nguy cơ tái phát lâu dài cao (ESC 2019 Bảng 11)."
+    },
+    {
+     "t": "Chống đông thất bại khi đang điều trị đúng liều",
+     "n": "Không: chị ngừng rivaroxaban 4 tuần, là tái phát sau ngừng sớm; AHA/ACC 2026 mục 5.2.1 KC 2–3 chỉ áp dụng khi tái phát dù đang chống đông."
+    },
+    {
+     "t": "Hội chứng kháng phospholipid",
+     "n": "Chưa loại trừ: VTE tái phát; không sảy thai, không lupus nên xác suất thấp. Cần xét nghiệm ở tuyến trên vì quyết định VKA hay DOAC (ESC 2019 mục 8.4 I B, mục 6.7 III C; AHA/ACC 2026 mục 4.2.1 KC 7, I A)."
+    },
+    {
+     "t": "Ung thư tiềm ẩn",
+     "n": "Không dấu gợi ý. Không CT hay PET-CT thường quy tìm ung thư ở người TTP (AHA/ACC 2026 mục 5.1.1 KC 10, 3: No Benefit, A)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến trong ngày đến bệnh viện tỉnh để chụp CT động mạch phổi (hoặc V/Q), chọn lại thuốc chống đông dài hạn, xét nghiệm kháng phospholipid; xe có nhân viên y tế, anh Quyết đi cùng, kèm giấy chuyển và tóm tắt (siêu âm ép, troponin, siêu âm tim, CT lần trước)",
+     "v": "c",
+     "n": "AHA/ACC 2026 mục 5.2.1 KC 1 (I, C-EO), Bảng 8 và mục 5.1.1: chống đông thất bại, tiền sử VTE tái phát nên được phòng khám chuyên khoa; ESC 2019 mục 8.4: VTE tái phát không do yếu tố đảo ngược lớn thì chống đông vô thời hạn (I B), kháng phospholipid dùng VKA (I B); mục 6.8 (IIa C: đội đa chuyên khoa). Cơ sở không có CT."
+    },
+    {
+     "t": "Cho liều chống đông đầu trước khi chuyển (enoxaparin 60 mg tiêm dưới da, hoặc rivaroxaban 15 mg cùng bữa ăn), hoặc chuyển ngay không cho thuốc",
+     "v": "a",
+     "n": "ESC 2019 mục 4.11, 6.7 (I C); AHA/ACC 2026 mục 4.2.1 KC 4 (2a, C-EO). Sổ mâu thuẫn HH-1494 mục A: cho liều đầu hay chuyển ngay đều đúng."
+    },
+    {
+     "t": "Hỏi nhẹ nhàng, không trách về việc bỏ thuốc; ghi vào giấy chuyển ngày ngừng, lý do, số viên còn; cấp đủ thuốc mỗi lần, một đầu mối theo dõi",
+     "v": "c",
+     "n": "AHA/ACC 2026 mục 5.1.1 KC 1 (giáo dục, tìm rào cản dùng thuốc); nguyên nhân là ngừng sớm, không phải kháng thuốc (mục 5.2.1 văn bản hỗ trợ KC 3)."
+    },
+    {
+     "t": "Nói rõ nhiều khả năng phải uống thuốc lâu hơn 3 tháng, có thể không giới hạn thời gian, bệnh viện tỉnh quyết định",
+     "v": "c",
+     "n": "ESC 2019 mục 8.4 (I B): vô thời hạn khi VTE tái phát không do yếu tố đảo ngược lớn; AHA/ACC 2026 mục 5.2 KC 1 (I A): tiếp tục sau 3–6 tháng khi không có yếu tố đảo ngược lớn. Cùng hướng."
+    },
+    {
+     "t": "Chưa cấp giấy sức khỏe; ghi trung thực đang chẩn đoán thuyên tắc phổi tái phát, không leo giàn giáo, hoàn thiện giấy khi điều trị ổn định",
+     "v": "c",
+     "n": "TT 25/2026/TT-BYT Mẫu số 03 mục IV; sổ mâu thuẫn MT-1033 mục 3: cấp 'bình thường' chấm w."
+    },
+    {
+     "t": "Cho rivaroxaban lại và về, hẹn một tuần, không chuyển tuyến",
+     "v": "w",
+     "n": "Chưa có hình ảnh phổi, chưa xét nghiệm kháng phospholipid; ngoại trú cần thuốc và theo dõi đáng tin cậy (AHA/ACC 2026 mục 4.1.1 KC 2, chú thích; mục 5.2.1 KC 1)."
+    },
+    {
+     "t": "Cấp giấy 'đủ sức khỏe làm việc trên cao'",
+     "v": "w",
+     "n": "Đang nghi tái phát thuyên tắc phổi, SpO₂ 95 → 91% khi đi bộ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Thuyên tắc phổi tái phát nghi ngờ (Wells 7,5), chưa có hình ảnh phổi (không CT); xác nhận gián tiếp bằng huyết khối tĩnh mạch sâu mới ở chân phải trên siêu âm ép",
+     "Nguy cơ thấp: sPESI 0, RV/LV 0,7, troponin T hs 7 ng/L (ESC 2019); Category B (AHA/ACC 2026)",
+     "Nguyên nhân tái phát: tự ngừng rivaroxaban sớm (6 tuần) vì hết đau, ngại lấy thuốc xa, sợ tốn tiền; lần VTE thứ hai",
+     "Cần tìm tiếp: hội chứng kháng phospholipid; không tìm ung thư bằng CT thường quy"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi (lý do xin giấy, triệu chứng mới, lần cuối uống thuốc và số viên còn, sinh sản, tự miễn, ung thư) → khám (so sánh hai chân bằng thước dây, phổi, đi bộ đo SpO₂) → CLS (siêu âm ép thay CT, troponin, siêu âm tim, creatinin) → chẩn đoán → xử trí. Câu hỏi then chốt là câu mềm về việc uống thuốc: chị trả lời 'đều' cho đến khi được hỏi lần cuối uống.",
+     "Vì sao tái phát: chị tự ngừng thuốc sau 6 tuần, ngắn hơn mức ít nhất 3 tháng (ESC 2019 mục 8.4, I A). Lần này là VTE thứ hai nên hướng là chống đông vô thời hạn (ESC 2019 mục 8.4, I B).",
+     "Không đo D-dimer (ESC 2019 mục 4.11, III A). Siêu âm ép thấy huyết khối mới ở chân phải: ESC 2019 mục 4.11 chấp nhận chẩn đoán; AHA/ACC 2026 mục 5.2.1 KC 1 và 3.1.2 KC 1–3 vẫn cần hình ảnh phổi (đã có phim lần trước để so sánh). Ghi cả hai quan điểm (sổ mâu thuẫn: siêu âm ép khi không có CT); chuyển tuyến vì còn lý do khác: tiền sử TTP, cần tìm nguyên nhân."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến trong ngày, kèm liều chống đông đầu (a) hoặc chuyển ngay (a). Lý do: (1) cần hình ảnh phổi (AHA/ACC 2026 mục 5.2.1 KC 1), cơ sở không có CT; (2) cần xét nghiệm kháng phospholipid để chọn VKA hay DOAC (ESC 2019 mục 6.7 III C, 8.4 I B; AHA/ACC 2026 mục 4.2.1 KC 7) và phòng khám chuyên khoa (Bảng 8, mục 5.1.1); (3) người bỏ thuốc cần một đầu mối theo dõi đáng tin cậy. Cho thuốc lại và theo dõi tại chỗ là sai vì chưa có hình ảnh, chưa có nguyên nhân, có tiền sử bỏ thuốc.",
+     "Thái độ: không trách. Chị bỏ thuốc vì lấy thuốc xa, sợ tốn tiền, tin 'hết đau là hết bệnh'. Nói rõ hậu quả: tử vong khi tái phát sau TTP gấp đôi sau huyết khối chân (ESC 2019 mục 8.1).",
+     "Thời gian chống đông: để bệnh viện tỉnh quyết; hai nguồn cùng hướng kéo dài vô thời hạn (ESC 2019 mục 8.4, I B), nửa liều DOAC sau 6 tháng nếu dùng kéo dài (ESC 2019 mục 8.4, IIa A; AHA/ACC 2026 mục 5.2 KC 7). Thuốc dài hạn nào: không có trong tài liệu đã tải để chọn thay bệnh viện.",
+     "Giấy sức khỏe: chưa cấp 'bình thường' (TT 25/2026 Mẫu số 03 mục IV); giấy chẩn đoán và giấy chuyển tuyến là bằng chứng để chủ thầu hiểu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Enoxaparin (liều đầu trước chuyển, mục a)",
+      "ham_luong": "Ống tiêm 60 mg/0,6 mL",
+      "lieu": "60 mg (1 mg/kg × 58 kg)",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Một liều trước khi chuyển, đã hỏi chảy máu và có creatinin",
+      "so_ngay": "Bệnh viện tiếp tục",
+      "ghi_chu": "ESC 2019 mục 6.2.1, 6.7 (I A); 1 mg/kg × 2 lần/ngày: AHA/ACC 2026 mục 4.2.1 văn bản hỗ trợ KC 6, QĐ 3908/2023 Bảng 13 (COVID-19). Liều cụ thể cho TTP không có trong bản chữ ESC (ở Phụ lục dữ liệu)."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh hôm nay bằng xe có nhân viên y tế, anh Quyết đi cùng; không leo giàn giáo, không đi bộ nhanh. Mang túi thuốc, 12 viên còn lại, giấy ra viện lần trước.",
+     "Gọi 115 ngay nếu ngất, đau ngực tăng nhanh, khó thở tăng, ho ra máu, chân tay lạnh tím trong lúc chờ xe.",
+     "Lần này nhiều khả năng phải uống thuốc lâu dài kể cả hết đau; hỏi cách lấy thuốc gần nhà và đủ nhiều hơn mỗi lần (quy định cấp thuốc: không có trong tài liệu đã tải). Không tự mua thuốc giảm đau chống viêm (ESC 2019 mục 8.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị được chuyển bệnh viện tỉnh. CT động mạch phổi thấy khuyết thuốc mới ở động mạch phân thùy thùy giữa phải và thùy dưới trái, huyết khối cũ thùy dưới phải đã tái thông gần hoàn toàn; siêu âm xác nhận huyết khối đùi – khoeo phải mới; kháng thể kháng phospholipid lần đầu âm tính (xét nghiệm lại sau 12 tuần). Chị nằm viện 5 ngày, ra viện với thuốc chống đông dài hạn, hẹn phòng khám huyết học mỗi 3 tháng. Chủ thầu hoãn hợp đồng 2 tuần rồi giao phần sơn trong nhà (làm dưới đất); chị nghỉ 3 tuần và mất một khoản công. Đây là tái phát do tự ngừng thuốc sớm (6 tuần so với tối thiểu 3 tháng), không phải thất bại của thuốc; các quyết định ở phòng khám đều đúng với dữ kiện lúc đó, điều không ai kiểm soát được là chị lặng lẽ bỏ thuốc sau khi đã được dặn (AHA/ACC 2026 mục 5.1.1 KC 1: giáo dục và tìm rào cản có thể chưa đủ).",
+ "nhieu": [
+  "Tự uống ibuprofen 400 mg × 2 lần/ngày và amoxicillin 500 mg × 3 lần/ngày 5 ngày, gọi là 'thuốc cảm' nên không kể; hết nóng, đỡ đau nên giống viêm phổi nhẹ. Ibuprofen thêm nguy cơ chảy máu khi chống đông (ESC 2019 mục 8.2; QĐ 3908/2023 Bảng 39).",
+  "'Hít hơi sơn': chị và gia đình gán tức ngực cho hơi sơn; X-quang sạch, sơn nước nhà trong, đồng nghiệp không ai bị. Tài liệu đã tải không có nội dung về ngộ độc hơi sơn.",
+  "Xin giấy khám sức khỏe là lý do thật: chị giảm nhẹ triệu chứng vì sợ mất công trình (làm khoán theo ngày)."
+ ],
+ "bai_hoc_bien": [
+  "Người đang dùng chống đông mà có biến cố huyết khối mới: hỏi đổi thuốc, liều, heparin chồng, INR; ở đây warfarin 3 mg không kèm heparin, INR 1,3 sau 10 ngày (ESC 2019 mục 6.2.3).",
+  "TTP khi đang chống đông là Hestia dương tính: nên nhập viện (AHA/ACC 2026 Bảng 6); nơi không có CT, chuyển tuyến có liều đầu trước chuyển hay chuyển ngay đều đúng.",
+  "Hỏi thuốc theo từng loại và đòi xem túi thuốc: 'có uống thuốc gì không' chỉ nhận về 'thuốc loãng máu'.",
+  "Không cấp giấy 'bình thường' khi đang điều trị; hỏi 'vì sao gấp' và 'chị lo điều gì'.",
+  "Đỡ một phần ở ngày 11 là hồi phục chậm bình thường: dựa vào mạch, SpO₂, kích thước chân; hỏi rào cản dùng thuốc (xa, tiền) ngay từ lượt đầu.",
+  "Tái phát khác thất bại điều trị: phân biệt bỏ thuốc, dưới liều, kháng thuốc (AHA/ACC 2026 mục 5.2.1 KC 2–3)."
+ ],
+ "diem_nho": [
+  "Wells (AHA/ACC 2026 Bảng 3): dấu huyết khối chân 3, TTP có khả năng nhất 3, mạch > 100 1,5, bất động ≥ 3 ngày hoặc mổ trong 4 tuần 1,5, tiền sử huyết khối 1,5, ho ra máu 1, ung thư 1; < 2 thấp, 2–6 trung bình, > 6 cao. Geneva sửa đổi bản gốc (ESC 2019 Bảng 5): ≥ 11 là cao.",
+  "Xác suất cao: không đo D-dimer (ESC 2019 mục 4.11, III A). Siêu âm ép thấy huyết khối gần đủ chẩn đoán (ESC 2019 mục 4.10, 4.11, I A; đặc hiệu 96%, nhạy 41%); AHA/ACC 2026 mục 3.1.2 KC 1, 3, 6, 7, 9 vẫn cần hình ảnh phổi. Ghi cả hai.",
+  "sPESI 0 + thất phải và troponin bình thường: nguy cơ thấp (ESC 2019 Bảng 7, 8). AHA/ACC 2026: Hestia gồm 'TTP chẩn đoán khi đang chống đông' (Bảng 6) nên vào Category C.",
+  "Warfarin khởi đầu: chồng heparin ≥ 5 ngày đến INR 2,0–3,0 hai ngày liên tiếp (ESC 2019 mục 6.2.3); AHA/ACC 2026 mục 5.2: INR ≥ 2. DOAC ưu tiên hơn VKA (ESC 2019 mục 6.7 I A). Rivaroxaban 15 mg × 2 lần/ngày × 21 ngày, cùng bữa ăn (AHA/ACC 2026 mục 5.2, 5.2.1).",
+  "Chống đông ≥ 3 tháng (ESC 2019 mục 8.4, I A); VTE tái phát không do yếu tố đảo ngược lớn: vô thời hạn (I B); kháng phospholipid: VKA (ESC 2019 mục 8.4 I B; AHA/ACC 2026 mục 4.2.1 KC 7), không DOAC (ESC 2019 mục 6.7 III C)."
+ ],
+ "nguon": [
+  "TL-0089 · ESC/ERS 2019 – Acute pulmonary embolism – mục 4.1, 4.10, 4.11, 5.3, 5.4, 6.2.1, 6.2.3, 6.7, 6.8, 8.1, 8.2, 8.4; Bảng 5, 7, 8, 11",
+  "TL-0045 · AHA/ACC và các hội 2026 – Acute pulmonary embolism – mục 3.1.1, 3.1.2, 3.2, 4.1.1, 4.2.1, 5.1.1, 5.2, 5.2.1, 6.1; Bảng 3, 4, 6, 8",
+  "TL-0126 · QĐ 3908/QĐ-BYT 2023 – Dự phòng TTHKTM – Bảng 13, Bảng 39 (HAS-BLED)",
+  "TL-0069 · ESC 2023 – Acute coronary syndromes – mục 3.2, 3.3.4.1, Hình 6",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 – VPMPCĐ người lớn – mục 3.1",
+  "TL-0668 · TT 25/2026/TT-BYT – Mẫu khám sức khỏe – Phụ lục XXIV, Mẫu số 03, mục IV",
+  "Không có trong tài liệu đã tải: liều enoxaparin điều trị TTP; liều duy trì rivaroxaban sau 21 ngày; cách chuyển warfarin sang DOAC (ngưỡng INR); ngưỡng giảm oxy máu cho hậu tố 'R' của AHA/ACC; ngộ độc hơi sơn; tiêu chí làm việc trên cao khi dùng chống đông; số ngày thuốc cấp mỗi lần"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-08: viết lần đầu (Sonnet, chờ trưởng nhóm duyệt). Đã áp sổ mâu thuẫn: HH-1494 mục A, B (chống đông trước hình ảnh; thời gian chống đông), HH-1500 (phân tầng ESC 2019 / AHA/ACC 2026), MT-1033 mục 3 (giấy khám sức khỏe). Mâu thuẫn mới đề xuất: siêu âm ép dương tính có đủ chẩn đoán TTP khi không có CT (ESC 2019 I A) hay vẫn cần CTPA/V-Q (AHA/ACC 2026 mục 3.1.2).",
+  "Sổ cái co_co_do = Không: sinh hiệu ổn định (mạch ≤ 98, SpO₂ 94–96%), sPESI 0, thất phải và troponin bình thường ở cả hai lượt bệnh cấp; cờ đỏ duy nhất là Hestia dương tính do TTP khi đang chống đông, lộ bằng hỏi thuốc từng loại.",
+  "Chỉ số phiếu bảng tự bổ sung cho khớp bệnh cảnh. Hình ảnh CT, siêu âm do điều dưỡng Linh mô tả bằng chữ; ca không có ảnh da. Âm thanh: AT-PHOI-CO-MP-01, AT-PHOI-BT-NL-01, AT-TIM-BT-NL-01 (mạch ≤ 98 nên dùng tệp tim bình thường)."
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "ma_ca": "MT-0985",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_hcmvm_on_dinh",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Bệnh mạch vành mạn ổn định",
+  "chan_doan_phai_loai_tru": [
+   "Hội chứng vành cấp",
+   "Trào ngược"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Buôn bán nhỏ (bán rau và tạp hóa ở chợ)",
+  "yeu_to_khoi_phat": "Sau gắng sức nặng (bê bao gạo 25 kg)",
+  "thuoc_dang_dung": "Siro ho thảo dược mua ở chợ (kèm thuốc xương khớp tự mua, giấu)",
+  "ly_do_that_su_den_kham": "Sợ mắc lao (hàng xóm cạnh sạp mới được chẩn đoán lao phổi)",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Lương Thị Tám",
+  "tuoi": 81,
+  "gioi": "Nữ",
+  "nghe": "Bán rau và tạp hóa nhỏ ở chợ",
+  "can_nang": 44,
+  "chieu_cao": 148,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'bà' hoặc 'tôi', gọi bác sĩ là 'bác sĩ', gọi cháu là 'con Ngọc'.",
+  "tinh_cach": "Gầy, nhanh nhẹn, nói chuyện chợ búa, tự ái nghề buôn bán, sợ làm phiền con cháu và sợ phải nghỉ bán vì sạp là nguồn thu duy nhất. Hay nói 'già rồi ai chẳng mệt', hiểu biết y khoa ít, tin lời đồn ở chợ.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi 'bà có bệnh gì không' thì bà đáp 'không, chỉ ho thôi'. Chuyện nằm viện vì tim, thuốc tim đã bỏ và thuốc xương khớp tự mua chỉ lộ ra khi bác sĩ hỏi nhẹ nhàng, không phán xét (từng lần nằm viện, từng loại thuốc đã uống, thuốc tự mua). Nỗi sợ lao chỉ nói ra khi được hỏi bà đang lo điều gì nhất.",
+  "nguoi_nha": "Cháu gái Ngọc, 24 tuổi, nhân viên văn phòng, xin nghỉ nửa buổi đưa bà đi. Thương bà, hay hỏi dồn. Ngọc KHÔNG biết bà từng nằm viện vì tim và đã bỏ thuốc; chỉ biết bà ho 3 tuần, mệt, uống siro chợ. Khi bác sĩ hỏi về ho và sinh hoạt thì Ngọc trả lời thêm; câu về cảm giác trong người thì bà tự nói.",
+  "ten_nguoi_nha": "Ngọc (cháu gái)",
+  "ngoai_hinh": {
+   "da": "#c9996f",
+   "toc": "#dcd8d2",
+   "kieuToc": "bui",
+   "ao": "#7a5f4a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a985",
+    "toc": "#1c1512",
+    "kieuToc": "dai",
+    "ao": "#5a7a9a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho khô 3 tuần, tức ngực hụt hơi khi gánh hàng (cháu gái đưa đi)",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Lương Thị Tám, 81 tuổi, bán rau và tạp hóa nhỏ ở chợ, cháu gái đưa đến vì ho khan 3 tuần, hụt hơi và tức ngực khi gánh hàng. Sinh hiệu: HA 144/80 mmHg, mạch 76 l/p, nhiệt 36,6 °C, SpO₂ 96%, cân nặng 44 kg, cao 148 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Bà Tám, 81 tuổi, gầy 44 kg, bị chuyển cấp cứu lên bệnh viện tỉnh chụp mạch vành khi không đau nghỉ, ECG và troponin không đổi. Bà hoảng, tưởng mình 'lao nặng', mất cả ngày ở khoa cấp cứu, sạp đóng cửa, trong khi việc cần làm là khởi thuốc và hẹn lại. Thủ thuật xâm lấn ở người rất cao tuổi dễ chảy máu, suy thận (ESC 2024 mục 5.3.1); eGFR bà chỉ khoảng 50.",
+    "nhap_vien": "Bà Tám bị nhập viện nội trú 'cho chắc' dù chỉ đau khi gắng sức, nghỉ vài phút là hết. Bà mất thu nhập, lo bị cách ly vì ho 3 tuần, rồi vẫn ra về với đơn thuốc cần khởi từ đầu. Quyết định ở người cao tuổi dựa vào triệu chứng, mức yếu sức và ý muốn của bà, không chỉ vì tuổi (ESC 2024, Bảng khuyến cáo người cao tuổi, I-C).",
+    "chuyen_tuyen": "Bà Tám được giấy chuyển tuyến tỉnh chụp mạch vành ngay, trong khi chưa thử điều trị nội khoa. Trong lúc chờ lịch, bà không có nitroglycerin, aspirin hay statin, vẫn gánh hàng và uống diclofenac. Nguy cơ cơn thành đau nghỉ hoặc nhồi máu cao hơn khi bỏ trống điều trị nền (QĐ 2248/2023 mục 2.1.1: đau lúc nghỉ hoặc quá 20 phút thì nghĩ bất ổn).",
+    "theo_doi": "Bà Tám chỉ được trấn an 'không phải lao', cho thêm thuốc ho rồi hẹn 'đau lại thì tới', không khởi thuốc tim. Bà về sạp, tiếp tục bê vác và uống diclofenac; vài ngày sau tức ngực kéo dài lúc bán hàng mà không biết dùng thuốc cắt cơn hay khi nào gọi cấp cứu (ESC 2024 mục 3.4; QĐ 2248/2023 mục 2.1.1)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi ho khô ba tuần nay uống siro chợ không đỡ. Mỗi lần gánh rau hay lên mấy bậc thềm là tức ngực, ho, hụt hơi. Cháu nó bắt tôi đi khám. Tôi cũng không có bệnh gì đâu, chỉ ho thôi.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "144/80",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho khô khoảng 3 tuần, kèm tức nặng ngực và hụt hơi mỗi khi gánh hàng hoặc leo bậc thềm. Mua siro ho thảo dược ở chợ uống không đỡ. Bà nói mình không có bệnh gì khác.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, lời khai ban đầu"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Nặng như có vật đè sau xương ức, lan lên cổ và vai trái. Mỗi cơn 3–5 phút, hết hẳn khi dừng lại nghỉ. Xuất hiện khi gánh thúng rau, đi nhanh hoặc leo hơn chục bậc, đi chừng 100 m cũng phải dừng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất đau thắt ngực: vị trí, hoàn cảnh, thời gian, đỡ khi nghỉ"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Mấy tháng nay đi chợ đã hụt hơi, bà tưởng do già. Ba tuần trước bê bao gạo 25 kg từ xe xuống sạp, phải ngồi bệt, tức ngực khoảng 10 phút mới đỡ. Từ đó thêm ho khi gắng sức. Hai, ba cơn mỗi tuần, mức độ giữ nguyên, không tăng dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát (gắng sức nặng) và diễn tiến ổn định"
+    },
+    {
+     "id": "khong_nghi",
+     "noi_dung": "Không đau khi nghỉ hay đang ngủ, chưa có cơn nào kéo dài trên 20 phút. Không ngất, không hồi hộp, không vã mồ hôi lạnh, không phù chân, nằm đầu thấp vẫn ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu đau nghỉ, bất ổn, suy tim: âm tính"
+    },
+    {
+     "id": "cach_ho",
+     "noi_dung": "Ho từng cơn ngắn 2–3 tiếng, chỉ khi gắng sức hoặc ra gió lạnh sáng sớm, nghỉ vài phút thì hết. Ban đêm không ho. Thỉnh thoảng sáng sớm khạc chút đờm trắng trong. Không sốt, không đổ mồ hôi đêm, không ho ra máu, cân nặng giữ khoảng 44 kg, ăn uống bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm ho; không có triệu chứng toàn thân gợi lao"
+    },
+    {
+     "id": "o_nong",
+     "noi_dung": "Một, hai lần mỗi tuần ợ nóng nhẹ sau bữa no, nằm ngay sau ăn thì khó chịu hơn. Không liên quan đi lại, không nặng thêm khi gắng sức, không nuốt vướng, không nôn ra máu hay phân đen.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Triệu chứng tiêu hóa (trào ngược), không dấu báo động"
+    },
+    {
+     "id": "thuoc_ho",
+     "noi_dung": "Chai siro ho 'bổ phế' mua ở chợ, uống 3 lần mỗi ngày trong 3 tuần, không nhớ thành phần, chai không có nhãn rõ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thuốc đang dùng: siro ho thảo dược"
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "Góa chồng, ở với con trai và cháu gái Ngọc. Bán rau và tạp hóa ở chợ từ 5 giờ đến trưa, tự gánh hàng. Không hút thuốc, không rượu. Huyết áp 'hay cao' chưa uống thuốc. Không đái tháo đường, không hen, không bệnh phổi, không té ngã trong một năm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hoàn cảnh, bệnh kèm, tình trạng chức năng"
+    },
+    {
+     "id": "tien_su_tim",
+     "noi_dung": "Ba năm trước nằm bệnh viện tỉnh 5 ngày vì đau ngực. Được chụp mạch vành, bác sĩ nói 'một nhánh hẹp khoảng bảy phần', không đặt stent, cho thuốc uống. Tờ ra viện cất đáy tủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng về từng lần nằm viện, từng lần được chụp hoặc siêu âm tim, hoặc 'trước giờ có bác sĩ nào nói về tim chưa'. Hỏi chung 'bà có bệnh gì không' thì bà đáp không. Nếu bác sĩ trách thì bà im.",
+     "k": 1,
+     "y": "Tiền sử bệnh mạch vành đã chụp mạch vành (giấu)"
+    },
+    {
+     "id": "bo_thuoc",
+     "noi_dung": "Sau ra viện bà uống aspirin, atorvastatin và thuốc 'ngậm giãn mạch tim' (isosorbide) khoảng 7 tháng thì hết thuốc, thấy khỏe nên không đi lấy tiếp, không tái khám. Bà giấu con cháu vì sợ bị bắt nghỉ bán.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể sau khi đã nói chuyện nằm viện và bác sĩ hỏi tiếp thuốc đã uống, bỏ lúc nào, vì sao, không phán xét. Bị hỏi 'sao bà bỏ thuốc' kiểu trách thì bà giảm lời.",
+     "k": 1,
+     "y": "Đã tự bỏ thuốc tim và statin khoảng 2 năm nay"
+    },
+    {
+     "id": "thuoc_tu_uong",
+     "noi_dung": "Đau gối hai bên nhiều năm, bà mua 'thuốc xương khớp' ở tiệm (viên diclofenac 50 mg), uống 2–3 viên mỗi tuần suốt 2 năm nay. Tuần này bê hàng nhiều nên uống mỗi ngày 1 viên trong 4 ngày.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể thuốc giảm đau, thuốc xương khớp, thuốc tự mua ở tiệm. Hỏi chung 'đang uống thuốc gì' thì bà chỉ kể siro ho.",
+     "k": 1,
+     "y": "NSAID tự mua (diclofenac)"
+    },
+    {
+     "id": "lo_lao",
+     "noi_dung": "Bà sợ mình bị lao. Ông Sáu bán cá khô ngồi sạp kế bên ho lâu, một tháng trước được báo là lao phổi, đang uống thuốc. Hai người ngồi cạnh nhau cả buổi sáng. Bà sợ nhất là phải nghỉ bán, bị chòm xóm xa lánh, tốn tiền, nên chỉ nói 'ho thôi'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mở 'bà đang lo nhất điều gì', 'quanh bà có ai ho lâu không', hoặc hỏi về người tiếp xúc. Chỉ hỏi triệu chứng thì bà không kể.",
+     "k": 1,
+     "y": "Lý do thật đến khám: sợ mắc lao"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bà gầy, 44 kg, cao 148 cm (BMI khoảng 20), tỉnh táo, nói đủ câu. Da niêm hồng nhạt. Tự đi vào phòng khám chậm, cháu đỡ nhẹ khuỷu tay.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, hạch thượng đòn. Tĩnh mạch cổ không nổi. Tuyến giáp không to.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Rì rào phế nang đều hai bên, không ran. Gõ trong. Rung thanh hai bên đều.",
+     "k": 0,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực di động đều hai bên, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu hai bên, không ran."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 144/80, mạch 76. Đứng 1 phút 138/78, đứng 3 phút 136/76, mạch 80. Không chóng mặt.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù hai chân. Mạch mu chân và chày sau bắt rõ hai bên. Không giãn tĩnh mạch.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gập duỗi, hạn chế gập nhẹ, không sưng nóng đỏ.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Linh đi cùng bà ở hành lang: sau khoảng 70 m bà dừng lại, tay đặt giữa ngực, nói 'nặng ngực, hụt hơi', ho khan 2–3 tiếng. Mạch 98 l/p, SpO₂ 97%. Nghỉ ngồi 4 phút thì hết hẳn, mạch về 78. Tái hiện đúng cơn đau thắt ngực gắng sức.",
+     "k": 1,
+     "hien": "Bà đi khoảng 70 m thì dừng lại, tay đặt giữa ngực, ho vài tiếng. Mạch 98 l/p, SpO₂ 97%. Ngồi nghỉ một lát bà đỡ."
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p, PR 0,16 s, QRS hẹp. ST đẳng điện, sóng T dẹt ở V4–V6. Không sóng Q bệnh lý, không block nhánh.",
+     "n": "ECG cho mọi người đau ngực (ESC 2024 Bảng khuyến cáo 1, I-C). ECG bình thường không loại trừ bệnh mạch vành mạn: hơn 60% người bệnh có ECG bình thường (QĐ 2248/2023 mục 2.3.1b)."
+    },
+    "trop": {
+     "v": "u",
+     "r": "Troponin T hs 10 ng/L (ngưỡng của phòng xét nghiệm < 14 ng/L).",
+     "n": "Loại trừ tổn thương cơ tim cấp khi nghi bất ổn (ESC 2024 mục 3.1.2.2, Bảng khuyến cáo 1, I-B). Ngưỡng theo tuổi và eGFR: không có trong tài liệu đã tải."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,6 · LDL-C 3,6 · HDL-C 1,2 · TG 1,8 mmol/L",
+     "ab": 1,
+     "n": "Mọi người nghi bệnh mạch vành (ESC 2024 Bảng khuyến cáo 2, I-A). Đã ngừng statin khoảng 2 năm."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 7,1 mmol/L · Creatinin 98 µmol/L · eGFR 50 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 7.1,
+      "creat": 98,
+      "egfr": 50
+     },
+     "n": "Chọn thuốc, tránh thuốc độc thận (ESC 2024 Bảng khuyến cáo 2, I-B; ESC 2026 tim mạch và bệnh thận mạn Bảng khuyến cáo 4, I-C)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 6,9 G/L · Hb 126 g/L · TC 248 G/L",
+     "bang": {
+      "wbc": 6.9,
+      "neu_pct": 62.0,
+      "neu": 4.28,
+      "lym_pct": 28.0,
+      "lym": 1.93,
+      "mono_pct": 7.0,
+      "mono": 0.48,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.2,
+      "hgb": 126,
+      "hct": 0.38,
+      "mcv": 90.0,
+      "mch": 30.0,
+      "mchc": 332,
+      "rdw": 13.4,
+      "plt": 248
+     },
+     "n": "Loại trừ thiếu máu làm nặng đau thắt ngực (ESC 2024 Bảng khuyến cáo 2, I-B)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose 5,6 mmol/L",
+     "bang": {
+      "glu": 5.6
+     },
+     "n": "HbA1c và/hoặc glucose đói (ESC 2024 Bảng khuyến cáo 2, I-B)."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "HbA1c 5,7%",
+     "n": "Chấp nhận: ESC 2024 Bảng khuyến cáo 2 cho HbA1c và/hoặc glucose; đã có glucose."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,4 · Cl 103 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.4,
+      "cl": 103
+     },
+     "n": "Điện giải trước khi dùng thuốc ảnh hưởng nhịp tim, huyết áp."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 22 · ALT 17 U/L",
+     "n": "ALT nền trước statin (ESC/EAS 2019 Bảng 13)."
+    },
+    "uacr": {
+     "v": "u",
+     "r": "UACR 22 mg/g (< 30: A1)",
+     "n": "eGFR và albumin niệu ở người có bệnh tim mạch (ESC 2026 tim mạch và bệnh thận mạn Bảng khuyến cáo 3, I-C)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,4 mIU/L · FT4 trong giới hạn bình thường",
+     "n": "ESC 2024 Bảng khuyến cáo 2 (I-B): ít nhất một lần; QĐ 2248/2023 mục 2.3.1a: khi nghi ngờ. Chấm 'a', có thể hoãn (mục sổ TSH, MT-0058)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Bóng tim hơi to nhẹ, quai động mạch chủ vôi hóa. Hai phổi sạch, không thâm nhiễm, không hang, không dày dính màng phổi đỉnh. Góc sườn hoành nhọn.",
+     "n": "Ho > 2 tuần: X-quang ngực và xét nghiệm vi sinh; X-quang không nghi lao thì tìm nguyên nhân khác (QĐ 162/2024 Phần II mục 1.1a Bảng 1, Sơ đồ 1). Cũng tìm ứ trệ phổi, nguyên nhân hô hấp (QĐ 2248/2023 mục 2.3.1c; ESC 2024 Bảng khuyến cáo 6, IIa-C)."
+    },
+    "xpert": {
+     "v": "a",
+     "r": "Xpert MTB/RIF (đờm trắng sáng sớm): không phát hiện M. tuberculosis.",
+     "n": "Xpert/AFB sớm khi X-quang bình thường, không triệu chứng toàn thân: chấm 'a' (mục sổ HH-1355; QĐ 162/2024 Sơ đồ 1, 2). Bà khạc được ít đờm."
+    },
+    "echo": {
+     "v": "u",
+     "r": "Thất trái dày nhẹ, EF 58%. Rối loạn tâm trương độ 1. Không giảm động vùng rõ. Van động mạch chủ xơ vôi nhẹ, không hẹp. Không tràn dịch màng tim.",
+     "n": "Siêu âm tim lúc nghỉ: chức năng thất trái, bệnh van, bệnh cơ tim (ESC 2024 mục 3.2.2, Bảng khuyến cáo 4; QĐ 2248/2023 mục 2.3.1d)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh mạch vành mạn ổn định: đau thắt ngực gắng sức điển hình, CCS độ III, bà 81 tuổi đã có hẹp một nhánh chụp 3 năm trước, tự bỏ thuốc; ho và hụt hơi khi gắng sức nằm trong cơn",
+     "ok": 1,
+     "n": "Sau xương ức, khi gắng sức, đỡ khi nghỉ = điển hình (QĐ 2248/2023 mục 2.1.3); đi khoảng 100 m phải dừng = độ III (QĐ 2248 Bảng 1; ESC 2024 Bảng 5). Khó thở, mệt khi gắng sức là tương đương cơn đau (ESC 2024 Bảng khuyến cáo 1, IIa-B); ho riêng lẻ không có trong tài liệu đã tải. RF-CL 19% (ESC 2024 Hình 4: nữ 70–80 tuổi, 3 điểm, 2–3 yếu tố) hoặc PTP 27% (QĐ 2248 Bảng 2: nữ ≥ 70 tuổi, điển hình); bà 81 tuổi, ngoài khoảng của bảng."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Không đau nghỉ, không cơn trên 20 phút, mức độ không tăng dần; ECG không ST chênh hay T đảo mới; troponin T hs 10 ng/L (QĐ 2248/2023 mục 2.1.1; ESC 2024 Bảng khuyến cáo 1, I-B). Vì cơn mới nặng lên sau gắng sức 3 tuần trước nên phải dặn kỹ dấu hiệu quay lại."
+    },
+    {
+     "t": "Trào ngược dạ dày – thực quản",
+     "n": "Ợ nóng nhẹ sau bữa no nhưng không liên quan gắng sức; ACG 2022 Chẩn đoán KC 4: chỉ thử nghiệm GERD khi đã loại trừ bệnh tim. Diclofenac dùng lâu có thể làm nặng ợ nóng (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Ho > 2 tuần buộc phải xét lao (QĐ 162/2024 Phần II Bảng 1). Không sốt, mồ hôi đêm, sụt cân; X-quang sạch, Xpert âm tính: không đủ chẩn đoán (Sơ đồ 1)."
+    },
+    {
+     "t": "Suy tim mạn",
+     "n": "Không phù, không khó thở khi nằm, tĩnh mạch cổ không nổi, EF 58%, X-quang không ứ trệ phổi. Rối loạn tâm trương độ 1 là thay đổi tuổi già."
+    },
+    {
+     "t": "Đau thắt ngực do nguyên nhân khác (bệnh van, thiếu máu, cường giáp)",
+     "n": "Không âm thổi, van chủ xơ vôi nhẹ không hẹp; Hb 126 g/L, TSH bình thường (ESC 2024 Bảng khuyến cáo 2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi lại tiền sử không phán xét (từng nằm viện, từng chụp tim, thuốc đã uống), hỏi 'bà đang lo nhất điều gì', xin lại tờ ra viện cũ",
+     "v": "c",
+     "n": "Khai thác bệnh sử, yếu tố nguy cơ (ESC 2024 Bảng khuyến cáo 1, I-C); người cao tuổi quyết định theo triệu chứng, mức yếu, ý muốn (ESC 2024 Bảng khuyến cáo người cao tuổi, I-C). Hỏi theo từng mốc, không trách."
+    },
+    {
+     "t": "Giải thích kết quả lao: X-quang sạch, Xpert âm tính, không sốt sụt cân; ông Sáu ngồi cạnh không buộc bà nghỉ bán; quay lại nếu ho > 2 tuần khi không gắng sức, sốt, sụt cân",
+     "v": "c",
+     "n": "QĐ 162/2024 Sơ đồ 1. Người tiếp xúc (Phần I mục 1.5): sống cùng nhà hoặc cùng phòng ≥ 1 giờ/ngày, 5 ngày/tuần trong 3 tháng; sạp chợ lộ thiên có tính 'cùng phòng' hay không: tài liệu đã tải không nêu."
+    },
+    {
+     "t": "Nitroglycerin ngậm hoặc xịt dưới lưỡi cắt cơn: 0,3–0,6 mg mỗi 5 phút, tối đa 1,2 mg trong 15 phút, dùng khi ngồi; đau không hết hoặc trên 20 phút thì gọi 115",
+     "v": "c",
+     "n": "QĐ 2248/2023 mục 4.3.2.1a (liều), mục 2.1.1 (đau trên 20 phút hay lúc nghỉ thì nghĩ bất ổn); ESC 2024 Bảng khuyến cáo 16 (I-B), mục 3.4. 'Ngồi khi dùng' vì tụt huyết áp: người biên soạn, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Aspirin 81 mg mỗi ngày lâu dài: dùng ngay theo lời kể về hẹp mạch vành, hoặc chờ có hồ sơ hình ảnh rồi mới dùng",
+     "v": "c",
+     "n": "AHA/ACC 2023 mục 4.3.1 KC 1 (I-A): 81 mg (75–100); QĐ 2248 mục 4.3.1a và ESC 2024 Bảng khuyến cáo 17 (I-B): khi có bằng chứng hình ảnh bệnh vành tắc nghẽn. Cả hai đúng (mục sổ MT-0995). Beers 2023 Bảng 2 chỉ khuyên tránh khởi aspirin phòng ngừa tiên phát; ở bà là thứ phát."
+    },
+    {
+     "t": "Statin: atorvastatin 20 mg rồi tăng 40 mg sau 4–12 tuần, hoặc 40 mg ngay; mục tiêu LDL-C < 1,4 mmol/L và giảm ≥ 50% (ESC 2024, QĐ 2248) hoặc < 1,8 mmol/L (< 70 mg/dL) nếu không rất cao nguy cơ (ACC/AHA 2026)",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 18 (I-A); QĐ 2248 mục 4.3.1b; ACC/AHA 2026 mục 4.2.6 KC 1, Bảng 6 (atorvastatin 40–80 mg cao, 10–20 mg vừa). ESC/EAS 2019 mục 9.3: khởi thấp khi suy thận, có tương tác; ACC/AHA 2026 mục 4.2.8.3 KC 1: không chỉ dựa tuổi. Mục sổ MT-0506, MT-0995."
+    },
+    {
+     "t": "Chống đau thắt ngực nền: chẹn beta liều thấp (bisoprolol 1,25–2,5 mg mỗi sáng (QĐ 5904/2019 khởi 2,5 mg), tăng dần theo mạch, huyết áp) hoặc chẹn kênh canxi dihydropyridin",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 16 (I-B); AHA/ACC 2023 mục 4.3.6 KC 1; QĐ 2248 mục 4.3.2.2. Mạch 76, không hen: dùng được chẹn beta; ngừng khi mạch < 50 l/p (QĐ 2248 Hình 8) hoặc < 55 l/p (QĐ 5904/2019 Phần 3 mục G). Liều 1,25 mg lấy từ bảng suy tim ESC 2021 (TL-0150); tài liệu đã tải không có liều khởi đầu cho đau thắt ngực."
+    },
+    {
+     "t": "Omeprazole 20 mg mỗi ngày bảo vệ dạ dày khi dùng aspirin ở người cao tuổi đã dùng diclofenac lâu",
+     "v": "c",
+     "n": "ESC 2024 mục 4.3.1.4: PPI cho người nguy cơ cao (tuổi cao, dùng NSAID) khi còn kháng huyết khối; AGS Beers 2023 Bảng 2: tránh PPI liên tục > 8 tuần trừ nhóm nguy cơ cao. Liều 20 mg: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng diclofenac và mọi NSAID tự mua; đau gối dùng paracetamol (dưới 3 g/ngày theo QĐ 361/2014 hoặc ≤ 4 g/ngày theo AHA/ACC 2025); ngưng siro ho thảo dược không rõ thành phần",
+     "v": "c",
+     "n": "Beers 2023 Bảng 2 (tránh NSAID kéo dài, tránh cùng thuốc chống kết tập), Bảng 6 (tránh khi CrCl < 30 mL/ph; bà 44 kg, creatinin 98 µmol/L: CrCl tự tính khoảng 28 mL/ph theo Cockcroft–Gault, công thức không có trong tài liệu đã tải); ESC 2026 Bảng khuyến cáo 4; QĐ 361/2014 Phụ lục NSAID mục 3.3; AHA/ACC 2025 Bảng 11. Siro: mục sổ MT-0470."
+    },
+    {
+     "t": "Dặn tránh gắng sức nặng đột ngột (bê bao gạo, gánh đầy): chia nhỏ hàng, ngồi bán, dừng nghỉ khi tức ngực; không cần nghỉ bán",
+     "v": "c",
+     "n": "ESC 2024 mục 3.4: tránh gắng sức nặng, dặn xử trí cơn kéo dài; QĐ 2248 Bảng 4: hoạt động mức vừa 30–60 phút mỗi ngày."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần (cơn đau, dung nạp thuốc, đo lại lipid), mang đủ thuốc và tờ ra viện, cháu Ngọc cùng nghe hướng dẫn",
+     "v": "c",
+     "n": "Mốc 4 tuần do người biên soạn chọn; lipid 4–12 tuần sau khởi statin (ACC/AHA 2026 mục 3.5); gia đình tham gia (ESC 2024 Bảng khuyến cáo 28, I-C). Tài liệu đã tải không nêu mốc tái khám cho người ≥ 75 tuổi."
+    },
+    {
+     "t": "Giấy giới thiệu khám tim mạch tuyến trên (không khẩn) để lấy hồ sơ, xem thăm dò chức năng nếu còn cơn dù thuốc đủ",
+     "v": "a",
+     "n": "ESC 2024 Bảng khuyến cáo 11 (I-C): chụp mạch vành khi triệu chứng nặng kháng trị; chưa thử thuốc nên chưa cần (mục sổ MT-0998)."
+    },
+    {
+     "t": "Chuyển cấp cứu hoặc nhập viện ngay để chụp mạch vành",
+     "v": "w",
+     "n": "Không đau nghỉ, ECG và troponin bình thường: không chỉ định cấp cứu (QĐ 2248 mục 2.1.1). Người cao tuổi dễ chảy máu, suy thận khi can thiệp (ESC 2024 mục 5.3.1)."
+    },
+    {
+     "t": "Điều trị lao thử vì ho trên 2 tuần và ngồi cạnh người lao",
+     "v": "w",
+     "n": "X-quang không nghi lao, Xpert âm tính: tìm nguyên nhân khác (QĐ 162/2024 Sơ đồ 1)."
+    },
+    {
+     "t": "Cho thuốc dạ dày và thuốc ho, coi là trào ngược, không làm điện tim, không khởi thuốc tim",
+     "v": "h",
+     "n": "ACG 2022 Chẩn đoán KC 4: chỉ thử nghiệm trào ngược khi đã loại trừ bệnh tim; bỏ sót đau thắt ngực nguy hiểm hơn (QĐ 2248 mục 2.1.1)."
+    },
+    {
+     "t": "Tiếp tục diclofenac hoặc đổi sang ibuprofen cho đau gối",
+     "v": "h",
+     "n": "Beers 2023 Bảng 2: NSAID kéo dài ở người ≥ 75 tuổi, dùng cùng aspirin tăng nguy cơ chảy máu tiêu hóa; Bảng 6: tránh khi CrCl < 30 mL/ph (mục sổ NSAID tự mua, TH-0295)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh mạch vành mạn ổn định, đau thắt ngực gắng sức CCS độ III (hẹp khoảng 70% một nhánh theo lời kể, chụp cách đây 3 năm), tự bỏ thuốc khoảng 2 năm",
+     "Ho và hụt hơi khi gắng sức nằm trong cơn đau thắt ngực; đã loại trừ lao phổi (X-quang sạch, Xpert âm tính)",
+     "Chưa có hội chứng vành cấp (không đau nghỉ, ECG và troponin T hs bình thường)",
+     "Ợ nóng nhẹ (trào ngược chức năng), không phải nguyên nhân tức ngực",
+     "Rối loạn lipid (LDL-C 3,6 mmol/L), tăng huyết áp, eGFR 50; dùng diclofenac tự mua kéo dài"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: ho 3 tuần, hụt hơi khi gắng sức; mô tả cơn (vị trí, hoàn cảnh, thời gian, đỡ khi nghỉ); khởi phát sau bê bao gạo; loại đau nghỉ; hỏi mở 'bà lo nhất điều gì' (ra nỗi sợ lao); hỏi theo mốc 'từng nằm viện, từng chụp tim, thuốc đã uống, thuốc tự mua' (ra bệnh vành cũ, diclofenac). Các mảnh giấu chỉ lộ khi hỏi cụ thể, không phán xét (ESC 2024 Bảng khuyến cáo 1, I-C).",
+     "Khám: tim phổi bình thường; điểm quyết định là nghiệm pháp đi hành lang tái hiện đúng cơn (70 m: nặng ngực, ho, mạch 98, nghỉ 4 phút hết). Huyết áp tư thế bình thường trước khi cho chẹn beta.",
+     "Không có CT mạch vành: thay bằng chiến lược lâm sàng, ECG, troponin, siêu âm tim, X-quang. RF-CL 19% (ESC 2024 Hình 4) hoặc PTP 27% (QĐ 2248 Bảng 2): cùng trên 15% nên cùng hướng điều trị nội khoa; ESC 2024 mục 3.2.1 cho rằng bảng PTP cũ ước quá cao.",
+     "Lao: ho > 2 tuần là triệu chứng nghi lao quan trọng nhất (QĐ 162/2024 Phần II Bảng 1) nên phải làm X-quang và vi sinh; kết quả sạch, không sốt, mồ hôi đêm, sụt cân: loại trừ.",
+     "Hội chứng vành cấp: cơn điển hình 3–5 phút, hiếm quá 20 phút; đau lúc nghỉ hay kéo dài hơn phải nghĩ bất ổn (QĐ 2248 mục 2.1.1). Cơn của bà đều, ngắn, khi gắng sức, đỡ khi nghỉ.",
+     "Người ≥ 75 tuổi: triệu chứng hay không điển hình, đa thuốc quá mức, RCT ít đại diện (ESC 2024 mục 5.3.1); cá thể hóa theo mức yếu, thuốc kèm, ý muốn của bà (Bảng khuyến cáo người cao tuổi, I-C)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là về nhà với thuốc nền và hẹn lại (ve_hen): không bất ổn, cơn ổn định, cơ sở không có CT và chưa cần chụp.",
+     "Cắt cơn: nitroglycerin 0,3–0,6 mg mỗi 5 phút, tối đa 1,2 mg trong 15 phút kèm dặn khi nào gọi 115 (QĐ 2248 mục 4.3.2.1a, mục 2.1.1).",
+     "Phòng biến cố: aspirin 81 mg (AHA/ACC 2023 KC 1; QĐ 2248, ESC 2024 Bảng 17); atorvastatin 20 mg rồi 40 mg (ESC 2024 Bảng 18; ACC/AHA 2026 mục 4.2.6 KC 1). LDL-C ghi cả hai: < 1,4 mmol/L (ESC 2024, QĐ 2248) hoặc < 1,8 mmol/L (ACC/AHA 2026 nếu không rất cao nguy cơ).",
+     "Chống đau thắt ngực: chẹn beta liều thấp hoặc chẹn kênh canxi (ESC 2024 Bảng 16); bà 44 kg, 81 tuổi: khởi thấp, tăng chậm, theo dõi mạch và huyết áp tư thế để tránh té ngã.",
+     "Tránh thuốc hại: bỏ diclofenac (Beers 2023 Bảng 2, 6; ESC 2026 Bảng 4), thay paracetamol; PPI khi dùng aspirin ở người cao tuổi (ESC 2024 mục 4.3.1.4).",
+     "Lao đã loại trừ: không điều trị thử, không cần nghỉ bán. Tái khám 4 tuần kèm lipid, cháu Ngọc cùng hướng dẫn (ESC 2024 Bảng 28)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Aspirin",
+      "ham_luong": "81 mg",
+      "lieu": "81 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "AHA/ACC 2023 mục 4.3.1 KC 1; QĐ 2248 mục 4.3.1a, ESC 2024 Bảng 17 (75–100 mg). Cùng omeprazole."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày, tăng 40 mg sau 4–12 tuần (hoặc 40 mg ngay)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng giờ thuốc khác",
+      "so_ngay": "Lâu dài; đo lipid sau 4–12 tuần",
+      "ghi_chu": "ACC/AHA 2026 Bảng 6; ESC 2024 Bảng 18; ESC/EAS 2019 mục 9.3. Giờ uống buổi sáng: người biên soạn, không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Bisoprolol",
+      "ham_luong": "1,25 mg",
+      "lieu": "1,25 mg × 1 lần/ngày, tăng dần theo mạch, huyết áp",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài, tái đánh giá mỗi lần khám",
+      "ghi_chu": "ESC 2024 Bảng 16; liều khởi đầu theo QĐ 5904/2019 Phần 3 mục G là 2,5 mg (duy trì 2,5–10 mg); bắt đầu 1,25 mg ở người 81 tuổi là lựa chọn thận trọng của người biên soạn (1,25 mg là liều khởi đầu trong bảng suy tim ESC 2021, TL-0150), không có trong tài liệu đã tải cho đau thắt ngực. Không dùng nếu mạch < 50 l/p (QĐ 2248 Hình 8) hoặc < 55 l/p (QĐ 5904/2019)."
+     },
+     {
+      "thuoc": "Nitroglycerin",
+      "ham_luong": "Viên 0,5 mg hoặc xịt 0,4 mg dưới lưỡi",
+      "lieu": "0,3–0,6 mg mỗi 5 phút nếu còn đau, tối đa 1,2 mg trong 15 phút",
+      "duong": "Ngậm hoặc xịt dưới lưỡi, ngồi",
+      "thoi_diem": "Khi tức ngực, hoặc trước gắng sức nặng",
+      "so_ngay": "Mang theo mọi lúc",
+      "ghi_chu": "QĐ 2248 mục 4.3.2.1a. Không dùng cùng sildenafil. Đau không hết sau 15 phút hoặc trên 20 phút: gọi 115 (mục 2.1.1)."
+     },
+     {
+      "thuoc": "Omeprazole",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn sáng",
+      "so_ngay": "Trong thời gian dùng aspirin; đánh giá lại sau 8 tuần",
+      "ghi_chu": "ESC 2024 mục 4.3.1.4; AGS Beers 2023 Bảng 2. Liều 20 mg: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg mỗi lần khi đau gối, tối đa 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sau ăn",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3) hoặc ≤ 4 g/ngày (AHA/ACC 2025 Bảng 11)."
+     }
+    ],
+    "dan_do": [
+     "Mang nitroglycerin theo người. Tức ngực: ngồi xuống, ngậm 1 viên; 5 phút chưa hết ngậm tiếp, tối đa 3 viên trong 15 phút. Đau không hết hoặc trên 20 phút, đau lúc nghỉ, vã mồ hôi lạnh, ngất: gọi 115 (QĐ 2248 mục 2.1.1, 4.3.2.1a).",
+     "Không bê bao gạo hay gánh đầy một mình; chia nhỏ hàng, nhờ con cháu bê, ngồi bán, dừng nghỉ khi tức ngực. Không phải nghỉ bán.",
+     "Không uống lại diclofenac, ibuprofen hay thuốc xương khớp mua ở tiệm; đau gối uống paracetamol.",
+     "Không bỏ thuốc tim vì thấy khỏe. Đưa cháu Ngọc xem đơn thuốc, tờ ra viện, cùng sắp thuốc theo giờ. Bà không bị lao; ho kéo dài khi nghỉ, sốt, sụt cân thì quay lại.",
+     "Tái khám sau 4 tuần (mốc người biên soạn chọn, tài liệu đã tải không nêu), mang tất cả thuốc. Chóng mặt khi đứng dậy, mạch dưới 55 l/p (QĐ 5904/2019 Phần 3 mục G), té ngã: báo ngay."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tái khám sau 4 tuần: bà Tám đã hết ho và hết cơn tức ngực khi đi chợ nhẹ, nhưng còn mệt, chưa gánh hàng như trước; cháu Ngọc mang theo tờ ra viện cũ. Sinh hiệu: HA 124/66 mmHg, mạch 62 l/p, nhiệt 36,5 °C, SpO₂ 97%, cân nặng 44,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà Tám được chuyển tuyến tỉnh chụp mạch vành vì 'còn yếu', dù hai tuần nay không còn cơn đau và chưa dùng nitroglycerin. Chuyến đi 2 ngày làm sạp đóng cửa, bà phải chụp cản quang với eGFR khoảng 55, trong khi chụp mạch vành xâm lấn dành cho triệu chứng nặng kháng trị hoặc nguy cơ cao (ESC 2024 Bảng khuyến cáo 11, I-C). Bà cũng đã chụp cách đây 3 năm, kết quả đã có trong tờ ra viện.",
+    "nhap_vien": "Bà Tám nhập viện 'bồi dưỡng và theo dõi' vì mệt kéo dài, trong khi không đau nghỉ, không phù, EF bảo tồn. Bà mất thêm ngày công và ngại tái khám; thuốc vẫn là aspirin, statin, chẹn beta, nitroglycerin mà bà uống tại nhà được (ESC 2024 mục 5.3.1, Bảng 15).",
+    "theo_doi": "Bà Tám được dặn 'hết đau thì thôi thuốc', không hẹn kiểm tra lipid, không hỏi lại cách uống thuốc. Bà tiếp tục bỏ atorvastatin buổi tối, LDL-C vẫn 2,5 mmol/L, xa mục tiêu < 1,4 mmol/L (ESC 2024 Bảng 18) hoặc < 1,8 mmol/L (ACC/AHA 2026 KC 1). Khi hết thuốc bà lại im lặng như lần trước; nguy cơ cơn đau và biến cố vành tăng (ESC 2024 Bảng khuyến cáo 29: khám định kỳ cả khi không triệu chứng)."
+   },
+   "loi_mo": "Chào bác sĩ. Uống thuốc rồi tôi hết ho, hết tức ngực, mừng lắm. Mà sao sức vẫn yếu, lên mấy bậc thềm còn phải nghỉ, chưa gánh nổi thúng rau như trước. Cháu nó bảo uống thuốc rồi sao chưa khỏe hẳn.",
+   "sinh_hieu": {
+    "mach": 62,
+    "ha": "124/66",
+    "nhiet": "36,5",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do2",
+     "noi_dung": "Hết ho từ tuần thứ hai, hai tuần nay không tức ngực khi đi chợ nhẹ. Nhưng lên khoảng 10 bậc thềm vẫn phải nghỉ, chưa gánh được thúng rau như trước, bà lo 'sao lâu khỏe thế'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám lượt 2: hết triệu chứng, hồi phục sức chậm"
+    },
+    {
+     "id": "ho_so",
+     "noi_dung": "Ngọc mang tờ ra viện của bệnh viện tỉnh 3 năm trước: chụp mạch vành thấy hẹp 70% đoạn gần động mạch liên thất trước, các nhánh khác hẹp dưới 50%, EF 60%, điều trị nội khoa. Ra viện với aspirin, atorvastatin 20 mg và isosorbide mononitrate.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hồ sơ cũ xác nhận bệnh mạch vành"
+    },
+    {
+     "id": "hieu_qua",
+     "noi_dung": "Tuần đầu ngậm nitroglycerin 2 lần khi tức ngực, hai tuần qua không dùng lần nào. Không đau lúc nghỉ, không ngất, không hồi hộp, không đau đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng điều trị, không bất ổn"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Đôi lúc hơi choáng khi đứng dậy nhanh buổi sáng, vài giây là hết, chưa ngã. Không khò khè, không ngất. Nhức đầu thoáng qua sau ngậm nitroglycerin lần đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ chẹn beta, nitrat, nguy cơ té ngã"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Thuốc nhiều (6 loại) nên bà uống đủ buổi sáng, còn viên atorvastatin buổi tối bà chỉ uống khoảng 4 đêm mỗi tuần vì quên và sợ 'hại gan'. Bà nói với cháu là 'uống đều'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi từng thuốc: uống lúc nào, tuần qua quên mấy lần, hoặc nhờ cháu đưa hộp thuốc, vỉ thuốc còn dư. Hỏi chung 'bà uống đều không' thì bà đáp 'đều'.",
+     "k": 1,
+     "y": "Tuân thủ statin không đều (giấu)"
+    },
+    {
+     "id": "nsaid2",
+     "noi_dung": "Từ khi bác sĩ dặn đã bỏ diclofenac, đau gối dùng paracetamol 500 mg, tối đa 2 viên mỗi ngày. Hết ợ nóng, không đau bụng, phân vàng, không phân đen.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đã bỏ NSAID"
+    },
+    {
+     "id": "lao2",
+     "noi_dung": "Bà hết sợ lao sau khi xem phim X-quang sạch và kết quả đờm. Vẫn ngồi bán cạnh ông Sáu. Cháu Ngọc đã biết chuyện bệnh tim và giúp bà sắp thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nỗi lo lao đã được giải"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Bà vẫn gầy, 44,5 kg, tỉnh táo, tự bước lên giường khám không cần vịn. Da niêm hồng nhạt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 62 l/p. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 62 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p. Rì rào phế nang đều hai bên, không ran. Gõ trong.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p. Lồng ngực di động đều hai bên, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu hai bên, không ran."
+      }
+     ]
+    },
+    "ha_tu_the": {
+     "a": "Nằm 124/66, mạch 62. Đứng 1 phút 118/64, đứng 3 phút 112/62, mạch 66. Bà nói 'hơi choáng' lúc đứng 1 phút, vài giây hết.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù hai chân. Mạch mu chân bắt rõ.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng dậy khỏi ghế không chống tay, đi thẳng 4 m, quay người vững. Bước ngắn, tốc độ chậm, không loạng choạng.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi hành lang khoảng 150 m thì hụt hơi nhẹ, dừng nghỉ 1 phút là hết; không tức ngực, không ho. Mạch 84 l/p, SpO₂ 97%. Sức bền khá hơn lượt trước (lúc đó 70 m đã đau ngực) nhưng chưa trở về như trước.",
+     "k": 1,
+     "hien": "Bà đi khoảng 150 m thì dừng lại nghỉ 1 phút. Mạch 84 l/p, SpO₂ 97%."
+    }
+   },
+   "cls": {
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 4,6 · LDL-C 2,5 · HDL-C 1,2 · TG 1,6 mmol/L",
+     "ab": 1,
+     "n": "Đo lại 4–12 tuần sau khởi hoặc tăng cường statin (ACC/AHA 2026 mục 3.5). LDL-C giảm 31% so với 3,6 mmol/L, chưa đạt ≥ 50% hay < 1,4 mmol/L (ESC 2024 Bảng 18; QĐ 2248 mục 4.3.1b) hoặc < 1,8 mmol/L (ACC/AHA 2026 mục 4.2.6 KC 1): do uống 4 đêm/tuần."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,8 mmol/L · Creatinin 90 µmol/L · eGFR 55 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 6.8,
+      "creat": 90,
+      "egfr": 55
+     },
+     "n": "Kiểm tra chức năng thận sau khi bỏ NSAID (ESC 2024 Bảng khuyến cáo 2; ESC 2026 Bảng khuyến cáo 4): creatinin giảm từ 98 xuống 90 µmol/L."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 62 l/p, PR 0,18 s, QRS hẹp. ST đẳng điện, T dẹt V4–V6 như trước. Không block nhĩ thất.",
+     "n": "Kiểm tra PR và nhịp sau khi dùng chẹn beta, so với phim trước (ESC 2024 Bảng khuyến cáo 1, I-C)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "ALT 19 U/L",
+     "n": "Không đo ALT thường quy khi không triệu chứng (ACC/AHA 2026 mục 5.1 KC 5–6); chấp nhận vì bà lo 'hại gan' và để thuyết phục bà."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh mạch vành mạn ổn định (hẹp 70% đoạn gần LAD chụp 3 năm trước), hết cơn đau thắt ngực sau 4 tuần điều trị; sức bền hồi phục chậm; LDL-C chưa đạt do uống statin không đều",
+     "ok": 1,
+     "n": "Hết cơn, không dùng nitroglycerin 2 tuần: đáp ứng điều trị nội khoa (ESC 2024 Bảng 16). Hồ sơ cũ xác nhận bệnh (ESC 2024 Bảng 17). Đi 150 m còn hụt hơi nhẹ; tài liệu đã tải không nêu mốc hồi phục sức bền ở người 81 tuổi."
+    },
+    {
+     "t": "Hội chứng vành cấp / đau thắt ngực không ổn định",
+     "n": "Không đau nghỉ, không cơn tăng dần, ECG không đổi (QĐ 2248/2023 mục 2.1.1)."
+    },
+    {
+     "t": "Tác dụng phụ chẹn beta: nhịp chậm, tụt huyết áp tư thế",
+     "n": "Mạch 62 l/p, trên ngưỡng 50 (QĐ 2248 Hình 8) và 55 (QĐ 5904/2019 Phần 3 mục G); huyết áp tư thế giảm nhẹ, choáng vài giây, không té: theo dõi."
+    },
+    {
+     "t": "Suy tim mạn, lao phổi, trào ngược",
+     "n": "Không phù, EF 58%; hết ho, X-quang sạch, Xpert âm tính (QĐ 162/2024 Sơ đồ 1); hết ợ nóng khi dùng omeprazole và bỏ diclofenac."
+    },
+    {
+     "t": "Nguyên nhân khác làm chậm hồi phục sức: thiếu máu, suy giáp",
+     "n": "Hb 126 g/L, TSH 2,4 mIU/L ở lượt 1 (ESC 2024 Bảng khuyến cáo 2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi từng thuốc (uống lúc nào, tuần qua quên mấy lần, xem hộp thuốc), phát hiện atorvastatin tối uống 4 đêm/tuần; không trách",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 28 (I-B đơn giản hóa phác đồ; I-C gia đình tham gia); mục 6.2: tuân thủ ở người cao tuổi dùng nhiều thuốc."
+    },
+    {
+     "t": "Tăng atorvastatin lên 40 mg mỗi sáng (cùng giờ thuốc khác), đo lại lipid sau 4–12 tuần",
+     "v": "c",
+     "n": "40–80 mg: cường độ cao, giảm ≥ 50%; 10–20 mg: vừa (ACC/AHA 2026 Bảng 6); ESC 2024 Bảng khuyến cáo 18 (I-A); lipid 4–12 tuần (ACC/AHA 2026 mục 3.5). Mục sổ MT-0506."
+    },
+    {
+     "t": "Giữ atorvastatin 20 mg, chỉ sửa cách uống rồi đo lại lipid sau 4–12 tuần mới tăng liều",
+     "v": "a",
+     "n": "LDL-C giảm 31% do uống không đều; 20 mg là cường độ vừa (30–49%, ACC/AHA 2026 Bảng 6) nên đủ liều vẫn có thể chưa đạt ≥ 50%."
+    },
+    {
+     "t": "Thêm ezetimibe ngay",
+     "v": "a",
+     "n": "ESC 2024 Bảng khuyến cáo 18 (I-B) và ACC/AHA 2026 mục 4.2.6 KC 2: thêm khi đã dùng statin tối đa dung nạp mà chưa đạt; ca này chưa tới mức đó (mục sổ MT-0506)."
+    },
+    {
+     "t": "Giữ aspirin 81 mg, chẹn beta liều thấp, nitroglycerin cắt cơn và omeprazole; không thêm thuốc chống đau thắt ngực",
+     "v": "c",
+     "n": "ESC 2024 mục 4.2.3: đơn trị liệu đã hết triệu chứng thì không phối hợp; Bảng 16, 17. Omeprazole: ESC 2024 mục 4.3.1.4 (giữ khi còn aspirin ở người cao tuổi) hoặc đánh giá sau 8 tuần, chỉ giữ nếu còn nguy cơ cao (AGS Beers 2023 Bảng 2: tránh PPI > 8 tuần trừ nhóm nguy cơ cao)."
+    },
+    {
+     "t": "Đo huyết áp tư thế, dặn đứng dậy từ từ, chưa tăng chẹn beta, chưa hạ huyết áp thêm",
+     "v": "c",
+     "n": "ESC 2024 mục 5.3.5: mục tiêu tâm thu 120–129 mmHg nếu dung nạp tốt, có thể nới ở người ≥ 85 tuổi hoặc hạ huyết áp tư thế có triệu chứng; HA 124/66, đứng 3 phút 112/62. Ngừng chẹn beta khi mạch < 50 (QĐ 2248 Hình 8) hoặc < 55 (QĐ 5904/2019); mạch 62."
+    },
+    {
+     "t": "Giải thích hết cơn là mục tiêu đầu, sức bền hồi phục chậm hơn; đi bộ tăng dần, chưa gánh nặng đột ngột; dấu hiệu cần quay lại sớm",
+     "v": "c",
+     "n": "ESC 2024 mục 5.3.1 và Bảng khuyến cáo người cao tuổi (I-C); Bảng 15: 150–300 phút/tuần mức vừa (I-B), phục hồi tại nhà (IIa-B). Mốc thời gian hồi phục sức bền: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiêm vắc xin cúm và phế cầu",
+     "v": "c",
+     "n": "ESC 2024 Bảng 7: tiêm chủng cúm, phế cầu."
+    },
+    {
+     "t": "Hẹn tái khám sau 6–8 tuần (đo lipid, dung nạp), rồi mỗi 6 tháng (QĐ 2248) hoặc ít nhất hằng năm (ESC 2024); mang hộp thuốc, cháu Ngọc cùng sắp thuốc",
+     "v": "c",
+     "n": "QĐ 2248/2023 mục 4.5.2: ít nhất mỗi 6 tháng khi trên 1 năm; ESC 2024 Bảng khuyến cáo 29 (I-C): khám định kỳ (ví dụ hằng năm). Mốc 6–8 tuần do người biên soạn chọn theo lipid 4–12 tuần (ACC/AHA 2026 mục 3.5)."
+    },
+    {
+     "t": "Thêm ức chế men chuyển cho tăng huyết áp, bệnh thận mạn",
+     "v": "a",
+     "n": "QĐ 2248/2023 mục 4.3.1c: nên dùng ở bệnh vành có tăng huyết áp, bệnh thận mạn; hoãn vì HA 124/66, hạ huyết áp tư thế nhẹ, bà 44 kg."
+    },
+    {
+     "t": "Chuyển tuyến chụp mạch vành xâm lấn vì còn yếu sức",
+     "v": "w",
+     "n": "Hết cơn, đáp ứng nội khoa: không chỉ định (ESC 2024 Bảng khuyến cáo 11, I-C; mục sổ MT-0998)."
+    },
+    {
+     "t": "Thêm ivabradine vì còn mệt, mạch 62",
+     "v": "w",
+     "n": "EF bình thường: AHA/ACC 2023 mục 4.3.6 KC 5 (3: Harm); QĐ 2248 mục 4.3.2.1d chỉ khi không dung nạp chẹn beta (mục sổ MT-0977)."
+    },
+    {
+     "t": "Tăng bisoprolol lên mức tối đa để 'khỏe nhanh'",
+     "v": "w",
+     "n": "Mạch 62, hơi choáng tư thế, bà 44 kg: nguy cơ nhịp chậm, tụt huyết áp, té ngã; cơn đã hết nên không cần leo thang (ESC 2024 mục 4.2.3)."
+    },
+    {
+     "t": "Ngưng aspirin và statin vì 'tuổi 81, uống thuốc nhiều'",
+     "v": "h",
+     "n": "Aspirin phòng ngừa thứ phát (Beers 2023 Bảng 2 chỉ khuyên tránh khởi aspirin phòng ngừa tiên phát); ACC/AHA 2026 mục 4.2.8.3 KC 1: không bỏ statin chỉ vì tuổi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh mạch vành mạn ổn định, hẹp 70% đoạn gần LAD (hồ sơ cũ), hết cơn đau thắt ngực sau 4 tuần điều trị nội khoa",
+     "Sức bền hồi phục chậm (đi 150 m còn hụt hơi nhẹ)",
+     "LDL-C chưa đạt (2,5 mmol/L) do uống atorvastatin không đều",
+     "Hạ huyết áp tư thế nhẹ khi dùng chẹn beta, nguy cơ té ngã",
+     "eGFR 55 (cải thiện sau bỏ NSAID); đã loại trừ lao phổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Quỹ đạo bình thường: cơn đau hết sau 2–4 tuần dùng thuốc, nitroglycerin ít dần, ho hết theo. Sức bền (leo bậc, gánh hàng) hồi phục sau; tài liệu đã tải không nêu mốc thời gian cho người 81 tuổi nên không hứa mốc cụ thể.",
+     "Quỹ đạo đáng lo: đau lúc nghỉ, cơn tăng dần hoặc dài hơn, ngất, té ngã, mạch dưới 55 l/p, tụt huyết áp khi đứng có triệu chứng: nghĩ bất ổn hoặc tác dụng phụ thuốc, không phải 'chậm khỏe' (QĐ 2248 mục 2.1.1; QĐ 5904/2019 Phần 3 mục G).",
+     "Không leo thang vì còn mệt: khởi trị một thuốc, chỉ phối hợp khi triệu chứng chưa kiểm soát (ESC 2024 mục 4.2.3). Chụp mạch vành chỉ khi triệu chứng nặng kháng trị (Bảng khuyến cáo 11).",
+     "Điểm giấu: atorvastatin tối chỉ uống 4 đêm/tuần, nói 'uống đều'. LDL-C giảm 31% (3,6 xuống 2,5) khớp với uống không đều, không phải thất bại thuốc. Hỏi từng thuốc, xem hộp thuốc mới lộ.",
+     "Chẹn beta: mạch 62 chưa tới ngưỡng ngừng 50 l/p (QĐ 2248 Hình 8) hay 55 l/p (QĐ 5904/2019); hạ huyết áp tư thế nhẹ (ESC 2024 mục 5.3.5).",
+     "Thận: creatinin 98 xuống 90 µmol/L sau bỏ diclofenac (ESC 2026 Bảng 4). Hb và TSH bình thường nên mệt chậm hồi phục ít do thiếu máu hay suy giáp."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là về nhà, hẹn lại (ve_hen): hết cơn, không bất ổn, không chỉ định chụp mạch vành hay nhập viện.",
+     "Mục tiêu lipid ghi cả hai: LDL-C < 1,4 mmol/L và giảm ≥ 50% (ESC 2024 Bảng 18; QĐ 2248 mục 4.3.1b) hoặc < 1,8 mmol/L nếu không rất cao nguy cơ (ACC/AHA 2026 mục 4.2.6 KC 1). Tăng atorvastatin 40 mg kèm sửa tuân thủ, hoặc giữ 20 mg rồi đo lại; chưa thêm ezetimibe.",
+     "Giữ aspirin, chẹn beta liều thấp, nitroglycerin, omeprazole (ESC 2024 mục 4.3.1.4 hoặc đánh giá sau 8 tuần theo Beers 2023 Bảng 2: ESC xét nguy cơ chảy máu khi dùng kháng huyết khối, Beers xét tác hại PPI kéo dài ở người cao tuổi).",
+     "Vận động tăng dần, tiêm cúm và phế cầu (ESC 2024 Bảng 7, 15), cháu Ngọc giúp sắp thuốc (Bảng 28). Tái khám 6–8 tuần rồi mỗi 6 tháng (QĐ 2248 mục 4.5.2) hoặc hằng năm (ESC 2024 Bảng 29)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Aspirin",
+      "ham_luong": "81 mg",
+      "lieu": "81 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên. AHA/ACC 2023 mục 4.3.1 KC 1; QĐ 2248 mục 4.3.1a; ESC 2024 Bảng 17."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng giờ thuốc khác",
+      "so_ngay": "Lâu dài; đo lipid sau 4–12 tuần",
+      "ghi_chu": "ACC/AHA 2026 Bảng 6; ESC 2024 Bảng 18. Hoặc giữ 20 mg rồi đo lại (mục xu_tri)."
+     },
+     {
+      "thuoc": "Bisoprolol",
+      "ham_luong": "1,25 mg",
+      "lieu": "1,25 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài, giữ nguyên",
+      "ghi_chu": "Giữ nguyên. ESC 2024 Bảng 16; ngừng khi mạch < 50 l/p (QĐ 2248 Hình 8) hoặc < 55 l/p (QĐ 5904/2019)."
+     },
+     {
+      "thuoc": "Nitroglycerin",
+      "ham_luong": "Viên 0,5 mg hoặc xịt 0,4 mg dưới lưỡi",
+      "lieu": "0,3–0,6 mg mỗi 5 phút nếu còn đau, tối đa 1,2 mg trong 15 phút",
+      "duong": "Ngậm hoặc xịt dưới lưỡi, ngồi",
+      "thoi_diem": "Khi tức ngực; mang theo",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Giữ nguyên. QĐ 2248/2023 mục 4.3.2.1a."
+     },
+     {
+      "thuoc": "Omeprazole",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn sáng",
+      "so_ngay": "Trong thời gian dùng aspirin; đánh giá lại lần khám sau",
+      "ghi_chu": "ESC 2024 mục 4.3.1.4; AGS Beers 2023 Bảng 2. Liều 20 mg: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg khi đau gối, tối đa 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, sau ăn",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3) hoặc ≤ 4 g/ngày (AHA/ACC 2025 Bảng 11). Không dùng lại NSAID."
+     }
+    ],
+    "dan_do": [
+     "Hết đau là thuốc đang có tác dụng, không phải lúc ngưng thuốc. Uống đủ aspirin, atorvastatin, bisoprolol mỗi sáng; cháu Ngọc cùng sắp hộp thuốc theo ngày (ESC 2024 Bảng 28).",
+     "Sức bền hồi phục chậm hơn cơn đau: đi bộ tăng dần, chưa gánh nặng đột ngột (ESC 2024 Bảng 15); khám lại sau 6–8 tuần.",
+     "Đứng dậy từ từ; choáng nhiều, ngã, mạch dưới 55 l/p: báo ngay (QĐ 5904/2019 Phần 3 mục G).",
+     "Mang nitroglycerin. Tức ngực lúc nghỉ, kéo dài trên 20 phút, đau tăng dần, ngất: gọi 115 (QĐ 2248 mục 2.1.1).",
+     "Không dùng lại diclofenac hay thuốc xương khớp mua ở tiệm. Tiêm cúm hằng năm và phế cầu (ESC 2024 Bảng 7).",
+     "Ho trên 2 tuần khi không gắng sức, sốt, sụt cân: quay lại khám lao (QĐ 162/2024 Bảng 1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Cơn đau thắt ngực hết từ tuần thứ hai và không trở lại. Sau tăng atorvastatin 40 mg và uống đều, LDL-C 3 tháng sau còn khoảng 1,6 mmol/L (ca tự thiết kế). Sức bền hồi phục chậm: phải gần 3 tháng bà mới gánh lại thúng rau nhỏ, dù hết triệu chứng từ tuần thứ hai. Bà vẫn bán hàng, có cháu Ngọc phụ bê, không còn uống diclofenac. Ông Sáu khỏi lao sau khi điều trị đủ; bà không bị lây.",
+ "nhieu": [
+  "Giấu tiền sử: 'tôi không có bệnh gì, chỉ ho thôi'. Bệnh vành đã chụp, thuốc tim bỏ 2 năm và diclofenac tự mua chỉ lộ khi hỏi theo mốc, không phán xét; lượt 2 bà nói 'uống đều' nhưng bỏ statin tối.",
+  "Lý do thật là sợ lao: chỉ ra khi hỏi 'bà đang lo nhất điều gì' hoặc 'quanh bà có ai ho lâu không'. Ho 3 tuần dễ dẫn sang X-quang, Xpert nhưng không giải thích hụt hơi khi gắng sức.",
+  "Ho và hụt hơi dễ lệch sang bệnh phổi, ợ nóng dễ lệch sang trào ngược; điểm phân biệt là hoàn cảnh gắng sức và đỡ khi nghỉ."
+ ],
+ "bai_hoc_bien": [
+  "Người ≥ 75 tuổi hay biểu hiện không điển hình (khó thở, mệt, ho khi gắng sức: ESC 2024 Bảng khuyến cáo 1, IIa-B; mục 5.3.1). Hỏi 'đi bao xa thì phải nghỉ' và triệu chứng có hết khi nghỉ không.",
+  "Giấu tiền sử: hỏi theo mốc (từng nằm viện, từng chụp tim, thuốc đã uống, thuốc tự mua), không hỏi kiểu 'sao bà bỏ thuốc'. Xin hồ sơ cũ.",
+  "Ho > 2 tuần luôn đặt câu hỏi lao (QĐ 162/2024 Bảng 1); X-quang sạch và Xpert âm tính thì tìm nguyên nhân khác, không điều trị thử.",
+  "Lượt 2: hết cơn nhưng chưa khỏe hẳn là bình thường; việc cần làm là hỏi từng thuốc, huyết áp tư thế, lipid, không leo thang thuốc hay chụp mạch vành. LDL-C giảm 31% thay vì ≥ 50% gợi ý uống không đều hơn là kháng thuốc."
+ ],
+ "diem_nho": [
+  "Đau thắt ngực điển hình: sau xương ức, khi gắng sức hoặc xúc cảm, đỡ khi nghỉ hoặc nitroglycerin trong 5 phút; cơn 3–5 phút, hiếm quá 20 phút (QĐ 2248/2023 mục 2.1.1, 2.1.3).",
+  "Nitroglycerin dưới lưỡi 0,3–0,6 mg mỗi 5 phút, tối đa 1,2 mg trong 15 phút (QĐ 2248 mục 4.3.2.1a).",
+  "Aspirin 75–100 mg (ESC 2024 Bảng 17; QĐ 2248) hay 81 mg (AHA/ACC 2023 KC 1). LDL-C < 1,4 mmol/L và giảm ≥ 50% (ESC 2024 Bảng 18) hoặc < 70 mg/dL (ACC/AHA 2026 mục 4.2.6 KC 1).",
+  "Chẹn beta hoặc chẹn kênh canxi đầu tay (ESC 2024 Bảng 16, I-B); ngừng chẹn beta khi mạch < 50 l/p (QĐ 2248 Hình 8) hoặc < 55 l/p (QĐ 5904/2019).",
+  "Beers 2023: tránh NSAID kéo dài (Bảng 2), tránh khi CrCl < 30 mL/ph (Bảng 6), tránh PPI liên tục > 8 tuần trừ nhóm nguy cơ cao. Tái khám: mỗi 6 tháng (QĐ 2248 mục 4.5.2) hoặc hằng năm (ESC 2024 Bảng 29)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 2248/QĐ-BYT 2023 hội chứng động mạch vành mạn (kho cũ 04) – ĐÃ ĐỌC mục 2.1.1, 2.1.3 (Bảng 1), 2.3.1a–d, Bước 3–4 (Bảng 2), 4.3.1a–c, 4.3.2.1a–b, 4.3.2.2 (Hình 8), 4.5.2, Bảng 4.",
+  "ESC 2024 Chronic Coronary Syndromes (TL-0304) – ĐÃ ĐỌC mục 3.1.2.2, 3.2.1 (Hình 4), 3.2.2, 3.3.1, 3.4, 4.2.3, 4.3.1.4, 5.3.1, 5.3.5; Bảng 5, 7; Bảng khuyến cáo 1–4, 6, 11, 15–18, 28, 29.",
+  "AHA/ACC 2023 CCD (TL-0310) mục 4.3.1, 4.3.6; ACC/AHA 2026 lipid (TL-0292) mục 3.5, 4.2.6, 4.2.8.3, Bảng 6; ESC/EAS 2019 (TL-0320) mục 9.3 (qua sổ mâu thuẫn); ESC 2021 suy tim (TL-0150) bảng liều bisoprolol.",
+  "AGS Beers 2023 (TL-0022) Bảng 2, 6; ESC 2026 tim mạch–bệnh thận mạn (TL-0293) Bảng khuyến cáo 3, 4; QĐ 162/2024 lao (TL-0123) Phần I mục 1.5, Phần II Bảng 1, Sơ đồ 1, 2; ACG 2022 GERD (TL-0212); QĐ 361/2014 (TL-0286) Phụ lục NSAID mục 3.3; AHA/ACC 2025 (TL-0297) Bảng 11; QĐ 5904/2019 (TL-0284) Phần 3 mục G (qua sổ mâu thuẫn)."
+ ],
+ "phien_ban_ca": "1 – soạn 2026-12-17",
+ "ghi_chu_bien_tap": [
+  "2026-12-17 – bản 1: viết theo đặc tả sổ cái MT-0985 (nữ 81 tuổi, bán rau và tạp hóa nhỏ, 2 lượt, giấu tiền sử, không có CT, sau gắng sức nặng, siro ho thảo dược, lý do thật sợ lao, đỡ hoàn toàn khi tái khám, khỏi chậm hơn dự kiến). Khác MT-1004 (nam 67 tuổi, đã đặt stent) và MT-0967 (nữ 79 tuổi, nhồi máu cũ): ca này hẹp 70% LAD không stent, tự bỏ thuốc, nỗi sợ lao, NSAID tự mua, chậm hồi phục sức.",
+  "Thiếu tài liệu: liều khởi đầu chẹn beta và omeprazole cho chỉ định này, giờ uống atorvastatin, hàm lượng nitroglycerin ở Việt Nam, mốc hồi phục sức bền ở người ≥ 80 tuổi, mốc tái khám sau khởi thuốc, ngưỡng troponin theo tuổi và eGFR, công thức Cockcroft–Gault, sạp chợ có tính 'cùng phòng' với người lao không, cơ chế ho khi gắng sức do tim. Kết cục và hồ sơ cũ (hẹp 70% LAD, EF 60%) do ca tự thiết kế.",
+  "Mâu thuẫn đã có trong sổ, ca ghi giống: LDL-C, aspirin khi chưa có hình ảnh, RF-CL so với PTP (MT-0995); statin ≥ 75 tuổi bệnh vành (MT-0506); ivabradine (MT-0977); ngưỡng mạch chẹn beta (MT-0967); TSH (MT-0058); X-quang, Xpert ho > 2 tuần (HH-1355); thuốc nam (MT-0470); paracetamol người cao tuổi (TH-0295). Mới: PPI cùng aspirin ở người cao tuổi (ESC 2024 so với Beers 2023); tái khám 6 tháng (QĐ 2248) so với hằng năm (ESC 2024)."
+ ]
+}

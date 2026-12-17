@@ -1,0 +1,562 @@
+{
+ "ma_ca": "HH-0191",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo kho tài liệu (2026-12-17)",
+ "benh": "HH_cam_lanh_dtd_tang_duong_huyet",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm hô hấp trên cấp do virus (cảm lạnh)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm họng liên cầu nhóm A",
+   "Cúm mùa"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nam",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Công nhân điện tử",
+  "yeu_to_khoi_phat": "Sau ngồi máy tính lâu",
+  "thuoc_dang_dung": "Insulin đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch"
+ },
+ "benh_nhan": {
+  "ten": "Trần Quốc Bảo",
+  "tuoi": 54,
+  "gioi": "Nam",
+  "nghe": "Công nhân điện tử, kiểm tra bo mạch trước màn hình trong phòng máy lạnh ở khu công nghiệp",
+  "can_nang": 68,
+  "chieu_cao": 167,
+  "xung_ho": "Bác sĩ gọi ông là 'anh Bảo' hoặc 'bác'. Ông tự xưng 'tôi', hay chen 'bác sĩ cứ cho tôi...' khi sốt ruột.",
+  "tinh_cach": "Nóng ruột, nói nhanh, hay ngắt lời, tin kinh nghiệm bản thân ('hồi trước cảm là truyền chai nước với một mũi kháng sinh, sáng hôm sau đi làm được'). Sợ mất thưởng chuyên cần, đang có đơn hàng gấp. Ngại bị mắng chuyện đường huyết nên né nói về insulin.",
+  "kieu_nhieu": "Đòi kháng sinh (và truyền dịch): vào là xin 'một chai nước biển với mũi kháng sinh', bị từ chối thì nói 'phòng khám trước họ làm vậy', 'tôi tiểu đường nên cảm dễ thành viêm phổi lắm', 'tiền thuốc tôi trả đủ'. Dịu lại khi bác sĩ ghi nhận nỗi lo bị nặng thêm vì tiểu đường, nói rõ việc cần làm ngay là đo đường huyết và chỉnh insulin, và hẹn mốc theo dõi cụ thể. Hỏi chung 'có tiêm insulin đều không' thì đáp 'tiêm chứ' rồi lảng sang chuyện khác.",
+  "nguoi_nha": "Không đi cùng. Vợ (chị Hoa) ở quê chăm con; ông ở trọ gần khu công nghiệp một mình, chung phòng với một đồng nghiệp.",
+  "ten_nguoi_nha": "Không có (đi một mình)",
+  "ngoai_hinh": {
+   "da": "#c99a6e",
+   "toc": "#2a2623",
+   "kieuToc": "ngan",
+   "ao": "#3d6fa6",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Cảm sổ mũi, ho nhẹ 4 ngày, mệt; xin truyền nước biển và tiêm kháng sinh cho khỏe nhanh",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám khu công nghiệp không có máy X-quang (nên cũng không chụp CT, không nội soi). Có xét nghiệm cơ bản, điện tâm đồ, siêu âm tại giường và máy đo đường huyết mao mạch."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Trần Quốc Bảo, 54 tuổi, công nhân điện tử ở khu công nghiệp, đi khám một mình. Sổ mũi, ngạt mũi, ho nhẹ 4 ngày, mệt, xin truyền nước biển và tiêm kháng sinh. Hồ sơ ghi tiền sử đái tháo đường, đang tiêm insulin. Sinh hiệu: nhiệt độ 37,3 °C, mạch 92 l/p, HA 124/78 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân nặng 68 kg. Phòng khám không có máy X-quang.",
+   "ket_luan": "theo_doi",
+   "neu_sai": {
+    "ve_hen": "Cho ông về với thuốc cảm, dặn 'nặng thì quay lại' mà chưa đo đường huyết, chưa tìm ceton, chưa chỉnh insulin thì tình trạng ông tự bỏ insulin, vừa uống nước ngọt vừa khát tiếp diễn và ceton tăng dần ở nhà. Nhiễm trùng và bỏ insulin là hai nguyên nhân hay gặp nhất của khủng hoảng tăng đường huyết (TL-0064 2024, Introduction), nên trong 1–2 ngày ông có thể nôn, đau bụng, thở sâu, lơ mơ rồi nhập cấp cứu với nhiễm toan ceton (TL-0064 Bảng 2; ADA 2026 Chương 6). Ông đi làm lại sáng mai, ở trọ một mình, nên rất dễ không ai phát hiện kịp.",
+    "nhap_vien": "Nhập viện truyền dịch và insulin tĩnh mạch là quá tay: ông chưa có toan (bicarbonat 22 mmol/L), tỉnh táo, uống được, không nôn nên chưa đạt tiêu chuẩn nhiễm toan ceton (TL-0064 Bảng 2; QĐ 5481/2020 Bảng 7). ADA 2026 Chương 6 cho phép xử trí ngoại trú kèm theo dõi sát khi người bệnh tỉnh, uống được và tự tiêm insulin dưới da được. Nằm viện làm ông mất vài ngày công và thưởng chuyên cần, tốn chi phí, rồi ông có thể bỏ viện hoặc từ chối tái khám lần sau."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi cảm bốn ngày rồi, mệt rũ ra. Bác sĩ cho tôi chai nước biển với một mũi kháng sinh cho nó dứt điểm, mai tôi còn đi làm. Tôi tiểu đường nên cảm là dễ thành viêm phổi lắm.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "124/78",
+    "nhiet": "37,3",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sổ mũi, ngạt mũi, ho nhẹ 4 ngày, mệt. Muốn truyền chai nước biển và tiêm một mũi kháng sinh cho khỏe nhanh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Tuần này tăng ca, ngày nào cũng ngồi 11–12 giờ trước màn hình kiểm tra bo mạch trong phòng máy lạnh 20 °C, ít rời ghế. Ngày 1: ngứa họng, hắt hơi. Ngày 2: sổ mũi trong, ngạt mũi, đau rát họng nhẹ. Ngày 3–4: sổ mũi hơi đục, ho khan từng cơn ngắn, mệt hơn. Hai bạn cùng chuyền cũng sổ mũi, ho nhẹ, không ai sốt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Khởi phát điển hình của cảm lạnh, người xung quanh cùng bị"
+    },
+    {
+     "id": "khong_sot",
+     "noi_dung": "Không sốt: đo ở xưởng 37,0–37,2 °C. Không ớn lạnh, không đau mình mẩy, không nhức đầu, bệnh lên từ từ chứ không ập đến đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt, không đau cơ (không giống cúm)"
+    },
+    {
+     "id": "ho_tho",
+     "noi_dung": "Ho khan ít, không đờm, không khò khè, không đau ngực, không khó thở khi leo cầu thang về phòng trọ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không dấu hiệu đường hô hấp dưới"
+    },
+    {
+     "id": "dau_hong",
+     "noi_dung": "Đau rát họng nhẹ, nuốt nước và cơm bình thường; không sưng cổ, không khít hàm, không chảy dãi, không khàn tiếng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Họng nhẹ, không dấu hiệu nguy hiểm vùng họng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Đái tháo đường típ 2 phát hiện 9 năm trước. Uống metformin 4 năm rồi chuyển sang insulin 3 năm nay: glargine 20 đơn vị tiêm 21 giờ, aspart 8 đơn vị trước ba bữa chính. HbA1c lần gần nhất 3 tháng trước là 8,9%. Không tăng huyết áp, không bệnh thận, không hút thuốc, không dị ứng thuốc, không uống thuốc nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đái tháo đường dùng insulin (nền + bữa ăn)"
+    },
+    {
+     "id": "khat_tieu",
+     "noi_dung": "Từ 3–4 ngày nay khát nước dữ dội, mỗi ngày uống khoảng 3–4 lít, tiểu nhiều, đêm dậy tiểu 4–5 lần (trước đây 1 lần). Sụt khoảng 2 kg trong tuần (cân ở xưởng). Ông cho rằng do 'máy lạnh làm khô họng'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'còn khó chịu gì' thì chỉ nói 'khô họng nên uống nước nhiều'. Chỉ kể lượng nước, tiểu đêm, sụt cân khi bác sĩ hỏi cụ thể: uống bao nhiêu nước mỗi ngày, đi tiểu mấy lần, ban đêm có dậy tiểu không, cân nặng có đổi không.",
+     "k": 1,
+     "y": "Khát nhiều, tiểu nhiều, sụt cân: cảm lạnh không giải thích được"
+    },
+    {
+     "id": "bo_insulin",
+     "noi_dung": "Vì ăn ít, sợ hạ đường huyết nên đêm hôm kia và đêm qua ông không tiêm glargine, và 3 ngày nay không tiêm aspart bữa nào. Ông giấu vì từng bị nhắc 'bỏ insulin là hại thận' và ngại bị mắng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có tiêm insulin đều không' thì đáp 'tiêm chứ' rồi lảng. Chỉ thú nhận khi bác sĩ hỏi chi tiết từng mũi: tối qua và tối hôm kia tiêm glargine bao nhiêu đơn vị, mấy ngày nay có tiêm aspart trước bữa không, hoặc khi bác sĩ nói rõ không trách, hỏi để chỉnh thuốc cho đúng.",
+     "k": 1,
+     "y": "Tự ngừng insulin khi ốm, ăn ít (nguyên nhân tăng đường huyết)"
+    },
+    {
+     "id": "nuoc_ngot",
+     "noi_dung": "Để đỡ khát và 'lấy sức', ông uống 2–3 lon nước ngọt hoặc trà sữa kèm nước cam đóng hộp mỗi ngày, khoảng 1,5–2 lít nước có đường.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi lượng nước thì chỉ nói 'uống nhiều nước'. Chỉ kể loại nước khi hỏi cụ thể uống nước gì (nước lọc, nước ngọt, nước cam, trà sữa).",
+     "k": 0,
+     "y": "Uống nhiều nước có đường làm đường huyết cao hơn"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn kém: mỗi ngày 2 bữa cháo hoặc mì gói. Không buồn nôn, không nôn, không đau bụng, không thấy thở sâu hay thở nhanh. Tiểu không buốt, không đục, không đau lưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không nôn, đau bụng, thở sâu; không triệu chứng tiểu (chưa nhiễm toan nặng)"
+    },
+    {
+     "id": "may_do",
+     "noi_dung": "Ông không đo đường huyết nhiều ngày nay vì hết que thử, chưa kịp mua.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mất theo dõi đường huyết tại nhà"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Điều ông thật sự cần: được truyền một chai nước biển 'cho lại sức' để sáng mai đi làm, vì quản lý xưởng trừ thưởng chuyên cần nếu nghỉ và đang có đơn hàng gấp. Hai năm trước một phòng khám tư truyền nước và tiêm kháng sinh cho ông, hôm sau ông đi làm lại, nên ông tin cách đó.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lúc đầu chỉ nói 'cho tôi xin chai nước biển, mũi kháng sinh'. Chỉ nói chuyện thưởng chuyên cần và đơn hàng gấp khi bác sĩ hỏi về công việc, vì sao cần khỏi nhanh, hoặc ngày mai ông có đi làm không.",
+     "k": 1,
+     "y": "Động cơ thật: sợ mất thưởng, muốn khỏe nhanh để đi làm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, định hướng đúng. Môi khô nứt nhẹ, lưỡi hơi khô, nếp véo da mu tay trở lại hơi chậm, mắt không trũng. Thở êm 18 l/p, không thở sâu, hơi thở không mùi trái cây. BMI 24,4 (68 kg, 167 cm). Không vã mồ hôi, không run tay.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, hạch góc hàm. Gõ xoang trán, xoang hàm không đau. Tuyến giáp không to, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi phù nề, nhiều dịch trong hơi đục, không mủ đặc, không polyp. Họng đỏ nhẹ, thành sau họng ít dịch nhầy trong. Amidan hai bên không to, không xuất tiết, không giả mạc. Màng nhĩ hai bên bình thường. Há miệng bình thường, lưỡi gà ở giữa.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Lồng ngực cân đối, rung thanh hai bên đều. Rì rào phế nang êm dịu hai bên, không ran, không rít.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực cân đối, rung thanh hai bên đều.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 92 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau, không phản ứng thành bụng.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Bàn chân da khô, không loét, không nứt kẽ; mạch mu chân bắt rõ hai bên.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng tốt, cổ mềm, không dấu thần kinh khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "19,6 mmol/L (353 mg/dL)",
+     "ab": 1,
+     "n": "Người dùng insulin đang ốm cần đo đường huyết và đo ceton khi glucose vượt 200 mg/dL (11,1 mmol/L) (ADA 2026 Chương 6, mục Hyperglycemic crises). Kết quả sau vài phút, quyết định ngay tại phòng khám.",
+     "bang": {
+      "glu": 19.6
+     }
+    },
+    "ua": {
+     "v": "e",
+     "r": "Tỷ trọng 1,025 · pH 5,5 · Glucose 3+ · Ceton 1+ · Không protein · Bạch cầu âm · Nitrit âm · Hồng cầu âm",
+     "ab": 1,
+     "n": "Ceton niệu 1+ (dưới 2+): chưa đạt mức ceton đáng kể (TL-0064 2024, Section 4: ceton niệu ≥ 2+). Nitrit, bạch cầu âm: nhiễm trùng tiểu không phải yếu tố thúc đẩy (TL-0064, Introduction: nhiễm trùng tiểu, viêm phổi là nguyên nhân hay gặp). Ceton niệu đo acetoacetat nên có thể thấp hơn ceton máu giai đoạn sớm (TL-0064 Section 3), vì vậy phải đo lại.",
+     "bang": {
+      "u_sg": 1.025,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "3+",
+      "u_ket": "1+",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     }
+    },
+    "bicarbonat": {
+     "v": "u",
+     "r": "Bicarbonat huyết thanh 22 mmol/L",
+     "ab": 0,
+     "n": "Từ 18 mmol/L trở lên là chưa toan theo tiêu chuẩn nhiễm toan ceton (TL-0064 Bảng 2: DKA nhẹ 15–18 mmol/L; QĐ 5481/2020 Phần 7 Bảng 7: 15–18).",
+     "bang": {
+      "hco3": 22
+     }
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 137 · K 4,5 · Cl 105 mmol/L",
+     "ab": 0,
+     "n": "Khoảng trống anion = 137 − (105 + 22) = 10 mmol/L, không vượt 12 (TL-0064 Section 3). Áp lực thẩm thấu hiệu dụng = 2 × 137 + 19,6 ≈ 294 mmol/kg, thấp hơn 320 của tăng áp lực thẩm thấu (QĐ 5481/2020 mục 2.4, Bảng 7).",
+     "bang": {
+      "na": 137,
+      "k": 4.5,
+      "cl": 105
+     }
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 8,4 mmol/L · Creatinin 96 µmol/L · eGFR 81 mL/ph/1,73m²",
+     "ab": 1,
+     "n": "Ure hơi tăng do mất nước nhẹ, chức năng thận còn tốt; cần để chọn thuốc và theo dõi khi mất nước (TL-0064 Section 4: xét nghiệm creatinin, điện giải khi nghi khủng hoảng tăng đường huyết).",
+     "bang": {
+      "ure": 8.4,
+      "creat": 96,
+      "egfr": 81
+     }
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "HbA1c 9,1% (76 mmol/mol)",
+     "ab": 1,
+     "n": "Cho biết kiểm soát đường huyết mấy tháng qua, không đổi xử trí hôm nay; hoãn được (ADA 2026 Chương 6)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 7,8 G/L · Neutrophil 58% · Lympho 32% · Hb 146 g/L · TC 250 G/L",
+     "ab": 0,
+     "n": "Không bắt buộc: QĐ 5643/2015 (Viêm mũi họng cấp tính mục 3.1.2) nói viêm mũi họng cấp thường không cần xét nghiệm; bạch cầu bình thường, lympho không giảm gợi ý virus.",
+     "bang": {
+      "wbc": 7.8,
+      "neu_pct": 58.0,
+      "neu": 4.52,
+      "lym_pct": 32.0,
+      "lym": 2.5,
+      "mono_pct": 8.0,
+      "mono": 0.62,
+      "eos_pct": 2.0,
+      "eos": 0.16,
+      "hgb": 146,
+      "plt": 250
+     }
+    },
+    "crp": {
+     "v": "a",
+     "r": "6 mg/L",
+     "ab": 0,
+     "n": "CRP chỉ dùng khi chưa rõ có cần kháng sinh cho nhiễm khuẩn hô hấp dưới (NICE NG237 2024 khuyến cáo 1.3.4: dưới 20 mg/L không kê kháng sinh thường quy).",
+     "bang": {
+      "crp": 6
+     }
+    },
+    "flu": {
+     "v": "a",
+     "r": "Âm tính (cúm A, B, SARS-CoV-2)",
+     "ab": 0,
+     "n": "Hai cách đều đúng: QĐ 1840/2025 mục II.2.1 dùng test nhanh cho người có yếu tố nguy cơ (ông có đái tháo đường), còn NICE NG237 2024 khuyến cáo 1.3.3 không dùng test cúm tại chỗ để quyết định kháng sinh."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 90 l/p, không sóng T cao nhọn, không biến đổi ST–T.",
+     "ab": 0,
+     "n": "Không bắt buộc: TL-0064 chỉ nêu điện tâm đồ khi nghi khủng hoảng tăng đường huyết thực sự (kiểm tra kali)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Trượt màng phổi tốt hai bên, đường A, không đông đặc, không tràn dịch màng phổi.",
+     "ab": 0,
+     "n": "Thay thế X-quang nếu nghi viêm phổi (QĐ 1840/2025 mục II.2.2 cho siêu âm phổi trong cúm nặng)."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Âm tính",
+     "ab": 0,
+     "n": "Centor 0 và có ho, ngạt mũi: không xét nghiệm (AWaRe 2022 Bảng 6.2; IDSA 2012 khuyến cáo 4; ACP/CDC 2016 Advice 1–2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm hô hấp trên cấp do virus (cảm lạnh), ngày thứ 4, chưa biến chứng, không dấu hiệu viêm phổi",
+     "ok": 1,
+     "n": "Sổ mũi, ngạt mũi, đau rát họng nhẹ, ho khan, không sốt; hai đồng nghiệp cùng bị; họng đỏ nhẹ, amidan không xuất tiết, phổi sạch (QĐ 5643/2015 Viêm mũi họng cấp tính mục 3.1.1; ACP/CDC 2016 Bảng, cột Common Cold). Virus chiếm 60–80% (QĐ 5643 mục 2.1.2). Tự khỏi sau 3–5 ngày (QĐ 5643 mục 5.1) hoặc hết trong 14 ngày (WHO Pocket book 2013 mục 4.4)."
+    },
+    {
+     "t": "Đái tháo đường típ 2 dùng insulin, tăng đường huyết mất bù cấp (glucose mao mạch 19,6 mmol/L) kèm ceton niệu 1+, chưa nhiễm toan ceton, do tự ngừng insulin khi ốm",
+     "ok": 1,
+     "n": "Khát, tiểu nhiều, sụt cân, mất nước nhẹ, glucose 19,6 mmol/L, ceton niệu 1+, bicarbonat 22. Nhiễm trùng và bỏ insulin là nguyên nhân hay gặp nhất của khủng hoảng tăng đường huyết (TL-0064 2024, Introduction). Đây là dữ kiện KHÔNG được giải thích bởi cảm lạnh."
+    },
+    {
+     "t": "Nhiễm toan ceton đái tháo đường",
+     "n": "Chưa đủ: DKA cần cả ba thành phần tăng đường huyết hoặc đã có đái tháo đường, ceton máu ≥ 3,0 mmol/L (hoặc ceton niệu ≥ 2+) và toan (pH < 7,30 hoặc bicarbonat < 18) (TL-0064 Hình 2a, Bảng 2). Ông bicarbonat 22, ceton niệu 1+, tỉnh, thở êm, không nôn. Tiêu chí glucose khác nhau (QĐ 5481/2020 Bảng 7 ≥ 14,0; TL-0064 ≥ 11,1 hoặc đã có đái tháo đường), ca này hai tiêu chí cùng kết luận (sổ mâu thuẫn). Nghĩ lại nếu nôn, đau bụng, thở sâu, ceton tăng."
+    },
+    {
+     "t": "Tăng đường huyết tăng áp lực thẩm thấu",
+     "n": "Glucose 19,6 mmol/L (ngưỡng > 33,3), áp lực thẩm thấu hiệu dụng ≈ 294 mmol/kg (ngưỡng > 320), tỉnh táo (QĐ 5481/2020 mục 2.4, 3.2, Bảng 7)."
+    },
+    {
+     "t": "Viêm họng liên cầu nhóm A",
+     "n": "Centor 0: không sốt, có ho, không hạch trước cổ đau, amidan không xuất tiết (WHO AWaRe 2022 Bảng 6.2: 0–2 điểm chỉ điều trị triệu chứng). Có ho, ngạt mũi gợi ý virus, không xét nghiệm (IDSA 2012 khuyến cáo 4; ACP/CDC 2016 Advice 1–2)."
+    },
+    {
+     "t": "Cúm mùa",
+     "n": "Không khởi phát đột ngột, không sốt, không ớn lạnh, không đau cơ (QĐ 1840/2025 mục II.1.1). Nếu là cúm thì ông thuộc nhóm nguy cơ vì đái tháo đường (QĐ 1840 mục I, II.2.3) và cần kháng virus sớm (mục III.2.1)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Mạch 92 (< 100), thở 18 (< 24), nhiệt 37,3 (< 38), khám phổi bình thường, SpO₂ 98% nên không nghĩ viêm phổi (ACP/CDC 2016 Advice 1). Không có X-quang không ảnh hưởng: X-quang chỉ khi nghi viêm phổi hoặc suy hô hấp (QĐ 1840/2025 mục II.2.2)."
+    },
+    {
+     "t": "Nhiễm trùng tiểu (yếu tố thúc đẩy đường huyết cao)",
+     "n": "Không tiểu buốt, không đau lưng; nước tiểu nitrit, bạch cầu âm. Nhiễm trùng tiểu và viêm phổi là hai nhiễm trùng hay thúc đẩy khủng hoảng tăng đường huyết (TL-0064, Introduction)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Theo dõi tại phòng khám vài giờ: uống nước không đường, tiêm insulin dưới da, đo lại đường huyết mao mạch và ceton niệu, cho về khi đường huyết giảm, ceton hết, uống được; không đạt thì chuyển tuyến",
+     "v": "c",
+     "n": "ADA 2026 Chương 6 (mục Hyperglycemic crises, tr. S144): người tỉnh táo, huyết động ổn, uống được, tự tiêm insulin dưới da được thì có thể xử trí cả DKA nhẹ bằng đo đường huyết và ceton thường xuyên, bù nước không calo và insulin dưới da; phải đi khám ngay nếu không uống được, nôn liên tục, đường huyết hoặc ceton không giảm sau insulin, rối loạn ý thức, bệnh nặng thêm. Khoảng cách giữa các lần đo ở người chưa toan: không có trong tài liệu đã tải (TL-0064 Section 4 chỉ nêu đo mỗi 1–2 giờ khi điều trị DKA)."
+    },
+    {
+     "t": "Tiêm lại insulin nền (glargine) liều thường dùng, không ngừng insulin nền dù ăn ít",
+     "v": "c",
+     "n": "ADA 2026 Chương 6: người dùng insulin tích cực không ngừng hoặc trì hoãn insulin nền kể cả khi không ăn; cần hướng dẫn chi tiết chỉnh liều khi ốm. Thời điểm tiêm bù ban ngày và liều cụ thể: không có trong tài liệu đã tải, dùng liều ông đang dùng theo bệnh sử."
+    },
+    {
+     "t": "Insulin tác dụng nhanh (aspart) dưới da trước ăn kèm liều hiệu chỉnh theo bảng riêng của người bệnh",
+     "v": "c",
+     "n": "TL-0064 Section 4: insulin tác dụng nhanh dưới da được dùng cho DKA nhẹ–vừa; ADA 2026 Chương 6 yêu cầu có hướng dẫn chỉnh liều khi ốm. Liều hiệu chỉnh cụ thể cho tăng đường huyết có ceton niệu chưa toan: không có trong tài liệu đã tải, dùng hệ số của chính người bệnh."
+    },
+    {
+     "t": "Bù nước bằng đường uống: nước lọc hoặc nước không đường, ngừng nước ngọt, nước cam, trà sữa",
+     "v": "c",
+     "n": "ADA 2026 Chương 6: bù nước không calo (noncaloric hydration). Lượng nước cụ thể: không có trong tài liệu đã tải. Ông uống được, không nôn, mất nước nhẹ nên không cần đường tĩnh mạch."
+    },
+    {
+     "t": "Không kê kháng sinh (giải thích bằng lời, ghi nhận nỗi lo bị nặng thêm vì tiểu đường) HOẶC điều trị theo QĐ 5643: penicillin V 3 triệu đơn vị mỗi ngày chia 3 lần, 10 ngày",
+     "v": "c",
+     "n": "Mâu thuẫn thật, ghi cả hai (sổ mâu thuẫn \"Viêm họng đỏ cấp...\"). Không kháng sinh: ACP/CDC 2016 Advice 4 (cảm lạnh không kháng sinh); NICE NG237 2024 khuyến cáo 1.3.1; QĐ 1840/2025 mục III.2.2 (cúm nhẹ không kháng sinh); AWaRe 2022 Bảng 6.2 (Centor 0–2 chỉ điều trị triệu chứng). Theo QĐ 5643/2015 (Viêm mũi họng cấp tính mục 4.1, 4.3.1) mọi viêm mũi họng đỏ cấp chưa có xét nghiệm điều trị như do liên cầu. NICE khuyến cáo 1.3.2 hạ ngưỡng điều trị ở người có bệnh nền, nhưng ông không có dấu hiệu hô hấp dưới, nên điều cần làm hôm nay là đo đường huyết."
+    },
+    {
+     "t": "Paracetamol khi đau họng, nhức đầu, 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày; nước muối sinh lý nhỏ hoặc rửa mũi khi ngạt",
+     "v": "c",
+     "n": "AWaRe 2022 Bảng 6.4 (paracetamol người lớn 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày); ACP/CDC 2016 (phần Common Cold: điều trị triệu chứng được khuyến cáo; rửa mũi nước muối nêu ở phần viêm xoang). Liều nước muối cho người lớn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiêm hoặc uống corticoid để giảm ho, đau họng",
+     "v": "w",
+     "n": "TL-0064 2024 Section 1 (yếu tố thúc đẩy): glucocorticoid gây tăng đường huyết cấp, kéo dài do chống lại tác dụng insulin; ông đang có tăng đường huyết và ceton."
+    },
+    {
+     "t": "Truyền dung dịch glucose 5% theo yêu cầu",
+     "v": "w",
+     "n": "TL-0064 Section 4, Hình 4: chỉ thêm dextrose 5–10% khi glucose đã dưới 13,9 mmol/L trong lúc đang truyền insulin; ông glucose 19,6, tăng đường huyết rõ."
+    },
+    {
+     "t": "Truyền NaCl 0,9% tĩnh mạch theo yêu cầu của người bệnh",
+     "v": "a",
+     "n": "Chấp nhận được, không bắt buộc: TL-0064 và QĐ 5481/2020 mục 4.2 dùng NaCl 0,9% tĩnh mạch cho nhiễm toan ceton hoặc tăng áp lực thẩm thấu; ông chưa vào nhóm đó, uống được, nên bù nước uống là đủ (ADA 2026 Chương 6)."
+    },
+    {
+     "t": "Ibuprofen 200–400 mg mỗi 6–8 giờ thay paracetamol",
+     "v": "a",
+     "n": "AWaRe 2022 Bảng 6.4: ibuprofen người lớn 200–400 mg mỗi 6–8 giờ, tối đa 2,4 g/ngày; coi là lựa chọn ngang paracetamol. Tránh khi đang mất nước và ure tăng: không có trong tài liệu đã tải, ưu tiên paracetamol là quyết định lâm sàng."
+    },
+    {
+     "t": "Dặn tự giảm hoặc ngừng insulin khi ăn ít",
+     "v": "h",
+     "n": "ADA 2026 Chương 6: người dùng insulin tích cực không được ngừng hoặc trì hoãn insulin nền kể cả khi không ăn; bỏ insulin là nguyên nhân hay gặp của khủng hoảng tăng đường huyết (TL-0064 Introduction)."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại hoặc cấp cứu, đo đường huyết trước mỗi bữa, đo ceton niệu khi glucose > 11,1 mmol/L, tái khám lại sau 1–2 ngày",
+     "v": "c",
+     "n": "ADA 2026 Chương 6: đo ceton khi có triệu chứng và yếu tố thúc đẩy (ốm, bỏ liều insulin), nhất là khi glucose > 200 mg/dL (11,1 mmol/L); liên hệ ngay nhóm chăm sóc khi lo ngại. NICE NG237 2024 khuyến cáo 1.1.2 (dặn thời gian bệnh và khi nào đi khám lại). Mốc tái khám 1–2 ngày cho tăng đường huyết có ceton: không có trong tài liệu đã tải, là quyết định lâm sàng."
+    },
+    {
+     "t": "Cấp giấy nghỉ ốm 1–2 ngày",
+     "v": "a",
+     "n": "Nguồn bổ sung theo sổ mâu thuẫn: TT 56/2017/TT-BYT Điều 3 khoản 1, Điều 20 khoản 1 điểm c (chưa đối chiếu bản hiện hành sau Luật BHXH 2024). Giải quyết một phần lý do thật (sợ mất thưởng chuyên cần)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm hô hấp trên cấp do virus (cảm lạnh), ngày thứ 4, chưa biến chứng, không dấu hiệu viêm phổi (QĐ 5643/2015 Viêm mũi họng cấp tính mục 3.1.1; ACP/CDC 2016)",
+     "Đái tháo đường típ 2 dùng insulin, tăng đường huyết mất bù cấp (glucose mao mạch 19,6 mmol/L) kèm ceton niệu 1+, chưa toan (bicarbonat 22 mmol/L, khoảng trống anion 10), chưa tăng áp lực thẩm thấu (≈ 294 mmol/kg)",
+     "Yếu tố thúc đẩy: tự ngừng insulin khi ăn ít (2 đêm glargine, 3 ngày aspart), uống nước ngọt, nhiễm virus; không thấy nhiễm trùng tiểu",
+     "Mất nước nhẹ (môi, lưỡi khô, nếp véo chậm, ure 8,4), uống được, không nôn",
+     "Đã loại trừ: nhiễm toan ceton, tăng áp lực thẩm thấu, viêm họng liên cầu nhóm A (Centor 0), cúm mùa, viêm phổi",
+     "Nhiễu và động cơ ẩn: đòi kháng sinh và truyền dịch; lý do thật là sợ mất thưởng chuyên cần, cần đi làm ngày mai"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi khởi phát theo ngày → hỏi sốt, đau cơ (loại cúm) → hỏi ho, khó thở, đau ngực (loại viêm phổi) → hỏi họng → hỏi tiền sử đái tháo đường và TỪNG mũi insulin, nước uống, tiểu, cân nặng → khám toàn thân (mất nước, kiểu thở), họng, phổi → đo đường huyết mao mạch và ceton niệu → quyết định không cần X-quang → hỏi công việc để hiểu lý do thật. Ai chỉ hỏi bốn ngày sổ mũi sẽ dừng ở cảm lạnh.",
+     "Vì sao cảm lạnh: sổ mũi, ngạt mũi, đau rát họng nhẹ, ho khan, không sốt, hai đồng nghiệp cùng bị, họng đỏ nhẹ, amidan sạch, phổi sạch. Cảm lạnh là bệnh virus nhẹ, tối đa 14 ngày (ACP/CDC 2016 Bảng); virus chiếm 60–80% viêm mũi họng (QĐ 5643/2015 mục 2.1.2), tự khỏi sau 3–5 ngày (mục 5.1). WHO Pocket book 2013 mục 4.4 nói hầu hết hết trong 14 ngày: hai mốc khác đối tượng, đều đúng, dặn cả hai.",
+     "Dữ kiện KHÔNG được giải thích bởi cảm lạnh: khát 3–4 lít/ngày, tiểu đêm 4–5 lần, sụt 2 kg trong tuần, mệt hơn mức không sốt, môi lưỡi khô, nếp véo chậm, glucose 19,6 mmol/L, ceton niệu 1+, ure 8,4. Cảm lạnh chỉ là nhiễm trùng thúc đẩy; bệnh thứ hai là tăng đường huyết do thiếu insulin. Nhiễm trùng và bỏ insulin là hai nguyên nhân hay gặp nhất của khủng hoảng tăng đường huyết (TL-0064 2024, Introduction).",
+     "Vì sao chưa nhiễm toan ceton: DKA cần cả ba thành phần: glucose ≥ 11,1 mmol/L hoặc đã có đái tháo đường; ceton máu ≥ 3,0 mmol/L (hoặc ceton niệu ≥ 2+); pH < 7,30 hoặc bicarbonat < 18 (TL-0064 Hình 2a, Bảng 2, Section 3). QĐ 5481/2020 Phần 7 Bảng 7 cho DKA nhẹ glucose ≥ 14,0, pH 7,25–7,30, bicarbonat 15–18; ca này hai bản cùng kết luận 'chưa'. Ông bicarbonat 22, ceton niệu 1+, tỉnh, thở êm, không nôn. Lưu ý ceton niệu có thể thấp hơn ceton máu sớm và phòng khám không có máy đo β-hydroxybutyrat (TL-0064 Section 3), nên phải đo lại và dặn dấu hiệu quay lại.",
+     "Vì sao không tăng áp lực thẩm thấu: glucose 19,6 (< 33,3), áp lực thẩm thấu hiệu dụng 2 × 137 + 19,6 ≈ 294 (< 320), tỉnh táo (QĐ 5481/2020 mục 2.4, 3.2, Bảng 7).",
+     "Vì sao không viêm họng liên cầu: Centor 0 (không sốt, có ho, không hạch trước cổ đau, amidan không xuất tiết); Centor 0–2 chỉ điều trị triệu chứng (AWaRe 2022 Bảng 6.2). Có ho và ngạt mũi là dấu hiệu virus nên không xét nghiệm (IDSA 2012 khuyến cáo 4; ACP/CDC 2016 Advice 1–2).",
+     "Vì sao không cúm: không đột ngột, không sốt, không ớn lạnh, không đau cơ (QĐ 1840/2025 mục II.1.1). Ông có đái tháo đường nên thuộc nhóm nguy cơ nặng (mục I, II.2.3); nếu sốt, đau cơ xuất hiện thì dùng oseltamivir 75 mg ×2 lần/ngày × 5 ngày sớm (mục III.2.1; WHO 2024 (TL-0133) chỉ khuyến cáo baloxavir cho thể không nặng nguy cơ cao, nên hai nguồn khác nhau). Test cúm: QĐ 1840 mục II.2.1 cho người có yếu tố nguy cơ, NICE NG237 khuyến cáo 1.3.3 không dùng test để quyết định kháng sinh; chấm a.",
+     "Vì sao không viêm phổi và không cần X-quang: mạch 92, thở 18, nhiệt 37,3, phổi bình thường, SpO₂ 98% (ACP/CDC 2016 Advice 1: nghĩ viêm phổi khi mạch > 100, thở > 24, sốt > 38 °C hoặc khám phổi bất thường). X-quang chỉ khi nghi viêm phổi hoặc suy hô hấp (QĐ 1840/2025 mục II.2.2). Ràng buộc không có X-quang vì vậy không ảnh hưởng; theo dõi có mốc thay cho chụp phim."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí: theo dõi tại phòng khám vài giờ. Ông tỉnh, uống được, không nôn, chưa toan: ADA 2026 Chương 6 (tr. S144) cho phép xử trí bằng đo đường huyết và ceton thường xuyên, bù nước không calo và insulin dưới da, kèm điều kiện phải đi khám ngay (không uống được, nôn, đường huyết hoặc ceton không giảm, rối loạn ý thức, nặng thêm). Hôm nay chưa phải nhập viện; đường huyết, ceton không đỡ thì chuyển tuyến.",
+     "Insulin: không ngừng insulin nền dù ăn ít (ADA 2026 Chương 6). Tiêm lại glargine liều ông đang dùng và aspart trước bữa kèm liều hiệu chỉnh theo bảng riêng. Liều cụ thể cho tăng đường huyết có ceton niệu chưa toan và thời điểm tiêm bù ban ngày không có trong tài liệu đã tải; TL-0064 chỉ nêu insulin nhanh dưới da cho DKA nhẹ–vừa.",
+     "Nước: uống nước lọc hoặc nước không đường (ADA 2026 Chương 6); ngừng nước ngọt, nước cam, trà sữa. Không truyền dịch vì uống được và chưa toan; truyền NaCl 0,9% chấm a, truyền glucose 5% chấm w (TL-0064 Hình 4).",
+     "Kháng sinh: hai cách đều đúng. Không kê (ACP/CDC 2016 Advice 4; NICE NG237 khuyến cáo 1.3.1; AWaRe 2022 Bảng 6.2) HOẶC kê theo QĐ 5643/2015 mục 4.1, 4.3.1 (penicillin V 3 triệu đơn vị/ngày chia 3 lần, 10 ngày; dị ứng penicillin thì macrolid 5–7 ngày). Khác nhau vì năm và bối cảnh (sổ mâu thuẫn). Ông có đái tháo đường nên ngưỡng điều trị thấp hơn (NICE khuyến cáo 1.3.2), nhưng chưa có dấu hiệu hô hấp dưới hay bội nhiễm; mốc mở lại là sốt, ho đờm đục, khó thở.",
+     "Triệu chứng: paracetamol (AWaRe 2022 Bảng 6.4), nước muối sinh lý. Không corticoid (TL-0064 2024: glucocorticoid gây tăng đường huyết). Aspirin không dùng khi cúm chưa loại hẳn (QĐ 1840 mục III.2.2). Ibuprofen chấm a nhưng ưu tiên paracetamol khi đang mất nước (không có nguồn trong tài liệu đã tải).",
+     "Giảm nhiễu: 'Bác hiểu anh sợ cảm nặng thêm vì tiểu đường. Chính vì thế việc cần làm ngay là đo đường huyết và chỉnh insulin: đường huyết đang 19,6 và nước tiểu có ceton, đó mới là thứ làm anh mệt và khát. Kháng sinh không chữa cảm virus và không làm anh khỏe nhanh hơn; chai nước biển anh uống được thì uống nước lọc sẽ đủ, còn truyền nước có đường lại làm đường huyết cao hơn. Mình ở lại 3–4 giờ, tiêm insulin, đo lại, chiều nay anh về trọ có kế hoạch rõ.' Cơ sở: ACP/CDC 2016 Advice 4 (kháng sinh không cho cảm lạnh, giải thích rằng không có lợi); NICE NG237 khuyến cáo 1.1.2 (dặn thời gian bệnh, khi nào quay lại).",
+     "Lý do thật (sợ mất thưởng chuyên cần): cấp giấy nghỉ ốm 1–2 ngày (TT 56/2017, nguồn bổ sung) và nói rõ đi làm lại khi hết khát, hết ceton, đường huyết dưới 11 mmol/L là mốc lâm sàng, không phải mốc từ tài liệu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Insulin glargine (insulin nền)",
+      "ham_luong": "Bút 100 đơn vị/mL (loại ông đang dùng)",
+      "lieu": "20 đơn vị, giữ liều đang dùng",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Tiêm ngay tại phòng khám nếu hôm nay chưa tiêm, sau đó mỗi tối 21 giờ như cũ",
+      "so_ngay": "Dùng liên tục, không ngừng khi ăn ít",
+      "ghi_chu": "ADA 2026 Chương 6: không ngừng hoặc trì hoãn insulin nền kể cả khi không ăn. Liều 20 đơn vị là liều theo bệnh sử, không từ tài liệu; thời điểm tiêm bù ban ngày không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Insulin aspart (insulin trước ăn)",
+      "ham_luong": "Bút 100 đơn vị/mL (loại ông đang dùng)",
+      "lieu": "8 đơn vị trước mỗi bữa chính kèm liều hiệu chỉnh theo bảng riêng của ông khi glucose trước ăn cao",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Trước ba bữa chính; đo glucose trước ăn và lúc 22 giờ",
+      "so_ngay": "Dùng liên tục, bác sĩ chỉnh tại lần tái khám",
+      "ghi_chu": "ADA 2026 Chương 6 (cần hướng dẫn chỉnh liều khi ốm); TL-0064 Section 4 (insulin nhanh dưới da trong DKA nhẹ–vừa). Liều hiệu chỉnh cụ thể: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg–1 g mỗi lần, cách nhau 4–6 giờ, tối đa 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau họng, nhức đầu hoặc mệt nhiều, không uống đều đặn khi không đau",
+      "so_ngay": "3–5 ngày, tới khi hết triệu chứng (QĐ 5643/2015 mục 5.1)",
+      "ghi_chu": "WHO AWaRe 2022 Bảng 6.4. Không dùng thuốc cảm có aspirin khi cúm chưa loại hẳn (QĐ 1840/2025 mục III.2.2)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý) nhỏ hoặc rửa mũi",
+      "ham_luong": "Lọ 0,9%",
+      "lieu": "Khi ngạt mũi; liều cụ thể cho người lớn không có trong tài liệu đã tải",
+      "duong": "Nhỏ hoặc rửa mũi",
+      "thoi_diem": "Khi ngạt mũi, trước ngủ",
+      "so_ngay": "3–5 ngày",
+      "ghi_chu": "ACP/CDC 2016 (rửa mũi nước muối nêu trong điều trị triệu chứng viêm xoang, không nêu riêng cho cảm lạnh)."
+     },
+     {
+      "thuoc": "Kháng sinh: không kê",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Không áp dụng",
+      "duong": "Không áp dụng",
+      "thoi_diem": "Không áp dụng",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "ACP/CDC 2016 Advice 4; NICE NG237 2024 khuyến cáo 1.3.1. Cách khác cũng đúng: penicillin V 3 triệu đơn vị/ngày chia 3 lần × 10 ngày theo QĐ 5643/2015 mục 4.3.1 (xem sổ mâu thuẫn)."
+     }
+    ],
+    "dan_do": [
+     "Uống nước lọc hoặc trà nhạt không đường, từng ngụm đều trong ngày; ngừng nước ngọt, nước cam đóng hộp, trà sữa (ADA 2026 Chương 6: bù nước không calo).",
+     "Tiêm insulin đều kể cả khi ăn ít: glargine mỗi tối, aspart trước bữa. Không tự giảm hoặc ngừng; ăn ít thì gọi phòng khám để chỉnh liều (ADA 2026 Chương 6).",
+     "Mua que thử; đo đường huyết trước mỗi bữa và lúc 22 giờ; đo ceton niệu mỗi ngày khi glucose > 11,1 mmol/L hoặc khi thấy mệt, buồn nôn (ADA 2026 Chương 6).",
+     "Cờ đỏ, quay lại hoặc gọi cấp cứu ngay: không uống được nước, nôn liên tục, đau bụng, thở sâu nhanh, lơ mơ, đường huyết hoặc ceton không giảm sau khi tiêm insulin, sốt cao, khó thở, đau ngực (ADA 2026 Chương 6; NICE NG237 khuyến cáo 1.1.2). Ông ở trọ một mình: nhờ bạn cùng phòng biết các dấu hiệu này.",
+     "Cảm lạnh tự khỏi sau khoảng 3–5 ngày (QĐ 5643/2015 mục 5.1), ho và sổ mũi có thể đến 14 ngày (WHO Pocket book 2013 mục 4.4). Quay lại nếu sốt, ho đờm đục, khó thở, hoặc sổ mũi, đau mặt kéo dài hơn 10 ngày (ACP/CDC 2016 Advice 3).",
+     "Tái khám sau 1–2 ngày để xem lại đường huyết, ceton và chỉnh insulin; mốc này là quyết định lâm sàng, không có trong tài liệu đã tải. Nghỉ ốm 1–2 ngày."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Hướng đúng: ông ở lại phòng khám 3–4 giờ, uống 1,5 lít nước lọc, tiêm glargine 20 đơn vị và aspart theo hệ số riêng; glucose mao mạch giảm 19,6 → 15,1 → 11,4 mmol/L, ceton niệu về vết, không nôn. Ông về trọ với kế hoạch ngày ốm, gọi lúc 22 giờ báo glucose 10,2; tái khám sau 2 ngày glucose trước ăn 8–9, sổ mũi giảm, đi làm lại ngày thứ ba. Nếu bỏ sót (truy nguyên điểm gãy): bác sĩ chỉ nghe 'cảm bốn ngày', khám họng, phổi sạch, kê thuốc cảm, mũi kháng sinh và chai NaCl 0,9% rồi cho về, không đo đường huyết. Ông tiếp tục không tiêm insulin vì tưởng 'đã được truyền thuốc', uống thêm nước ngọt. Khoảng 36 giờ sau, bạn cùng phòng trọ phát hiện ông nôn, đau bụng, thở sâu, lơ mơ và đưa vào cấp cứu: glucose 31 mmol/L, ceton niệu 3+, bicarbonat 11 (nhiễm toan ceton mức vừa theo TL-0064 Bảng 2), nằm hồi sức 3 ngày. Điểm gãy: (1) neo vào 'cảm' vì sổ mũi và hai đồng nghiệp cùng bệnh, đóng hồ sơ sớm; (2) hỏi 'có tiêm insulin đều không' thay vì từng mũi; (3) không đo đường huyết ở người dùng insulin đang ốm (ADA 2026 Chương 6); (4) đáp ứng yêu cầu truyền dịch và kháng sinh thay vì tìm vì sao ông mệt và khát.",
+ "nhieu": [
+  "Đòi kháng sinh và truyền dịch: 'tiểu đường nên cảm dễ thành viêm phổi', 'phòng khám trước làm vậy'. Từ chối đúng cách là ghi nhận nỗi lo bị nặng thêm vì tiểu đường, nói rõ việc cần làm ngay (đường huyết, insulin) và hẹn mốc theo dõi; cảm lạnh không dùng kháng sinh (ACP/CDC 2016 Advice 4). Người có bệnh nền cần ngưỡng điều trị thấp hơn nên phải khám phổi và sinh hiệu kỹ, không phải kê kháng sinh (NICE NG237 khuyến cáo 1.3.2).",
+  "Hai đồng nghiệp cùng sổ mũi làm bác sĩ nghĩ 'dịch cảm', không nghĩ tới bệnh nền; khát nhiều bị ông gán cho 'máy lạnh khô họng', mệt bị gán cho cảm: cả hai đều là neo làm đóng hồ sơ sớm.",
+  "Ông giấu chuyện ngừng insulin vì ngại bị mắng; trả lời 'tiêm chứ' khi hỏi chung. Chỉ hỏi từng mũi (liều, giờ, hôm qua, hôm kia) mới ra sự thật."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: cảm lạnh là bệnh dễ thấy nên dễ đóng hồ sơ; dữ kiện không được cảm lạnh giải thích (khát 3–4 lít, tiểu đêm, sụt 2 kg, môi lưỡi khô, glucose 19,6, ceton niệu 1+) mới là bệnh thứ hai cần xử trí.",
+  "Người dùng insulin đang ốm: đo đường huyết, đo ceton khi glucose > 11,1 mmol/L, không ngừng insulin nền dù ăn ít (ADA 2026 Chương 6). Hỏi từng mũi insulin, không hỏi 'có tiêm đều không'.",
+  "Nhiễm trùng và bỏ insulin là hai nguyên nhân hay gặp nhất của khủng hoảng tăng đường huyết (TL-0064 2024, Introduction); cảm lạnh nhẹ vẫn là một nhiễm trùng thúc đẩy.",
+  "Chưa toan (bicarbonat ≥ 18, tỉnh, uống được) có thể theo dõi sát ngoại trú, nhưng phải có điều kiện chuyển tuyến rõ (ADA 2026 Chương 6). Ceton niệu có thể đánh giá thấp ceton máu sớm (TL-0064 Section 3): đo lại, không tin một lần.",
+  "Đòi kháng sinh và truyền dịch: lý do thật là sợ mất thưởng chuyên cần; giải quyết bằng giấy nghỉ và mốc đi làm lại, không bằng thuốc.",
+  "Ràng buộc không có X-quang: ca không nghĩ viêm phổi (mạch, thở, nhiệt, phổi bình thường) nên không cần chụp; theo dõi có mốc thay phim (ACP/CDC 2016 Advice 1; QĐ 1840 mục II.2.2)."
+ ],
+ "diem_nho": [
+  "DKA cần cả ba: tăng đường huyết hoặc đã có đái tháo đường; ceton máu ≥ 3,0 mmol/L (hoặc ceton niệu ≥ 2+); pH < 7,30 hoặc bicarbonat < 18 (TL-0064 Hình 2a, Bảng 2). QĐ 5481/2020 Bảng 7: glucose ≥ 14,0, pH 7,25–7,30, bicarbonat 15–18 cho thể nhẹ.",
+  "Khoảng trống anion = Na − (Cl + HCO₃); > 12 mmol/L là toan tăng khoảng trống anion (TL-0064 Section 3). Áp lực thẩm thấu hiệu dụng = 2 × Na + glucose (mmol/L), > 320 là tăng áp lực thẩm thấu (QĐ 5481/2020 mục 2.4).",
+  "ADA 2026 Chương 6: người dùng insulin tích cực không ngừng insulin nền; đo ceton khi ốm và glucose > 11,1 mmol/L; tỉnh, uống được, tự tiêm được thì có thể xử trí ngoại trú nhưng phải đi khám ngay nếu không uống được, nôn, glucose hoặc ceton không giảm, rối loạn ý thức.",
+  "Cảm lạnh: không kháng sinh (ACP/CDC 2016 Advice 4); Centor 0–2 chỉ điều trị triệu chứng (AWaRe 2022 Bảng 6.2); paracetamol 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày (AWaRe Bảng 6.4). QĐ 5643/2015 mục 4.1 lại điều trị như liên cầu: ghi cả hai.",
+  "Đái tháo đường là yếu tố nguy cơ cúm nặng (QĐ 1840/2025 mục I, II.2.3): nếu nghi cúm thì dùng oseltamivir sớm (mục III.2.1), không dùng thuốc hạ sốt có aspirin (mục III.2.2)."
+ ],
+ "nguon": [
+  "TL-0064 · ADA/EASD/JBDS/AACE/DTS 2024, Hyperglycaemic crises in adults with diabetes: a consensus report, Diabetologia 2024;67:1455–1479 – Introduction, Section 3 (Hình 2a, Bảng 2), Section 4 (Hình 4), Section 1 (yếu tố thúc đẩy: glucocorticoid).",
+  "TL-0296 · ADA 2026, Standards of Care in Diabetes – Chương 6 (Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises), mục Hyperglycemic crises: khuyến cáo 6.21–6.22, tr. S144.",
+  "TL-0031 · QĐ 5481/QĐ-BYT 2020 – Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2 – mục 2.4, 3.1, 3.2, 4.2, Phần 7 Bảng 7.",
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – Viêm mũi họng cấp tính (tr. 133–136): mục 2.1.2, 3.1.1, 3.1.2, 4.1, 4.3.1, 4.3.2, 5.1.",
+  "TL-0156 · ACP/CDC 2016, Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults, Ann Intern Med 164:425–434 – Advice 1–4, Bảng (cột Common Cold).",
+  "TL-0146 · NICE NG237 2024 (cập nhật 2025) – khuyến cáo 1.1.1, 1.1.2, 1.2.3, 1.3.1–1.3.4.",
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – Chương 6 Pharyngitis: Bảng 6.2 (Centor), Bảng 6.4 (thuốc giảm đau).",
+  "TL-0158 · IDSA 2012, Group A Streptococcal Pharyngitis, Clin Infect Dis 2012;55:e86–e102 – khuyến cáo 4. TL-0140 · IDSA 2025 update – Bảng 3 (Centor, McIsaac).",
+  "TL-0122 · QĐ 1840/QĐ-BYT 2025 – Hướng dẫn chẩn đoán và điều trị cúm mùa – mục I, II.1.1, II.2.1–II.2.4, III.2.1, III.2.2. TL-0133 · WHO 2024, Clinical practice guidelines for influenza (tóm tắt BMJ 2026).",
+  "WHO Pocket book of hospital care for children 2013 (TL-0250) – mục 4.4 (cảm lạnh hầu hết hết trong 14 ngày). TT 56/2017/TT-BYT Điều 3 khoản 1, Điều 20 khoản 1 điểm c (nguồn bổ sung, theo sổ mâu thuẫn, chưa đối chiếu bản hiện hành)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-17 (viết: Sonnet). Tài liệu đã đọc: TL-0064 (Introduction, Section 1, 3, 4, Bảng 2); TL-0296 Chương 6 mục Hyperglycemic crises; TL-0031 mục 2.4, 3, 4.2, Bảng 7; TL-0130 Viêm mũi họng cấp tính; TL-0156; TL-0146; TL-0018 Chương 6; TL-0122.",
+  "Không có trong tài liệu đã tải: liều insulin hiệu chỉnh và thời điểm tiêm bù ban ngày khi tăng đường huyết có ceton niệu chưa toan ở người lớn đái tháo đường típ 2; khoảng cách đo lại glucose, ceton ở người chưa toan; lượng nước uống; liều nước muối cho người lớn; tránh ibuprofen khi mất nước; mốc tái khám 1–2 ngày.",
+  "Mâu thuẫn đã có trong sổ và ghi cả hai cách: kháng sinh viêm mũi họng đỏ cấp (QĐ 5643 so với ACP/AWaRe/NICE); thời gian cảm lạnh 3–5 ngày so với 14 ngày; tiêu chuẩn glucose của DKA (QĐ 5481 ≥ 14,0 so với TL-0064 ≥ 11,1); test cúm (QĐ 1840 so với NICE 1.3.3); giấy nghỉ ốm (TT 56/2017).",
+  "Thiết kế: ket_luan theo_doi (theo dõi tại phòng khám) vì ông chưa toan, tỉnh, uống được, nhưng phòng khám không có máy đo β-hydroxybutyrat nên cần đo lại ceton niệu và glucose; neu_sai nêu ve_hen (bỏ sót) và nhap_vien (quá tay). khoa_cls.nhom=['xquang'] vì không có X-quang; ca không cần chụp."
+ ]
+}

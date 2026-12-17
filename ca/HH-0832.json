@@ -1,0 +1,885 @@
+{
+ "ma_ca": "HH-0832",
+ "phien_ban_kho": "0.3",
+ "benh": "HH_cum_mua",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Cúm mùa",
+  "chan_doan_phai_loai_tru": [
+   "COVID-19",
+   "Sốt xuất huyết giai đoạn sớm"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Công an",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Đỗ Thị Thu Hằng",
+  "tuoi": 29,
+  "gioi": "Nữ",
+  "nghe": "Cán bộ công an phường (đi tuần, trực đêm)",
+  "can_nang": 54,
+  "chieu_cao": 160,
+  "xung_ho": "Bác sĩ gọi chị. Chị tự xưng 'em' hoặc 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Gọn gàng, kỷ luật, nói ngắn, quen chịu đựng và ngại bị coi là yếu. Sống một mình ở nhà công vụ, chồng làm việc xa. Rất sợ chuyện sức khỏe ảnh hưởng nhiệm vụ và bị đơn vị đổi vị trí công tác.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi chung ('có bệnh gì không', 'có dùng thuốc gì không', 'kinh nguyệt bình thường không') thì đáp 'không, bình thường'. Giấu việc đang có thai (khoảng 7 tuần, chưa khám thai, chưa báo đơn vị) và việc tự nhỏ mũi kéo dài. Chỉ nói thật khi bác sĩ hỏi cụ thể và riêng tư, giải thích vì sao cần biết (thuốc, chụp phim ảnh hưởng thai), hứa giữ kín, hoặc hỏi lại lần hai với giọng không phán xét; bị hỏi dồn, nghi ngờ thì khép lại.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e6b48c",
+   "toc": "#18130f",
+   "kieuToc": "dai",
+   "ao": "#4d6b52",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Muốn khám sức khỏe tổng quát",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Cơ sở không có máy siêu âm (siêu âm phổi, siêu âm sản)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 29 tuổi, công an phường, tự đến khám, nói 'khám tổng quát một lượt, nhân tiện hơi mệt'. Sinh hiệu lúc tiếp đón: nhiệt 38,6 °C, mạch 108 l/p, HA 108/66 mmHg, nhịp thở 20 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Hằng nhập viện cách ly dù SpO₂ 98%, nhịp thở 20, phổi sạch, không có dấu hiệu cúm nặng: cúm nhẹ điều trị ngoại trú, nhập viện dành cho cúm nặng (QĐ 1840/2025 mục III.2.2, III.2.4). Chị nằm viện vài ngày, đơn vị biết chuyện chị đang có thai ngoài ý muốn, và chị vốn đã ngại nói thật nên lần sau sẽ càng ngại đi khám.",
+    "chuyen_tuyen": "Chị Hằng được chuyển bệnh viện tuyến trên 'vì có thai và sốt'. Cúm nhẹ ở thai phụ vẫn điều trị ngoại trú được: oseltamivir an toàn ở phụ nữ mang thai (QĐ 1840/2025 mục III.2.1, III.2.2). Chị mất một ngày làm việc, tốn kém, chờ đợi ở nơi đông người bệnh hô hấp, nhưng thuốc cần thiết lại không đến sớm hơn."
+   },
+   "loi_mo": "Chào bác sĩ. Em muốn khám tổng quát một lượt, đầu tháng sau đơn vị kiểm tra sức khỏe. Mấy hôm nay em hơi mệt, hơi sốt thôi, chắc không sao đâu.",
+   "sinh_hieu": {
+    "mach": 108,
+    "ha": "108/66",
+    "nhiet": "38,6",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi khám 'tổng quát một lượt' vì đầu tháng sau đơn vị kiểm tra sức khỏe. Nói nhân tiện 'hơi mệt, hơi sốt' mấy hôm nay, chắc không sao.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do nói ra là kiểm tra tổng quát; triệu chứng bị nói nhẹ"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Ba ngày trước đi tập huấn nghiệp vụ ở Đà Nẵng, ngồi xe ô tô khoảng 7 giờ mỗi chiều. Tối về đến nhà thì ớn lạnh, đến đêm sốt 38,5 độ. Hôm qua sốt cao hơn (đo 39 độ), nay đã khoảng 36 giờ kể từ khi sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát và thời gian bệnh (trong 48 giờ)"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Sốt, ớn lạnh, nhức đầu, đau mỏi khắp người nhất là lưng và hai bắp chân, ho khan từng cơn, rát họng, nghẹt mũi, mệt rã rời. Không khó thở, không đau ngực, không ho đờm, không nôn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hội chứng giống cúm và sàng lọc dấu hiệu nặng"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Trong xe đoàn công tác có hai đồng đội ho, sốt từ giữa chuyến đi. Ở đơn vị mấy ngày nay cũng có vài người sốt, ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố dịch tễ: tiếp xúc người có triệu chứng"
+    },
+    {
+     "id": "thuoc_mui",
+     "noi_dung": "Nghẹt mũi từ khoảng ba tuần nay, tự mua thuốc nhỏ mũi (xylometazolin) ở nhà thuốc, ngày nhỏ 4–5 lần; từ khi sốt còn nhỏ dày hơn vì nghẹt. Hết thuốc là nghẹt nặng hơn nên không dám bỏ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có dùng thuốc gì không' thì đáp 'không có, chỉ uống paracetamol'. Chỉ kể khi bác sĩ hỏi cụ thể có nhỏ mũi, xịt mũi, thuốc tự mua ở nhà thuốc, hay khi bác sĩ khám mũi và hỏi nghẹt mũi bao lâu.",
+     "k": 1,
+     "y": "Thuốc nhỏ mũi co mạch dùng kéo dài"
+    },
+    {
+     "id": "thai",
+     "noi_dung": "Chậm kinh gần ba tuần, thử que hai vạch từ tuần trước, chắc khoảng 7 tuần. Chưa đi khám thai, chưa báo đơn vị vì sợ bị chuyển khỏi đội tuần tra và mất phụ cấp, chồng thì đã biết. Hỏi 'kinh nguyệt bình thường không' thì đáp 'bình thường'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung về kinh nguyệt thì đáp 'bình thường'. Chỉ nói khi bác sĩ hỏi riêng về kỳ kinh cuối hoặc khả năng có thai kèm lý do (thuốc, chụp phim, xét nghiệm ảnh hưởng thai), hứa giữ kín, hoặc hỏi lại lần hai không phán xét. Khi bác sĩ đưa que thử thai thì thừa nhận.",
+     "k": 1,
+     "y": "Đang có thai (yếu tố nguy cơ cúm nặng, quyết định thuốc kháng virus)"
+    },
+    {
+     "id": "sxh",
+     "noi_dung": "Ở Đà Nẵng bị muỗi đốt vài nốt ở cẳng chân. Không chảy máu chân răng, không chảy máu mũi, không nổi chấm đỏ, không đau bụng, không nôn, không đau sau hố mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc sốt xuất huyết (muỗi đốt, xuất huyết, đau bụng)"
+    },
+    {
+     "id": "bap_chan",
+     "noi_dung": "Hai bắp chân đau mỏi đều hai bên, ấn đau như đau cơ khắp người, không sưng, không nóng đỏ, không lệch bên. Cho rằng do ngồi xe lâu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khỏe, không bệnh mạn tính, không hen, không dị ứng thuốc, không dùng thuốc thường xuyên. Chưa tiêm vắc xin cúm mùa này. Không hút thuốc, không uống rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, tiêm phòng cúm"
+    },
+    {
+     "id": "song_va_lam",
+     "noi_dung": "Sống một mình ở nhà công vụ, chồng làm việc xa nhà. Làm công an phường, đi tuần và trực đêm. Nhà cách phòng khám 15 phút đi xe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hoàn cảnh sống, người chăm sóc, khoảng cách"
+    },
+    {
+     "id": "tu_dieu_tri",
+     "noi_dung": "Uống paracetamol 500 mg hai lần hôm qua, hạ sốt vài giờ. Không dùng kháng sinh, không dùng aspirin hay thuốc giảm đau khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc hạ sốt đã dùng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, mặt đỏ, da nóng, niêm mạc hồng. Không phát ban, không chấm xuất huyết dưới da, không chảy máu chân răng.",
+     "k": 0,
+     "hien": "Tỉnh, tiếp xúc tốt, mặt đỏ, da nóng."
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không mủ. Màng nhĩ bình thường. Niêm mạc mũi đỏ sẫm, cuốn dưới phù nề, ít dịch trong; hai bên nghẹt gần hoàn toàn.",
+     "k": 1,
+     "hien": "Họng đỏ nhẹ, amidan không to, không mủ. Màng nhĩ bình thường. Niêm mạc mũi đỏ sẫm, cuốn dưới phù nề."
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên. Thở đều 20 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, nhanh khoảng 108 l/p do sốt, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 108 l/p (nhanh).",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Hai bắp chân mềm, ấn đau nhẹ lan tỏa hai bên như đau cơ. Không sưng, không nóng đỏ, không phù, chu vi bắp chân hai bên bằng nhau.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không sờ thấy, không đau hạ sườn phải.",
+     "k": 1
+    },
+    "nghiem_phap_day_that": {
+     "a": "Nghiệm pháp dây thắt âm tính.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết. Vài nốt muỗi đốt nhỏ ở cẳng chân, không quầng đỏ, không mủ.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi 40 m không khó thở. SpO₂ 98% trước và 97% sau đi bộ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "flu": {
+     "v": "e",
+     "r": "Cúm A dương tính. SARS-CoV-2 âm tính.",
+     "ab": 1,
+     "n": "Test nhanh cho người có yếu tố nguy cơ hoặc nghi cúm (QĐ 1840/2025 mục II.2.1); dương tính thì chẩn đoán xác định (mục II.2.4.2). Loại trừ COVID-19 vì hai bệnh chồng lấp triệu chứng (QĐ 2671/2023 mục 4.8.3). NICE NG237 khuyến cáo 1.3.3 không dùng test cúm để quyết định kê kháng sinh; ở đây dùng để xác nhận và loại trừ COVID-19, không phải để quyết định kháng sinh. CDC 2026 (TL-0139): không chờ xét nghiệm để bắt đầu điều trị."
+    },
+    "test_thai": {
+     "v": "e",
+     "r": "Dương tính (hai vạch).",
+     "ab": 1,
+     "n": "Phụ nữ tuổi sinh đẻ có sốt, sắp dùng thuốc: phải biết có thai hay không. Có thai là yếu tố nguy cơ cúm nặng (QĐ 1840/2025 mục I, II.2.3) và loại trừ baloxavir (mục III.2.1). Que thử nước tiểu tại giường là đủ."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "NS1 âm tính. IgM, IgG âm tính.",
+     "n": "NS1 làm được từ ngày 1 đến ngày 7, ưu tiên 5 ngày đầu (QĐ 2760/2023 mục III.1.1); chị đang ngày 2 nên đúng cửa sổ. NS1 âm tính cùng bệnh cảnh hô hấp trên và cúm A dương tính làm sốt xuất huyết rất khó xảy ra; vẫn dặn theo dõi vì ngày 3–7 là giai đoạn nguy hiểm (mục II.2)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 3,9 G/L · Neutrophil 58% · Hb 124 g/L · Hct 37% · TC 186 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 3.9,
+      "neu_pct": 58.0,
+      "neu": 2.26,
+      "lym_pct": 32.0,
+      "lym": 1.25,
+      "mono_pct": 8.0,
+      "mono": 0.31,
+      "eos_pct": 1.5,
+      "eos": 0.06,
+      "baso_pct": 0.5,
+      "baso": 0.02,
+      "rbc": 4.15,
+      "hgb": 124,
+      "hct": 0.37,
+      "mcv": 89.2,
+      "mch": 29.9,
+      "mchc": 335,
+      "rdw": 13.1,
+      "plt": 186
+     },
+     "n": "BC hơi thấp, tiểu cầu và Hct bình thường: gặp cả ở cúm lẫn giai đoạn sốt của sốt xuất huyết (QĐ 2760/2023 mục II.1.2: Hct bình thường, tiểu cầu bình thường hoặc giảm nhưng trên 100.000/mm³, bạch cầu thường giảm), nên công thức máu một mình không phân biệt."
+    },
+    "crp": {
+     "v": "u",
+     "r": "12 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 12
+     },
+     "n": "CRP thấp, không gợi ý bội nhiễm vi khuẩn. NICE NG237 khuyến cáo 1.3.4 (ngưỡng 20 và 100 mg/L) dành cho trường hợp chưa rõ có cần kháng sinh khi nhiễm khuẩn hô hấp dưới; chị chưa có dấu hiệu hô hấp dưới."
+    },
+    "bhcg": {
+     "v": "a",
+     "r": "β-hCG 52 000 mIU/mL",
+     "n": "Que thử đã đủ để quyết định thuốc; định lượng làm không sai nhưng không đổi xử trí. Không có siêu âm: hẹn khám thai nơi có siêu âm."
+    },
+    "pcr_ho_hap": {
+     "v": "a",
+     "r": "Cúm A dương tính (H1N1), SARS-CoV-2 âm tính, RSV âm tính.",
+     "n": "Không cần khi test nhanh đã dương tính: PCR dùng để xác định hoặc phân týp (QĐ 1840/2025 mục II.2.1); kết quả sau 4 giờ."
+    },
+    "cxr": {
+     "n": "Không có dấu hiệu viêm phổi (SpO₂ 98%, nhịp thở 20, phổi sạch). QĐ 1840/2025 mục II.2.2: X-quang chỉ khi nghi viêm phổi hoặc suy hô hấp. An toàn bức xạ khi có thai: không có trong tài liệu đã tải."
+    },
+    "ddimer": {
+     "n": "Không có dấu hiệu thuyên tắc phổi; D-dimer vốn tăng dần theo thai kỳ nên không giúp ích (ESC 2019 mục 9.2.1)."
+    },
+    "pct": {
+     "n": "Cúm nhẹ, không nghi bội nhiễm: không cần (QĐ 1840/2025 mục II.2.2: Procalcitonin dành cho cúm nặng và nguy kịch)."
+    },
+    "ecg": {
+     "n": "Không đau ngực, không khó thở; mạch nhanh do sốt."
+    },
+    "abg": {
+     "n": "SpO₂ 98%, không khó thở."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Cúm mùa (cúm A) thể nhẹ, có yếu tố nguy cơ nặng: thai khoảng 7 tuần",
+     "ok": 1,
+     "n": "Hội chứng giống cúm khởi phát đột ngột, có tiếp xúc, test nhanh cúm A dương tính (QĐ 1840/2025 mục II.1.1, II.2.4); chưa dấu hiệu nặng (mục II.2.3). Có thai là yếu tố nguy cơ nặng (mục II.2.3; CDC 2026 Bảng 2; IDSA 2018 khuyến cáo 18)."
+    },
+    {
+     "t": "Viêm mũi do lạm dụng thuốc nhỏ mũi co mạch (kèm theo)",
+     "ok": 1,
+     "n": "Nhỏ xylometazolin 4–5 lần/ngày khoảng 3 tuần, niêm mạc đỏ sẫm, cuốn dưới phù nề. Dùng quá lâu gây viêm mũi do thuốc và nghẹt tăng khi ngưng (EPOS 2020 mục 6.1.10; QĐ 5643/2015 mục 4.2.1); ARIA–EAACI 2024: không dùng quá 5 ngày và tránh ở thai phụ, nhất là quý đầu."
+    },
+    {
+     "t": "COVID-19",
+     "n": "Test nhanh SARS-CoV-2 âm tính; cúm A dương tính giải thích bệnh cảnh. Hai bệnh có triệu chứng chồng lấp nên phải xét nghiệm (QĐ 2671/2023 mục 4.8.3)."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue giai đoạn sốt sớm",
+     "n": "Vì sao phải nghĩ tới: sốt cao đột ngột, đau đầu, đau cơ, vừa đi Đà Nẵng, bị muỗi đốt; ngày 1–3 chưa có dấu hiệu cảnh báo, BC giảm, tiểu cầu bình thường (QĐ 2760/2023 mục II.1). Vì sao ít khả năng: ho, rát họng, nghẹt mũi nổi bật không có trong mô tả giai đoạn sốt (mục II.1.1); không chấm xuất huyết, dây thắt âm tính, gan không to, NS1 âm tính ngày 2 (mục III.1.1), cúm A dương tính. Cách loại trừ: nghiệm pháp dây thắt, NS1 hôm nay, dặn tái khám ngay nếu sốt giảm mà khó chịu hơn, đau bụng, chảy máu, nôn nhiều (mục IV.A.3); NS1 âm tính mà vẫn nghi thì IgM, IgG từ ngày 5."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "SpO₂ 98%, nhịp thở 20, phổi không ran, CRP 12 mg/L; chưa có chỉ định chụp phim (QĐ 1840/2025 mục II.2.2). Phải dặn dấu hiệu viêm phổi: đau ngực, khó thở tăng dần (mục II.1.2)."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sâu, thuyên tắc phổi sau ngồi xe lâu",
+     "n": "Không khó thở, không đau ngực; đau bắp chân hai bên kiểu đau cơ, cân đối, không sưng. Ngồi lâu và thai kỳ chỉ là yếu tố nguy cơ yếu (OR < 2) (ESC 2019 Bảng 3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng, không phán xét về kỳ kinh cuối và khả năng có thai; thử que thử thai trước khi chốt thuốc",
+     "v": "c",
+     "n": "Phụ nữ mang thai là nhóm nguy cơ nặng (QĐ 1840/2025 mục I, II.2.3) và bảng thuốc có lưu ý riêng cho thai (mục III.2.1). Hỏi thật kỹ trước khi kê thuốc và chụp phim."
+    },
+    {
+     "t": "Oseltamivir 75 mg uống 2 lần/ngày × 5 ngày, bắt đầu ngay hôm nay (đang < 48 giờ), hoặc không dùng kháng virus mà chỉ điều trị triệu chứng và theo dõi sát (cách theo WHO 2024)",
+     "v": "c",
+     "n": "Oseltamivir (BYT, CDC): QĐ 1840/2025 mục III.2.1: dùng càng sớm càng tốt cho cúm nhẹ có yếu tố nguy cơ, oseltamivir đầu tay, an toàn ở phụ nữ mang thai, người lớn 75 mg × 2/ngày × 5 ngày; mục III.2.2 ngoại trú chỉ kháng virus cho người có yếu tố nguy cơ; CDC 2026 Bảng 2 và mục điều trị: thai kỳ là nhóm nên điều trị, oseltamivir ưu tiên, không chờ xét nghiệm; IDSA 2018 khuyến cáo 18 (A-III). Không kháng virus (WHO 2024 phần Key issues): yếu tố nguy cơ chính chỉ gồm ≥ 65 tuổi, suy giảm miễn dịch, tim mạch, thần kinh, bệnh phổi mạn, không kể thai kỳ; WHO ghi bằng chứng ở thai phụ còn thiếu. Hai bên khác nhau vì năm (WHO 09/2024, BYT 06/2025) và cách xác định nhóm nguy cơ; chưa có RCT ở thai phụ (IDSA 2018)."
+    },
+    {
+     "t": "Hạ sốt bằng paracetamol đơn chất 10–15 mg/kg/lần, cách 4–6 giờ, tối đa 60 mg/kg/24 giờ; không dùng aspirin, ibuprofen",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.2: không dùng thuốc hạ sốt chứa aspirin vì hội chứng Reye; QĐ 2760/2023 mục IV.A.1: paracetamol đơn chất, liều 10–15 mg/kg/lần, cách 4–6 giờ, không quá 60 mg/kg/24 giờ, không aspirin, analgin, ibuprofen (còn phải loại trừ sốt xuất huyết)."
+    },
+    {
+     "t": "Uống nhiều nước, oresol hoặc nước hoa quả, ăn đủ, nghỉ ngơi",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.2 (bù nước, điện giải, dinh dưỡng); QĐ 2760/2023 mục IV.A.2 (uống nhiều nước oresol, nước trái cây)."
+    },
+    {
+     "t": "Ngưng thuốc nhỏ mũi co mạch, thay bằng rửa mũi nước muối sinh lý; báo trước nghẹt có thể tăng vài ngày",
+     "v": "c",
+     "n": "EPOS 2020 mục 6.1.10: dùng kéo dài gây viêm mũi do thuốc và nghẹt tăng khi ngưng; QĐ 5643/2015 mục 4.2.1: xịt oxymetazolin ngắn (ví dụ 3 ngày), xịt kéo dài làm bệnh nặng hơn, rửa mũi bằng nước muối; ARIA–EAACI 2024: tránh ở thai phụ, nhất là quý đầu. Thuốc nào khác an toàn cho nghẹt mũi ở thai phụ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu cúm nặng và dấu hiệu cảnh báo sốt xuất huyết; hẹn tái khám sau 2–3 ngày hoặc ngay khi xấu đi",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.2: tư vấn theo dõi dấu hiệu cúm nặng để tái khám và nhập viện kịp thời; mục II.1.2, II.2.3 (khó thở, thở nhanh, đau ngực); NICE NG237 khuyến cáo 1.1.2: nói rõ thời gian bệnh và khi nào đi khám lại; QĐ 2760/2023 mục IV.A.3. Mốc 2–3 ngày do người soạn ca chọn; BYT không nêu số ngày hẹn."
+    },
+    {
+     "t": "Đeo khẩu trang, hạn chế tiếp xúc, nghỉ làm cho đến khi hết sốt",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục IV.2: hạn chế tiếp xúc người khác, đặc biệt người có nguy cơ nặng; khẩu trang, vệ sinh tay."
+    },
+    {
+     "t": "Khuyên đi khám thai sớm tại cơ sở có siêu âm sản sau khi khỏi cúm",
+     "v": "c",
+     "n": "Cơ sở không có siêu âm nên không xác định được vị trí, tuổi thai và tim thai hôm nay. Mốc thời gian khám thai đầu tiên: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Baloxavir một liều",
+     "v": "w",
+     "n": "QĐ 1840/2025 mục III.2.1: không dùng cho phụ nữ mang thai hoặc đang cho con bú; WHO 2024: dữ liệu an toàn của baloxavir ở thai phụ còn thiếu. WHO gợi ý baloxavir cho người nguy cơ cao ở dân số chung, nhưng thai kỳ là ngoại lệ."
+    },
+    {
+     "t": "Kê kháng sinh vì sốt cao, mệt",
+     "v": "w",
+     "n": "QĐ 1840/2025 mục III.2.2: không dùng kháng sinh cho cúm nhẹ; WHO 2024: khuyến cáo mạnh không dùng kháng sinh cho cúm không nặng ít nghĩ bội nhiễm; NICE NG237 1.3.4: CRP < 20 mg/L không routinely kháng sinh."
+    },
+    {
+     "t": "Hạ sốt bằng ibuprofen hoặc diclofenac",
+     "v": "w",
+     "n": "QĐ 2760/2023 mục IV.A.1: không dùng ibuprofen khi còn nghi sốt xuất huyết (nguy cơ xuất huyết, toan máu); NSAID ở thai kỳ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hạ sốt bằng aspirin",
+     "v": "h",
+     "n": "QĐ 1840/2025 mục III.2.2: aspirin ở người bệnh cúm có thể gây hội chứng Reye, nguy cơ đe dọa tính mạng; QĐ 2760/2023 mục IV.A.1."
+    },
+    {
+     "t": "Cho nhập viện cách ly hoặc chuyển bệnh viện sản vì có thai và sốt",
+     "v": "w",
+     "n": "Cúm nhẹ điều trị ngoại trú (QĐ 1840/2025 mục III.2.2); cúm nặng mới cần đơn vị theo dõi suy hô hấp (mục III.2.4). Chị chưa có dấu hiệu nặng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Cúm A thể nhẹ (ngày 2 của bệnh), test nhanh dương tính, đã loại trừ COVID-19",
+     "Yếu tố nguy cơ cúm nặng: có thai khoảng 7 tuần (que thử dương tính, chưa khám thai)",
+     "Viêm mũi do dùng thuốc nhỏ mũi co mạch kéo dài khoảng 3 tuần",
+     "Đã cân nhắc và chưa nghĩ sốt xuất huyết (NS1 âm tính, ngày 2), viêm phổi, huyết khối sau ngồi xe lâu"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: khởi phát đột ngột sốt, ớn lạnh, đau cơ, ho khan, rát họng, nghẹt mũi, sau chuyến đi có đồng đội ho sốt (QĐ 1840/2025 mục II.1.1, II.2.4.1). Chị chỉ nói 'khám tổng quát, hơi mệt', phải hỏi từng triệu chứng, thời điểm bắt đầu sốt (mới khoảng 36 giờ, còn trong cửa sổ 48 giờ - CDC 2026) và hỏi thuốc đang dùng.",
+     "Hai mảnh bị giấu: thuốc nhỏ mũi (lộ khi hỏi cụ thể thuốc nhỏ, xịt mũi) và việc có thai (lộ khi hỏi riêng về kỳ kinh cuối, nói rõ vì sao cần biết, không phán xét). Chị sợ ảnh hưởng nhiệm vụ nên ngại nói; hỏi lại lần hai giọng trung lập hiệu quả hơn hỏi dồn.",
+     "Khám: sốt 38,6 °C, mạch 108, SpO₂ 98%, nhịp thở 20, phổi sạch, họng đỏ nhẹ, niêm mạc mũi đỏ sẫm, bắp chân mềm hai bên, không chấm xuất huyết, dây thắt âm tính, gan không to. Chưa có dấu hiệu cúm nặng (khó thở, thở nhanh, SpO₂ thấp - QĐ 1840/2025 mục II.2.3).",
+     "Cận lâm sàng: test nhanh cúm A dương tính, SARS-CoV-2 âm tính (QĐ 1840/2025 mục II.2.4.2; QĐ 2671/2023 mục 4.8.3). Que thử thai dương tính. NS1 âm tính ở ngày 2 (QĐ 2760/2023 mục III.1.1). BC 3,9, TC 186, Hct 37%: không phân biệt được cúm với giai đoạn sốt sớm của sốt xuất huyết (mục II.1.2) nên phải dựa vào NS1 và theo dõi. CRP 12 mg/L: không bội nhiễm. Không cần X-quang, D-dimer, procalcitonin.",
+     "Sốt xuất huyết sớm: loại trừ bằng lâm sàng (ho, nghẹt mũi nổi bật, không xuất huyết, dây thắt âm tính) cộng NS1 âm tính; vẫn dặn theo dõi vì giai đoạn nguy hiểm là ngày 3–7 (QĐ 2760/2023 mục II.2). Nếu nhập viện sau này, phụ nữ có thai thuộc nhóm cần cân nhắc nhập viện (mục IV.A)."
+    ],
+    "phan_tich_xu_tri": [
+     "Điều trị ngoại trú: cúm nhẹ, SpO₂ 98%, không khó thở (QĐ 1840/2025 mục III.2.2). Không kháng sinh, không corticoid (mục III.2.2, III.2.3; WHO 2024).",
+     "Kháng virus: oseltamivir 75 mg × 2 lần/ngày × 5 ngày vì có thai (QĐ 1840/2025 mục III.2.1: an toàn ở phụ nữ mang thai; CDC 2026: oseltamivir ưu tiên ở thai phụ, bắt đầu càng sớm càng tốt; IDSA 2018 khuyến cáo 18). WHO 2024 không đưa thai kỳ vào nhóm nguy cơ chính và ghi bằng chứng ở thai phụ còn thiếu, nên theo WHO có thể chỉ theo dõi không kháng virus: cả hai cách đều đúng, đã ghi trong sổ mâu thuẫn (HH-0737 số 1). Baloxavir không dùng cho thai phụ (QĐ 1840/2025 mục III.2.1).",
+     "Thuốc nhỏ mũi: ngưng (viêm mũi do thuốc; ARIA–EAACI 2024 tránh ở thai phụ), rửa mũi nước muối sinh lý (QĐ 5643/2015 mục 4.2.1).",
+     "Hạ sốt: paracetamol, không aspirin, không ibuprofen (QĐ 1840/2025 mục III.2.2; QĐ 2760/2023 mục IV.A.1).",
+     "Hẹn tái khám 2–3 ngày hoặc ngay nếu khó thở, đau ngực, sốt giảm rồi tăng lại, ho đờm vàng; kèm dấu hiệu cảnh báo sốt xuất huyết (QĐ 1840/2025 mục III.2.2; QĐ 2760/2023 mục IV.A.3). Không có siêu âm: hẹn khám thai ở nơi có siêu âm sản.",
+     "Điều chị thật sự cần: biết sức khỏe có đủ đi làm không. Nói rõ cúm là nguyên nhân, nghỉ làm đến khi hết sốt (QĐ 1840/2025 mục IV.2), nên khám thai; báo đơn vị là quyền của chị, bác sĩ giữ bí mật."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oseltamivir",
+      "ham_luong": "Viên 75 mg",
+      "lieu": "75 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, uống ngay hôm nay (dùng sớm trong 48 giờ)",
+      "so_ngay": "5 ngày",
+      "ghi_chu": "QĐ 1840/2025 mục III.2.1: người lớn 75 mg × 2 lần/ngày × 5 ngày, an toàn ở phụ nữ mang thai; CDC 2026: thai phụ dùng liều như người không mang thai. Có thể buồn nôn; uống sau ăn: không có trong tài liệu đã tải (tác dụng phụ). Hoặc không kê, theo WHO 2024."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên (≈ 9 mg/kg) mỗi lần; cách 4–6 giờ, tối đa 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt từ 38,5 °C hoặc đau nhức",
+      "so_ngay": "Khi cần, trong lúc còn sốt",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1: 10–15 mg/kg/lần (54 kg: 540–810 mg), tối đa 60 mg/kg/24 giờ (≈ 3,2 g); 1 viên 500 mg thấp hơn khoảng liều một chút, có thể 1 viên rưỡi nếu còn sốt. Không aspirin, không ibuprofen."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Dung dịch rửa mũi",
+      "lieu": "Rửa hoặc nhỏ mỗi bên mũi, 3–4 lần/ngày",
+      "duong": "Tại mũi",
+      "thoi_diem": "Khi nghẹt, nhất là trước ngủ",
+      "so_ngay": "Đến khi mũi thông",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1 (rửa mũi nước muối sinh lý). Thay cho thuốc nhỏ mũi co mạch phải ngưng."
+     }
+    ],
+    "dan_do": [
+     "Ngưng hẳn thuốc nhỏ mũi co mạch; mấy ngày đầu có thể nghẹt nhiều hơn, rửa mũi nước muối thay thế (EPOS 2020 mục 6.1.10).",
+     "Uống thuốc kháng virus đủ 5 ngày; uống nhiều nước, nghỉ ngơi, nghỉ làm đến khi hết sốt, đeo khẩu trang khi ra ngoài (QĐ 1840/2025 mục III.2.2, IV.2).",
+     "Đến khám lại ngay hoặc gọi cấp cứu nếu: khó thở, thở nhanh, đau tức ngực, sốt giảm rồi tăng lại, ho đờm vàng xanh, lơ mơ (QĐ 1840/2025 mục II.1.2, II.2.3); nôn nhiều, đau bụng, chảy máu chân răng hoặc mũi, ra máu âm đạo, tay chân lạnh (QĐ 2760/2023 mục IV.A.3).",
+     "Tái khám sau 2–3 ngày dù thấy đỡ (QĐ 1840/2025 mục III.2.2); đi khám thai ở nơi có siêu âm sau khi khỏi. Việc có thai là thông tin y tế của riêng chị; bác sĩ không báo đơn vị.",
+     "Tiêm vắc xin cúm mùa theo hướng dẫn của Bộ Y tế (QĐ 1840/2025 mục IV.1); lịch tiêm cho thai phụ: không có trong tài liệu đã tải."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Tái khám sau 3 ngày. Chị nói đỡ một phần: đau họng, đau mỏi giảm nhiều nhưng ho nhiều lên, sốt lại từ chiều qua. Sinh hiệu lúc tiếp đón: nhiệt 38,7 °C, mạch 114 l/p, HA 104/62 mmHg, nhịp thở 26 l/p, SpO₂ 92%.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Chị Hằng được kê kháng sinh uống cho về, hẹn 2 ngày. Chị có thở nhanh 26 l/p, SpO₂ 92%, đông đặc thùy phổi, đang có thai: đủ dấu hiệu cúm nặng (QĐ 1840/2025 mục II.2.3) và chị ở một mình, không người chăm sóc (QĐ 2147/2026 mục 3.2.3 ghi chú). Đêm đó chị hụt hơi hơn, không dám gọi ai, sáng ra mới tự đến cấp cứu trong tình trạng nặng hơn, mất thêm nửa ngày dùng kháng sinh tĩnh mạch.",
+    "theo_doi": "Chị Hằng được giữ lại phòng khám truyền dịch, quan sát vài giờ. Phòng khám không có siêu âm sản, không theo dõi được oxy liên tục và không xử trí được suy hô hấp cấp (QĐ 1840/2025 mục III.2.4); khi SpO₂ tụt thấp hơn mới gọi xe cấp cứu, chị vào viện muộn mấy giờ so với cần thiết trong lúc đang là thai phụ bị viêm phổi."
+   },
+   "loi_mo": "Bác sĩ ơi, em uống thuốc đúng giờ rồi, mấy hôm nay đỡ nhiều, nhưng từ chiều qua em lại sốt, ho nhiều hơn. Chắc em làm việc nhiều thôi.",
+   "sinh_hieu": {
+    "mach": 114,
+    "ha": "104/62",
+    "nhiet": "38,7",
+    "nhip_tho": 26,
+    "spo2": 92,
+    "canh_bao": [
+     "nhiet",
+     "mach",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Uống thuốc xong một ngày thì đỡ rõ: hết nhức đầu, đau họng, đau mỏi người giảm nhiều, sốt hạ còn 37,5. Từ chiều qua sốt lại 38,7, đêm nay 39 độ, ho nhiều hơn, khạc đờm vàng, đau nhói bên ngực phải khi hít sâu và ho.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến: đỡ một phần rồi sốt tái phát, ho đờm vàng, đau ngực kiểu màng phổi"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống oseltamivir đúng giờ, sáng tối, đủ 6 viên, không bỏ liều nào. Paracetamol 3–4 viên mỗi ngày. Không dùng kháng sinh, không thuốc giảm đau khác. Đã bỏ hẳn thuốc nhỏ mũi từ hôm khám, nghẹt mũi nay đỡ nhờ rửa mũi nước muối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ thuốc (không phải thất bại do bỏ thuốc)"
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Lên cầu thang một tầng phải dừng lại thở, nói liền một câu dài thì hụt hơi, trước chuyến bệnh không như vậy. Nghĩ là do mệt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có khó thở không' thì đáp 'không, chỉ hơi mệt'. Chỉ nói khi bác sĩ hỏi cụ thể lên cầu thang, đi bộ, nói liền câu có hụt hơi không, hoặc khi được đo SpO₂ khi đi bộ.",
+     "k": 1,
+     "y": "Khó thở khi gắng sức"
+    },
+    {
+     "id": "o_nha",
+     "noi_dung": "Nghỉ ở nhà từ hôm khám, ăn ít. Chồng chưa về được. Đêm nay nếu khó thở thì không có ai bên cạnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người chăm sóc tại nhà"
+    },
+    {
+     "id": "thai",
+     "noi_dung": "Còn nghén nhẹ. Không đau bụng dưới, không ra máu hay dịch bất thường ở âm đạo. Chưa khám thai vì đang ốm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tình trạng thai (đau bụng, ra máu)"
+    },
+    {
+     "id": "sxh",
+     "noi_dung": "Không chảy máu chân răng hay mũi, không nổi chấm đỏ, không đau bụng, không nôn, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu hiệu cảnh báo sốt xuất huyết (ngày 5)"
+    },
+    {
+     "id": "bap_chan",
+     "noi_dung": "Hai bắp chân không đau, không sưng; không đau lệch bên.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Không lơ mơ, không tím môi, không khạc máu. Uống nước được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu hiệu nặng khác"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, da nóng ẩm mồ hôi, thở nhanh nông, nói được từng câu ngắn. Môi không tím, niêm mạc hồng. Không phát ban, không chấm xuất huyết.",
+     "k": 1,
+     "hien": "Tỉnh, mệt, thở hơi nhanh, nói được từng câu ngắn."
+    },
+    "phoi": {
+     "a": "Ran nổ nhỏ hạt đáy phổi phải, rung thanh tăng nhẹ, gõ đục nhẹ vùng đáy phải. Phổi trái rì rào phế nang bình thường.",
+     "k": 1,
+     "hien": "Thở nhanh 26 l/p, nông, không co kéo rõ cơ hô hấp phụ, lồng ngực di động cân đối.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, nhanh khoảng 114 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số khoảng 114 l/p (nhanh).",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "di_bo_spo2": {
+     "a": "Đi được khoảng 20 m phải dừng lại thở. SpO₂ từ 92% tụt còn 88% khi gắng sức, lên 91% sau nghỉ 2 phút.",
+     "k": 1,
+     "hien": "Đi được khoảng 20 m thì phải dừng lại thở."
+    },
+    "chi_duoi": {
+     "a": "Hai bắp chân mềm, không đau, không sưng, cân đối, không phù.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, không mủ. Niêm mạc mũi hồng nhạt, cuốn dưới còn hơi phù, không còn đỏ sẫm.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không sờ thấy.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "e",
+     "r": "Đám mờ đông đặc thùy dưới phổi phải, có hình phế quản hơi. Góc sườn hoành hai bên nhọn, không tràn dịch màng phổi. Phổi trái bình thường. Bóng tim không to.",
+     "ab": 1,
+     "n": "QĐ 1840/2025 mục II.2.2: X-quang hoặc CT khi có biểu hiện nghi viêm phổi hoặc suy hô hấp. Đông đặc một thùy, chưa tràn dịch, chưa nhiều thùy. An toàn bức xạ cho thai: không có trong tài liệu đã tải."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 13,6 G/L · Neutrophil 82% · Hb 118 g/L · Hct 35% · TC 205 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 13.6,
+      "neu_pct": 82.0,
+      "neu": 11.15,
+      "lym_pct": 11.0,
+      "lym": 1.5,
+      "mono_pct": 6.0,
+      "mono": 0.82,
+      "eos_pct": 0.5,
+      "eos": 0.07,
+      "baso_pct": 0.5,
+      "baso": 0.07,
+      "rbc": 4.0,
+      "hgb": 118,
+      "hct": 0.35,
+      "mcv": 87.5,
+      "mch": 29.5,
+      "mchc": 337,
+      "rdw": 13.4,
+      "plt": 205
+     },
+     "n": "BC tăng, đa nhân trung tính chiếm ưu thế: hướng bội nhiễm vi khuẩn (QĐ 2147/2026 mục 3.1.2). Hct không cô đặc (so với 37%) và tiểu cầu bình thường: không có thoát huyết tương của sốt xuất huyết (QĐ 2760/2023 mục II.2.2)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "118 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 118
+     },
+     "n": "CRP > 100 mg/L: NICE NG237 khuyến cáo 1.3.4 cho kháng sinh ngay; CRP thay procalcitonin nơi không có xét nghiệm này (QĐ 2147/2026 mục 5.3.2)."
+    },
+    "pct": {
+     "v": "a",
+     "r": "Procalcitonin 0,9 ng/mL",
+     "ab": 1,
+     "n": "QĐ 1840/2025 mục II.2.2 (cúm nặng); QĐ 2147/2026 mục 5.3.2 (khi nhập viện, sau 48–72 giờ, sau 5–7 ngày để rút ngắn kháng sinh). Không trì hoãn kháng sinh để chờ."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 3,9 mmol/L · Creatinin 58 µmol/L · eGFR > 90 mL/ph/1,73m²",
+     "bang": {
+      "ure": 3.9,
+      "creat": 58,
+      "egfr": 110
+     },
+     "n": "Ure ≤ 7 mmol/L: CURB-65 = 0 (QĐ 2147/2026 mục 3.2.1). Điểm thấp nhưng vẫn nhập viện vì cúm nặng, có thai, SpO₂ 92%, ở một mình (mục 3.2.1 'đánh giá linh hoạt'; mục 3.2.3 ghi chú: không có người chăm sóc ở nhà)."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Nhuộm Gram đờm: nhiều bạch cầu đa nhân, song cầu Gram dương. Cấy đờm: mọc Streptococcus pneumoniae (kết quả sau 48 giờ).",
+     "ab": 1,
+     "n": "QĐ 1840/2025 mục III.2.3: lấy bệnh phẩm trước kháng sinh; QĐ 2147/2026 mục 5.2, 5.3.2: lấy đờm, máu trước kháng sinh ở người nhập viện. Kết quả sau 48 giờ nên không được chờ để cho kháng sinh. Phế cầu là tác nhân bội nhiễm thường gặp nhất (IDSA 2018, mục bội nhiễm)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A dương tính. SARS-CoV-2 âm tính.",
+     "ab": 1,
+     "n": "Đã biết từ lượt 1; không cần làm lại."
+    },
+    "pcr_ho_hap": {
+     "v": "a",
+     "r": "Cúm A dương tính, SARS-CoV-2 âm tính, RSV âm tính.",
+     "ab": 1,
+     "n": "Không đổi xử trí."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Dương tính.",
+     "ab": 1,
+     "n": "Đã biết từ lượt 1."
+    },
+    "bhcg": {
+     "v": "a",
+     "r": "β-hCG 98 000 mIU/mL",
+     "n": "Không đổi xử trí."
+    },
+    "ns1": {
+     "v": "a",
+     "r": "NS1 âm tính. IgM, IgG âm tính.",
+     "n": "Ngày 5: IgM, IgG khi NS1 âm tính (QĐ 2760/2023 mục III.1.1)."
+    },
+    "ddimer": {
+     "n": "D-dimer tăng dần theo thai kỳ (ESC 2019 mục 9.2.1) nên kết quả ít giá trị và dễ dẫn tới chụp CT không cần. Bệnh cảnh viêm phổi giải thích đủ."
+    },
+    "abg": {
+     "n": "Làm tại bệnh viện nếu cần; SpO₂ 92% đã đủ để quyết định nhập viện và thở oxy."
+    },
+    "ct_nguc": {
+     "n": "X-quang đã thấy đông đặc một thùy; CT không đổi xử trí hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Cúm mùa (cúm A) nặng ở thai phụ khoảng 8 tuần, biến chứng viêm phổi thùy dưới phải bội nhiễm vi khuẩn, giảm oxy máu",
+     "ok": 1,
+     "n": "Sốt tái phát sau khi đỡ, ho đờm vàng, đau ngực kiểu màng phổi, thở nhanh 26 l/p, SpO₂ 92%, ran nổ đáy phải, đông đặc thùy dưới phải, BC 13,6, CRP 118 mg/L. Cúm nặng khi khó thở, thở nhanh hoặc cần hỗ trợ hô hấp để đạt SpO₂ > 95% (QĐ 1840/2025 mục II.2.3); viêm phổi là biểu hiện nặng (mục II.1.2). Bội nhiễm: IDSA 2018 khuyến cáo 25 (xấu đi sau khi đã đỡ, nhất là người đang dùng kháng virus); ATS 2025 Bảng 1 (nghi bội nhiễm khi 'double sickening', đờm mủ, chỉ dấu viêm cao, đông đặc trên phim)."
+    },
+    {
+     "t": "Viêm phổi do chính virus cúm (tiên phát), không bội nhiễm",
+     "n": "Không loại trừ hoàn toàn nhưng không đổi xử trí: dùng cả kháng virus lẫn kháng sinh (QĐ 1840/2025 mục III.2.3; IDSA 2018 khuyến cáo 24, 25). Đờm Gram dương song cầu và diễn tiến hai pha nghiêng về bội nhiễm."
+    },
+    {
+     "t": "Thuyên tắc phổi sau ngồi xe lâu ở thai phụ",
+     "n": "Viêm phổi giải thích đủ sốt cao, đờm vàng, ran nổ, đông đặc trên phim, BC và CRP cao; bắp chân không đau, không sưng lệch bên. Ngồi xe lâu và thai kỳ là yếu tố nguy cơ yếu (OR < 2), nhiễm trùng như viêm phổi thuộc nhóm trung bình (ESC 2019 Bảng 3); chẩn đoán ở thai phụ có sơ đồ riêng (mục 9.2, Hình 7); D-dimer tăng theo thai kỳ nên không giúp."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue giai đoạn nguy hiểm (ngày 5)",
+     "n": "Ngày 3–7 là giai đoạn nguy hiểm, có thể có tràn dịch màng phổi (QĐ 2760/2023 mục II.2): nhưng không đau bụng, nôn, xuất huyết; Hct 35% không cô đặc, tiểu cầu 205; phim không tràn dịch; NS1 và IgM âm tính ở ngày 5 (mục III.1.1)."
+    },
+    {
+     "t": "COVID-19",
+     "n": "SARS-CoV-2 âm tính ở lượt 1 và lượt này (QĐ 2671/2023 mục 4.8.3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện ngay tại bệnh viện có khoa hô hấp hoặc truyền nhiễm, hồi sức và sản khoa; vận chuyển bằng xe cấp cứu có oxy",
+     "v": "c",
+     "n": "Cúm nặng cần điều trị ở đơn vị theo dõi xử trí được suy hô hấp cấp (QĐ 1840/2025 mục III.2.4, II.2.3). Dù CURB-65 = 0, phân tầng phải linh hoạt: cúm nặng, SpO₂ 92%, có thai, ở một mình, không người chăm sóc (QĐ 2147/2026 mục 3.2.1, 3.2.3 ghi chú; mục 5.3.1: tổn thương nặng thì nhập viện dù thang điểm chưa đủ). CDC 2026 Bảng 2: thai phụ thuộc nhóm nguy cơ cao. Cần nơi có siêu âm sản."
+    },
+    {
+     "t": "Thở oxy qua gọng mũi ngay, theo dõi SpO₂ trong lúc chờ và khi chuyển",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.3: liệu pháp oxy từ gọng mũi đến mask túi theo mức giảm oxy máu và đáp ứng; mục II.2.3: cần hỗ trợ hô hấp để đạt SpO₂ > 95% là cúm nặng. Lưu lượng, mục tiêu SpO₂ cho thai phụ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục oseltamivir 75 mg × 2 lần/ngày, không dừng ở ngày 5, có thể kéo dài tới 10 ngày nếu vẫn nặng",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.1 (chú thích *): oseltamivir có thể dùng đến 10 ngày ở người bệnh cúm nặng; CDC 2026: điều trị kháng virus cho người nhập viện, bệnh nặng hoặc tiến triển kể cả sau 48 giờ; IDSA 2018 khuyến cáo 18, 24."
+    },
+    {
+     "t": "Lấy đờm (nhuộm Gram, cấy) và cấy máu trước liều kháng sinh đầu, nhưng không chờ kết quả",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.3: lấy bệnh phẩm trước kháng sinh; QĐ 2147/2026 mục 5.2: lấy đờm, máu trước kháng sinh ở người nhập viện, kháng sinh sớm trong 4 giờ đầu."
+    },
+    {
+     "t": "Kháng sinh theo kinh nghiệm: ceftriaxon 1–2 g tĩnh mạch mỗi 24 giờ kết hợp azithromycin 500 mg mỗi 24 giờ, bắt đầu trong 4 giờ đầu",
+     "v": "c",
+     "n": "QĐ 2147/2026 mục 5.3.2.1 (beta-lactam, ceftriaxon, ± macrolid), mục 5.2 (4 giờ đầu), Bảng 4.4 (liều); QĐ 1840/2025 mục III.2.3: có thể dùng kháng sinh theo kinh nghiệm khi cúm nặng nghi bội nhiễm; ATS 2025: nên cho kháng sinh khi xét nghiệm virus dương tính mà nghi bội nhiễm, thai kỳ làm mạnh thêm khuyến cáo (Bảng 1). WHO 2024 gợi ý không dùng macrolid như thuốc điều hòa miễn dịch ở cúm nặng; ở đây dùng với vai trò kháng sinh. Độ an toàn kháng sinh ở thai kỳ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hạ sốt bằng paracetamol, bù nước; không NSAID, không aspirin",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.2 (không aspirin - hội chứng Reye); WHO 2024: gợi ý không dùng NSAID ở cúm nặng."
+    },
+    {
+     "t": "Báo sản khoa, siêu âm đánh giá thai khi vào viện",
+     "v": "c",
+     "n": "Cơ sở không có siêu âm. Thời điểm và nội dung theo dõi thai trong cúm nặng: không có trong tài liệu đã tải; thai phụ là nhóm nguy cơ nặng (QĐ 1840/2025 mục II.2.3)."
+    },
+    {
+     "t": "Cách ly hô hấp, đeo khẩu trang trong lúc chờ vận chuyển",
+     "v": "c",
+     "n": "QĐ 1840/2025 mục III.2.4."
+    },
+    {
+     "t": "Kê amoxicillin/acid clavulanic uống, cho về, hẹn tái khám 2 ngày",
+     "v": "w",
+     "n": "Không đủ an toàn: cúm nặng (SpO₂ 92%, thở nhanh), thai kỳ, ở một mình (QĐ 1840/2025 mục II.2.3, III.2.4; QĐ 2147/2026 mục 3.2.3 ghi chú). Kháng sinh uống ngoại trú dành cho viêm phổi nhẹ (mục 5.3.1)."
+    },
+    {
+     "t": "Dùng corticoid toàn thân",
+     "v": "w",
+     "n": "QĐ 1840/2025 mục III.2.3: không corticoid thường quy cho cúm; WHO 2024: gợi ý không dùng corticosteroid ở cúm nặng; ATS 2025 loại trừ viêm phổi cúm nặng khỏi khuyến cáo dùng corticoid."
+    },
+    {
+     "t": "Hạ sốt bằng ibuprofen, diclofenac hoặc aspirin",
+     "v": "h",
+     "n": "Aspirin: hội chứng Reye (QĐ 1840/2025 mục III.2.2). NSAID: WHO 2024 gợi ý không dùng ở cúm nặng; thai kỳ: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Cúm A nặng (ngày 5 của bệnh, đang dùng oseltamivir ngày 3): thở nhanh, SpO₂ 92%",
+     "Biến chứng: viêm phổi thùy dưới phải, nghi bội nhiễm vi khuẩn (phế cầu)",
+     "Thai khoảng 8 tuần, không đau bụng, không ra máu",
+     "CURB-65 = 0 nhưng phải nhập viện; đã loại trừ sốt xuất huyết giai đoạn nguy hiểm, COVID-19; thuyên tắc phổi ít khả năng"
+    ],
+    "phan_tich_chan_doan": [
+     "Chị 'đỡ một phần': đau họng, nhức đầu, đau cơ giảm, sốt hạ sau một ngày dùng thuốc, rồi sốt lại, ho đờm vàng, đau ngực khi hít sâu. Cúm thường sốt 3–5 ngày rồi tự hết (QĐ 1840/2025 mục II.1.1); sốt trở lại sau khi đã đỡ là dấu hiệu bội nhiễm cần tìm (IDSA 2018 khuyến cáo 25, 26; ATS 2025 Bảng 1). Phân biệt với hồi phục chậm bình thường: ở đây có SpO₂ 92%, thở 26, ran nổ khu trú, phim đông đặc.",
+     "Chị uống thuốc đúng; lượt 1 xử trí đúng mà bệnh vẫn nặng lên vì cúm ở thai phụ có nguy cơ biến chứng viêm phổi (QĐ 1840/2025 mục I; CDC 2026 Bảng 2; IDSA 2018). Không đánh giá quyết định lượt 1 theo kết quả lượt 2.",
+     "Xét nghiệm: X-quang đông đặc thùy dưới phải, BC 13,6, neu 82%, CRP 118 mg/L (NICE NG237 1.3.4: > 100 mg/L cho kháng sinh ngay), đờm Gram dương song cầu. Ure 3,9 mmol/L: CURB-65 = 0 (QĐ 2147/2026 mục 3.2.1); điểm thấp không loại bỏ chỉ định nhập viện (mục 3.2.3 ghi chú).",
+     "Phải loại trừ: sốt xuất huyết ngày 5 (không cô đặc máu, không cảnh báo, NS1 và IgM âm - QĐ 2760/2023 mục II.2, III.1.1); thuyên tắc phổi (ngồi xe lâu và thai kỳ chỉ là yếu tố yếu - ESC 2019 Bảng 3; viêm phổi giải thích đủ); COVID-19 (âm tính)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí: nhập viện. Cúm nặng cần nơi xử trí được suy hô hấp cấp (QĐ 1840/2025 mục III.2.4). Dù CURB-65 = 0, phân tầng phải linh hoạt: SpO₂ 92%, thai kỳ, ở một mình (QĐ 2147/2026 mục 3.2.1 và ghi chú 3.2.3). Tại phòng khám: oxy, cách ly, xe cấp cứu.",
+     "Kháng virus: giữ oseltamivir, không ngừng ở ngày 5, có thể tới 10 ngày (QĐ 1840/2025 mục III.2.1 chú thích *; CDC 2026: bệnh nặng thì điều trị kể cả sau 48 giờ).",
+     "Kháng sinh: cấy đờm và máu trước liều đầu, bắt đầu trong 4 giờ (QĐ 2147/2026 mục 5.2). Ceftriaxon 1–2 g/24 giờ + azithromycin 500 mg/24 giờ (mục 5.3.2.1, Bảng 4.4). Thời gian: thường 3–5 ngày sau khi hết sốt, trung bình 7–10 ngày nếu không biến chứng (QĐ 2147/2026 mục 5.2); ATS 2025 gợi ý dưới 5 ngày khi ổn định nhưng thai kỳ làm yếu khuyến cáo đó (Bảng 1): ghi cả hai, bác sĩ điều trị quyết theo đáp ứng.",
+     "Nói chuyện với chị: cần có người nhà (chồng) biết nơi chị nằm; chị quyết định nói gì với đơn vị, bác sĩ tôn trọng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oseltamivir",
+      "ham_luong": "Viên 75 mg",
+      "lieu": "75 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Tiếp tục đúng giờ, kể cả khi thở oxy",
+      "so_ngay": "Đủ 5 ngày, kéo dài tới 10 ngày nếu vẫn nặng",
+      "ghi_chu": "QĐ 1840/2025 mục III.2.1 (chú thích *); CDC 2026. Chưa cần chỉnh liều theo thận (creatinin 58 µmol/L; CDC 2026 Bảng 5 chỉ áp dụng khi suy thận). QĐ 2147/2026 mục 5.3.1: bổ sung oseltamivir cho viêm phổi có xét nghiệm cúm dương tính."
+     },
+     {
+      "thuoc": "Ceftriaxon",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "1–2 g mỗi 24 giờ",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Liều đầu trong 4 giờ đầu, sau khi đã lấy đờm và máu cấy",
+      "so_ngay": "Thường 3–5 ngày sau khi hết sốt; trung bình 7–10 ngày",
+      "ghi_chu": "QĐ 2147/2026 mục 5.2, 5.3.2.1, Bảng 4.4. Đổi sang uống khi đáp ứng; chỉnh theo kết quả cấy. An toàn ở thai kỳ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Azithromycin",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg mỗi 24 giờ",
+      "duong": "Truyền tĩnh mạch hoặc uống",
+      "thoi_diem": "Cùng thời điểm với ceftriaxon",
+      "so_ngay": "Theo bác sĩ điều trị; số ngày azithromycin cho viêm phổi nhập viện: không có trong tài liệu đã tải",
+      "ghi_chu": "QĐ 2147/2026 Bảng 4.4. Kéo dài QT: nên có ECG nền (mục 4.4). An toàn ở thai kỳ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên (≈ 9 mg/kg), cách 4–6 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt từ 38,5 °C",
+      "so_ngay": "Khi còn sốt",
+      "ghi_chu": "QĐ 2760/2023 mục IV.A.1: 10–15 mg/kg/lần, tối đa 60 mg/kg/24 giờ. Không aspirin, không NSAID."
+     },
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "Qua gọng mũi",
+      "lieu": "Lưu lượng theo SpO₂ và đáp ứng",
+      "duong": "Hít",
+      "thoi_diem": "Ngay tại phòng khám và trong lúc vận chuyển",
+      "so_ngay": "Đến khi SpO₂ ổn định không cần oxy",
+      "ghi_chu": "QĐ 1840/2025 mục III.2.3: từ oxy gọng đến mask túi tùy mức giảm oxy máu. Nếu không đáp ứng: thở oxy dòng cao (HFNC), thở không xâm nhập (cùng mục)."
+     }
+    ],
+    "dan_do": [
+     "Chị phải vào viện hôm nay: viêm phổi đã làm oxy máu thấp (SpO₂ 92%), ở nhà một mình không an toàn (QĐ 1840/2025 mục III.2.4; QĐ 2147/2026 mục 3.2.3 ghi chú).. Chồng cần biết.",
+     "Mang theo thuốc đang dùng và phim X-quang; báo rõ có thai và đã dùng oseltamivir từ lượt khám trước.",
+     "Nhắn cho bệnh viện biết chị có thai ngay khi vào để sản khoa tham gia; thông tin này không tự chuyển đến đơn vị công tác.",
+     "Trong lúc chờ xe: thở oxy, nằm đầu cao, đeo khẩu trang, nói với nhân viên nếu thở khó hơn, môi tím, lơ mơ, đau bụng dưới hoặc ra máu âm đạo.",
+     "Sau ra viện: tái khám đúng hẹn, khám thai có siêu âm, tiêm vắc xin cúm mùa (QĐ 1840/2025 mục IV.1; lịch cho thai phụ không có trong tài liệu đã tải)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Hằng nhập khoa Truyền nhiễm của bệnh viện tỉnh, dùng oseltamivir, ceftriaxon và azithromycin; sau 12 giờ SpO₂ tụt còn 88%, cần thở oxy dòng cao (HFNC) 3 ngày ở đơn vị hồi sức, rồi hồi phục dần và xuất viện ngày thứ 9. Siêu âm sản thấy tim thai. Mọi quyết định đều đúng hướng dẫn. Cúm ở thai phụ vẫn có nguy cơ biến chứng viêm phổi cao dù điều trị sớm (QĐ 1840/2025 mục I; IDSA 2018); kết cục xấu không có nghĩa là quyết định sai.",
+ "nhieu": [
+  "Đau mỏi hai bắp chân sau ngồi xe 7 giờ: đau cơ do cúm, cân đối, không sưng; ngồi lâu và thai kỳ là yếu tố nguy cơ yếu (ESC 2019 Bảng 3).",
+  "Chuyến đi Đà Nẵng, muỗi đốt: gợi sốt xuất huyết nhưng bệnh cảnh hô hấp trên nổi bật, không xuất huyết, NS1 âm tính ngày 2 và IgM âm ngày 5.",
+  "Nghẹt mũi kéo dài ba tuần do thuốc nhỏ mũi: có thể bị gán cho 'cúm gây nghẹt mũi', nhưng niêm mạc đỏ sẫm, cuốn dưới phù là dấu viêm mũi do thuốc (EPOS 2020 mục 6.1.10)."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: lý do nói ra là 'khám tổng quát', thuốc nhỏ mũi và việc có thai chỉ lộ khi hỏi cụ thể, riêng tư, không phán xét. Phụ nữ tuổi sinh đẻ có sốt, sắp dùng thuốc hay chụp phim: luôn hỏi kinh nguyệt và thử thai.",
+  "Không có siêu âm: dựa vào khám, SpO₂ gắng sức, X-quang; thai chỉ xác nhận bằng que thử.",
+  "Đỡ một phần rồi sốt lại không phải hồi phục chậm bình thường: tìm bội nhiễm và dấu hiệu cúm nặng (IDSA 2018 khuyến cáo 25).",
+  "Xử trí đúng nhưng diễn tiến xấu: đánh giá quyết định theo dữ kiện lúc ra quyết định, không theo kết cục."
+ ],
+ "diem_nho": [
+  "Cúm nhẹ ngoại trú: kháng virus chỉ cho người có yếu tố nguy cơ (có thai); không kháng sinh, corticoid, aspirin (QĐ 1840/2025 mục III.2.1–2.3).",
+  "Cúm nặng: khó thở, thở nhanh hoặc cần hỗ trợ hô hấp để đạt SpO₂ > 95%; điều trị ở nơi xử trí được suy hô hấp (QĐ 1840/2025 mục II.2.3, III.2.4).",
+  "Sốt xuất huyết: ngày 1–7 làm NS1 (ưu tiên 5 ngày đầu), IgM/IgG từ ngày 5; giai đoạn nguy hiểm ngày 3–7; paracetamol đơn chất 10–15 mg/kg/lần, không ibuprofen (QĐ 2760/2023 mục III.1.1, II.2, IV.A.1).",
+  "Thuốc nhỏ mũi co mạch: không quá 5 ngày, tránh ở thai phụ (ARIA–EAACI 2024; EPOS 2020 mục 6.1.10)."
+ ],
+ "nguon": [
+  "BYT – QĐ 1840/QĐ-BYT 2025, Hướng dẫn chẩn đoán và điều trị cúm mùa – TL-0122 – mục I; II.1.1, II.1.2; II.2.1–2.4; III.2.1 (bảng thuốc và chú thích *), III.2.2, III.2.3, III.2.4; IV.1, IV.2.",
+  "WHO 2024, Clinical practice guidelines for influenza (tóm tắt BMJ 2026;392:e087397) – TL-0133 – phần Key issues, Recommendations, Uncertainties and future research.",
+  "CDC 2026, Influenza Antiviral Medications: Summary for Clinicians – TL-0139 – Bảng 2; Summary of Influenza Antiviral Treatment Recommendations; phần điều trị người nhập viện. Bản chữ ghi 'current for 2016–2017'.",
+  "IDSA 2018 Seasonal Influenza guideline (kho cũ tltk-10000-ca, 01 Hô hấp cấp tính/Quốc tế) – khuyến cáo 18, 24–26; phần Pregnancy.",
+  "NICE NG237 2023 (cập nhật 2025) – TL-0146 – khuyến cáo 1.1.1, 1.1.2, 1.3.3, 1.3.4.",
+  "BYT – QĐ 2147/QĐ-BYT 2026, Viêm phổi mắc phải cộng đồng ở người lớn – TL-0121 – mục 3.1.2, 3.2.1, 3.2.3 (ghi chú), 5.2, 5.3.1, 5.3.2, 5.3.2.1; Bảng 4.4.",
+  "ATS 2025, Diagnosis and Management of Community-acquired Pneumonia – TL-0141 – Bảng 1.",
+  "BYT – QĐ 2760/QĐ-BYT 2023, Sốt xuất huyết Dengue – TL-0029 – mục II.1, II.2; III.1.1; IV.A (nhập viện, điều trị triệu chứng, theo dõi).",
+  "BYT – QĐ 2671/QĐ-BYT 2023, COVID-19 – TL-0124 – mục 4.8.3 (chẩn đoán phân biệt).",
+  "ESC 2019 Acute Pulmonary Embolism – TL-0089 – Bảng 3; mục 9.2, 9.2.1, Hình 7.",
+  "EPOS 2020 – TL-0087 (kho cũ) – mục 6.1.10 (thuốc co mạch mũi); ARIA–EAACI 2024 (bản 2025) – TL-0546 – khuyến cáo về thuốc co mạch mũi.",
+  "BYT – QĐ 5643/QĐ-BYT 2015, một số bệnh tai mũi họng – TL-0130 – mục 4.2.1."
+ ],
+ "phien_ban_ca": "1 – viết mới (2026-12-17)",
+ "ghi_chu_bien_tap": [
+  "17/12/2026: viết mới. Tài liệu đã đọc: TL-0122 (toàn văn), TL-0133 (phần Key issues, Recommendations, Uncertainties; infographic không đọc được), TL-0139 (Bảng 2, phần điều trị; bản chữ là nội dung mùa 2016–2017, không có baloxavir), TL-0146 (1.1–1.3), TL-0121 (mục 3.2, 5.3), TL-0029 (II, III.1, IV.A), TL-0124 (4.8.3), TL-0089 (Bảng 3, mục 9.2), TL-0546, TL-0087, TL-0130, IDSA 2018 (khuyến cáo 18, 24–26, phần Pregnancy), ATS 2025 (Bảng 1).",
+  "Thiết kế: thai giấu làm đổi thuốc và lượt 2 nhập viện; kết cục xấu không do lỗi xử trí. Mâu thuẫn WHO và BYT/CDC: ghi cả hai (sổ HH-0737 số 1).",
+  "Thiếu tài liệu: an toàn bức xạ khi chụp X-quang ở thai kỳ; an toàn kháng sinh (ceftriaxon, azithromycin) và NSAID ở thai kỳ; thuốc nghẹt mũi an toàn cho thai phụ; lưu lượng và mục tiêu SpO₂ ở thai phụ; thời gian azithromycin cho viêm phổi nhập viện; lịch tiêm vắc xin cúm cho thai phụ; mốc khám thai đầu tiên; số ngày hẹn tái khám lượt 1."
+ ]
+}

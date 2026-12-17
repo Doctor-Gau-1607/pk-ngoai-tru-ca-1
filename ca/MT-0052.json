@@ -1,0 +1,746 @@
+{
+ "ma_ca": "MT-0052",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Kỹ sư cơ khí",
+  "yeu_to_khoi_phat": "Sau gắng sức nặng",
+  "thuoc_dang_dung": "Thuốc ho thảo dược",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thị Thu Hà",
+  "tuoi": 47,
+  "gioi": "Nữ",
+  "nghe": "Kỹ sư cơ khí",
+  "can_nang": 56,
+  "chieu_cao": 160,
+  "xung_ho": "Bác sĩ gọi chị là 'chị'. Chị tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Chị gọi chồng là 'anh ấy'; anh Khải gọi vợ là 'bà xã', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Điềm đạm, kỹ tính, quen nói bằng con số ('đo được bao nhiêu'), ít kể cảm giác. Đang gấp dự án nghiệm thu nên coi nhẹ sức khỏe của mình; ngại làm chồng lo.",
+  "kieu_nhieu": "Thân nhân trả lời thay: anh Khải vào cùng, trả lời trước mọi câu, quả quyết 'bà xã khỏe lắm', gạt đi mọi điều chị định nói. Chị gật theo, chỉ nói thật khi bác sĩ mời anh ra ngoài hoặc hỏi riêng chị. Ở lượt 2 anh tin 'đã đỡ, lấy thuốc tiếp là xong' và không biết biến cố chị giấu.",
+  "nguoi_nha": "Chồng, anh Nguyễn Văn Khải, 50 tuổi, nhân viên kinh doanh, hay nói, hay ngắt lời. Anh biết: chị khiêng nặng ở xưởng, máy đo ở nhà báo 182/110, chị ho vặt và đang uống siro ho. Anh KHÔNG biết phiếu khám sức khỏe công ty, nỗi sợ đột quỵ như mẹ của chị, và (lượt 2) chuyện đau đầu dữ dội ở xưởng. Anh ngại 'uống thuốc huyết áp là phải uống suốt đời'. Khi bác sĩ hỏi chung, anh trả lời (nguoi_noi = nguoi_nha); chị chỉ nói khi được hỏi riêng.",
+  "ten_nguoi_nha": "Anh Khải (chồng)",
+  "ngoai_hinh": {
+   "da": "#e0b08a",
+   "toc": "#1f1612",
+   "kieuToc": "dai",
+   "ao": "#6f8fa6",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#d9a47e",
+    "toc": "#2b1e17",
+    "kieuToc": "ngan",
+    "ao": "#8a8f6a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Kiểm tra tổng quát (hôm kia khiêng nặng, chồng đo HA ở nhà 182/110)",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy chụp cắt lớp vi tính (CT)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Phạm Thị Thu Hà, 47 tuổi, kỹ sư cơ khí, đến khám cùng chồng. Chồng nói chị 'khỏe, chỉ kiểm tra tổng quát', nhưng hôm kia chị phụ thợ khiêng bộ khuôn nặng, tối thấy nặng đầu, anh đo máy ở nhà được 182/110. Sinh hiệu: HA 176/108 mmHg, mạch 78 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Hà bị giữ lại nằm viện để hạ HA, dù không có tổn thương cơ quan đích cấp. HA ≥ 180/110 chỉ là cấp cứu khi kèm tổn thương cơ quan đích cấp; THA nặng chưa có tổn thương cấp thường không cần nhập viện và hạ áp tốt nhất bằng thuốc uống (ESC 2024 mục 10.1.1). Chị mất nhiều ngày giữa lúc gấp dự án nên càng ngại tái khám, còn anh Khải thấy mình đúng khi ngờ chuyện 'bệnh bị thổi phồng'. Việc cần làm (thuốc uống phối hợp, đo HA ở nhà, tái khám) làm được ngoại trú.",
+    "chuyen_tuyen": "Chị Hà bị chuyển lên tuyến trên 'để làm xét nghiệm' dù cơ sở làm được đủ xét nghiệm cơ bản và chị không thuộc nhóm nghi THA thứ phát (người trẻ ≤ 40 tuổi, có thai, biến chứng nặng) (QĐ 5904 Phần 1 Bước 4 mục A). Chị mất một ngày công, thuốc hạ áp bị trì hoãn thêm, và nghe 'phải lên tuyến trên' nên dễ bỏ dở theo dõi.",
+    "theo_doi": "Chị Hà được hẹn đo lại HA mà chưa dùng thuốc, chờ 'xem huyết áp có tự về không'. THA độ 2 cần phối hợp hai thuốc ngay từ đầu và nhanh chóng đạt mục tiêu trong 1–3 tháng (QĐ 5904 Phần 1 Bước 5 mục A.3, mục C). Chị đã có hai phiếu công ty 148/94 và 156/98 chưa được xử trí; chờ thêm là kéo dài thời gian HA cao ở người có mẹ bị đột quỵ năm 62 tuổi."
+   },
+   "loi_mo": "Chào bác sĩ. Bà xã nhà tôi khỏe lắm, chỉ hôm kia vác đồ nặng nên huyết áp lên thôi. Công ty có khám sức khỏe, tiện tôi đưa bà xã đi kiểm tra tổng quát luôn.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "176/108",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến để kiểm tra tổng quát. Hôm kia (thứ bảy) ở xưởng, máy nâng hỏng nên chị cùng hai thợ đẩy và khiêng bộ khuôn ép nặng lên xe. Chiều thấy nặng đầu, tối anh Khải đo máy bắp tay ở nhà được 182/110.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, khởi phát sau gắng sức, HA đo ở nhà"
+    },
+    {
+     "id": "trieu_chung_nay",
+     "noi_dung": "Nay không đau đầu, không chóng mặt, không nhìn mờ, không đau ngực, không khó thở, không nôn, không tê yếu tay chân. Chỉ hơi nặng gáy lúc sáng, ngủ chập chờn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ biểu hiện tổn thương cơ quan đích cấp"
+    },
+    {
+     "id": "phieu_cong_ty",
+     "noi_dung": "Khám sức khỏe định kỳ công ty tháng 3 năm nay: HA 148/94; tháng 9: 156/98. Phiếu ghi 'theo dõi HA, tái khám'. Chị cất phiếu vào ngăn bàn, không đi tái khám vì bận dự án; anh Khải không biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Anh Khải nói 'chưa bao giờ cao'. Chị chỉ nói khi bác sĩ hỏi riêng chị (mời anh ra ngoài), hoặc hỏi cụ thể HA đo ở công ty, giấy khám sức khỏe cũ. Chị mang theo ảnh chụp hai phiếu trong điện thoại.",
+     "k": 1,
+     "y": "THA đã ghi nhận ở ít nhất hai dịp trước hôm nay"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ bị THA, đột quỵ nhồi máu não năm 62 tuổi, nay yếu nửa người. Bố khỏe. Chị có hai con, không biết tiền sản giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình, yếu tố nguy cơ"
+    },
+    {
+     "id": "thuoc_ho",
+     "noi_dung": "Mười ngày nay ho khan vặt vì bụi xưởng, tự mua siro ho thảo dược ở nhà thuốc, uống 10 ml × 3 lần/ngày. Nhãn có cam thảo trong thành phần. Không dùng NSAID, thuốc cảm, thuốc ngừa thai, thuốc bắc hay corticoid.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì anh Khải đáp 'không có'. Chỉ lộ khi bác sĩ hỏi thuốc tự mua, thuốc ho, thuốc thảo dược; chị nhớ nhãn có chữ 'cam thảo'.",
+     "k": 1,
+     "y": "Thuốc thảo dược chứa cam thảo (thuốc làm tăng HA)"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho khan, không sốt, không khó thở, không ho ra máu. Xưởng nhiều bụi kim loại và dầu cắt gọt.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tha_thu_phat_am",
+     "noi_dung": "Không hồi hộp từng cơn, không vã mồ hôi, không tái nhợt; không vọp bẻ, không yếu cơ, không khát nhiều, không tiểu đêm; không ngáy, không buồn ngủ ban ngày. Kinh nguyệt còn đều; đã thắt ống dẫn trứng sau sinh con thứ hai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát gợi ý THA thứ phát; tình trạng thai (ức chế men chuyển/ARB chống chỉ định có thai)"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Làm 10–11 giờ/ngày, ngủ 5–6 giờ. Ăn cơm căng tin, hay chấm nước mắm; cà phê 2 ly/ngày. Không hút thuốc, không rượu. Ít vận động ngoài giờ làm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lối sống, muối"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật: chị muốn kiểm tra tổng quát để biết 'có sao không'. Chị sợ bị như mẹ và không dám nói trước chồng vì anh sẽ bắt chị nghỉ khi dự án sắp nghiệm thu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng chị còn lo gì, vì sao hôm nay mới đi khám, hoặc hỏi về mẹ. Khi nói ra thì xin khám 'đầy đủ nhất có thể'.",
+     "k": 1,
+     "y": "Động cơ thật: muốn kiểm tra tổng quát, sợ đột quỵ"
+    },
+    {
+     "id": "chong_noi",
+     "noi_dung": "Anh Khải: 'Do vác nặng thôi, nghỉ vài hôm là hết. Thử máu cho yên tâm, chứ uống thuốc huyết áp là phải uống suốt đời đấy bác sĩ.'",
+     "che_do": "tu_ke",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Ngồi nghỉ 5 phút, máy bắp tay: tay phải 170/106, tay trái 168/104 mmHg. Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, gầy cân đối, BMI 21,9. Vòng eo 76 cm. Không mặt tròn, không rạn da tím, không rậm lông.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, cổ mềm, gập cổ bình thường. Vận nhãn đầy đủ, thị trường bình thường, không méo mặt, sức cơ 5/5, phản xạ gân xương đều. Không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc hẹp nhẹ. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch bẹn, mạch mu chân đều hai bên. Không âm thổi cảnh, không âm thổi cạnh rốn.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, không sờ thấy thận to.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to. Tĩnh mạch cổ không nổi.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,3 mmol/L · Creatinin 66 µmol/L · eGFR 98 mL/ph/1,73m²",
+     "n": "Creatinin, eGFR, UACR cho mọi người THA (ESC 2024 Bảng khuyến cáo 8, I-A); cần trước khi dùng ARB/ức chế men chuyển (QĐ 5904 Phần 3 mục G)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 140 · K 4,1 · Cl 103 mmol/L",
+     "n": "K bình thường không loại trừ cường aldosteron (AHA/ACC 2025 mục 3.2.3.1)."
+    },
+    "glu": {
+     "v": "e",
+     "r": "5,0 mmol/L"
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,3 · LDL-C 3,2 · HDL-C 1,5 · TG 1,2 mmol/L"
+    },
+    "uacr": {
+     "v": "e",
+     "r": "9 mg/g",
+     "n": "Dưới 30 mg/g: chưa có albumin niệu (VSH/VNHA 2024 Bảng 11)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Không protein · Không glucose · Không hồng cầu"
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 134 g/L · BC 6,4 G/L · TC 248 G/L"
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p. Sokolow-Lyon 24 mm, Cornell 14 mm. Không ST-T bất thường.",
+     "n": "Không dày thất trái: Sokolow-Lyon ≤ 35 mm, Cornell nữ ≤ 20 mm (VSH/VNHA 2024 Bảng 11). ECG 12 chuyển đạo cho mọi người THA (ESC 2024 Bảng khuyến cáo 9, I-B; QĐ 5904 Phần 1 Bước 2)."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Không dày thất trái (IVSd 8 mm), EF 64%, thư giãn bình thường.",
+     "n": "Siêu âm tim khi ECG bất thường hoặc có triệu chứng tim (ESC 2024 Bảng khuyến cáo 9, I-B); ECG bình thường nên làm hay không đều chấp nhận."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "HA trung bình 24 giờ 142/88 mmHg (ban ngày 146/90, ban đêm 128/78, giảm 12%).",
+     "n": "Không bắt buộc: HA đã cao ở ≥ 3 lần đo trong 2 dịp; nếu không đo HA ngoài phòng khám được thì xác nhận bằng nhiều lần đo tại phòng khám (VSH/VNHA 2024 Bảng 8; ESC 2024 Bảng khuyến cáo 5)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,9 mIU/L",
+     "n": "ESC 2024 Bảng 8 và AHA/ACC 2025 Bảng 6 liệt kê; QĐ 5904 Phần 1 Bước 2 không liệt kê. Làm hay không đều không trừ điểm (sổ mâu thuẫn, mục TSH)."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Aldosteron 9 ng/dL · Hoạt tính renin 1,5 ng/mL/giờ · ARR 6 (dưới ngưỡng sàng lọc)",
+     "n": "ESC 2024 Bảng khuyến cáo 13 (IIa): cân nhắc cho mọi người THA; VSH/VNHA 2024 và AHA/ACC 2025 sàng lọc khi có gợi ý (hạ kali, kháng trị…). Chấm a theo sổ mâu thuẫn, không làm không trừ điểm."
+    },
+    "doppler_than": {
+     "n": "Không có gợi ý hẹp động mạch thận: không âm thổi cạnh rốn, creatinin bình thường."
+    },
+    "metanephrin": {
+     "n": "Không có cơn hồi hộp, vã mồ hôi, tái nhợt: chưa có gợi ý u tủy thượng thận (VSH/VNHA 2024 Đ2.4)."
+    },
+    "ct_nao": {
+     "n": "Không đau đầu dữ dội, khám thần kinh bình thường: không có chỉ định. Cơ sở không có CT."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2, chưa điều trị, chưa thấy tổn thương cơ quan đích",
+     "ok": 1,
+     "n": "HA 176/108, 170/106 hôm nay; phiếu công ty 148/94 (tháng 3), 156/98 (tháng 9): THA ở ≥ 3 lần đo, 2 dịp. Độ 2 là 160–179/100–109 (QĐ 5904 Phần 1 Bước 3A). Mẹ THA, đột quỵ. ECG, eGFR, UACR, đáy mắt chưa tổn thương."
+    },
+    {
+     "t": "Cơn THA cấp cứu",
+     "n": "HA ở nhà 182/110 nhưng hiện không đau đầu dữ dội, nhìn mờ, đau ngực, dấu thần kinh khu trú: cấp cứu cần ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "THA thứ phát",
+     "n": "47 tuổi, không hạ kali, không yếu cơ, không cơn kịch phát, không ngáy, creatinin và UACR bình thường, ARR thấp, không có thuốc nâng HA ngoài siro cam thảo mới 10 ngày (VSH/VNHA 2024 Đ2.4)."
+    },
+    {
+     "t": "THA do siro thảo dược chứa cam thảo",
+     "n": "HA đã cao từ tháng 3, trước khi uống siro; K 4,1 và renin không ức chế. Cam thảo thuộc nhóm tránh dùng (AHA/ACC 2025 Bảng 11; ESH 2023 Bảng 20): vẫn ngưng."
+    },
+    {
+     "t": "HA tăng thoáng qua do gắng sức hoặc THA áo choàng trắng",
+     "n": "HA cao ở nhiều lần đo trong 6 tháng, kể cả lúc nghỉ; đo lại sau nghỉ vẫn 168–170/104–106. Muốn chắc có thể xác nhận bằng HA ngoài phòng khám (VSH/VNHA 2024 Bảng 8)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Mời anh Khải ra ngoài để hỏi riêng chị Hà, rồi mời anh vào lại để giải thích cho cả hai",
+     "v": "c",
+     "n": "Kiểu nhiễu 'thân nhân trả lời thay': phiếu công ty, nỗi sợ đột quỵ, siro cam thảo chỉ lộ khi hỏi riêng (kỹ năng giao tiếp, không cần nguồn)."
+    },
+    {
+     "t": "Khởi trị phối hợp hai thuốc liều thấp ngay: chẹn kênh canxi + chẹn thụ thể angiotensin (hoặc ức chế men chuyển), ví dụ amlodipin 5 mg + telmisartan 40 mg",
+     "v": "c",
+     "n": "THA độ 2 bắt đầu từ bước 2, phối hợp hai thuốc (QĐ 5904 Phần 1 Bước 5 mục C.3, B.2); ESC 2024 Bảng khuyến cáo 16. Chị đang ho nên chọn ARB, ít gây ho hơn (QĐ 5904 Phần 3 mục G). Đã thắt ống dẫn trứng nên không chống chỉ định do thai."
+    },
+    {
+     "t": "Ngưng siro ho chứa cam thảo; ho vặt do bụi không cần thuốc, tránh thuốc cảm có phenylephrin, pseudoephedrin",
+     "v": "c",
+     "n": "Cam thảo: tránh dùng; thuốc thông mũi: dùng ngắn nhất, tránh khi THA nặng (AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Hướng dẫn đo HA tại nhà bằng máy bắp tay, ghi sổ sáng và tối trước tái khám",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 35 (I-B); VSH/VNHA 2024 Bảng 8 (I-B)."
+    },
+    {
+     "t": "Giảm muối còn khoảng 5 g/ngày (bớt chấm nước mắm, chọn món ít mặn ở căng tin) và vận động mức vừa ≥ 30 phút/ngày, 5 ngày/tuần",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 15 (natri khoảng 2 g/ngày); QĐ 5904 Phần 3 mục F.1, F.4."
+    },
+    {
+     "t": "Giải thích: HA cao đã có từ tháng 3 chứ không chỉ do khiêng nặng; thuốc giúp đạt mục tiêu < 130/80 trong 1–3 tháng và giảm nguy cơ đột quỵ; trả lời nỗi lo 'uống suốt đời'",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 5 mục A.2, A.3; VSH/VNHA 2024 Bảng 4. Trả lời nỗi lo thật của chị và chồng để chị không bỏ thuốc."
+    },
+    {
+     "t": "Dặn cấp cứu ngay nếu đau đầu dữ dội, nhìn mờ hoặc nhìn đôi, đau ngực, yếu tê, nói khó",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1: HA ≥ 180/110 kèm đau đầu dữ dội, nhìn mờ, dấu thần kinh khu trú là cấp cứu."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần mang sổ HA; xét nghiệm lại kali, creatinin sau 2–4 tuần dùng ARB",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 2 (theo dõi sát trong 1 tháng đầu khởi trị); AHA/ACC 2025 mục 5.2.8."
+    },
+    {
+     "t": "Chỉ thay đổi lối sống 3 tháng, chưa dùng thuốc",
+     "v": "w",
+     "n": "THA độ 2 cần thuốc phối hợp ngay (QĐ 5904 Phần 1 Bước 5 mục C.3)."
+    },
+    {
+     "t": "Đơn trị bằng amlodipin 5 mg",
+     "v": "w",
+     "n": "Nên phối hợp sớm hai thuốc, trừ THA độ 1 nguy cơ thấp (QĐ 5904 Phần 1 Bước 5 mục B.2)."
+    },
+    {
+     "t": "Chẹn beta (atenolol, bisoprolol) làm thuốc đầu tay",
+     "v": "w",
+     "n": "Chẹn beta chỉ khi có chỉ định bắt buộc (ESC 2024 Bảng khuyến cáo 16); atenolol tránh dùng làm thuốc đầu tay cho THA không biến chứng (QĐ 5904 Phần 3 mục G)."
+    },
+    {
+     "t": "Cho ngậm nifedipin tác dụng nhanh để hạ áp ngay",
+     "v": "h",
+     "n": "Tránh nifedipin tác dụng nhanh vì hạ HA mạnh, khó kiểm soát (QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Nhập viện hoặc truyền thuốc hạ áp tĩnh mạch",
+     "v": "w",
+     "n": "Không có tổn thương cơ quan đích cấp: hạ áp bằng thuốc uống, không cần nhập viện (ESC 2024 mục 10.1.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2, HA 170/106 mmHg (hai tay)",
+     "Chưa điều trị; HA đã cao từ tháng 3 (phiếu công ty 148/94, 156/98)",
+     "Chưa thấy tổn thương cơ quan đích: ECG không dày thất trái, eGFR 98, UACR 9 mg/g, đáy mắt không xuất huyết",
+     "Yếu tố nguy cơ: mẹ THA, đột quỵ năm 62 tuổi; gắng sức nặng làm HA vọt lên 182/110",
+     "Không phải cơn THA cấp cứu; chưa có chỉ điểm THA thứ phát",
+     "Siro ho chứa cam thảo 10 ngày: không giải thích hết HA nhưng phải ngưng"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao là THA, không phải 'chỉ do vác nặng': HA cao ở ba dịp (tháng 3, tháng 9, hôm nay), kể cả lúc nghỉ. Phải hỏi riêng chị mới ra hai phiếu công ty, vì anh Khải khẳng định 'chưa bao giờ cao'. Độ 2 là 160–179 và/hoặc 100–109 mmHg (QĐ 5904 Phần 1 Bước 3A).",
+     "Vì sao không phải cơn THA cấp cứu: cấp cứu cần HA ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1). Số 182/110 ở nhà chỉ là một lần đo sau gắng sức; hôm nay chị không đau đầu dữ dội, nhìn mờ, đau ngực, không dấu thần kinh khu trú, đáy mắt sạch. Đủ để loại trừ và điều trị ngoại trú (QĐ 5904 Phần 3 mục D.1).",
+     "Vì sao chưa nghĩ THA thứ phát: sàng lọc chủ động ở người < 40 tuổi hoặc có triệu chứng, khó kiểm soát, kháng trị (VSH/VNHA 2024 Đ2.4); chị 47 tuổi, không hạ kali, không ngáy, creatinin, UACR bình thường. Aldosteron/renin (ESC 2024 IIa) làm hay không đều chấp nhận.",
+     "Siro cam thảo: cam thảo làm tăng HA, có trong danh sách tránh dùng (AHA/ACC 2025 Bảng 11; ESH 2023 Bảng 20). Nhưng HA cao trước khi uống 10 ngày, K bình thường: đây là yếu tố góp phần, không phải nguyên nhân chính.",
+     "Vì sao chưa có tổn thương cơ quan đích: Sokolow-Lyon 24 mm (ngưỡng > 35), Cornell 14 mm (ngưỡng nữ > 20), UACR 9 mg/g (ngưỡng > 30), eGFR 98 (ngưỡng < 60) (VSH/VNHA 2024 Bảng 11). Chưa cần siêu âm tim khi ECG bình thường (ESC 2024 Bảng khuyến cáo 9).",
+     "Nỗi lo thật của chị là bị đột quỵ như mẹ; muốn khám 'đầy đủ nhất có thể' nhưng giấu chồng. Không hỏi riêng thì không biết."
+    ],
+    "phan_tich_xu_tri": [
+     "Khởi thuốc ngay, phối hợp hai thuốc: THA độ 2 bắt đầu từ bước 2 (QĐ 5904 Phần 1 Bước 5 mục C.3); ESC 2024 Bảng khuyến cáo 16 (I, B): ức chế men chuyển hoặc ARB + chẹn kênh canxi (hoặc lợi tiểu thiazide). Chị đang ho vặt nên chọn ARB để khỏi lẫn với ho do ức chế men chuyển (QĐ 5904 Phần 3 mục G).",
+     "Mục tiêu HA: < 130/80 mmHg (VSH/VNHA 2024 Bảng 4), tâm thu 120 đến < 130 ở người < 65 tuổi và tâm trương 70 đến < 80 (QĐ 5904 Phần 1 Bước 5 mục A.2), đạt trong 1–3 tháng (mục A.3).",
+     "Không làm: nifedipin ngậm (QĐ 5904 Phần 3 mục D.1), nhập viện hạ áp, chẹn beta đầu tay. Mục tiêu hôm nay là hạ HA ổn định bằng thuốc uống, không phải hạ nhanh.",
+     "Đo HA tại nhà là công cụ chỉnh thuốc và tăng tuân thủ (ESC 2024 Bảng khuyến cáo 35; VSH/VNHA 2024 Bảng 8); ngưng cam thảo; muối khoảng 5 g/ngày (ESC 2024 Bảng khuyến cáo 15).",
+     "Tái khám sớm vì đây là lần khởi trị: theo dõi sát trong 1 tháng đầu (QĐ 5904 Phần 1 Bước 2); kiểm tra K, creatinin sau 2–4 tuần dùng ARB (AHA/ACC 2025 mục 5.2.8).",
+     "Statin: nguy cơ 10 năm chưa tính được (không có thang điểm trong tài liệu đã tải cho ca này); chưa bắt buộc ở lượt này."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Telmisartan",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, một giờ cố định mỗi ngày",
+      "so_ngay": "Dùng lâu dài; tái khám sau 2 tuần",
+      "ghi_chu": "Khởi đầu 40 mg, tối ưu tới 80 mg; ít gây ho hơn ức chế men chuyển; chống chỉ định khi có thai (QĐ 5904 Phần 3 mục G). Kiểm tra K, creatinin sau 2–4 tuần (AHA/ACC 2025 mục 5.2.8). Perindopril 5 mg cũng được chấp nhận nhưng chị đang ho."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng lúc với telmisartan",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Khởi đầu 5 mg, duy trì 5–10 mg; tác dụng phụ: phù mắt cá, đỏ mặt, đánh trống ngực (QĐ 5904 Phần 3 mục G). Viên phối hợp cố định telmisartan/amlodipin: hàm lượng tại Việt Nam không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Uống thuốc mỗi sáng, kể cả khi thấy khỏe; tự ngưng là lý do HA lên lại (QĐ 5904 Phần 1 mục D.2).",
+     "Đo HA tại nhà bằng máy bắp tay: ngồi nghỉ 5 phút, đo 2 lần cách 1–2 phút, buổi sáng trước uống thuốc và buổi tối, ghi sổ (VSH/VNHA 2024 Đ1.2.2; ESC 2024 Bảng khuyến cáo 35).",
+     "Ngưng siro ho có cam thảo; không tự mua thuốc cảm có thuốc thông mũi (AHA/ACC 2025 Bảng 11).",
+     "Giảm muối khoảng 5 g/ngày; vận động mức vừa ≥ 30 phút/ngày, 5 ngày/tuần (QĐ 5904 Phần 3 mục F.1, F.4).",
+     "Đi cấp cứu ngay nếu đau đầu dữ dội, nhìn mờ hoặc nhìn đôi, đau ngực, yếu tê nửa người, nói khó (QĐ 5904 Phần 3 mục D.1).",
+     "Tái khám sau 2 tuần, mang sổ HA và hai phiếu khám công ty; theo dõi sát HA trong 1 tháng đầu khởi trị (QĐ 5904 Phần 1 Bước 2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Chị Hà tái khám sau 2 tuần, chồng đi cùng. Chị uống telmisartan 40 mg và amlodipin 5 mg mỗi sáng, đã ngưng siro ho. Theo sổ ở nhà HA khoảng 148–156/90–96 (trước thuốc 176/108). Sinh hiệu lúc tiếp đón: HA 160/98 mmHg, mạch 74 l/p.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Chị Hà về nhà với đơn cũ và lời dặn 'có đau đầu thì quay lại'. Đau đầu dữ dội khởi phát khi gắng sức ở người ≥ 40 tuổi, kèm cứng cổ, là nhóm cần tìm xuất huyết dưới nhện, và đây có thể là dấu hiệu duy nhất (Perry, JAMA 2013; SNNOOP10, TL-0476). CT chỉ nhạy tuyệt đối trong 6 giờ đầu và kém đi rõ khi làm muộn (Perry, BMJ 2011), nên mỗi ngày chờ thêm càng khó loại trừ. Nếu đây là phình mạch chưa được can thiệp, chảy máu tái phát làm tăng tử vong và di chứng (AHA/ASA 2023, TL-0070, phần Rebleeding after aSAH), trong khi anh Khải yên tâm vì 'đã đỡ'.",
+    "nhap_vien": "Chị Hà được nhập lưu tại cơ sở không có CT để 'theo dõi đau đầu'. Cơ sở không có phương tiện để loại trừ chảy máu hay bệnh mạch máu não, nên nằm lại chỉ làm chậm chẩn đoán trong khi đã qua mốc 6 giờ của CT (Perry, BMJ 2011). Với HA ≥ 180/110 kèm đau đầu dữ dội, nhìn mờ, QĐ 5904 yêu cầu chuyển khẩn cấp tới bệnh viện (Phần 3 mục D.1). Chị mất thêm một ngày công và vẫn phải đi tuyến trên."
+   },
+   "loi_mo": "Thuốc uống đều lắm bác sĩ ạ, HA ở nhà cũng xuống rồi, bà xã đi làm lại bình thường. Bác sĩ cho lấy thuốc tiếp là được.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "160/98",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn, mang sổ HA ở nhà. Uống telmisartan 40 mg + amlodipin 5 mg mỗi sáng.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thuốc đang dùng"
+    },
+    {
+     "id": "so_ha",
+     "noi_dung": "Sổ do anh Khải ghi, máy bắp tay, buổi sáng: 7 ngày gần nhất 148–156/90–96, trung bình khoảng 152/93. Trước thuốc: 182/110 ở nhà, 176/108 ở phòng khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng một phần sau 2 tuần"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Không quên liều, không ho, không phù mắt cá, không chóng mặt khi đứng dậy. Đã bỏ siro ho. Bớt chấm nước mắm; hai ngày nay mang cơm từ nhà.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, tác dụng phụ"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Hai ngày trước (thứ bảy, khoảng 10 giờ, chị tăng ca ở xưởng), đang cùng thợ siết bu-lông lớn bằng cờ lê dài thì đau đầu dữ dội đột ngột như bị đập vào ót, đạt đỉnh trong vài giây, kèm buồn nôn một lần, nhìn đôi khoảng 10–15 phút, cứng gáy. Không ngất, không co giật, không yếu liệt. Ngồi nghỉ ở phòng y tế công ty, đỡ dần sau 40 phút, còn nặng gáy âm ỉ gần một ngày; hôm nay chỉ còn mỏi cổ. Không chấn thương đầu cổ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có gì khó chịu không' thì anh Khải đáp 'không có gì', chị gật theo. Chỉ kể khi bác sĩ hỏi riêng chị (mời anh ra ngoài), hoặc hỏi cụ thể từ lần khám trước có đau đầu dữ dội, nhìn đôi hay nhìn mờ, buồn nôn, cứng cổ khi làm việc nặng không.",
+     "k": 1,
+     "y": "Đau đầu dữ dội đột ngột khi gắng sức, nhìn đôi thoáng qua, cứng gáy"
+    },
+    {
+     "id": "phieu_y_te",
+     "noi_dung": "Phòng y tế công ty ghi HA 194/118 lúc 10 giờ 20, sau 40 phút nghỉ 176/108. Chị cất tờ phiếu trong túi áo khoác.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ đưa ra khi bác sĩ hỏi HA đo ở nơi khác ngoài sổ ở nhà, hoặc hỏi có giấy ghi lại biến cố không.",
+     "k": 1,
+     "y": "HA lúc xảy ra biến cố và giờ khởi phát (để tuyến trên tính cửa sổ 6 giờ)"
+    },
+    {
+     "id": "khong_nang",
+     "noi_dung": "Hiện không đau đầu dữ dội, không nhìn đôi, không yếu tê, không méo miệng, không nói khó, không đau ngực, không khó thở. Không sốt, ho vặt đã đỡ, không dùng NSAID, thuốc cảm hay rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tình trạng hiện tại, loại trừ chấn thương và nhiễm trùng"
+    },
+    {
+     "id": "ly_do_giau",
+     "noi_dung": "Chị giấu vì dự án nghiệm thu tuần sau và sợ anh Khải bắt nghỉ; nghĩ 'chắc do gồng sức, đỡ rồi'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng vì sao không kể, hoặc giải thích vì sao đau đầu như vậy cần khám thêm.",
+     "k": 0
+    },
+    {
+     "id": "chong_noi",
+     "noi_dung": "Anh Khải: 'Bà xã khỏe, đi làm lại bình thường. Thuốc hợp rồi, đừng bắt đi viện làm gì cho mất công.'",
+     "che_do": "tu_ke",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Ngồi nghỉ 5 phút, máy bắp tay: tay phải 160/98, tay trái 158/98 mmHg.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, đồng tử đều, vận nhãn đầy đủ, hiện không nhìn đôi, thị trường bình thường, không méo mặt, sức cơ 5/5, cảm giác và phản xạ gân xương bình thường, đi vững.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Gập cổ chủ động hạn chế: cằm còn cách xương ức khoảng hai khoát ngón, đau gáy khi gập; xoay cổ bình thường. Tuyến giáp không to.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc hẹp nhẹ như lần trước. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù mắt cá.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "HA đứng sau 1 phút giảm 4/2 mmHg, không chóng mặt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "u",
+     "r": "Creatinin 68 µmol/L · eGFR 96 mL/ph/1,73m²",
+     "n": "Kiểm lại 2–4 tuần sau khởi ARB (AHA/ACC 2025 mục 5.2.8)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 139 · K 4,2 · Cl 102 mmol/L"
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 72 l/p, không đổi so với lượt 1."
+    },
+    "ct_nao": {
+     "v": "e",
+     "r": "Cơ sở không có CT: chuyển tuyến trên để làm CT sọ không cản quang, chụp mạch hoặc chọc dò dịch não tủy.",
+     "n": "CT cần làm trong 6 giờ đầu mới loại trừ được xuất huyết dưới nhện (ACEP 2019 câu hỏi 3, mức B; Perry, BMJ 2011); hơn 6 giờ thì thêm chọc dò dịch não tủy hoặc CT mạch (ACEP 2019 câu hỏi 4, mức C)."
+    },
+    "holter_ha": {
+     "n": "Không giúp quyết định hôm nay: vấn đề là đau đầu dữ dội, không phải mức HA trung bình."
+    },
+    "trop": {
+     "n": "Không đau ngực, ECG không đổi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "THA nguyên phát độ 2 đáp ứng một phần sau 2 tuần điều trị phối hợp đôi; kèm một cơn đau đầu dữ dội đột ngột khi gắng sức cách 2 ngày, nhìn đôi thoáng qua, gập cổ hạn chế, chưa loại trừ xuất huyết dưới nhện hoặc bệnh mạch máu não: cần chuyển tuyến có CT",
+     "ok": 1,
+     "n": "HA 176/108 xuống khoảng 152/93 ở nhà và 160/98 tại phòng khám (đúng hướng, chưa tới < 130/80). Ottawa SAH Rule dương: ≥ 40 tuổi, khởi phát khi gắng sức, đau đầu đỉnh trong vài giây, cứng cổ, gập cổ hạn chế (Perry, JAMA 2013; ACEP 2019 câu hỏi 1, mức B)."
+    },
+    {
+     "t": "THA kháng trị hoặc thất bại điều trị",
+     "n": "Mới 2 tuần, mới 2 thuốc, đã giảm 24/15 mmHg. Kháng trị là không đạt mục tiêu dù ≥ 3 thuốc có lợi tiểu (QĐ 5904 Phần 1 Bước 4 mục A.3); mục tiêu đạt trong 1–3 tháng (Bước 5 mục A.3)."
+    },
+    {
+     "t": "Cơn THA cấp cứu đang diễn ra",
+     "n": "Hiện HA 160/98, không đau đầu dữ dội, nhìn mờ, đau ngực, không dấu thần kinh khu trú. Nhưng lúc xảy ra HA 194/118 kèm đau đầu dữ dội, nhìn đôi, thuộc nhóm cần chuyển khẩn cấp (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1)."
+    },
+    {
+     "t": "THA thứ phát",
+     "n": "Không có chỉ điểm mới: K 4,2, creatinin bình thường, không cơn kịch phát; đáp ứng với thuốc (VSH/VNHA 2024 Đ2.4)."
+    },
+    {
+     "t": "Đau đầu do gắng sức lành tính (nguyên phát) hoặc tác dụng phụ thuốc",
+     "n": "Chỉ chẩn đoán khi đã loại trừ nguyên nhân thứ phát của đau đầu sét đánh (SNNOOP10, TL-0476; ACEP 2019). Đau đầu cũng là tác dụng phụ ức chế men chuyển (QĐ 5904 Phần 3 mục G) nhưng không dữ dội, không kèm nhìn đôi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Mời anh Khải ra ngoài để hỏi riêng chị, hỏi cụ thể có biến cố gì từ lần khám trước (đau đầu, nhìn đôi, buồn nôn khi làm việc nặng)",
+     "v": "c",
+     "n": "Kiểu nhiễu 'thân nhân trả lời thay': anh Khải trả lời 'không có gì'; biến cố chỉ lộ khi hỏi riêng (kỹ năng giao tiếp, không cần nguồn)."
+    },
+    {
+     "t": "Chuyển tuyến trên ngay hôm nay để chụp CT sọ không cản quang, kèm chụp mạch hoặc chọc dò dịch não tủy nếu CT âm tính",
+     "v": "c",
+     "n": "Ottawa SAH Rule dương (Perry, JAMA 2013; ACEP 2019 câu hỏi 1, mức B); CT chỉ loại trừ khi làm trong 6 giờ (ACEP 2019 câu hỏi 3, mức B), sau đó cần chọc dò dịch não tủy hoặc CT mạch (câu hỏi 4, mức C). Cơ sở không có CT. QĐ 5904 Phần 3 mục D.1: chuyển khẩn cấp tới bệnh viện khi HA ≥ 180/110 kèm đau đầu dữ dội, nhìn mờ."
+    },
+    {
+     "t": "Gọi tuyến trên báo trước; viết giấy chuyển tuyến ghi giờ khởi phát (thứ bảy, khoảng 10 giờ), HA 194/118 lúc đó, thuốc đang dùng, dấu hiệu hiện tại; kèm tờ phiếu y tế công ty; chồng đi cùng",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1: liên hệ tuyến trên để được hướng dẫn thêm. Giờ khởi phát cần cho tuyến trên chọn xét nghiệm (Perry, BMJ 2011)."
+    },
+    {
+     "t": "Trước chuyển: dùng thuốc uống sẵn có, không ngậm nifedipin tác dụng nhanh, không cố hạ HA mạnh; chị nằm nghỉ, không gắng sức, không tự lái xe",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh vì hạ HA mạnh, khó kiểm soát; ESC 2024 mục 10.2: tránh hạ HA quá mạnh trong xuất huyết nội sọ cấp."
+    },
+    {
+     "t": "Giải thích cho cả hai vì sao cần đi ngay dù HA đã đỡ: đau đầu như vậy phải loại trừ chảy máu não trước khi nói 'do gắng sức'; trả lời nỗi lo mất việc",
+     "v": "c",
+     "n": "Tách rõ hai việc: THA đang đáp ứng đúng hướng (giữ phác đồ), đau đầu là vấn đề mới cần CT. Chị giấu vì sợ nghỉ việc nên cần giải thích rõ, ngắn gọn."
+    },
+    {
+     "t": "Giữ nguyên telmisartan 40 mg + amlodipin 5 mg, chưa thêm thuốc thứ ba, chưa gọi là kháng trị",
+     "v": "c",
+     "n": "Mới 2 tuần, mục tiêu đạt trong 1–3 tháng (QĐ 5904 Phần 1 Bước 5 mục A.3); kháng trị là chưa đạt dù ≥ 3 thuốc có lợi tiểu (Bước 4 mục A.3). Chỉnh thuốc sau khi tuyến trên đánh giá xong."
+    },
+    {
+     "t": "Kiểm lại creatinin, kali sau 2 tuần dùng ARB",
+     "v": "a",
+     "n": "AHA/ACC 2025 mục 5.2.8: 2–4 tuần sau khởi ARB. Làm hôm nay hay ở tuyến trên đều chấp nhận."
+    },
+    {
+     "t": "Cho về, dặn 'đau đầu lại thì quay lại', hẹn tái khám 2 tuần",
+     "v": "w",
+     "n": "Bỏ sót nguy cơ xuất huyết dưới nhện (ACEP 2019 câu hỏi 1, 3, 4)."
+    },
+    {
+     "t": "Nhập lưu theo dõi tại cơ sở không có CT",
+     "v": "w",
+     "n": "Không có phương tiện loại trừ, chậm chẩn đoán (QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Coi HA 160/98 là chưa đạt: tăng liều hoặc thêm thuốc thứ ba ngay hôm nay",
+     "v": "w",
+     "n": "Mới 2 tuần, chưa phải kháng trị (QĐ 5904 Phần 1 Bước 4 mục A.3)."
+    },
+    {
+     "t": "Cho paracetamol và cho là đau đầu do thuốc hạ áp",
+     "v": "w",
+     "n": "Gán nhãn trước khi loại trừ đau đầu thứ phát (SNNOOP10, TL-0476)."
+    },
+    {
+     "t": "Ngậm nifedipin tác dụng nhanh để hạ nhanh trước khi chuyển",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh vì hạ HA mạnh, khó kiểm soát."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2, đáp ứng một phần sau 2 tuần điều trị phối hợp đôi (HA nhà trung bình 152/93, phòng khám 160/98)",
+     "Đau đầu dữ dội đột ngột khởi phát khi gắng sức cách 2 ngày, kèm buồn nôn, nhìn đôi 10–15 phút, cứng gáy; HA lúc đó 194/118",
+     "Hiện không dấu thần kinh khu trú nhưng gập cổ hạn chế; Ottawa SAH Rule dương",
+     "Chưa loại trừ xuất huyết dưới nhện hoặc bệnh mạch máu não; cần CT sọ, chụp mạch hoặc chọc dò dịch não tủy ở tuyến trên",
+     "Không phải thất bại điều trị, không phải THA kháng trị"
+    ],
+    "phan_tich_chan_doan": [
+     "Phân biệt 'hồi phục chậm bình thường' với 'thất bại điều trị sớm': HA giảm khoảng 24/15 mmHg sau 2 tuần với hai thuốc là đúng hướng; mục tiêu đạt trong 1–3 tháng (QĐ 5904 Phần 1 Bước 5 mục A.3), kháng trị chỉ nói khi ≥ 3 thuốc có lợi tiểu (Bước 4 mục A.3). Không có lý do nâng bậc ngay.",
+     "Điều quyết định hôm nay không nằm ở con số HA mà ở biến cố bị giấu: đau đầu đỉnh trong vài giây, khi gắng sức, kèm nôn, nhìn đôi, cứng gáy. Anh Khải trả lời 'không có gì', chị gật theo; chỉ hỏi riêng chị mới ra.",
+     "Ottawa SAH Rule (bệnh nhân tỉnh, đau đầu đạt đỉnh trong 1 giờ, khám thần kinh bình thường): có ≥ 1 tiêu chí gồm ≥ 40 tuổi, đau hoặc cứng cổ, mất ý thức có chứng kiến, khởi phát khi gắng sức, đau đầu sét đánh, gập cổ hạn chế. Chị có 5 tiêu chí (≥ 40 tuổi, khởi phát khi gắng sức, đau đầu sét đánh, cứng cổ, gập cổ hạn chế); độ nhạy 100%, độ đặc hiệu thấp 15,3% (Perry, JAMA 2013; ACEP 2019 câu hỏi 1, mức B). Dương tính nghĩa là phải điều tra.",
+     "Đau đầu sét đánh có thể là biểu hiện duy nhất của xuất huyết dưới nhện; 6,2% đến 25% bệnh nhân đau đầu cấp có xuất huyết dưới nhện (SNNOOP10, TL-0476).",
+     "Tại sao phải chuyển: cơ sở không có CT. CT không cản quang trong 6 giờ đầu nhạy 100% (Perry, BMJ 2011; ACEP 2019 câu hỏi 3, mức B); đã quá 6 giờ nên sau CT cần chọc dò dịch não tủy hoặc CT mạch (ACEP 2019 câu hỏi 4, mức C). Đó là việc của tuyến trên.",
+     "Không phải cơn THA cấp cứu đang diễn ra: HA hiện 160/98, không tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1). Nhưng lúc xảy ra HA 194/118 kèm đau đầu dữ dội, nhìn đôi, đủ tiêu chí chuyển khẩn cấp theo QĐ 5904 Phần 3 mục D.1."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến trong ngày, có người đi cùng, không để chị tự lái xe. Tiêu chí: nghi biến chứng nặng của THA như tai biến mạch máu não (QĐ 5904 Phần 1 Bước 4 mục A.4) và Ottawa SAH Rule dương.",
+     "Trước chuyển: báo tuyến trên, ghi giờ khởi phát, HA 194/118, thuốc đang dùng, đính kèm phiếu y tế công ty. Không ngậm nifedipin tác dụng nhanh (QĐ 5904 Phần 3 mục D.1); không cần hạ áp khẩn cấp vì HA hiện 160/98.",
+     "Giữ phác đồ hiện tại, chưa thêm thuốc thứ ba hay đổi thuốc; chỉnh thuốc sau khi tuyến trên đánh giá xong. Đã dùng ARB 2 tuần: kiểm tra kali, creatinin (AHA/ACC 2025 mục 5.2.8).",
+     "Giao tiếp: nói riêng với chị, giải thích 'đỡ' của HA khác với 'an toàn' của đau đầu; nỗi sợ mất việc là lý do chị giấu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Telmisartan",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, đã uống sáng nay thì không uống thêm",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ liều, khởi đầu 40 mg, tối ưu tới 80 mg (QĐ 5904 Phần 3 mục G). Tuyến trên chỉnh sau khi có kết quả."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng lúc với telmisartan",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ liều 5 mg, không phù mắt cá (QĐ 5904 Phần 3 mục G)."
+     }
+    ],
+    "dan_do": [
+     "Đi tuyến trên ngay hôm nay, có anh Khải đi cùng, không tự lái xe; mang sổ HA và tờ phiếu y tế công ty.",
+     "Nằm nghỉ, không gắng sức, không khiêng đẩy vật nặng cho tới khi có kết quả.",
+     "Nếu đau đầu dữ dội trở lại, nhìn đôi, nôn, yếu tê, méo miệng, nói khó, co giật hoặc lơ mơ: gọi cấp cứu ngay (QĐ 5904 Phần 3 mục D.1).",
+     "Vẫn uống telmisartan và amlodipin mỗi sáng; không tự mua thuốc cảm, thuốc ho chứa cam thảo (AHA/ACC 2025 Bảng 11).",
+     "Báo công ty xin nghỉ vài ngày để đi khám, dự án giao tạm cho đồng nghiệp; mục tiêu HA < 130/80 đạt trong 1–3 tháng (VSH/VNHA 2024 Bảng 4; QĐ 5904 Phần 1 Bước 5 mục A.3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Hà đến bệnh viện tuyến trên trong ngày. CT sọ không cản quang không thấy máu; vì đã quá 6 giờ nên được chọc dò dịch não tủy và chụp mạch não: không có hồng cầu hay xanthochromia, không phình mạch. Kết luận: đau đầu do gắng sức khi HA tăng vọt, không có xuất huyết. Sau 8 tuần telmisartan 80 mg + amlodipin 5 mg, HA nhà 126/78. Chuyển tuyến kịp thời là quyết định đúng dù kết quả cuối cùng bình thường: không thể biết trước kết quả khi chưa có CT.",
+ "nhieu": [
+  "Siro ho thảo dược chứa cam thảo, mới 10 ngày: có trong danh sách chất làm tăng HA nhưng HA đã cao từ tháng 3, K bình thường (AHA/ACC 2025 Bảng 11; ESH 2023 Bảng 20). Ngưng, không phải 'nguyên nhân' của THA.",
+  "Chồng trả lời thay ở cả hai lượt: 'chưa bao giờ cao', 'không có gì'. Hai phiếu công ty và biến cố ở xưởng chỉ lộ khi hỏi riêng chị.",
+  "HA 182/110 ở nhà sau khiêng nặng: dễ nghĩ 'chỉ do gắng sức' hoặc ngược lại 'cấp cứu'. Cả hai đều sai; cấp cứu cần tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1)."
+ ],
+ "bai_hoc_bien": [
+  "Thân nhân trả lời thay: mời người nhà ra ngoài hỏi riêng bệnh nhân để lấy điều bị giấu (phiếu công ty ở lượt 1, biến cố đau đầu ở lượt 2).",
+  "Không điển hình: THA ở người gầy, không triệu chứng, đến 'kiểm tra tổng quát' dễ bị gán 'HA thoáng qua do gắng sức'. Hỏi lịch sử HA cũ và xác nhận bằng nhiều lần đo.",
+  "Đỡ một phần không nghĩa là thất bại và cũng không nghĩa là an toàn: HA giảm đúng hướng nên giữ phác đồ, nhưng triệu chứng mới phải được hỏi riêng và đánh giá riêng.",
+  "Không có CT: Ottawa SAH Rule dương thì chuyển tuyến để làm CT và chọc dò/CT mạch; không dùng nhập lưu hoặc cho về để thay CT.",
+  "Chuyển tuyến kịp thời: ghi giờ khởi phát, HA lúc biến cố, thuốc đang dùng; không ngậm nifedipin; có người đi cùng."
+ ],
+ "diem_nho": [
+  "THA độ 2 là 160–179 và/hoặc 100–109 mmHg; nên phối hợp 2 thuốc ngay (QĐ 5904 Phần 1 Bước 3A, Bước 5 mục C.3).",
+  "HA ≥ 180/110 chỉ là cấp cứu khi kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1); không ngậm nifedipin tác dụng nhanh (QĐ 5904 Phần 3 mục D.1).",
+  "Đau đầu đạt đỉnh trong 1 giờ ở người ≥ 40 tuổi, khởi phát khi gắng sức, cứng cổ hoặc gập cổ hạn chế: Ottawa SAH Rule dương, phải điều tra xuất huyết dưới nhện (Perry, JAMA 2013; ACEP 2019).",
+  "CT không cản quang loại trừ xuất huyết dưới nhện khi làm trong 6 giờ; sau đó cần chọc dò dịch não tủy hoặc CT mạch (ACEP 2019 câu hỏi 3, 4)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, 3A, Bước 4 mục A, Bước 5 mục A–D); Phần 3 mục D.1, F.1, F.4, G.",
+  "VSH/VNHA 2024 – Chiến lược quản lý THA tại Việt Nam – TL-0288 – Bảng 4, 8, 11; Đ1.2.2; Đ2.4.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – mục 10.1.1, 10.2; Bảng khuyến cáo 5, 8, 9, 13, 15, 16, 35; Bảng 8.",
+  "2025 AHA/ACC Guideline for High BP in Adults – TL-0297 – Bảng 6, 11; mục 3.2.3.1; 5.2.8.",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – Bảng 20 (herbal products: licorice).",
+  "Perry JJ et al. Ottawa SAH Rule. JAMA 2013;310:1248-55 và Perry JJ et al. BMJ 2011;343:d4277 (CT trong 6 giờ) – TL-0106.",
+  "ACEP 2019 Clinical Policy: acute headache, Ann Emerg Med 2019;74(4) – TL-0474 – câu hỏi 1, 3, 4.",
+  "Red and orange flags for secondary headaches (SNNOOP10) – TL-0476 – mục Onset of headache is sudden (thunderclap).",
+  "2023 AHA/ASA Guideline for aneurysmal subarachnoid hemorrhage – TL-0070 – phần Rebleeding after aSAH."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-17 (viết: Sonnet). Tài liệu đã đọc: TL-0284, TL-0288, TL-0305, TL-0297, TL-0312, TL-0106, TL-0474, TL-0476, TL-0070 (các mục ghi trong nguon).",
+  "Thiếu trong tài liệu đã tải: hàm lượng viên phối hợp telmisartan/amlodipin tại Việt Nam; thang điểm nguy cơ 10 năm cho chỉ định statin (không dùng trong ca); số liệu tỉ lệ tái chảy máu cụ thể cho phình mạch chưa can thiệp (chỉ dẫn nguyên văn mức khuyến cáo).",
+  "Mâu thuẫn: chỉ gặp mục TSH, aldosteron/renin đã có trong sổ (chấm a); ngưỡng 140/90 hay 130/80 không ảnh hưởng ca này (HA 170/106)."
+ ]
+}

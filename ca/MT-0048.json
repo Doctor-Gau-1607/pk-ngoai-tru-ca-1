@@ -1,0 +1,596 @@
+{
+ "ma_ca": "MT-0048",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-17)",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Nguyễn Thị Sáu",
+  "tuoi": 67,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ (bán tạp hóa trước nhà)",
+  "can_nang": 58,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bà' hoặc 'bác'. Bà tự xưng 'tui', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Giọng Nam bộ, nói thẳng, thực tế, thương con cháu. Sốt ruột vì ngồi quầy mà ho thì khách ngại. Tin vào 'thuốc mạnh' và lời người bán ở nhà thuốc đầu ngõ, ít để ý chuyện huyết áp vì 'uống thuốc rồi là ổn'.",
+  "kieu_nhieu": "Đòi kháng sinh: vào khám nói ngay 'cho tui thêm mấy viên kháng sinh cho dứt'. Bị từ chối lần 1 thì nài 'uống 5 ngày chưa sạch, phải uống thêm mới hết'; lần 2 nói 'nhà thuốc bán cho tui hoài, sao bác sĩ khó vậy'; lần 3 dọa 'vậy tui ra nhà thuốc mua uống tiếp'. Chỉ dịu xuống khi bác sĩ hỏi ra nỗi lo thật (sợ thành viêm phổi như bà hàng xóm, khách ngại), nói được bằng kết quả khám của chính bà (phổi sạch, không sốt, ho đang giảm), giải thích ngắn vì sao kháng sinh không giúp và có thể hại, rồi đưa việc làm được ngay (nước ấm, khẩu trang, hẹn quay lại). Chỉ nói 'không cần kháng sinh' mà không làm các bước đó thì bà 'ra nhà thuốc mua'.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9a984",
+   "toc": "#b9b5b0",
+   "kieuToc": "bui",
+   "ao": "#8a6f9e",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 3,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Ho còn vướng họng, xin thêm kháng sinh",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am",
+   "tham_do"
+  ],
+  "loi_bao": "Phòng khám khu dân cư: không làm được xét nghiệm nào (máu, nước tiểu, đường huyết mao mạch), không có máy điện tim và không có máy siêu âm; vì vậy cũng không có X-quang, CT, nội soi. Chỉ có huyết áp kế (băng quấn đủ cỡ), ống nghe, đèn soi đáy mắt cầm tay, nhiệt kế, máy đo SpO₂, cân, thước. Bệnh viện huyện cách khoảng 12 km (có xét nghiệm cơ bản, điện tim), bà đi xe ôm được."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 67 tuổi, bán tạp hóa nhỏ trước nhà, đến khám vì ho còn vướng họng sau đợt cảm, muốn xin thêm thuốc kháng sinh. Sinh hiệu lúc tiếp đón: HA 138/82 mmHg, mạch 76 l/p, nhiệt 36,7 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà Sáu được gửi lên bệnh viện tỉnh khám chuyên khoa tim mạch và hô hấp, dù ho đang giảm, phổi không ran, SpO₂ 97% và HA đã về 134–136/78–80 mmHg. Ca này không thuộc tiêu chí chuyển tuyến (không nghi THA thứ phát, không biến chứng nặng, chưa dùng đủ 3 thuốc; QĐ 5904 Phần 1 Bước 4 mục A); chỉ cần xét nghiệm cơ bản ở bệnh viện huyện (mục A.5). Bà mất một ngày bán hàng và tiền đi xa, về vẫn tin 'ho phải có thuốc mạnh', trong khi xét nghiệm cơ bản vẫn chưa xong.",
+    "nhap_vien": "Bà Sáu nhập viện để 'tiêm kháng sinh cho mạnh' vì ho 12 ngày. Bà không sốt, SpO₂ 97%, phổi không ran: viêm phế quản cấp hầu hết không cần kháng sinh (QĐ 708/2015 mục 4.1a; ACP/CDC 2016 Advice 1), trong khi 5–25% người dùng kháng sinh gặp tác dụng phụ (ACP/CDC 2016). Bà tốn viện phí, bỏ quầy hàng vài ngày, và lần sau ho sẽ lại đòi thuốc mạnh."
+   },
+   "loi_mo": "Chào bác sĩ. Tui ho còn vướng họng hoài, tối với sáng sớm cứ húng hắng. Bác sĩ cho tui thêm mấy viên kháng sinh uống cho dứt đi, tui ngồi bán mà ho khách người ta ngại.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "138/82",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến khám vì cái ho còn vướng họng sau đợt cảm, hay húng hắng lúc tối và sáng sớm. Bà muốn xin thêm thuốc kháng sinh cho dứt hẳn, vì ngồi bán hàng mà ho hoài thì khách ngại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khai ban đầu: ho kéo dài, xin kháng sinh"
+    },
+    {
+     "id": "ho_dien_tien",
+     "noi_dung": "Mười hai ngày trước bà bị cảm: sổ mũi, đau họng, ho, sốt nhẹ khoảng 37,8 °C hai ngày đầu, từ ngày thứ 4 hết sốt. Nay còn ho húng hắng, ít đờm trong, nhẹ hơn tuần trước. Không ho ra máu, không đờm vàng xanh, không đau ngực, không khó thở, không thở rít.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến ho đang giảm, không dấu hiệu nặng"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ngày thứ 2 của đợt cảm bà ra nhà thuốc đầu ngõ, người bán đưa 15 viên nang 'kháng sinh', dặn uống ngày 3 lần. Bà uống đủ 5 ngày, vứt vỏ, không nhớ tên thuốc. Không nổi mẩn, không tiêu chảy. Chưa biết dị ứng thuốc nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã tự dùng kháng sinh 5 ngày, tên không rõ"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Ba ngày đầu bà uống thêm vài gói thuốc cảm bột mua ở nhà thuốc, không biết thành phần, ngưng từ ngày thứ 4. Ngoài ra không có thuốc ho hay thuốc nam nào, không dùng cam thảo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc cảm tự mua, thành phần không rõ"
+    },
+    {
+     "id": "tien_su_tha",
+     "noi_dung": "Bốn tuần trước bà đi khám vì nhức đầu nhẹ, đo huyết áp 156/94 hai lần, được nói bị cao huyết áp, cho amlodipin 5 mg uống mỗi sáng, hẹn tái khám sau 4 tuần (tức hôm nay) và đi xét nghiệm máu, nước tiểu, điện tim ở bệnh viện huyện. Bà chưa đi vì bận bán hàng, bệnh viện huyện cách nhà 12 km.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã chẩn đoán THA 4 tuần trước, đang uống amlodipin, chưa làm xét nghiệm"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống amlodipin 5 mg mỗi sáng sau ăn, quên khoảng 2 lần trong 4 tuần. Không tự ngưng thuốc. Bà nghĩ uống thuốc là xong nên không nhắc chuyện huyết áp khi vào khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ thuốc huyết áp"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Hôm nay bà đến cũng vì phiếu hẹn tái khám huyết áp ghi ngày này; bà mang theo cuốn vở ghi huyết áp nhà trong túi nhưng chưa lấy ra, vì nghĩ chuyện huyết áp 'uống thuốc rồi là ổn', cái ho mới làm bà phiền.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà có bệnh nền gì, đang uống thuốc gì, hoặc lần khám trước vì sao. Hỏi chung 'bà đến khám gì' thì chỉ nói chuyện ho.",
+     "k": 1,
+     "y": "Lý do thật: tái khám huyết áp theo hẹn"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Con gái cho mượn máy đo bắp tay, bà đo sáng trước khi uống thuốc, ghi vào vở. Tuần đầu uống thuốc 148–156/90–96; từ tuần thứ 3 còn 126–138/74–84, trung bình tuần qua khoảng 131/77. Hai ngày uống thuốc cảm đo được 146–150/88–92 rồi về lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sổ huyết áp tại nhà"
+    },
+    {
+     "id": "td_phu",
+     "noi_dung": "Từ khi uống thuốc huyết áp, chiều tối hai mắt cá hơi nặng, tháo dép thấy sưng nhẹ hai bên, ngủ dậy sáng hết. Không đỏ mặt, không hồi hộp, không chóng mặt khi đứng lên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ thuốc: phù mắt cá"
+    },
+    {
+     "id": "suy_tim_am",
+     "noi_dung": "Không khó thở khi nằm, không phải kê gối cao, không khó thở về đêm, đi bộ ra chợ khoảng 500 m không phải dừng. Không đau ngực, không hồi hộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc suy tim, bệnh mạch vành"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không đau đầu dữ dội, không nhìn mờ, không yếu hay tê tay chân, không méo miệng, không nói khó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc triệu chứng cơ quan đích"
+    },
+    {
+     "id": "thu_phat_am",
+     "noi_dung": "Không yếu cơ, không chuột rút, không cơn đau đầu kèm vã mồ hôi từng đợt. Ngủ khoảng 6 tiếng, con gái ngủ cạnh không nghe ngáy to hay ngưng thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc gợi ý THA thứ phát"
+    },
+    {
+     "id": "lao_am",
+     "noi_dung": "Không sốt về chiều, không ra mồ hôi đêm, không sụt cân, không tiếp xúc người ho lâu ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lao khi ho"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Chưa bao giờ thử đường huyết hay mỡ máu. Không khát nhiều, không tiểu nhiều, không sụt cân. Không bệnh tim, thận, hen đã biết. Đã mãn kinh, không hút thuốc, không uống rượu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh đồng mắc, yếu tố nguy cơ (chưa có xét nghiệm)"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ bị cao huyết áp, mất vì tai biến năm 74 tuổi. Anh trai bị tiểu đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Đau hai gối nhiều năm. Bà bôi sáng tối hai gối một tuýp thuốc mua ở chợ, chữ nước ngoài, không nhớ tên và thành phần, tuýp để ở nhà. Có uống viên 'bổ khớp' glucosamin mua ở tiệm thuốc. Không uống thuốc giảm đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc bôi và thuốc tự mua"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Cơm nhà ngày nào cũng có cá kho, mắm, dưa cà muối; nêm canh nhiều cho đậm. Ăn vặt bánh snack, mì gói để ở quầy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn mặn"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Ngồi bán tạp hóa trước nhà từ 5 giờ sáng đến 8 giờ tối, ít đi lại. Khách nghe bà ho thì ngại mua, nên bà sốt ruột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghề nghiệp, ít vận động"
+    },
+    {
+     "id": "dong_co_ks",
+     "noi_dung": "Bà tin 'uống chưa đủ liều nên chưa sạch hẳn', và sợ ho kéo dài thành viêm phổi như bà hàng xóm vừa nhập viện tháng trước. Đó là lý do thật bà đòi kháng sinh.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều gì làm bà lo nhất về cái ho, hoặc vì sao bà muốn dùng kháng sinh. Hỏi chung 'có lo gì không' thì nói 'không, chỉ muốn hết ho'.",
+     "k": 1,
+     "y": "Động cơ thật của việc đòi kháng sinh"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Tay phải 134/78, tay trái 136/80 mmHg (ngồi nghỉ 10 phút, băng quấn đúng cỡ, hai lần cách 2 phút). Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/78 mmHg; đứng 1 phút 130/78, đứng 3 phút 132/80 mmHg. Không chóng mặt.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, nói chuyện bình thường, không khó thở khi nói. Cân 58 kg, cao 152 cm (BMI 25,1 kg/m²). Vòng eo 84 cm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, thành sau họng có vài hạt lympho, không mủ, amiđan không to. Mũi: niêm mạc hồng, không dịch mủ. Xoang không ấn đau.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p. T1, T2 rõ, không âm thổi, không T3. Mỏm tim khoang liên sườn V trên đường trung đòn trái.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm hai phế trường, không ran, không rít. Rung thanh đều.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Phù ấn lõm nhẹ hai mắt cá, đối xứng, ấn không đau, không nóng đỏ. Bắp chân mềm, tĩnh mạch nông không giãn.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi. Tuyến giáp không to. Không hạch cổ.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch mu chân đều, rõ hai bên. Không âm thổi động mạch cảnh.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không âm thổi cạnh rốn, gan lách không to.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Soi đáy mắt bằng đèn cầm tay: động mạch võng mạc hẹp nhẹ, không xuất huyết, không phù gai thị.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gấp duỗi, không sưng nóng đỏ, không tràn dịch. Da quanh gối không có tổn thương.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Cơ sở không làm được ure, creatinin, eGFR.",
+     "n": "Cần trước khi thêm ức chế men chuyển (QĐ 5904 Phần 3 mục G); xét nghiệm cơ bản làm trong 3 tháng đầu kể từ lúc phát hiện THA (QĐ 5904 Phần 1, mục 'Khoảng cách giữa các lần khám' khoản 1). Hẹn làm ở bệnh viện huyện."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Cơ sở không làm được điện giải đồ (Na, K, Cl).",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 7; cần kali trước ức chế men chuyển (Phần 3 mục G)."
+    },
+    "glu": {
+     "v": "e",
+     "r": "Cơ sở không làm được glucose máu lúc đói.",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 5. Bà có anh trai bị tiểu đường, chưa từng thử đường."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Cơ sở không có máy điện tim.",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 10 (điện tâm đồ đủ 12 chuyển đạo); hẹn làm ở bệnh viện huyện cùng đợt xét nghiệm."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cơ sở không làm được bilan lipid máu.",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 6."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Cơ sở không làm được tổng phân tích nước tiểu.",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 9."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Cơ sở không làm được công thức máu.",
+     "n": "Hemoglobin, hematocrit thuộc xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2 mục 4). Không cần để quyết định kháng sinh (CHEST 2020 khuyến cáo 1)."
+    },
+    "acid_uric": {
+     "v": "u",
+     "r": "Cơ sở không làm được acid uric máu.",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 7."
+    },
+    "liver": {
+     "v": "u",
+     "r": "Cơ sở không làm được men gan.",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 8."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Cơ sở không làm được TSH.",
+     "n": "ESC 2024 Bảng 8 và AHA/ACC 2025 Bảng 6 có, QĐ 5904 không liệt kê (sổ mâu thuẫn mục TSH). Không làm thì không trừ điểm."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "Cơ sở không đo được huyết áp lưu động 24 giờ.",
+     "n": "Xác nhận THA ngoài phòng khám có thể bằng huyết áp tại nhà, bà đã có sổ ghi (VSH/VNHA 2024 Hình 10)."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Không chụp thường quy khi ho nghi viêm phế quản cấp (CHEST 2020 khuyến cáo 1). Bà không có tiêu chí chụp của QĐ 708/2015 Viêm phế quản cấp mục 2: tuổi ≤ 75, mạch ≤ 100 l/p, thở ≤ 24 l/p, nhiệt ≤ 38 °C, phổi không ran."
+    },
+    "crp": {
+     "v": "n",
+     "n": "CHEST 2020 khuyến cáo 1: không CRP hay procalcitonin thường quy khi nghi viêm phế quản cấp."
+    },
+    "nt_probnp": {
+     "v": "n",
+     "n": "Phù mắt cá chiều, đối xứng, sau khi uống amlodipin, không khó thở, không T3: chưa gợi ý suy tim."
+    },
+    "aldo": {
+     "v": "n",
+     "n": "Không có chỉ điểm bắt buộc tầm soát cường aldosteron (kháng trị, hạ kali…; AHA/ACC 2025 mục 3.2.3.1); HA đáp ứng tốt với một thuốc liều thấp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát, THA độ 1 khi phát hiện, đang điều trị amlodipin, HA đã về mức mục tiêu theo QĐ 5904 (chưa đánh giá được tổn thương cơ quan đích vì chưa có xét nghiệm)",
+     "ok": 1,
+     "n": "HA phát hiện 156/94 mmHg: độ 1 (140–159/90–99; QĐ 5904 Phần 1 Bước 3A). HA nhà trước điều trị 148–156/90–96 vượt ngưỡng 135/85 (VSH/VNHA 2024 Hình 10). Nay 134–136/78–80, HA nhà trung bình 131/77. Chưa có xét nghiệm nên chưa phân tầng nguy cơ tim mạch (QĐ 5904 Phần 1 Bước 3B)."
+    },
+    {
+     "t": "Ho do viêm phế quản cấp (sau cảm virus), đang thuyên giảm",
+     "ok": 1,
+     "n": "Cảm 12 ngày, sốt hết từ ngày 4, ho giảm dần, phổi không ran, SpO₂ 97%. Phần lớn do virus; ho có thể kéo dài đến 20 ngày (QĐ 708/2015 Viêm phế quản cấp mục 2, 3)."
+    },
+    {
+     "t": "Phù mắt cá nhẹ do tác dụng phụ của amlodipin",
+     "ok": 1,
+     "n": "Đối xứng, xuất hiện sau khi uống thuốc, nặng buổi chiều, sáng hết; phù mắt cá là tác dụng phụ của amlodipin (QĐ 5904 Phần 3 mục G). Không khó thở, không T3, tĩnh mạch cổ không nổi."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Chẩn đoán lần đầu ở tuổi 67, đáp ứng tốt với một thuốc liều thấp, không cơn vã mồ hôi, không yếu cơ, không âm thổi bụng: không có chỉ điểm (VSH/VNHA 2024 Đ2.4, Bảng 9). Chưa có kali máu nên nghĩ lại nếu HA kháng trị hoặc hạ kali."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 134–138/78–82 mmHg, không đau đầu dữ dội, không đau ngực, không dấu thần kinh (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1)."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Phù mắt cá chiều là tác dụng phụ thuốc; không khó thở khi nằm, không khó thở khi gắng sức, tĩnh mạch cổ không nổi, không T3, phổi không ran."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt, mạch 76, thở 18, SpO₂ 97%, phổi không ran, ho đang giảm: không có tiêu chí chụp X-quang (QĐ 708/2015 Viêm phế quản cấp mục 2); ACP/CDC 2016 Advice 1: không kháng sinh khi không nghi viêm phổi."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Ho mới 12 ngày, chưa quá 2 tuần, không sốt chiều, không ra mồ hôi đêm, không sụt cân (QĐ 162/2024 mục 1.1, Bảng 1: ho kéo dài trên 2 tuần mới nghi). Dặn quay lại nếu ho còn sang tuần thứ ba."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đo lại HA đúng quy trình (ngồi nghỉ 5–10 phút, băng quấn đúng cỡ, hai lần cách 1–2 phút, thêm tư thế đứng) và xem sổ HA nhà",
+     "v": "c",
+     "n": "QĐ 5904 Phụ lục 1.1 mục 1, 4, 6; tư thế đứng phát hiện hạ HA tư thế ở người cao tuổi (Phụ lục 1.1 mục 2). VSH/VNHA 2024 Đ4.1: mang sổ HA nhà đến buổi tái khám."
+    },
+    {
+     "t": "Hỏi ra động cơ thật khi bà đòi kháng sinh (điều gì làm bà lo nhất về cái ho) trước khi từ chối",
+     "v": "c",
+     "n": "Kỹ năng giao tiếp, không có trong tài liệu đã tải. Câu hỏi mở đưa ra nỗi lo thật: sợ ho thành viêm phổi và khách ngại, tin rằng 5 ngày thuốc 'chưa đủ liều'."
+    },
+    {
+     "t": "Không kê kháng sinh; giải thích vì sao bằng chính tình trạng của bà và đưa việc làm thay thế (lời thoại ở phần phân tích)",
+     "v": "c",
+     "n": "QĐ 708/2015 Viêm phế quản cấp mục 4.1a: hầu hết không cần kháng sinh; chỉ dùng khi cải thiện chậm hoặc không cải thiện, đờm mủ, kèm bệnh tim phổi thận gan…, hoặc > 65 tuổi có ho cấp kèm từ 2 dấu hiệu (nhập viện trong năm trước, đái tháo đường, suy tim, đang dùng corticoid uống): bà không có điều nào. CHEST 2020 khuyến cáo 3; ACP/CDC 2016 Advice 1. Tác dụng phụ ở 5–25% người dùng kháng sinh (ACP/CDC 2016)."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay: sốt trở lại, ho nặng thêm, đờm vàng xanh hoặc mủ, khó thở, đau ngực, ho ra máu; ho còn sang tuần thứ ba thì khám lại",
+     "v": "c",
+     "n": "CHEST 2020 khuyến cáo 2 và 4: ho kéo dài hoặc nặng thêm thì đánh giá lại, cân nhắc kháng sinh nếu nghĩ có bội nhiễm. QĐ 708/2015 mục 2: ho có thể đến 20 ngày. QĐ 162/2024 mục 1.1, Bảng 1: ho kéo dài trên 2 tuần là triệu chứng nghi lao."
+    },
+    {
+     "t": "Dặn không tự mua kháng sinh, thuốc cảm có pseudoephedrin hoặc phenylephrin, thuốc giảm đau NSAID uống; mang vỏ thuốc và tuýp thuốc bôi lần sau",
+     "v": "c",
+     "n": "AHA/ACC 2025 Bảng 11: thuốc thông mũi (phenylephrin, pseudoephedrin) dùng ngắn nhất có thể, tránh khi THA chưa kiểm soát; tránh NSAID toàn thân khi có thể, có thể dùng thuốc bôi tại chỗ. Thành phần tuýp thuốc bôi và thuốc cảm bà đã dùng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giữ nguyên amlodipin 5 mg mỗi sáng, hôm nay chưa tăng liều hay thêm thuốc thứ hai",
+     "v": "c",
+     "n": "Mục tiêu HA ở người ≥ 65 tuổi, hai cách ghi: tâm thu 130 đến < 140 và tâm trương 70 đến < 80 mmHg, có thể thấp hơn nếu dung nạp (QĐ 5904 Phần 1 Bước 5 mục A.2, bản 2019 viết cho trạm y tế xã) HOẶC < 130/80 mmHg nếu dung nạp (VSH/VNHA 2024 Bảng 4) và tâm thu 120–129 mmHg nếu dung nạp tốt (ESC 2024 Bảng khuyến cáo 18, I, A). Hai bản khác năm và bối cảnh: bản BYT nới cho người lớn tuổi ở tuyến cơ sở, bản VSH/VNHA và ESC mới hơn theo thử nghiệm điều trị tích cực. Bà 134–136/78–80, HA nhà trung bình 131/77: đạt mục tiêu theo QĐ 5904, còn cao hơn một chút theo VSH/ESC. Theo cách nào hôm nay cũng chưa đổi thuốc: thêm ức chế men chuyển cần kiểm tra creatinin và kali trước (QĐ 5904 Phần 3 mục G), và bà đang có phù mắt cá do amlodipin (số liệu phù theo liều: không có trong tài liệu đã tải). Nếu theo VSH/ESC thì bước kế là thêm thuốc thứ hai sau khi có xét nghiệm."
+    },
+    {
+     "t": "Giải thích phù mắt cá chiều là tác dụng phụ thường gặp của amlodipin, không tự ngưng thuốc; khám lại nếu phù tăng, không đối xứng hoặc kèm khó thở",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục G (tác dụng phụ amlodipin: phù mắt cá, đỏ mặt, đánh trống ngực); Phần 1 mục D.2: không tự ý bỏ thuốc."
+    },
+    {
+     "t": "Hẹn làm xét nghiệm cơ bản ở bệnh viện huyện trong 3 tháng đầu (glucose đói, lipid, điện giải, creatinin, nước tiểu, công thức máu, acid uric, men gan, điện tim)",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 4–10; 'Khoảng cách giữa các lần khám' khoản 1: hoàn thành trong 3 tháng đầu kể từ lần phát hiện THA (đã qua 4 tuần). Bước 4 mục A.5: chuyển tuyến làm xét nghiệm khi cơ sở không làm được. Làm trước khi thêm ức chế men chuyển."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần, mang sổ HA nhà và kết quả xét nghiệm; khi ổn định thì 1–3 tháng một lần",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Đ4.1: tái khám mỗi 2–4 tuần trong 2–3 tháng đầu. QĐ 5904 Phần 1 'Khoảng cách…' khoản 3: theo dõi sát trong 1 tháng đầu khi khởi trị; HA ổn định thì khám mỗi 1–3 tháng."
+    },
+    {
+     "t": "Giảm muối còn dưới 5 g/ngày: bớt mắm, dưa cà muối, nêm canh nhạt, hạn chế mì gói và bánh snack ở quầy",
+     "v": "c",
+     "n": "QĐ 5904 Phụ lục 3.2: chỉ nên ăn dưới 5 g muối/ngày, một tô phở bò chín bình dân đã 3,32 g; Phần 1 mục D.1a: hạn chế thức ăn chế biến sẵn, giảm ăn mặn."
+    },
+    {
+     "t": "Vận động ít nhất 150 phút/tuần, không ngồi quầy liên tục, giảm vòng eo xuống dưới 80 cm",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 mục D.1b (vòng bụng nữ < 80 cm; BMI 18,5–22,9) và D.1e (≥ 150 phút/tuần mức vừa). Bà vòng eo 84 cm, BMI 25,1."
+    },
+    {
+     "t": "Hỏi và xem thuốc bôi, viên bổ khớp bà đang dùng; thuốc bôi tại chỗ không cần ngưng",
+     "v": "c",
+     "n": "AHA/ACC 2025 Bảng 11: tránh NSAID toàn thân khi có thể; có thể dùng thuốc giảm đau bôi tại chỗ tùy chỉ định. Thành phần tuýp thuốc bà dùng: không có trong tài liệu đã tải, nên cần xem tuýp lần sau."
+    },
+    {
+     "t": "Tăng amlodipin lên 10 mg ngay hôm nay",
+     "v": "a",
+     "n": "QĐ 5904 Phần 3 mục G: duy trì 5–10 mg; Phần 1 mục C.4: chỉ có một loại thuốc thì tăng dần liều. Chấp nhận nếu theo mục tiêu < 130/80 (VSH/VNHA 2024); chưa cần vì HA đã đạt mục tiêu QĐ 5904 và bà đang phù mắt cá."
+    },
+    {
+     "t": "Thêm ức chế men chuyển hoặc chẹn thụ thể liều thấp ngay hôm nay, khi chưa có creatinin và kali",
+     "v": "a",
+     "n": "ESC 2024 Bảng khuyến cáo 16 (I, B) và VSH/VNHA 2024 Bảng 4 (I, A) ưa phối hợp đôi; QĐ 5904 Phần 3 mục G nên kiểm tra creatinin, kali trước; AHA/ACC 2025 mục 5.2.8: kiểm tra 2–4 tuần sau. Không nguồn nào nói thêm sớm là có hại (sổ mâu thuẫn, mục khởi trị THA độ 1 khi chưa có creatinin, kali), nhưng ở đây chờ xét nghiệm là thận trọng hơn."
+    },
+    {
+     "t": "Cho thuốc giảm ho (dextromethorphan) ngắn ngày nếu ho đêm gây mất ngủ",
+     "v": "a",
+     "n": "QĐ 4235/2012 Viêm phế quản cấp mục 3 và ACP/CDC 2016 (thuốc ức chế ho có thể giảm triệu chứng) cho phép; CHEST 2020 khuyến cáo 3: không kê thường quy. Bà ho nhẹ, ngủ được nên không cần; không kê thì không trừ điểm."
+    },
+    {
+     "t": "Kê kháng sinh theo yêu cầu (amoxicillin, azithromycin hay loại tương tự)",
+     "v": "w",
+     "n": "Bà không có tiêu chí dùng kháng sinh (QĐ 708/2015 mục 4.1a); CHEST 2020 khuyến cáo 3, ACP/CDC 2016 Advice 1: không kê thường quy. Kê chỉ vì bà đòi là củng cố thói quen tự dùng kháng sinh."
+    },
+    {
+     "t": "Tiêm hoặc truyền kháng sinh, corticoid để 'hết ho nhanh'",
+     "v": "w",
+     "n": "CHEST 2020 khuyến cáo 3: không kê thường quy kháng sinh, corticoid uống, NSAID uống cho ho do viêm phế quản cấp."
+    },
+    {
+     "t": "Kê thuốc cảm hay thuốc ho có pseudoephedrin hoặc phenylephrin",
+     "v": "w",
+     "n": "AHA/ACC 2025 Bảng 11: thuốc thông mũi có thể làm tăng HA, không cần cho ho ít đờm; HA nhà bà từng lên 146–150/88–92 trong lúc uống thuốc cảm (không rõ thành phần)."
+    },
+    {
+     "t": "Ngưng amlodipin vì phù mắt cá",
+     "v": "w",
+     "n": "Phù nhẹ, đối xứng là tác dụng phụ đã biết (QĐ 5904 Phần 3 mục G), HA sẽ lên lại; không tự ý bỏ thuốc (Phần 1 mục D.2)."
+    },
+    {
+     "t": "Dùng NSAID uống (ibuprofen, diclofenac) cho đau gối",
+     "v": "w",
+     "n": "AHA/ACC 2025 Bảng 11: tránh NSAID toàn thân khi có thể ở người THA; QĐ 361/2014 Phụ lục NSAID (bảng nguy cơ cao): người cao tuổi, THA tránh NSAID nếu có thể."
+    },
+    {
+     "t": "Chuyển bệnh viện tỉnh hoặc nhập viện vì ho",
+     "v": "w",
+     "n": "Không có tiêu chuẩn chuyển tuyến (QĐ 5904 Phần 1 Bước 4 mục A) và không có dấu hiệu nặng khi ho (QĐ 708/2015 mục 2). Chỉ gửi bệnh viện huyện để làm xét nghiệm cơ bản."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát, độ 1 khi phát hiện (156/94 mmHg), đang điều trị amlodipin 5 mg, huyết áp nay 134–136/78–80 mmHg",
+     "Chưa phân tầng được nguy cơ tim mạch và tổn thương cơ quan đích do chưa có xét nghiệm nào",
+     "Ho do viêm phế quản cấp sau cảm virus, đang thuyên giảm, không có dấu viêm phổi",
+     "Phù mắt cá nhẹ do tác dụng phụ amlodipin",
+     "Không phải THA thứ phát, không phải cơn THA cấp cứu, không có dấu suy tim"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: bà vào khám với cái ho và xin kháng sinh; hỏi bệnh nền và thuốc đang uống mới ra chuyện huyết áp, amlodipin 5 mg, hẹn tái khám đúng hôm nay (QĐ 5904 Phần 1 Bước 1 mục 3: số đo HA, thuốc đã dùng, tuân thủ). Hỏi cụ thể về ho (ngày bệnh, sốt, đờm, khó thở), thuốc tự dùng (kháng sinh, thuốc cảm, thuốc bôi) và tác dụng phụ thuốc huyết áp.",
+     "Khám: HA hai tay 134/78 và 136/80, chênh dưới 10 mmHg; đứng không tụt HA; mạch 76 đều. Phổi không ran, SpO₂ 97% nên ho không có dấu viêm phổi (QĐ 708/2015 Viêm phế quản cấp mục 2). Phù ấn lõm nhẹ hai mắt cá, đối xứng, không T3, tĩnh mạch cổ không nổi: hợp tác dụng phụ amlodipin (QĐ 5904 Phần 3 mục G). Vòng eo 84 cm, BMI 25,1 (ngưỡng nữ < 80 cm, QĐ 5904 Phần 1 mục D.1b).",
+     "Cận lâm sàng: cơ sở không làm được xét nghiệm nào, kể cả điện tim, siêu âm. Chẩn đoán dựa hoàn toàn vào lâm sàng và sổ HA nhà (VSH/VNHA 2024 Hình 10: HA nhà ≥ 135/85 mmHg xác nhận THA ngoài phòng khám). Các xét nghiệm cơ bản vẫn phải làm trong 3 tháng đầu (QĐ 5904 Phần 1 'Khoảng cách…' khoản 1) nên phải hẹn bà đi bệnh viện huyện.",
+     "Vì sao là THA nguyên phát đang điều trị ổn: HA phát hiện 156/94 là độ 1 (140–159/90–99, QĐ 5904 Phần 1 Bước 3A); sau 4 tuần amlodipin 5 mg còn 134–136/78–80, HA nhà trung bình 131/77. Mục tiêu có hai cách ghi: 130 đến < 140 và 70 đến < 80 mmHg ở người ≥ 65 tuổi (QĐ 5904 Phần 1 Bước 5 mục A.2) hoặc < 130/80 mmHg (VSH/VNHA 2024 Bảng 4) và tâm thu 120–129 mmHg (ESC 2024 Bảng khuyến cáo 18). Bà đạt theo bản đầu, còn cao hơn chút ít theo bản sau.",
+     "Vì sao không phải THA thứ phát: khởi phát lần đầu ở tuổi 67, đáp ứng một thuốc liều thấp, không cơn đau đầu vã mồ hôi, không yếu cơ, không âm thổi bụng (VSH/VNHA 2024 Đ2.4, Bảng 9). Chưa có kali máu nên nghĩ lại nếu HA không kiểm soát hoặc kali thấp.",
+     "Vì sao không phải cơn THA cấp cứu: HA dưới 180/110 và không có đau ngực, đau đầu dữ dội, dấu thần kinh (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1).",
+     "Vì sao không cần kháng sinh: ho 12 ngày, sốt hết từ ngày 4, ho giảm dần, phổi sạch; bà không có tiêu chí nào để dùng kháng sinh (QĐ 708/2015 mục 4.1a). Ho sau cảm thường kéo dài tới 20 ngày (QĐ 708/2015 mục 2) và có thể tới 6 tuần (ACP/CDC 2016)."
+    ],
+    "phan_tich_xu_tri": [
+     "Từ chối kháng sinh mà vẫn giữ lòng tin gồm 4 bước. Bước 1, hỏi động cơ: 'Bà ơi, điều gì làm bà lo nhất về cái ho này?' (bà sẽ nói sợ thành viêm phổi và khách ngại). Bước 2, công nhận rồi trả lời bằng khám: 'Bà lo là phải, tui hiểu. Tui nghe phổi bà rồi: phổi sạch, không sốt, ho của bà đang giảm dần, đó là dấu hiệu bệnh đang tự khỏi.'",
+     "Bước 3, từ chối bằng lý do riêng cho bà: 'Bà đã uống 5 ngày rồi. Cái ho còn lại là do cổ họng và phế quản còn kích ứng sau cảm siêu vi. Kháng sinh chỉ diệt vi khuẩn, không diệt siêu vi, nên uống thêm không làm bà hết ho nhanh hơn mà có thể gây tiêu chảy, nổi mẩn. Tui không kê, vì kê là hại bà chứ không giúp bà.' Nguồn: QĐ 708/2015 mục 4.1a; ACP/CDC 2016 Advice 1 (5–25% người dùng kháng sinh gặp tác dụng phụ).",
+     "Bước 4, đưa việc làm được và đường lui an toàn: 'Bà uống nước ấm, súc họng nước muối ấm, ngủ đủ, đeo khẩu trang khi ngồi bán để khách yên tâm. Bà đang ở ngày 12, ho có thể tới ngày 20 là hết (QĐ 708/2015 mục 2). Nếu sốt lại, ho nặng thêm, đờm vàng xanh, khó thở, đau ngực, ho ra máu thì bà đến liền; còn ho sang tuần thứ ba, bà quay lại tui khám kỹ hơn.' Nếu bà nài lần hai ('nhà thuốc bán hoài mà bác sĩ khó quá') thì nhắc lại một lý do và hỏi lại nỗi lo; lần ba ('vậy tui ra nhà thuốc mua') thì nói 'Tui xin bà đừng mua, vì thuốc không giúp mà bà lại mệt thêm; hẹn bà 4 tuần nữa tui đo lại huyết áp, và cái ho nếu chưa hết tui khám lại kỹ'.",
+     "Huyết áp: giữ amlodipin 5 mg, chưa tăng liều hay thêm thuốc. Cách theo QĐ 5904 (đạt 130 đến < 140 và 70 đến < 80) giữ nguyên thuốc; cách theo VSH/VNHA 2024 hoặc ESC 2024 thì còn muốn hạ thêm nhưng thuốc thứ hai (ức chế men chuyển hoặc chẹn thụ thể) cần creatinin, kali trước (QĐ 5904 Phần 3 mục G), nên hẹn xét nghiệm rồi quyết định. Tăng amlodipin lên 10 mg hay thêm thuốc ngay đều chấp nhận (sổ mâu thuẫn).",
+     "Không có xét nghiệm nào nên việc 'chờ có kết quả' phải được gói thành một kế hoạch: xét nghiệm ở bệnh viện huyện trong 3 tháng đầu (QĐ 5904 Phần 1 Bước 2 và Bước 4 mục A.5), tái khám 4 tuần mang sổ HA nhà và kết quả (VSH/VNHA 2024 Đ4.1). Cho về, không chuyển tuyến chuyên khoa.",
+     "Phù mắt cá: giải thích là tác dụng phụ, không phải suy tim, không ngưng thuốc; nếu phù tăng hoặc khó thở thì khám lại (QĐ 5904 Phần 3 mục G).",
+     "Thuốc tự mua: kháng sinh bà đã dùng không biết tên; thuốc cảm không biết thành phần, trùng lúc HA nhà tăng nhưng không thể kết luận; tránh thuốc thông mũi và NSAID uống (AHA/ACC 2025 Bảng 11). Tuýp thuốc bôi: mang đến lần sau để xem thành phần (không có trong tài liệu đã tải).",
+     "Lối sống theo nghề: muối dưới 5 g/ngày (QĐ 5904 Phụ lục 3.2), vận động 150 phút/tuần, vòng eo dưới 80 cm (QĐ 5904 Phần 1 mục D.1). Bà ngồi bán tạp hóa 15 giờ mỗi ngày nên dặn đứng dậy đi lại giữa các lượt khách."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, sau ăn, cùng giờ mỗi ngày",
+      "so_ngay": "Tiếp tục dùng lâu dài; tái khám sau 4 tuần",
+      "ghi_chu": "Đang dùng, giữ nguyên liều. Liều khởi đầu 5 mg, duy trì 5–10 mg; tác dụng phụ: phù mắt cá, đỏ mặt, đánh trống ngực (QĐ 5904 Phần 3 mục G). Không tự ngưng thuốc (QĐ 5904 Phần 1 mục D.2). Tăng lên 10 mg hoặc thêm ức chế men chuyển/chẹn thụ thể ở lần sau khi có creatinin, kali. Không kê kháng sinh, thuốc ho, thuốc cảm."
+     }
+    ],
+    "dan_do": [
+     "Ho đang giảm dần, sẽ tự khỏi: uống nước ấm, súc họng nước muối ấm, ngủ đủ, đeo khẩu trang khi ngồi bán. Ho có thể kéo dài đến khoảng 20 ngày (QĐ 708/2015 Viêm phế quản cấp mục 2).",
+     "Không tự mua kháng sinh, thuốc cảm thông mũi hay thuốc giảm đau NSAID uống; hỏi bác sĩ trước (AHA/ACC 2025 Bảng 11). Lần sau mang vỏ thuốc, tuýp thuốc bôi và viên bổ khớp đến cho bác sĩ xem.",
+     "Quay lại ngay nếu sốt trở lại, ho nặng thêm, đờm vàng xanh, khó thở, đau ngực, ho ra máu; còn ho sang tuần thứ ba cũng đến khám (CHEST 2020 khuyến cáo 2; QĐ 162/2024 mục 1.1, Bảng 1).",
+     "Uống amlodipin mỗi sáng cùng giờ, kể cả khi thấy khỏe. Chân hơi nặng buổi chiều là tác dụng phụ thường gặp, không phải bệnh tim; khám lại nếu phù tăng hoặc khó thở (QĐ 5904 Phần 3 mục G).",
+     "Đi bệnh viện huyện làm xét nghiệm máu, nước tiểu và điện tim trong khoảng 2 tháng tới (đi buổi sáng, nhịn ăn để thử đường và mỡ máu); mang kết quả đến lần tái khám (QĐ 5904 Phần 1 Bước 2, Bước 4 mục A.5).",
+     "Tiếp tục đo HA tại nhà mỗi sáng trước khi uống thuốc: ngồi nghỉ 5 phút, đo hai lần cách 1–2 phút, ghi vở, mang đến lần tái khám (QĐ 5904 Phụ lục 1.1; VSH/VNHA 2024 Đ4.1).",
+     "Giảm muối dưới 5 g/ngày: bớt nước mắm, dưa cà, mắm, nêm canh nhạt, bớt mì gói và bánh snack (QĐ 5904 Phụ lục 3.2); đi bộ hoặc vận động nhẹ mỗi ngày, tổng ít nhất 150 phút/tuần (QĐ 5904 Phần 1 mục D.1e).",
+     "Đi cấp cứu ngay nếu đau ngực dữ dội, đau đầu dữ dội, nhìn mờ, yếu tê nửa người, méo miệng, nói khó (QĐ 5904 Phần 3 mục D.1). Tái khám sau 4 tuần."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Sáu không dùng thêm kháng sinh. Cái ho hết hẳn vào khoảng ngày thứ 19. Bà đi bệnh viện huyện ở tuần thứ 6: các xét nghiệm cơ bản không có bất thường đáng kể, chỉ LDL-C hơi cao, được dặn lối sống. HA nhà sau 8 tuần khoảng 128/76 mmHg khi bà bớt mắm, dưa cà và đi bộ mỗi chiều, vẫn dùng amlodipin 5 mg, mắt cá chỉ phù nhẹ lúc chiều. Bà tái khám đều 1–3 tháng một lần.",
+ "nhieu": [
+  "Đợt cảm và 5 ngày kháng sinh tự mua: không phải dấu hiệu viêm phổi. Sốt hết từ ngày 4, phổi sạch, ho đang giảm; không có tiêu chí nào để kê kháng sinh (QĐ 708/2015 Viêm phế quản cấp mục 4.1a).",
+  "Phù mắt cá chiều kèm ho dễ làm người học nghĩ suy tim; nhưng đối xứng, xuất hiện sau khi uống amlodipin, không khó thở, không T3 (QĐ 5904 Phần 3 mục G).",
+  "HA nhà từng lên 146–150/88–92 trong hai ngày uống thuốc cảm không rõ thành phần: thuốc thông mũi có thể làm tăng HA (AHA/ACC 2025 Bảng 11) nhưng không đủ để kết luận, đã trở về bình thường khi ngưng.",
+  "Thuốc bôi tuýp không rõ và viên bổ khớp: hỏi ra, dặn mang đến xem; thành phần không có trong tài liệu đã tải."
+ ],
+ "bai_hoc_bien": [
+  "Đòi kháng sinh: hỏi ra động cơ thật (sợ viêm phổi, sợ mất khách) rồi từ chối bằng chính kết quả khám của bà, kèm việc làm được ngay và đường quay lại an toàn. Từ chối không kèm các bước đó thì người bệnh ra nhà thuốc mua.",
+  "Không có xét nghiệm nào: ra quyết định thuần lâm sàng. Đo HA đúng quy trình, dùng sổ HA nhà làm 'xét nghiệm' chính, hỏi chức năng và tác dụng phụ; chưa thêm thuốc cần kiểm tra creatinin, kali, nhưng phải đặt lịch làm xét nghiệm ở tuyến trên trong 3 tháng đầu và tái khám.",
+  "Lý do thật đến khám là tái khám huyết áp, bị che bởi nỗi phiền nhỏ (cái ho). Hỏi bệnh nền và thuốc đang uống để không bỏ sót việc mạn tính.",
+  "Hai mục tiêu HA ở người ≥ 65 tuổi (QĐ 5904 và VSH/VNHA, ESC) cho cùng hành động hôm nay: giữ thuốc, chờ xét nghiệm. Nêu cả hai, không chọn một bên.",
+  "Ca điển hình: giá trị nằm ở quy trình chặt chẽ chứ không ở độ hiểm. Diagnostic timeout: ho + phù chân không phải suy tim; HA nhà tăng thoáng qua có thể do thuốc cảm, chưa kết luận được."
+ ],
+ "diem_nho": [
+  "Phân độ THA: độ 1 là 140–159/90–99, độ 2 là 160–179/100–109, độ 3 từ 180/110; chọn mức cao hơn khi tâm thu và tâm trương khác mức (QĐ 5904 Phần 1 Bước 3A).",
+  "Thời điểm khởi trị: HA ≥ 140/90 ở người < 80 tuổi; mục tiêu ở người ≥ 65 tuổi theo QĐ 5904 là tâm thu 130 đến < 140, theo VSH/VNHA 2024 là < 130/80 nếu dung nạp, theo ESC 2024 là 120–129 nếu dung nạp (QĐ 5904 Phần 1 Bước 5 mục A.2, A.5; VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 18).",
+  "Xét nghiệm cơ bản khi phát hiện THA (glucose, lipid, điện giải, creatinin, nước tiểu, công thức máu, acid uric, men gan, điện tim) hoàn thành trong 3 tháng đầu; lặp lại mỗi 6–12 tháng (QĐ 5904 Phần 1 Bước 2).",
+  "Viêm phế quản cấp: hầu hết không cần kháng sinh; ho có thể kéo dài đến 20 ngày; không chụp X-quang hay xét nghiệm thường quy (QĐ 708/2015 mục 2, 4.1a; CHEST 2020 khuyến cáo 1, 3; ACP/CDC 2016 Advice 1).",
+  "Ho kéo dài trên 2 tuần là triệu chứng nghi lao phổi (QĐ 162/2024 mục 1.1, Bảng 1): dặn người bệnh quay lại khi ho còn sang tuần thứ ba."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 1 mục 3; Bước 2 và 'Khoảng cách giữa các lần khám' khoản 1–3; Bước 3A, 3B; Bước 4 mục A; Bước 5 mục A.2, A.5, B.2, C.4, D.1a–e, D.2; Phụ lục 1.1); Phần 3 mục D.1, G; Phụ lục 3.2.",
+  "BYT – QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – bài Viêm phế quản cấp ở người lớn, mục 2, 3, 4.1a.",
+  "BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp – TL-0131 – bài Viêm phế quản cấp, mục 3.",
+  "BYT – QĐ 162/QĐ-BYT 2024, Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao – TL-0123 – mục 1.1, Bảng 1.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – TL-0286 – Phụ lục NSAID, bảng nguy cơ cao.",
+  "VSH/VNHA 2024 – Chiến lược quản lý THA tại Việt Nam – TL-0288 – Bảng 4; Hình 10; Đ2.4, Bảng 9; Đ4.1.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – mục 10.1.1; Bảng khuyến cáo 16, 18; Bảng 8.",
+  "2025 AHA/ACC Guideline for High BP in Adults – TL-0297 – Bảng 6; Bảng 11; mục 3.2.3.1; mục 5.2.8.",
+  "CHEST 2020 – Acute cough due to acute bronchitis in immunocompetent adult outpatients (Chest Expert Panel Report) – TL-0151 – khuyến cáo 1–4.",
+  "ACP/CDC 2016 – Appropriate antibiotic use for acute respiratory tract infection in adults: advice for high-value care (Ann Intern Med 2016;164:425-434) – TL-0156 – Advice 1; phần Acute uncomplicated bronchitis."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-17): viết theo tài liệu đã tải (TL-0284, TL-0015, TL-0131, TL-0123, TL-0288, TL-0305, TL-0297, TL-0151, TL-0156, TL-0286). Đã tra sổ mâu thuẫn: mục tiêu HA người ≥ 65 tuổi không ĐTĐ (MT-0042), khởi trị THA khi chưa có creatinin/kali (MT-0166), TSH, aldosteron, ngưỡng cấp cứu THA, viêm phế quản cấp (HH-0671), ho và lao ('không phải mâu thuẫn thật') – áp dụng đúng các mục đó, không thêm mục mới.",
+  "Chỗ không có trong tài liệu đã tải: thành phần thuốc bôi và thuốc cảm bà dùng; số liệu phù mắt cá theo liều amlodipin; kháng sinh bà tự uống; hàm lượng viên phối hợp tại Việt Nam.",
+  "Cơ sở không có xét nghiệm, điện tim, siêu âm; app tự khóa X-quang, CT, nội soi. Tim, phổi dùng tệp âm thanh bình thường (AT-TIM-BT-NL-01, AT-PHOI-BT-NL-01); mạch 76 l/p, chữ ghi tần số, không ghi đặc điểm tiếng. Không có ảnh da (không có tổn thương da then chốt)."
+ ]
+}

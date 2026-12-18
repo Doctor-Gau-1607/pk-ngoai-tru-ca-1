@@ -1,0 +1,714 @@
+{
+ "ma_ca": "MT-1205",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_bdmcd_man",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Bệnh động mạch chi dưới mạn",
+  "chan_doan_phai_loai_tru": [
+   "Hẹp ống sống",
+   "Huyết khối TM sâu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Tiểu thương chợ (bán rau củ ở sạp trong chợ phường, dậy từ 4 giờ sáng, tự đẩy xe hàng từ cổng chợ vào sạp)",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu (bốn tuần trước đi xe khách khoảng 6 tiếng về quê dự đám giỗ; xuống xe thấy chân trái nặng, từ đó đi từ cổng chợ vào sạp phải dừng nghỉ)",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài (chai thuốc nhỏ mũi co mạch tự mua ở tiệm, nhỏ 5–6 lần mỗi ngày suốt khoảng 4 tháng)",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn (đến vì phiếu hẹn của trạm y tế để lấy tiếp thuốc nhỏ mũi, không nghĩ chuyện chân cần khám)"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Sáu",
+  "tuoi": 77,
+  "gioi": "Nữ",
+  "nghe": "Bán rau củ ở sạp trong chợ phường, dậy từ 4 giờ sáng, đứng bán đến đầu giờ chiều",
+  "can_nang": 47,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'tui', gọi bác sĩ là 'bác sĩ', gọi cháu gái là 'con Ngân'.",
+  "tinh_cach": "Cần kiệm, tính từng đồng, nói nhanh, hay đùa để che lo. Thấy mình 'còn khỏe, còn bán được' nên coi chuyện chân là 'tuổi già'. Tin chai thuốc nhỏ mũi vì 'nhỏ vô là thông liền'. Sợ tốn tiền hơn sợ bệnh; hết triệu chứng là muốn bỏ thuốc.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: chỉ mang 300 nghìn đồng. Khi bác sĩ đề nghị xét nghiệm, bà hỏi 'cái này bao nhiêu, cái nào bắt buộc, cái nào để sau được?', từ chối cái làm tổng vượt số tiền, nhưng đồng ý nếu bác sĩ giải thích cái đó đổi cách điều trị; cũng hỏi thuốc kê có đắt không. Hỏi chung 'có gì khó chịu khác không' thì đáp 'tui chỉ nghẹt mũi thôi'; chuyện chân chỉ nói khi bác sĩ hỏi về đi lại, đi chợ, đẩy xe hàng hoặc cảm giác ở chân. Hỏi 'có hút thuốc không' thì đáp 'không hút'.",
+  "nguoi_nha": "cháu gái",
+  "ten_nguoi_nha": "Ngân",
+  "ngoai_hinh": {
+   "da": "#b98a66",
+   "toc": "#e0e0e0",
+   "kieuToc": "bui",
+   "ao": "#8a6f9b",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d3a37b",
+    "toc": "#1f1612",
+    "kieuToc": "dai",
+    "ao": "#c46a7a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tái khám theo hẹn (nghẹt mũi kéo dài)",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Cơ sở không có máy siêu âm (không làm được siêu âm Doppler mạch máu, siêu âm tim, siêu âm bụng)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 77 tuổi, bán rau ở chợ, cháu gái Ngân chở đến theo phiếu hẹn khám lại của trạm y tế phường (ghi 'nghẹt mũi kéo dài, hẹn khám lại sau 3 tuần'). Bà nói chỉ đến lấy tiếp thuốc nhỏ mũi. Huyết áp 128/76 mmHg, mạch 76 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Sáu bị giữ lại bệnh viện để chụp mạch và làm cho đủ xét nghiệm. Bà không đau khi nghỉ, không loét hay hoại tử nên chưa phải thiếu máu chi đe dọa (ACC/AHA 2024 mục 2.1, Bảng 4); điều trị nền làm được ở ngoại trú (QĐ 2475/2022 mục 3.2–3.4). Viện phí vượt xa 300 nghìn mang theo, bà mất mấy ngày bán hàng, ngại quay lại và chưa uống viên thuốc nền nào.",
+    "chuyen_tuyen": "Bà Sáu được gửi lên tuyến trên chụp mạch và bàn chuyện tái thông. Tái thông chỉ hợp lý khi điều trị nội khoa tối ưu gồm tập vận động chưa đủ (ACC/AHA 2024 mục 9.1 KC2); bà chưa uống thuốc nền và chưa tập, lại ≥ 75 tuổi cần đánh giá lão khoa trước (mục 4.3 KC1). Đi xa tốn tiền xe, nghỉ bán, bà dễ bỏ dở, về nhà vẫn nhỏ mũi và không uống thuốc."
+   },
+   "loi_mo": "Chào bác sĩ. Tui tới tái khám theo cái giấy hẹn nè. Cái mũi tui hổng đỡ, nghẹt hoài, nhất là ban đêm. Bác sĩ cho tui lấy chai thuốc nhỏ mũi như lần trước nghen, tui còn phải về chợ.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/76",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Trạm y tế phường khám bà 3 tuần trước vì nghẹt mũi và hẹn khám lại. Bà đến cho đủ hẹn, muốn lấy tiếp thuốc nhỏ mũi rồi về chợ; không nghĩ gì khác cần khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do thật: tái khám theo hẹn, lấy thuốc nhỏ mũi"
+    },
+    {
+     "id": "nghet_mui",
+     "noi_dung": "Nghẹt mũi hai bên khoảng 4–5 tháng, ban đêm nặng hơn, phải thở miệng. Không sốt, không chảy mũi đục, không đau mặt, không hắt hơi từng tràng, không ngứa mắt. Thuốc uống 5 ngày của trạm y tế không đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghẹt mũi kéo dài, không nhiễm trùng hay dị ứng"
+    },
+    {
+     "id": "nho_mui",
+     "noi_dung": "Chai thuốc nhỏ mũi tự mua ở tiệm khoảng 4 tháng nay, mỗi bên mũi nhỏ 5–6 lần mỗi ngày, nửa đêm nghẹt thức dậy cũng nhỏ. Càng lâu càng ngắn tác dụng, mỗi lần thông được vài chục phút.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì đáp 'tui hổng uống thuốc gì'. Chỉ kể chai thuốc nhỏ khi bác sĩ hỏi thuốc nhỏ, xịt, thuốc dùng ngoài, thuốc tự mua, hoặc bà dùng gì cho cái mũi; số lần chỉ nói khi hỏi mỗi ngày nhỏ mấy lần.",
+     "k": 1,
+     "y": "Thuốc nhỏ mũi co mạch kéo dài 4 tháng, 5–6 lần/ngày"
+    },
+    {
+     "id": "chan",
+     "noi_dung": "Mấy tuần nay đi từ cổng chợ vào sạp khoảng 150–200 mét đẩy xe hàng thì chân trái nặng, tê như đeo chì, phải dừng. Bà nghĩ là tuổi già và không thấy 'đau'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có đau chân không' thì đáp 'hổng đau, chỉ nặng với tê'. Chỉ kể khi bác sĩ hỏi theo chức năng: đi chợ, đẩy xe, đi được bao xa, có phải dừng giữa đường, dừng bao lâu, vùng nào nặng, hoặc hỏi riêng cảm giác ở chân.",
+     "k": 1,
+     "y": "Nặng, tê chân trái khi đi, phải dừng, không đau"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Bốn tuần trước bà đi xe khách khoảng 6 tiếng về quê dự đám giỗ, có xuống nghỉ một lần; xuống xe thấy chân trái nặng, nghĩ do ngồi lâu. Nhưng nửa năm nay chân đã hay mỏi, đi chậm hơn, bà cho là già. Sau chuyến xe mới phải dừng giữa đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng có trước chuyến xe khoảng 6 tháng"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Đi khoảng 150–200 mét thì bắp chân trái nặng, tê bàn chân, phải đứng nghỉ 10–15 phút mới đi tiếp, rồi cơn quay lại sau chừng đó. Chân phải nhẹ hơn, đi được khoảng 300 mét. Đứng nghỉ là đỡ, không cần ngồi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói chi tiết khi bác sĩ hỏi khoảng cách, thời gian dừng, vùng nào, bên nào; hỏi chung về cơn đau thì đáp 'hổng đau'.",
+     "k": 1,
+     "y": "Nặng tê bắp chân bàn chân trái, nghỉ 10–15 phút, chân phải nhẹ hơn"
+    },
+    {
+     "id": "tu_the",
+     "noi_dung": "Đứng bán 4–5 tiếng không sao. Ngồi xe máy cháu chở cả buổi không mỏi. Cúi người hay ngồi không làm chân hết nhanh hơn đứng nghỉ. Lưng ê nhẹ cuối ngày, không tê từ lưng xuống chân, ưỡn lưng không nặng thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng theo gắng sức đi bộ, không theo tư thế cột sống"
+    },
+    {
+     "id": "khong_hktm",
+     "noi_dung": "Chân không sưng, bắp chân không đau khi bóp hay khi đi, không nóng đỏ. Chưa từng huyết khối, không nằm liệt, không mổ, không bó bột, không ung thư.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý huyết khối tĩnh mạch sâu"
+    },
+    {
+     "id": "lanh",
+     "noi_dung": "Bàn chân trái lạnh hơn phải, ban đêm bà mang vớ. Không đau khi nằm, không vết thương hay chỗ đổi màu đen, vết xước vẫn lành bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chân lạnh, chưa đau khi nghỉ, chưa có vết thương"
+    },
+    {
+     "id": "thuoc_lao",
+     "noi_dung": "Bà không hút thuốc điếu, nhưng từ 20 tuổi nhai trầu có vê thêm thuốc lào, 3–4 miếng mỗi ngày đến giờ. Cô bán hàng sạp bên hay hút thuốc, khói bay qua sạp bà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có hút thuốc không' thì đáp 'tui hổng hút'. Chỉ kể khi bác sĩ hỏi có nhai trầu, nhai thuốc, hút thuốc lào, hoặc tiếp xúc khói thuốc.",
+     "k": 1,
+     "y": "Nhai trầu thuốc lào 3–4 miếng/ngày khoảng 57 năm; khói thụ động"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng đo mỡ máu hay đường huyết. Không biết có cao huyết áp. Không đau ngực, chưa đột quỵ. Mẹ mất vì tai biến lúc 74 tuổi. Không té ngã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử và yếu tố nguy cơ chưa được tầm soát"
+    },
+    {
+     "id": "tieu_hoa",
+     "noi_dung": "Chưa từng đau dạ dày, nôn ra máu hay phân đen. Không uống thuốc giảm đau, kháng viêm. Không chảy máu cam đáng kể dù nhỏ mũi thường xuyên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không biến chứng tiêu hóa, an toàn dùng kháng tiểu cầu"
+    },
+    {
+     "id": "ngan_sach",
+     "noi_dung": "Hôm nay bà mang đúng 300 nghìn đồng; tiền thuốc cũng phải trích từ đó. Bà sống với cháu gái Ngân, cháu chở đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngân sách 300 nghìn: xếp ưu tiên xét nghiệm và thuốc"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Tay phải 128/76, tay trái 126/74 mmHg; chênh dưới 15 mmHg, dùng tay phải (cao hơn) để tính ABI.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Gầy, 47 kg, cao 150 cm, BMI 20,9. Tỉnh, nói nhanh, da sạm nắng, không phù. Răng nhuộm nâu do nhai trầu.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ sẫm, khô, phù nề lan tỏa, cuốn mũi dưới quá phát hai bên, không mủ, không polyp, vách ngăn thẳng. Họng sạch, màng nhĩ bình thường.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p. T1, T2 rõ, không âm thổi, không T3/T4.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3/T4."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối đập, không âm thổi dọc động mạch chủ bụng.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch cảnh bắt rõ hai bên, không âm thổi. Mạch bẹn hai bên bắt rõ. Mạch khoeo phải yếu, trái không bắt được. Mạch mu chân và chày sau phải yếu; trái không bắt được.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Bàn chân trái lạnh hơn phải. Cẳng chân trái da bóng, lông thưa, móng dày giòn; nâng chân trái 45° một phút thì nhợt, thõng xuống đỏ tím sau khoảng 20 giây; đổ đầy mao mạch ngón chân trái 4 giây (phải 2,5 giây). Hai bắp chân bằng nhau (29 cm, đo 10 cm dưới lồi củ chày), không phù, không giãn tĩnh mạch, bóp bắp chân không đau, không đau dọc tĩnh mạch sâu. Không loét, không hoại tử, kẽ ngón khô.",
+     "k": 1,
+     "hien": "Không phù hai chân. Không vết thương hở ở bàn chân, kẽ ngón khô."
+    },
+    "co_xuong_khop": {
+     "a": "Cột sống thắt lưng ấn gõ hơi ê cạnh sống. Ưỡn lưng và cúi không gây tê hay nặng chân. Lasègue âm tính hai bên. Khớp háng, gối vận động đủ, không đau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Sức cơ 5/5, phản xạ gân gối và gót đều hai bên, cảm giác sợi monofilament còn đủ hai bàn chân.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Tự đi, bước hơi chậm, không cần gậy, quay người vững. Đi hành lang khoảng 150 m thì dừng, đứng thẳng, nói chân trái 'nặng như đeo chì'.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "abi": {
+     "v": "e",
+     "r": "ABI phải 0,77 (huyết áp tâm thu cổ chân cao nhất 98 mmHg; cánh tay cao hơn 128 mmHg). ABI trái 0,52 (67/128).",
+     "ab": 1,
+     "n": "ABI ≤ 0,90 là bất thường, xét nghiệm đầu tay (ACC/AHA 2024 mục 3.1 KC1–KC2; ESC 2024 Bảng khuyến cáo 2, I B; QĐ 2475/2022 mục 2.2.1: < 0,9, độ nhạy 79%, đặc hiệu 96%). Đo được bằng máy huyết áp thông thường và Doppler cầm tay (QĐ 2475/2022 mục 2.2.1; ESC 2024 mục 5.3). Phân tích từng chân, lấy chân thấp để phân tầng; ABI trái 0,52 gần mức < 0,5 là nguy cơ cắt cụt cao (QĐ 2475/2022 mục 2.2.1). Xét nghiệm duy nhất đổi chẩn đoán nên làm đầu tiên khi ngân sách hẹp."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose máu đói 5,3 mmol/L.",
+     "n": "Mọi người bệnh động mạch chi dưới nên được sàng lọc đái tháo đường (QĐ 2475/2022 mục 3.2.3; ESC 2024 mục 5.1). Rẻ nhất trong bộ xét nghiệm nền."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Creatinin 78 µmol/L; ure 5,6 mmol/L; eGFR 68 mL/ph/1,73m².",
+     "bang": {
+      "ure": 5.6,
+      "creat": 78,
+      "egfr": 68
+     },
+     "ab": 0,
+     "n": "eGFR kèm albumin niệu ở người bệnh tim mạch (ESC 2026 CVD–CKD mục 3.3, Bảng khuyến cáo 3, I C) và là mốc nền khi dùng thuốc lâu dài. Bà gầy 47 kg nên creatinin 'bình thường' có thể che eGFR thấp."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol toàn phần 5,9; LDL-C 3,7; HDL-C 1,2; triglycerid 1,9 mmol/L.",
+     "ab": 1,
+     "n": "LDL-C nền để tính mức giảm ≥ 50% (QĐ 2475/2022 mục 3.2.2; ESC 2024 Bảng khuyến cáo 9; ACC/AHA 2024 mục 5.2 KC1). Statin cho bất kể LDL-C nền (QĐ 2475/2022 mục 3.2.2) nên nếu thiếu tiền có thể hoãn xét nghiệm này mà không hoãn thuốc, nhưng cần mốc nền để so sánh sau 4–12 tuần (ACC/AHA 2026 mục 3.5 KC1)."
+    },
+    "ddimer": {
+     "v": "a",
+     "r": "D-dimer âm tính (dưới ngưỡng của phòng xét nghiệm).",
+     "ab": 0,
+     "n": "Xác suất huyết khối tĩnh mạch sâu thấp: không bất động ≥ 3 ngày hay phẫu thuật lớn trong 12 tuần, không sưng cả chân hay bắp chân, không đau dọc tĩnh mạch sâu, chẩn đoán khác ít nhất khả dĩ (−2 điểm; Wells 2003 Bảng 1); đi xe đường dài không nằm trong thang. Xác suất thấp thì bắt đầu bằng D-dimer, dương mới siêu âm (ASH 2018 KC 5a); ở đây D-dimer dương là phải chuyển nơi có siêu âm. ABI thấp và mạch mất đã giải thích đủ nên không bắt buộc; 250 nghìn gần hết ngân sách. Ngưỡng theo tuổi cho huyết khối tĩnh mạch sâu: không có trong tài liệu đã tải."
+    },
+    "doppler_tm_chi": {
+     "v": "a",
+     "r": "Không có kết quả tại cơ sở này. Nếu làm ở nơi có máy: tĩnh mạch đùi, khoeo hai bên xẹp hoàn toàn khi ép, không huyết khối.",
+     "thay_the": "ddimer",
+     "n": "Cơ sở không có siêu âm; xác suất thấp thì dùng D-dimer thay, dương tính mới cần siêu âm (ASH 2018 KC 5a)."
+    },
+    "doppler_dm_chi": {
+     "v": "u",
+     "r": "Không có kết quả tại cơ sở này. Nếu làm ở nơi có máy: tắc đoạn động mạch đùi nông trái, hẹp đoạn khoeo; động mạch chậu và đùi chung thông.",
+     "ab": 1,
+     "thay_the": "abi",
+     "n": "Siêu âm Doppler là hình ảnh đầu tay xác nhận tổn thương (ESC 2024 Bảng khuyến cáo 12, I C) nhưng chỉ cần khi tính tái thông (ACC/AHA 2024 mục 3, đoạn mở đầu). Không có siêu âm thì dùng khám mạch và ABI thay."
+    },
+    "mri_cot_song": {
+     "n": "Không cần (cơ sở cũng không có): triệu chứng không theo tư thế lưng, khám cột sống và thần kinh bình thường, mạch mất và ABI thấp đã giải thích (ACC/AHA 2024 Bảng 7). MRI chỉ thêm tổn thương thoái hóa không liên quan, tốn 2,5 triệu."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh động mạch chi dưới mạn tính, triệu chứng gắng sức không điển hình (nặng, tê chân trái, nghỉ trên 10 phút, không đau), tầng đùi–khoeo trái, ABI trái 0,52, phải 0,77, chưa thiếu máu chi đe dọa; kèm nhai thuốc lào và LDL-C 3,7 mmol/L",
+     "ok": 1,
+     "n": "Triệu chứng gắng sức không do khớp: nặng, tê, nghỉ > 10 phút, không đau (ACC/AHA 2024 Bảng 4, Bảng 6; chỉ khoảng 1/3 người bệnh có đau cách hồi điển hình, mục 2.2); mạch khoeo, mu chân trái mất, da bóng lông thưa; ABI ≤ 0,90 (ACC/AHA 2024 mục 3.1 KC2; QĐ 2475/2022 mục 2.2.1). Nặng bắp chân, mạch bẹn rõ gợi tổn thương đùi–khoeo (QĐ 2475/2022 mục 2.1.2)."
+    },
+    {
+     "t": "Viêm mũi do thuốc co mạch dùng kéo dài (lý do bà đến theo hẹn)",
+     "ok": 1,
+     "n": "Niêm mạc đỏ sẫm, phù nề, không mủ, không dị ứng; nhỏ 5–6 lần/ngày khoảng 4 tháng. Dùng kéo dài có thể gây viêm mũi do thuốc (EPOS 2020 mục 6.1.10); QĐ 5643/2015 (Viêm mũi xoang cấp, mục 4.2.1): xịt kéo dài làm bệnh nặng hơn."
+    },
+    {
+     "t": "Hẹp ống sống thắt lưng (đau cách hồi thần kinh)",
+     "n": "Hẹp ống sống đau mông, mặt sau chân, đỡ khi gập cột sống, nặng khi đứng và ưỡn (ACC/AHA 2024 Bảng 7). Bà đứng bán hàng giờ không sao, không phải cúi mới đỡ, Lasègue âm tính, mạch mất và ABI thấp."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sâu / đau cách hồi tĩnh mạch",
+     "n": "Đau cách hồi tĩnh mạch căng cả chân, đỡ khi gác chân, có tiền sử huyết khối chậu–đùi, phù (ACC/AHA 2024 Bảng 7). Bà không sưng, hai bắp chân bằng nhau, không đau dọc tĩnh mạch sâu, điểm Wells thấp (Wells 2003 Bảng 1). Chuyến xe làm nghĩ tới huyết khối nhưng không đủ để chẩn đoán."
+    },
+    {
+     "t": "Thoái hóa khớp háng, gối hoặc bệnh thần kinh ngoại biên",
+     "n": "Khớp háng đau bên hông–đùi, không đỡ nhanh khi nghỉ (ACC/AHA 2024 Bảng 7); bà xoay háng không đau. Tê chỉ khi đi và hết khi nghỉ, monofilament, phản xạ bình thường (QĐ 2475/2022 mục 2.1.3 liệt kê chẩn đoán phân biệt này)."
+    },
+    {
+     "t": "Thiếu máu chi đe dọa mạn tính",
+     "n": "Không đau khi nghỉ, không vết thương, không hoại tử; là đau khi nghỉ, loét hay hoại tử kéo dài trên 2 tuần (ACC/AHA 2024 mục 2.1, Bảng 4). Cần dặn dấu hiệu báo ngay vì ABI trái 0,52."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích bệnh là hẹp tắc động mạch chân do xơ vữa, không phải do chuyến xe hay tuổi già; mũi nghẹt dai dẳng là do chai thuốc nhỏ",
+     "v": "c",
+     "n": "Nguyên nhân chủ yếu là xơ vữa; yếu tố nguy cơ gồm hút thuốc lá, thuốc lào, rối loạn lipid máu (QĐ 2475/2022 mục 1). Triệu chứng không điển hình vẫn là bệnh (ACC/AHA 2024 Bảng 6, mục 2.2)."
+    },
+    {
+     "t": "Ngưng nhai trầu thuốc lào, tránh khói thuốc người khác ở chợ; khuyên bỏ, hỏi lại mỗi lần khám, lập kế hoạch, đề nghị hỗ trợ kèm tư vấn",
+     "v": "c",
+     "n": "Cai thuốc lá, thuốc lào, nhai thuốc là chỉ định tuyệt đối ở mọi giai đoạn (QĐ 2475/2022 mục 3.2.1); ACC/AHA 2024 mục 5.4 KC1–KC3; ESC 2024 Bảng khuyến cáo 7 (I, A). Liều thuốc hỗ trợ cai nhai thuốc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Statin cường độ cao ngay: atorvastatin 40 mg tối (hoặc rosuvastatin 20 mg), nhắm giảm LDL-C ≥ 50%",
+     "v": "c",
+     "n": "QĐ 2475/2022 mục 3.2.2 (atorvastatin 40–80 mg, rosuvastatin 20–40 mg, bất kể LDL-C nền); ACC/AHA 2024 mục 5.2 KC1 (COR 1, A); ESC 2024 Bảng khuyến cáo 9 (I, A); ACC/AHA 2026 mục 4.2.6 KC1, KC4 (bản 2026 không còn giới hạn ≤ 75 tuổi như bản 2018). Người ≥ 75 tuổi: thảo luận lợi ích–nguy cơ theo chức năng và ưu tiên của bà (ACC/AHA 2026 mục 4.2.8.3 KC1); bà còn tự lập. Thử nghiệm ở ≥ 75 tuổi còn thiếu (ESC/EAS 2019, phần khoảng trống bằng chứng)."
+    },
+    {
+     "t": "Thuốc chống kết tập tiểu cầu đơn: clopidogrel 75 mg mỗi ngày hoặc aspirin 75–100 mg mỗi ngày",
+     "v": "c",
+     "n": "Có triệu chứng: clopidogrel 75 mg (ACC/AHA 2024 mục 5.1 KC2, COR 1, B-R) hoặc aspirin 75–325 mg (KC3; ESC 2024 Bảng khuyến cáo 14: 75–160 mg, I A). ESC 2024 nêu clopidogrel có thể nhỉnh hơn. Aspirin rẻ hơn chấp nhận được nếu giá là rào cản."
+    },
+    {
+     "t": "Rivaroxaban 2,5 mg × 2 lần/ngày cộng aspirin liều thấp, hoặc kháng tiểu cầu kép lâu dài",
+     "v": "a",
+     "n": "Rivaroxaban + aspirin: ACC/AHA 2024 mục 5.1 KC4 (COR 1, A) so với ESC 2024 Bảng 14 (IIa, A, chỉ khi nguy cơ thiếu máu cục bộ cao và nguy cơ chảy máu không cao); QĐ 2475/2022 mục 3.3 nêu tuổi cao là nguy cơ chảy máu. Kháng tiểu cầu kép lâu dài: ACC/AHA 2024 KC10 (2b) so với ESC 2024 Bảng 14 (III, A). Bà 77 tuổi, 47 kg, chưa thuộc nhóm nguy cơ cao theo ESC; đơn trị là đủ, các cách này chấp nhận."
+    },
+    {
+     "t": "Chương trình đi bộ có cấu trúc tại nhà: đi đến khi chân mỏi vừa, đứng nghỉ, đi tiếp; 30–45 phút mỗi ngày, ít nhất 3 buổi mỗi tuần, ít nhất 12 tuần; ghi sổ, cháu Ngân nhắc",
+     "v": "c",
+     "n": "QĐ 2475/2022 mục 3.4.1; ACC/AHA 2024 mục 6 KC2 (cộng đồng có cấu trúc, gồm tại nhà, COR 1, A), Bảng 14; ESC 2024 Bảng khuyến cáo 13 (tập giám sát đầu tay I A; không có thì tập tại nhà có theo dõi qua sổ, IIa A). 'Cứ ra ngoài đi bộ' chưa đủ bằng chứng (ACC/AHA 2024 mục 6, giải thích KC7); việc đẩy xe bán hàng không tính là tập."
+    },
+    {
+     "t": "Ngưng chai thuốc nhỏ mũi co mạch (dừng ngay hoặc giảm dần), thay bằng rửa mũi nước muối sinh lý 0,9%; báo trước vài ngày đầu nghẹt mũi có thể nặng hơn",
+     "v": "c",
+     "n": "EPOS 2020 mục 6.1.10: dùng kéo dài gây viêm mũi do thuốc, nghẹt nặng hơn khi ngừng; ARIA-EAACI 2024–2025 (TL-0546): không dùng quá 5 ngày, người cao tuổi nên tránh; QĐ 5643/2015 (Ngạt mũi mục 4.1): rửa mũi natriclorid 0,9%. Cách ngưng (dừng ngay hay giảm dần) và tác động lên tưới máu chi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn chăm sóc bàn chân và dấu hiệu đến ngay: đau bàn chân khi nằm, vết thương không lành, ngón tím đen, chân lạnh tái đột ngột; cháu kiểm tra chân hằng ngày",
+     "v": "c",
+     "n": "ACC/AHA 2024 mục 5.8 KC1–KC2; dấu hiệu thiếu máu chi đe dọa và cấp (ACC/AHA 2024 mục 2.1, Bảng 4; QĐ 2475/2022 Tắc động mạch chi dưới cấp mục 3.1)."
+    },
+    {
+     "t": "Hẹn tái khám sau 4 tuần với thuốc, sổ đi bộ; đo lại mỡ máu lúc đó",
+     "v": "c",
+     "n": "Đo lại lipid 4–12 tuần sau khởi statin (ACC/AHA 2026 mục 3.5 KC1); đánh giá lại tập sau ≥ 12 tuần (QĐ 2475/2022 mục 3.4.1). Mốc 4 tuần cho lần khám đầu: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuyển tuyến ngay để chụp mạch và tái thông",
+     "v": "w",
+     "n": "Tái thông chỉ khi đáp ứng kém điều trị nội khoa tối ưu gồm tập vận động (ACC/AHA 2024 mục 9.1 KC2; QĐ 2475/2022 mục 3.5.1). Bà chưa điều trị nền; ≥ 75 tuổi cần đánh giá lão khoa trước (ACC/AHA 2024 mục 4.3 KC1)."
+    },
+    {
+     "t": "Cho tiếp thuốc nhỏ mũi co mạch hoặc kê thuốc cảm chứa pseudoephedrin, phenylephrin cho bà dễ thở",
+     "v": "w",
+     "n": "Kéo dài làm viêm mũi do thuốc nặng hơn (EPOS 2020 mục 6.1.10; QĐ 5643/2015 mục 4.2.1); ARIA-EAACI 2024–2025 khuyên người cao tuổi tránh; thuốc thông mũi chỉ dùng thời gian ngắn nhất có thể ở người tăng huyết áp (AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Chống đông liều điều trị (heparin trọng lượng phân tử thấp, rivaroxaban 15–20 mg) vì sợ huyết khối sau chuyến xe",
+     "v": "h",
+     "n": "Không có chẩn đoán huyết khối; chống đông liều đầy đủ ở bệnh động mạch chi dưới không có chỉ định khác là có hại (ACC/AHA 2024 mục 5.1 KC13, COR 3: Harm, A; ESC 2024 Bảng khuyến cáo 14, III, A). Bà 47 kg, 77 tuổi, dễ chảy máu."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh động mạch chi dưới mạn tính, triệu chứng gắng sức không điển hình (nặng, tê, nghỉ trên 10 phút, không đau), tầng đùi–khoeo trái; ABI trái 0,52, phải 0,77",
+     "Chưa thiếu máu chi đe dọa; không phải thiếu máu chi cấp",
+     "Yếu tố nguy cơ: nhai trầu thuốc lào 57 năm, khói thuốc thụ động, LDL-C 3,7 mmol/L chưa điều trị, tuổi 77; đường huyết và chức năng thận chấp nhận được",
+     "Không phải hẹp ống sống, không phải huyết khối tĩnh mạch sâu; chuyến xe chỉ là lúc bà để ý triệu chứng",
+     "Viêm mũi do thuốc co mạch dùng kéo dài: lý do bà đến khám theo hẹn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi lý do hẹn (mũi), hỏi mở 'còn khó chịu gì khác', rồi hỏi theo chức năng (đi chợ, đẩy xe được bao xa, có dừng, dừng bao lâu, vùng nào) (QĐ 2475/2022 mục 2.1.1; ACC/AHA 2024 mục 2.2 KC1); hỏi thuốc nhỏ, thuốc tự mua; hỏi nhai trầu, thuốc lào; khám mạch hai chân, đo huyết áp hai tay; ABI; xét nghiệm nền theo ngân sách; rồi chẩn đoán và xử trí.",
+     "Vì sao vẫn nghĩ tới bệnh dù bà không kêu đau: chỉ khoảng 1/3 người bệnh có đau cách hồi điển hình (ACC/AHA 2024 mục 2.2); Bảng 4 nêu triệu chứng có thể là tê, mệt, nặng chân và nghỉ trên 10 phút; Bảng 6 liệt kê 'yếu, tê hoặc mệt chân khi đi không đau'. Bệnh gặp trên 15% người trên 80 tuổi (ACC/AHA 2024 mục 4.3).",
+     "Điều suýt làm bỏ sót: bà đến vì cái mũi, coi chân nặng là tuổi già, trả lời 'không hút thuốc' (bỏ sót thuốc lào), chuyến xe 6 tiếng kéo suy nghĩ sang huyết khối. Mốc thời gian phá lập luận huyết khối: triệu chứng có trước chuyến xe nửa năm, hai chân không sưng, mạch khoeo và mu chân trái mất (Wells 2003 Bảng 1).",
+     "Phân biệt hẹp ống sống: nặng khi đứng và ưỡn, đỡ khi gập cột sống (ACC/AHA 2024 Bảng 7); bà đứng bán nhiều giờ không sao, thần kinh bình thường. Phân biệt khớp háng: đau bên hông–đùi. Phân biệt đau cách hồi tĩnh mạch: sưng, tiền sử huyết khối chậu–đùi.",
+     "Xếp xét nghiệm theo 300 nghìn: ABI (60 nghìn) đổi chẩn đoán nên làm đầu tiên; rồi đường huyết đói (25 nghìn), creatinin–eGFR (50 nghìn), mỡ máu (120 nghìn), tổng 255 nghìn. Hoãn hoặc bỏ công thức máu, HbA1c, Lp(a), UACR, D-dimer (250 nghìn), MRI cột sống vì không đổi xử trí hôm nay. Mỡ máu là xét nghiệm đầu tiên hoãn được nếu thiếu tiền vì statin không phụ thuộc LDL-C nền (QĐ 2475/2022 mục 3.2.2). Không có siêu âm: dựa khám mạch, ABI và Wells.",
+     "Ghi chú áp dụng: người ≥ 75 tuổi chiếm ít trong thử nghiệm (khoảng 8% người dự thử nghiệm statin dự phòng, ACC/AHA 2026 mục 4.2.8.3); ACC/AHA 2024 mục 4.3 KC1 khuyến cáo đánh giá hội chứng lão khoa; bà BMI 20,9, tự lập, còn đi làm nên chưa thấy dấu hiệu suy yếu rõ."
+    ],
+    "phan_tich_xu_tri": [
+     "Nền điều trị cho mọi người có triệu chứng: bỏ thuốc lá và các dạng tương tự, statin cường độ cao, kháng tiểu cầu đơn, tập đi bộ có cấu trúc, chăm sóc chân (QĐ 2475/2022 mục 3.2–3.4; ACC/AHA 2024 mục 5.1, 5.2, 5.4, 5.8, 6).",
+     "Mâu thuẫn đã có trong sổ, ghi cả hai cách: rivaroxaban 2,5 mg × 2 cộng aspirin (ACC/AHA 2024 KC4 COR 1 so với ESC 2024 Bảng 14 IIa); kháng tiểu cầu kép lâu dài (ACC/AHA 2024 KC10 2b so với ESC 2024 Bảng 14 III). Ca này đơn trị là đáp án chính; cộng rivaroxaban hay kép chấm a.",
+     "Thuốc nhỏ mũi: các nguồn cùng hướng là ngưng, thay nước muối (EPOS 2020 mục 6.1.10; ARIA-EAACI 2024–2025; QĐ 5643/2015 mục 4.2.1). Phải dặn trước vài ngày đầu nghẹt hơn, nếu không bà sẽ quay lại thuốc cũ.",
+     "Không chuyển tuyến hay nhập viện: không thiếu máu chi đe dọa (ACC/AHA 2024 Bảng 4), chưa thử điều trị nội khoa và tập (mục 9.1 KC2); siêu âm Doppler hay chụp mạch chỉ cần khi tính tái thông (mục 3, đoạn mở đầu).",
+     "Hẹn 4 tuần để xem tuân thủ thuốc (bà rất dễ bỏ khi thấy đỡ), sổ đi bộ, nghẹt mũi, và đo lại mỡ máu (ACC/AHA 2026 mục 3.5 KC1: 4–12 tuần sau khởi trị)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, cùng giờ mỗi ngày",
+      "so_ngay": "Dùng lâu dài; tái khám sau 4 tuần",
+      "ghi_chu": "Statin cường độ cao: atorvastatin 40–80 mg hoặc rosuvastatin 20–40 mg, bất kể LDL-C nền (QĐ 2475/2022 mục 3.2.2; ACC/AHA 2024 mục 5.2 KC1). Dặn báo ngay nếu đau cơ nhiều. Men gan hoặc CK nền trước statin: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Clopidogrel",
+      "ham_luong": "75 mg",
+      "lieu": "75 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng giờ mỗi ngày",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "ACC/AHA 2024 mục 5.1 KC2. Có thể thay bằng aspirin 75–100 mg mỗi ngày (ESC 2024 Bảng 14: 75–160 mg; ACC/AHA 2024 KC3: 75–325 mg) nếu giá là rào cản. Dặn báo phân đen, chảy máu bất thường."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý)",
+      "ham_luong": "Chai rửa hoặc nhỏ mũi 0,9%",
+      "lieu": "Rửa mũi khi nghẹt, thay cho thuốc co mạch",
+      "duong": "Rửa hoặc nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi, nhất là ban đêm",
+      "so_ngay": "Đến khi mũi thông trở lại",
+      "ghi_chu": "QĐ 5643/2015 (Ngạt mũi, mục 4.1): rửa mũi natriclorid 0,9%. Số lần mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bà bị hẹp tắc động mạch chân do xơ vữa. Chân nặng, tê khi đi và phải nghỉ lâu là triệu chứng của bệnh đó, không phải già yếu hay do chuyến xe; bệnh có từ nửa năm trước.",
+     "Bỏ hẳn nhai trầu thuốc lào, tránh đứng gần chỗ người ta hút thuốc ở chợ; đây là việc quan trọng nhất cho chân và tim của bà (QĐ 2475/2022 mục 3.2.1; ACC/AHA 2024 mục 5.4).",
+     "Bỏ chai thuốc nhỏ mũi, dùng nước muối rửa mũi. Vài ngày đầu có thể nghẹt hơn, cố chịu, đừng nhỏ lại vì sẽ kéo dài thêm (EPOS 2020 mục 6.1.10).",
+     "Uống atorvastatin buổi tối và clopidogrel buổi sáng mỗi ngày, kể cả khi chân đỡ. Thuốc nào đắt quá thì báo bác sĩ đổi sang thuốc rẻ hơn cùng tác dụng (aspirin), đừng tự bỏ hay uống cách ngày.",
+     "Đi bộ có kế hoạch với cháu Ngân: đi đến khi chân nặng vừa, đứng nghỉ, đi tiếp; 30–45 phút mỗi ngày, ít nhất 3 buổi mỗi tuần, ít nhất 12 tuần, ghi sổ (QĐ 2475/2022 mục 3.4.1).",
+     "Nhờ cháu xem chân hằng ngày, giày vừa chân, không đi chân trần. Đến ngay khi đau bàn chân lúc nằm, vết thương không lành, ngón chân tím đen, chân lạnh tái hoặc tê liệt đột ngột, hoặc phân đen (ACC/AHA 2024 mục 5.8, Bảng 4; QĐ 2475/2022 Tắc động mạch chi dưới cấp mục 3.1).",
+     "Tái khám sau 4 tuần với vỉ thuốc và sổ đi bộ, mang theo ít nhất 150 nghìn để đo lại mỡ máu (mốc 4 tuần: không có trong tài liệu đã tải; ACC/AHA 2026 mục 3.5 KC1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (tái khám sau 4 tuần)",
+   "tiep_don": "Tái khám sau 4 tuần theo hẹn. Bà Sáu nói chân đã hết nặng, hỏi có bỏ thuốc được không cho đỡ tốn. Cháu Ngân mang sổ đi bộ và vỉ thuốc. Huyết áp 126/74 mmHg, mạch 74 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà Sáu bị giữ lại bệnh viện chụp mạch dù chân đã hết nặng và đi trong chợ không phải dừng. Khi điều trị nội khoa tối ưu gồm tập vận động đã đáp ứng, tái thông không được khuyến cáo (ACC/AHA 2024 mục 9.1 KC3). Viện phí vượt xa số tiền bà mang, bà mất mấy buổi bán, thấy 'hết rồi mà còn bị giữ' nên mất niềm tin, dễ bỏ thuốc và bỏ tái khám.",
+    "chuyen_tuyen": "Bà Sáu được gửi lên tuyến trên bàn chuyện tái thông vì ABI còn thấp. Đã đáp ứng đủ với điều trị nội khoa và tập thì không có chỉ định tái thông (ACC/AHA 2024 mục 9.1 KC3; QĐ 2475/2022 mục 3.5.1). Bà ≥ 75 tuổi nên nguy cơ can thiệp cao hơn (ACC/AHA 2024 mục 4.3, Bảng 10); chuyến đi xa tốn tiền xe, nghỉ bán, trong khi đơn thuốc nền chưa được củng cố."
+   },
+   "loi_mo": "Chào bác sĩ. Tui đỡ hết rồi, đi chợ hổng còn phải ngồi nghỉ nữa. Bữa nay tui tới cho đủ hẹn thôi, chớ chắc cũng hết cần uống thuốc rồi há bác sĩ? Thuốc mắc lắm, tui tính để dành tiền.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "126/74",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "do_het",
+     "noi_dung": "Bà thấy chân hết nặng, đẩy xe hàng từ cổng chợ vào sạp không phải dừng, trọn buổi bán không 'cứng chân'. Bà cho là khỏi nên muốn bỏ thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ hoàn toàn triệu chứng, muốn bỏ thuốc"
+    },
+    {
+     "id": "di_bo",
+     "noi_dung": "Bà đi bộ theo sổ cháu ghi: 5 buổi mỗi tuần, mỗi buổi khoảng 30 phút ở sân chợ, chân nặng thì đứng nghỉ vài phút. Tuần đầu khó, từ tuần ba thấy đi xa hơn. Cháu Ngân đi cùng và nhắc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ chương trình đi bộ, cải thiện dần"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Atorvastatin uống đều buổi tối. Viên thuốc loãng máu buổi sáng bà uống cách ngày vì 'đỡ rồi, để dành cho dư'; vỉ 28 viên còn 19 viên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'uống thuốc đều không' thì đáp 'đều mà bác sĩ'. Chỉ thừa nhận khi bác sĩ hỏi còn bao nhiêu viên, hỏi cụ thể từng thuốc, hoặc cháu Ngân mang vỉ ra đếm.",
+     "k": 1,
+     "y": "Uống thuốc kháng tiểu cầu cách ngày"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Bà ngưng chai thuốc nhỏ mũi 3 ngày thì nghẹt quá, nhỏ lại 1 tuần rồi lại ngưng. Giờ còn nhỏ 1–2 lần ban đêm, ban ngày dùng nước muối, mũi thông khoảng 70%.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghẹt mũi hồi phục chậm, vẫn nhỏ thuốc co mạch ban đêm"
+    },
+    {
+     "id": "thuoc_lao",
+     "noi_dung": "Bà bớt nhai trầu thuốc lào còn khoảng 1 miếng mỗi ngày sau bữa trưa, chưa bỏ hẳn vì 'thèm'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'bỏ rồi chứ' thì đáp 'bớt nhiều rồi'. Chỉ nói số miếng khi hỏi mỗi ngày nhai mấy miếng.",
+     "k": 1,
+     "y": "Còn nhai thuốc lào, chưa bỏ hẳn"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không đau cơ, không nước tiểu sẫm màu, không phân đen, không chảy máu cam hay bầm mới, không chóng mặt. Chân trái không đau khi nằm, không vết thương; cháu xem chân mỗi tối không thấy chỗ thâm hay loét.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không tác dụng phụ thuốc, không dấu hiệu thiếu máu chi đe dọa"
+    },
+    {
+     "id": "ngan_sach",
+     "noi_dung": "Hôm nay bà mang 250 nghìn; tiền thuốc tháng này đã lấy ra. Bà muốn biết xét nghiệm nào cần làm hôm nay, cái nào để kỳ sau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngân sách 250 nghìn"
+    }
+   ],
+   "kham": {
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn hai bên bắt rõ. Mạch khoeo trái vẫn không bắt được, phải yếu. Mạch mu chân và chày sau trái không bắt được, phải yếu: như lượt 1, bệnh động mạch còn nguyên dù triệu chứng đỡ.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Bàn chân trái còn hơi lạnh hơn phải, da còn bóng, lông thưa, đổ đầy mao mạch ngón chân trái 3,5 giây. Không phù, không loét, không hoại tử, kẽ ngón khô.",
+     "k": 1,
+     "hien": "Không phù hai chân. Không vết thương hở ở bàn chân, kẽ ngón khô."
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi liên tục ở hành lang 6 phút được khoảng 330 m, không phải dừng, đi hơi chậm; quay người vững, không cần gậy.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol toàn phần 4,0; LDL-C 1,7; HDL-C 1,3; triglycerid 1,6 mmol/L (LDL-C giảm 54% so với 3,7).",
+     "ab": 1,
+     "n": "Đo lại 4–12 tuần sau khởi statin rồi mỗi 6–12 tháng, không cần nhịn ăn trong đa số trường hợp (ACC/AHA 2026 mục 3.5 KC1). LDL-C 1,7 mmol/L giảm 54%: đạt giảm ≥ 50% và dưới 1,8 mmol/L theo ACC/AHA 2026 mục 4.2.6 KC1 và 'giảm ít nhất một nửa' của QĐ 2475/2022 mục 3.2.2, nhưng chưa dưới 1,4 mmol/L theo ESC 2024 Bảng 9. Xét nghiệm duy nhất đổi hướng xử trí hôm nay."
+    },
+    "abi": {
+     "v": "a",
+     "r": "ABI phải 0,79 (huyết áp tâm thu cổ chân cao nhất 99 mmHg; cánh tay cao hơn 126 mmHg). ABI trái 0,56 (70/126).",
+     "ab": 1,
+     "n": "ABI gần như không đổi (lượt 1: 0,77 và 0,52): triệu chứng đỡ nhờ thuốc và tập, bệnh động mạch vẫn còn. Đo lại không đổi xử trí; theo dõi ABI định kỳ chỉ nêu cho người sau tái thông (ACC/AHA 2024 mục 12 KC5–KC8). Chỉ để chứng minh cho bà 'đỡ không phải hết bệnh' (60 nghìn), không bắt buộc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh động mạch chi dưới mạn tính, triệu chứng đỡ hoàn toàn sau 4 tuần thuốc và tập đi bộ, ABI trái 0,56, phải 0,79 gần như không đổi; chưa thiếu máu chi đe dọa; LDL-C 1,7 mmol/L sau statin",
+     "ok": 1,
+     "n": "Triệu chứng đỡ không có nghĩa bệnh khỏi: mạch khoeo, mu chân trái vẫn mất, ABI không đổi. Bệnh mạn cần dùng thuốc dài hạn để giảm MACE và MALE (ACC/AHA 2024 mục 12 KC4, COR 1, A)."
+    },
+    {
+     "t": "Viêm mũi do thuốc co mạch đang hồi phục chậm",
+     "ok": 1,
+     "n": "Ngưng thuốc co mạch làm nghẹt mũi nặng hơn tạm thời (EPOS 2020 mục 6.1.10); bà ngưng rồi nhỏ lại nên hồi phục chậm. Khám mũi đã đỡ phù."
+    },
+    {
+     "t": "Đã khỏi bệnh động mạch, có thể ngưng thuốc",
+     "n": "ABI không đổi, mạch vẫn mất; thuốc dùng dài hạn để phòng nhồi máu cơ tim, đột quỵ và biến cố chi, không chỉ giảm triệu chứng (ACC/AHA 2024 mục 12 KC4; QĐ 2475/2022 mục 3.1)."
+    },
+    {
+     "t": "Thiếu máu chi đe dọa, huyết khối mới hoặc tác dụng phụ thuốc",
+     "n": "Không đau khi nghỉ, không vết thương, không sưng chân hay đau bắp (ACC/AHA 2024 mục 2.1, Bảng 4); không đau cơ, không chảy máu hay phân đen."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích 'đỡ không phải là hết bệnh': mạch vẫn mất, ABI vẫn thấp; thuốc và tập phải tiếp tục dài hạn; theo dõi bằng quãng đường đi không dừng, vết thương, mạch",
+     "v": "c",
+     "n": "Theo dõi dọc: triệu chứng, chức năng đi bộ, mạch, bàn chân, kiểm soát yếu tố nguy cơ (ACC/AHA 2024 mục 12 KC1, KC3); dùng thuốc dài hạn (mục 12 KC4, COR 1, A). Chức năng đánh giá bằng hỏi quãng đường hoặc nghiệm pháp đi 6 phút (mục 12 KC3, giải thích)."
+    },
+    {
+     "t": "Ngưng statin và thuốc kháng tiểu cầu vì 'đã hết triệu chứng'",
+     "v": "w",
+     "n": "Thuốc nền dùng dài hạn để phòng MACE và MALE (ACC/AHA 2024 mục 12 KC4, COR 1, A; QĐ 2475/2022 mục 3.1: statin, thuốc chống kết tập tiểu cầu giảm tử vong, nhồi máu cơ tim, đột quỵ)."
+    },
+    {
+     "t": "Giữ atorvastatin 40 mg (LDL-C 1,7 mmol/L, giảm 54%) và đo lại lipid sau 6–12 tháng; hoặc tăng lên 80 mg hay thêm ezetimibe 10 mg để chạm dưới 1,4 mmol/L rồi đo lại sau 4–12 tuần",
+     "v": "c",
+     "n": "Đích LDL-C ở bệnh động mạch chi dưới: dưới 1,4 mmol/L và giảm ≥ 50% hoặc ít nhất giảm một nửa (QĐ 2475/2022 mục 3.2.2; ESC 2024 Bảng 9, I A) hoặc dưới 1,8 mmol/L và giảm ≥ 50% (ACC/AHA 2026 mục 4.2.6 KC1; dưới 1,4 nếu nguy cơ rất cao, KC4). Bà đạt theo ACC/AHA 2026 và QĐ 2475, chưa đạt theo ESC 2024. Nếu chưa đạt đích thì phối hợp statin với ezetimibe (ESC 2024 Bảng 9, I B; ACC/AHA 2026 mục 4.2.6 KC2–KC3). Đo lipid mỗi 6–12 tháng (ACC/AHA 2026 mục 3.5 KC1). Cả hai cách đều chấp nhận (theo mục LDL-C của MT-1222)."
+    },
+    {
+     "t": "Thuốc chống kết tập tiểu cầu đơn uống đều mỗi ngày (clopidogrel 75 mg hoặc aspirin 75–100 mg); nếu giá là rào cản thì dùng aspirin",
+     "v": "c",
+     "n": "ACC/AHA 2024 mục 5.1 KC2–KC3; ESC 2024 Bảng khuyến cáo 14 (aspirin 75–160 mg hoặc clopidogrel 75 mg, I A). Số liều tối thiểu để có hiệu quả khi uống cách ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục chương trình đi bộ có cấu trúc, tăng dần thời gian và tốc độ, ghi sổ; đánh giá lại sau mốc 12 tuần",
+     "v": "c",
+     "n": "QĐ 2475/2022 mục 3.4.1 (30–45 phút mỗi ngày, ≥ 3 lần/tuần, ≥ 12 tuần, rồi đánh giá lại và tiếp tục); ACC/AHA 2024 mục 6 KC2; ESC 2024 Bảng khuyến cáo 13 (tập tại nhà có theo dõi qua sổ, IIa A) và Bảng 7 (aerobic cường độ thấp–vừa, I A)."
+    },
+    {
+     "t": "Bỏ hẳn nhai trầu thuốc lào; hỏi lại mỗi lần khám, đề nghị hỗ trợ",
+     "v": "c",
+     "n": "ACC/AHA 2024 mục 5.4 KC1–KC2; QĐ 2475/2022 mục 3.2.1; ESC 2024 Bảng khuyến cáo 7 (I, A). Liều thuốc hỗ trợ cai nhai thuốc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nghẹt mũi: giữ ngưng thuốc nhỏ mũi co mạch, rửa mũi nước muối, chịu vài đêm đầu không nhỏ lại",
+     "v": "c",
+     "n": "EPOS 2020 mục 6.1.10; ARIA-EAACI 2024–2025 (không dùng quá 5 ngày, người cao tuổi nên tránh); QĐ 5643/2015 mục 4.1. Thời gian hồi phục sau ngưng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu đến ngay (đau bàn chân khi nằm, vết thương không lành, ngón tím đen, chân lạnh tái đột ngột); hẹn tái khám sau 3 tháng",
+     "v": "c",
+     "n": "ACC/AHA 2024 mục 2.1, Bảng 4; QĐ 2475/2022 Tắc động mạch chi dưới cấp mục 3.1. Mốc 3 tháng: sau ít nhất 12 tuần tập rồi đánh giá lại (QĐ 2475/2022 mục 3.4.1); khoảng cách tái khám khi ổn định: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chụp mạch hoặc chuyển tuyến tái thông 'cho chắc' vì ABI còn thấp",
+     "v": "w",
+     "n": "Đáp ứng đủ với điều trị nội khoa và tập thì tái thông không được khuyến cáo (ACC/AHA 2024 mục 9.1 KC3, COR 3: Không có lợi ích); tránh xét nghiệm không đổi kế hoạch điều trị (ACC/AHA 2024 mục 3, đoạn mở đầu)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh động mạch chi dưới mạn tính, triệu chứng gắng sức đỡ hoàn toàn sau 4 tuần thuốc và đi bộ có cấu trúc; ABI trái 0,56, phải 0,79 gần như không đổi",
+     "Chưa thiếu máu chi đe dọa; không phải huyết khối tĩnh mạch sâu hay hẹp ống sống",
+     "LDL-C 1,7 mmol/L sau statin (giảm 54%); còn nhai thuốc lào khoảng 1 miếng/ngày; kháng tiểu cầu uống chưa đều",
+     "Viêm mũi do thuốc co mạch đang hồi phục chậm (còn nhỏ 1–2 lần ban đêm)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự đúng: hỏi chức năng cụ thể (quãng đường, có dừng không, đi bộ theo sổ ra sao) thay vì nghe 'đỡ hết rồi'; hỏi thuốc từng loại, đếm vỉ; hỏi tác dụng phụ; khám mạch và bàn chân; nghiệm pháp đi 6 phút; rồi mới quyết định thuốc và xét nghiệm (ACC/AHA 2024 mục 12 KC1, KC3).",
+     "Tiêu chí 'đỡ' đáng tin: quãng đường đi không dừng tăng có ghi sổ, không vết thương, mạch không xấu đi. Nhưng đỡ không phải khỏi: mạch khoeo, mu chân trái vẫn mất, ABI gần như không đổi (0,52 lên 0,56; 0,77 lên 0,79). Người bệnh cũng có thể thấy đỡ vì tự giảm hoạt động dưới ngưỡng triệu chứng (ACC/AHA 2024 Bảng 4); ở bà là nhờ tập và thuốc.",
+     "Không ngưng thuốc: bệnh mạn, statin và kháng tiểu cầu dùng lâu dài để phòng MACE và MALE (ACC/AHA 2024 mục 12 KC4; QĐ 2475/2022 mục 3.1).",
+     "Xét nghiệm hôm nay: chỉ mỡ máu (120 nghìn) vì là mốc 4–12 tuần sau khởi statin và đổi được liều (ACC/AHA 2026 mục 3.5 KC1). ABI lặp lại, UACR, D-dimer không đổi xử trí nên hoãn hoặc bỏ. Khi nào cần hình ảnh học dù đã đỡ: triệu chứng xấu đi, đau khi nghỉ, vết thương, hoặc hạn chế chức năng nặng dù điều trị tối ưu thì mới tính tái thông (ACC/AHA 2024 mục 9.1 KC2). Tần suất theo dõi ABI khi chưa tái thông: không có trong tài liệu đã tải.",
+     "Khỏi chậm hơn dự kiến: chân đỡ nhanh hơn bà tưởng nhưng các mốc khác chậm: nghẹt mũi chưa dứt vì bà nhỏ lại; LDL-C chưa dưới 1,4 mmol/L; chưa bỏ hẳn thuốc lào; quãng đi liên tục chưa tới 400 m. Quỹ đạo bình thường: cải thiện đi bộ dần trong 12 tuần tập (QĐ 2475/2022 mục 3.4.1); cần lo nếu quãng đường xấu đi, đau khi nghỉ hoặc có vết thương."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ nguyên nền thuốc và tập: tuân thủ quan trọng hơn chọn thuốc. Kháng tiểu cầu uống mỗi ngày; nếu giá là rào cản thì aspirin 75–100 mg vẫn mức I (ESC 2024 Bảng 14; ACC/AHA 2024 mục 5.1 KC3).",
+     "LDL-C ghi cả hai cách (mục LDL-C của MT-1222): đạt theo ACC/AHA 2026 mục 4.2.6 KC1 (dưới 1,8 mmol/L, ≥ 50%) và QĐ 2475/2022 mục 3.2.2 (giảm một nửa); chưa dưới 1,4 mmol/L theo ESC 2024 Bảng 9. Giữ atorvastatin 40 mg rồi đo lại 6–12 tháng, hoặc nâng 80 mg, hoặc thêm ezetimibe đều chấp nhận.",
+     "Không chuyển tuyến, không nhập viện: không thiếu máu chi đe dọa, đã đáp ứng điều trị nội khoa nên không có chỉ định tái thông (ACC/AHA 2024 mục 9.1 KC3).",
+     "Nghẹt mũi: vẫn ngưng thuốc co mạch, rửa nước muối; nhỏ lại sẽ kéo dài viêm mũi do thuốc (EPOS 2020 mục 6.1.10).",
+     "Hẹn 3 tháng để đánh giá lại sau 12 tuần tập (QĐ 2475/2022 mục 3.4.1); khi ổn định đo mỡ máu 6–12 tháng/lần (ACC/AHA 2026 mục 3.5 KC1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, cùng giờ mỗi ngày",
+      "so_ngay": "Dùng lâu dài; đo lipid sau 6–12 tháng (4–12 tuần nếu đổi liều)",
+      "ghi_chu": "Giữ liều đang dùng (QĐ 2475/2022 mục 3.2.2: 40–80 mg). Có thể nâng 80 mg hoặc thêm ezetimibe 10 mg nếu chọn đích dưới 1,4 mmol/L (ESC 2024 Bảng 9; ACC/AHA 2026 mục 3.5 KC1 về thời điểm đo)."
+     },
+     {
+      "thuoc": "Clopidogrel (hoặc aspirin nếu giá là rào cản)",
+      "ham_luong": "Clopidogrel 75 mg; aspirin 75–100 mg",
+      "lieu": "1 viên × 1 lần/ngày, mỗi ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng giờ mỗi ngày",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "ACC/AHA 2024 mục 5.1 KC2–KC3; ESC 2024 Bảng 14 (I A). Dặn không uống cách ngày; đã dùng 4 tuần không chảy máu bất thường."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% (nước muối sinh lý)",
+      "ham_luong": "Chai rửa hoặc nhỏ mũi 0,9%",
+      "lieu": "Rửa mũi khi nghẹt, thay hẳn thuốc co mạch",
+      "duong": "Rửa hoặc nhỏ mũi",
+      "thoi_diem": "Khi nghẹt mũi, nhất là ban đêm",
+      "so_ngay": "Đến khi mũi thông ổn định",
+      "ghi_chu": "QĐ 5643/2015 (Ngạt mũi, mục 4.1). Số lần mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Chân đỡ là tin tốt, nhưng bệnh động mạch chân vẫn còn (mạch vẫn mất, ABI chỉ nhích chút ít). Thuốc phải uống lâu dài để phòng nhồi máu cơ tim, đột quỵ và hỏng chân; bỏ thuốc là bệnh quay lại (ACC/AHA 2024 mục 12 KC4).",
+     "Uống thuốc loãng máu mỗi sáng, không uống cách ngày; mắc quá thì báo bác sĩ đổi sang aspirin rẻ hơn, đừng tự giảm liều. Atorvastatin buổi tối mỗi ngày.",
+     "Tiếp tục đi bộ theo sổ, tăng dần thời gian và tốc độ, ít nhất 12 tuần rồi giữ thói quen lâu dài (QĐ 2475/2022 mục 3.4.1). Mục tiêu: đi chợ trọn buổi không phải dừng.",
+     "Ngưng hẳn chai thuốc nhỏ mũi, chịu vài đêm nghẹt, dùng nước muối (EPOS 2020 mục 6.1.10). Bỏ hẳn miếng trầu thuốc lào cuối cùng (ACC/AHA 2024 mục 5.4 KC1–KC2).",
+     "Cháu Ngân xem chân mỗi tối. Đến ngay khi đau bàn chân lúc nằm, vết thương không lành, ngón chân tím đen, chân lạnh tái hoặc tê liệt đột ngột (ACC/AHA 2024 Bảng 4; QĐ 2475/2022 Tắc động mạch chi dưới cấp mục 3.1).",
+     "Tái khám sau 3 tháng với sổ đi bộ và vỉ thuốc; mùa cúm tiêm một mũi mỗi năm (ACC/AHA 2024 mục 5.6 KC1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Sáu đồng ý bỏ chai thuốc nhỏ mũi, uống atorvastatin và thuốc kháng tiểu cầu, giảm dần nhai thuốc lào và đi bộ theo sổ cùng cháu Ngân. Sau 4 tuần chân hết nặng, bà tưởng khỏi và muốn bỏ thuốc; được giải thích bằng chính số ABI không đổi và mạch vẫn mất, bà tiếp tục thuốc và chuyển sang aspirin hằng ngày khi thấy thuốc mắc. Khỏi chậm hơn dự kiến ở các mốc khác: nghẹt mũi mất khoảng 6 tuần mới thôi vì bà nhỏ lại, LDL-C chạm dưới 1,4 mmol/L ở tháng thứ 3 sau khi thêm ezetimibe, quãng đi chợ liên tục đạt khoảng 400 m sau 14 tuần thay vì 12. Không thiếu máu chi đe dọa, không chảy máu. Chưa cần tái thông (ACC/AHA 2024 mục 9.1 KC3).",
+ "nhieu": [
+  "Không đủ tiền xét nghiệm: bà mang 300 nghìn (lượt 2: 250 nghìn) và hỏi giá từng xét nghiệm; ABI (60 nghìn) là xét nghiệm duy nhất đổi chẩn đoán, rồi đường huyết, creatinin, mỡ máu; D-dimer 250 nghìn, MRI cột sống 2,5 triệu phải bỏ.",
+  "Lý do thật là tái khám theo hẹn cho cái mũi; chân chỉ lộ khi hỏi theo chức năng. Hỏi chung 'thuốc gì' bà đáp 'không uống thuốc gì', chỉ nói chai nhỏ mũi khi hỏi thuốc nhỏ; hỏi 'hút thuốc' bà đáp 'không hút', chỉ kể thuốc lào khi hỏi nhai trầu.",
+  "Chuyến xe 6 tiếng gây nhiễu sang huyết khối tĩnh mạch sâu; mốc thời gian (nửa năm trước đã mỏi), hai bắp chân bằng nhau và mạch khoeo mất phá nhiễu (Wells 2003 Bảng 1)."
+ ],
+ "bai_hoc_bien": [
+  "Người ≥ 75 tuổi không điển hình: nặng, tê chân trái, nghỉ 10–15 phút, không đau bắp chân vẫn là bệnh động mạch chi dưới (ACC/AHA 2024 mục 2.2, Bảng 4, Bảng 6). Đừng dừng ở 'tuổi già', 'ngồi xe lâu' hay 'thoái hóa'.",
+  "Đến vì lý do khác (hẹn mũi): hỏi mở rồi hỏi theo chức năng; hỏi thuốc nhỏ, thuốc dùng ngoài; hỏi trầu thuốc lào, không chỉ 'hút thuốc'. Thuốc nhỏ mũi co mạch kéo dài gây viêm mũi do thuốc: ngưng, nước muối.",
+  "Ngân sách hẹp: chọn xét nghiệm đổi quyết định (ABI) và rẻ (đường huyết), hoãn cái không đổi xử trí (D-dimer, Lp(a), UACR); không có siêu âm thì dùng khám mạch, ABI, Wells và D-dimer khi cần.",
+  "Đỡ không phải khỏi: triệu chứng hết, mạch vẫn mất, ABI không đổi; không ngưng thuốc nền; không tái thông khi đã đáp ứng điều trị nội khoa (ACC/AHA 2024 mục 12 KC4, mục 9.1 KC3). Khỏi chậm hơn dự kiến ở mũi, LDL-C, quãng đi liên tục."
+ ],
+ "diem_nho": [
+  "ABI ≤ 0,90 chẩn đoán (ACC/AHA 2024 mục 3.1 KC2; QĐ 2475/2022 mục 2.2.1: < 0,9); đo được bằng máy huyết áp và Doppler cầm tay; ABI > 1,40: đo TBI (ACC/AHA 2024 mục 3.1 KC5).",
+  "Nền điều trị: bỏ mọi dạng thuốc lá (cả thuốc lào, nhai thuốc), statin cường độ cao bất kể LDL-C nền, kháng tiểu cầu đơn, tập đi bộ có cấu trúc ≥ 12 tuần, chăm sóc chân (QĐ 2475/2022 mục 3.2–3.4; ACC/AHA 2024 mục 5, 6).",
+  "Theo dõi: đo lipid 4–12 tuần sau khởi statin rồi mỗi 6–12 tháng (ACC/AHA 2026 mục 3.5 KC1); dùng thuốc dài hạn (ACC/AHA 2024 mục 12 KC4); tái thông chỉ khi đáp ứng kém điều trị nội khoa và tập (ACC/AHA 2024 mục 9.1 KC2–KC3)."
+ ],
+ "nguon": [
+  "BYT – QĐ 2475/QĐ-BYT 2022, Hướng dẫn chẩn đoán và điều trị bệnh động mạch ngoại biên (kho tltk-10000-ca) – Bệnh động mạch chi dưới mạn tính mục 1, 2.1.1–2.1.3, 2.2.1, 3.1, 3.2.1–3.2.4, 3.3, 3.4.1–3.4.2, 3.5.1; Tắc động mạch chi dưới cấp mục 3.1.",
+  "2024 ACC/AHA Guideline for the Management of Lower Extremity PAD (TL-0302) – mục 2.1, 2.2, Bảng 4, 6, 7; 3; 3.1 KC1–KC6; 4.3 KC1, Bảng 10; 5.1 KC1–KC4, KC10, KC13; 5.2 KC1; 5.4; 5.6 KC1; 5.7 KC1; 5.8; 6 KC2, Bảng 14; 9.1 KC2–KC3; 12 KC1, KC3–KC8.",
+  "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases (TL-0058) – mục 5.1, 5.3, Bảng khuyến cáo 2, 7, 9, 12, 13, 14.",
+  "2026 ACC/AHA Guideline on the Management of Dyslipidemia (TL-0292) – mục 3.5 KC1; 4.2.6 KC1–KC4; 4.2.8.3 KC1. 2019 ESC/EAS dyslipidaemias (TL-0320) – phần khoảng trống bằng chứng ở người ≥ 75 tuổi.",
+  "2026 ESC Guidelines for cardiovascular disease and chronic kidney disease (TL-0293) – mục 3.3, Bảng khuyến cáo 3. ASH 2018 VTE diagnosis (TL-0092) – KC 5a. Wells PS et al., N Engl J Med 2003 (TL-0114) – Bảng 1.",
+  "EPOS 2020 (TL-0087) – mục 6.1.10; ARIA-EAACI 2024–2025 (TL-0546); BYT – QĐ 5643/2015 (kho tltk-10000-ca) – Ngạt mũi mục 4.1, Viêm mũi xoang cấp mục 4.2.1; 2025 AHA/ACC Hypertension (TL-0297) – Bảng 11."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-18 · viết: Sonnet. Tài liệu đã đọc: QĐ 2475/2022 (mục 1, 2.1–2.2, 3.1–3.5); ACC/AHA 2024 PAD (TL-0302) mục 2.2, Bảng 4, 6, 7, 3.1, 4.3, 5.1–5.8, 6, 9.1, 12; ESC 2024 PAD (TL-0058) mục 5.1, 5.3, Bảng 2, 7, 9, 12, 13, 14; ACC/AHA 2026 dyslipidemia (TL-0292) mục 3.5, 4.2.6, 4.2.8.3; ESC 2026 CVD–CKD (TL-0293) mục 3.3; ASH 2018 (TL-0092) KC 5a; Wells 2003 (TL-0114); EPOS 2020 6.1.10; ARIA-EAACI 2024–2025; QĐ 5643/2015 Ngạt mũi.",
+  "Thiếu tài liệu: liều thuốc hỗ trợ cai nhai thuốc lào; cách ngưng thuốc nhỏ mũi co mạch và thời gian hồi phục; tác động của thuốc co mạch nhỏ mũi lên tưới máu chi; men gan/CK nền trước statin; mốc tái khám 4 tuần và 3 tháng; số liều tối thiểu của kháng tiểu cầu để có hiệu quả; ngưỡng D-dimer theo tuổi cho huyết khối tĩnh mạch sâu; giá thuốc (giá xét nghiệm lấy từ danh mục app).",
+  "Mâu thuẫn không mới: rivaroxaban + aspirin (mục MT-1220), kháng tiểu cầu kép lâu dài và đích LDL-C (mục MT-1222), thuốc nhỏ mũi co mạch ở người cao tuổi (ghi nhận trong sổ); ghi cả hai cách như các mục đó.",
+  "Không dùng ảnh da: không có dấu hiệu da then chốt. Không đề xuất mục danh mục mới."
+ ]
+}

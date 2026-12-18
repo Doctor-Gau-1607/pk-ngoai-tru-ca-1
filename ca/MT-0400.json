@@ -1,0 +1,604 @@
+{
+ "ma_ca": "MT-0400",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_dtd_tip2_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Đái tháo đường type 2 (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "ĐTĐ type 1/LADA",
+   "ĐTĐ thứ phát"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Khởi phát âm thầm, từ từ",
+  "thuoc_dang_dung": "Tự mua amoxicillin",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe"
+ },
+ "benh_nhan": {
+  "ten": "Trần Thị Bảy",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Buôn bán nhỏ (bán tạp hóa, bánh kẹo ở chợ)",
+  "can_nang": 60,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bà'. Bà tự xưng 'tôi' hoặc 'bà', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Bán hàng ở chợ hơn 50 năm, nhanh nhẹn, nói nhanh, tự ái, hay nói 'tôi khỏe lắm'. Sợ mất chỗ bán nên sợ bác sĩ ghi bệnh vào giấy. Hiểu biết y khoa ít: gọi metformin là 'viên đường nhỏ', glibenclamid là 'viên đường to', đo đường huyết là 'thử đường'.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi chung ('có mệt, run, chóng mặt, tê, đau không') thì gạt 'không, tôi khỏe lắm'. Chỉ nói thật khi được hỏi cụ thể (đêm có tỉnh giấc vì đói, run, ra mồ hôi, phải ăn gì mới hết; chân có vết gì không; thuốc mua ngoài, thuốc kháng sinh) hoặc hỏi theo chức năng (buổi sáng có phải ăn gì mới bán hàng được không, đi vệ sinh ban đêm có phải vịn không).",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d4a584",
+   "toc": "#d9d6d2",
+   "kieuToc": "bui",
+   "ao": "#8a6b7a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Xin giấy chứng nhận sức khỏe",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy chụp CT."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 78 tuổi, buôn bán nhỏ ở chợ (bán tạp hóa, bánh kẹo), đến xin giấy chứng nhận sức khỏe. Bà nói sáng nay chưa ăn gì. Sinh hiệu lúc tiếp đón: HA 126/72 mmHg, mạch 88 l/p, nhiệt độ 36,6 °C, SpO₂ 97%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Bảy, 78 tuổi, được cho về sau khi uống đường và nhận 'giấy sức khỏe bình thường', vẫn đứng bán 10 tiếng với ổ loét ở gan bàn chân. Nhiễm trùng ở bàn chân mất cảm giác tiến nhanh, thường không có dấu hiệu tương xứng, và là nguyên nhân cuối cùng dẫn tới cắt cụt (ADA 2026 mục 12, tr. S268); ADA yêu cầu chuyển khẩn ổ loét hở (tr. S270). Bà còn tiếp tục glibenclamid nên lại hạ glucose và ngã, có thể nặng hơn lần trước (ADA 2026 mục 6: hạ glucose gây ngã, tai nạn, vào cấp cứu).",
+    "nhap_vien": "Bà Bảy được nhập viện nội trú để theo dõi hạ glucose và ổ loét, dù bà tỉnh, uống được, glucose lên 5,7 mmol/L sau 15 g đường và ổ loét độ 1 chưa nhiễm trùng (QĐ 5481 Phần 6 mục 1c; IWGDF/IDSA 2023 Bảng 1). Nằm viện mất ngày bán hàng, tốn tiền và không thêm lợi ích so với chuyển nhanh tới đội chân và đổi thuốc ngay hôm nay; tiêu chuẩn nhập viện cho loét chưa nhiễm trùng không có trong tài liệu đã tải. Nguy cơ lớn là nằm viện mà vẫn dùng lại glibenclamid theo toa cũ.",
+    "cap_cuu": "Bà Bảy bị gọi xe cấp cứu vì 'hạ đường huyết', trong khi bà tỉnh táo, uống được, glucose 3,4 mmol/L là mức 1 (QĐ 5481 Phần 6 mục 2) và chỉ cần 15–20 g glucose uống rồi đo lại sau 15 phút (mục 1c). Chuyến cấp cứu làm bà tốn kém, hoảng sợ và mất hết niềm tin vào việc đi khám; còn ổ loét và việc ngưng glibenclamid vẫn chưa được xử trí đúng cách."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi đi xin cái giấy sức khỏe thôi, tôi khỏe lắm, không bệnh gì hết. Sáng giờ tôi chưa ăn gì vì nghe nói đi khám phải nhịn đói.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "126/72",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến xin giấy chứng nhận sức khỏe. Ban quản lý chợ đòi giấy mới mới cho ký lại chỗ ngồi bán. Sáng nay chưa ăn gì vì nghe nói đi khám sức khỏe phải nhịn đói, nhưng vẫn uống thuốc tiểu đường như mọi ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám; uống thuốc đường khi chưa ăn"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Bà sợ nếu bác sĩ ghi bệnh vào giấy thì ban quản lý chợ không cho bán nữa; bán hàng là nguồn sống duy nhất, con gái không nuôi nổi bà. Vì thế bà khẳng định 'không có bệnh gì'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi giấy này dùng làm gì, điều gì làm bà lo nhất, hoặc vì sao bà muốn nói mình không có bệnh.",
+     "k": 1,
+     "y": "Động cơ thật: sợ mất chỗ bán nếu giấy ghi bệnh"
+    },
+    {
+     "id": "tien_su_dtd",
+     "noi_dung": "Đái tháo đường 14 năm, phát hiện năm 64 tuổi khi đi khám vì khát nhiều. Chưa bao giờ tiêm insulin, chưa từng nhập viện vì đường huyết, không bị ngất hay nôn nhiều do đường cao. Không có bệnh tự miễn khác, không dùng corticoid, không bệnh tụy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử ĐTĐ: tuổi khởi phát, không cần insulin, không ceton (loại trừ típ 1/LADA, thứ phát)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống metformin 850 mg (viên đường nhỏ) 2 lần/ngày sau ăn và glibenclamid 5 mg (viên đường to) 2 lần/ngày, sáng và chiều, trước ăn. Trạm y tế kê đã nhiều năm, sổ ghi đủ liều; tháng nào cũng lấy đủ thuốc. Không dùng thuốc nào khác theo toa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: metformin + glibenclamid"
+    },
+    {
+     "id": "amox",
+     "noi_dung": "Sáu hôm nay tự mua amoxicillin 500 mg ở nhà thuốc, mỗi ngày 3 viên, để 'tiêu viêm' cái mụn ở bàn chân phải. Chưa bị dị ứng thuốc bao giờ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'thuốc đang uống' thì chỉ kể thuốc đường. Chỉ nói amoxicillin khi bác sĩ hỏi cụ thể thuốc mua ngoài, thuốc kháng sinh, thuốc tiêu viêm, hoặc đang trị gì ở chân.",
+     "k": 1,
+     "y": "Thuốc tự mua: kháng sinh cho vết ở chân"
+    },
+    {
+     "id": "ha_dd_dem",
+     "noi_dung": "Mấy tháng nay, mỗi tuần khoảng hai ba đêm bà tỉnh giấc lúc 2–3 giờ sáng, tay run, ướt đẫm mồ hôi, đói cồn cào; phải ra bếp ăn miếng bánh hoặc uống nước đường mới hết sau chừng nửa tiếng. Bà nghĩ 'già thì vậy' và chưa nói với ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có khó chịu gì không' thì nói 'không, tôi khỏe lắm'. Chỉ kể khi bác sĩ hỏi cụ thể đêm có tỉnh giấc, run, ra mồ hôi, đói, phải ăn gì để hết; hoặc hỏi theo chức năng 'buổi sáng bà có phải ăn gì rồi mới bán được hàng'.",
+     "k": 1,
+     "y": "Hạ glucose ban đêm tái diễn do glibenclamid"
+    },
+    {
+     "id": "nga",
+     "noi_dung": "Khoảng một tháng trước, đi vệ sinh lúc 3 giờ sáng bà choáng, ngã ngồi trong nhà tắm, bầm hông phải vài tuần, không gãy xương, không đi bệnh viện. Bà cho là trơn trượt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể có bị ngã trong năm qua, đi vệ sinh ban đêm có choáng không, hoặc hỏi có bầm tím chỗ nào.",
+     "k": 1,
+     "y": "Té ngã: hội chứng lão khoa, hậu quả của hạ glucose?"
+    },
+    {
+     "id": "chan",
+     "noi_dung": "Khoảng ba tuần trước đi đôi dép nhựa mới chật, mọc mụn nước dưới gốc ngón cái chân phải; bà lấy kim nặn, vỡ ra thành vết lõm. Không đau nên bà dán băng cá nhân và đứng bán như thường. Mấy hôm nay thấy vết hơi ướt nên mua amoxicillin.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có đau ở đâu không' thì nói 'không'. Chỉ kể khi bác sĩ hỏi cụ thể về bàn chân, vết trầy, vết loét, mụn nước, hoặc khi chuẩn bị khám chân.",
+     "k": 1,
+     "y": "Vết loét bàn chân 3 tuần, không đau"
+    },
+    {
+     "id": "te_chan",
+     "noi_dung": "Hai bàn chân tê bì như đi tất, không nóng rát, ba năm nay. Bà ít nhìn chân, ở nhà hay đi chân đất, ngày bán hàng đi dép nhựa mỏng, đứng 10 tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng thần kinh ngoại biên, thói quen chân"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Bữa ăn thất thường: sáng thường chỉ uống cà phê sữa lúc 6 giờ, trưa ăn muộn lúc 2 giờ chiều vì bận bán, tối ăn ít cơm và hay bỏ khi mệt. Thuốc vẫn uống đủ hai lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống thất thường (yếu tố nguy cơ hạ glucose)"
+    },
+    {
+     "id": "tu_do",
+     "noi_dung": "Có máy thử đường ở nhà nhưng hết que sáu tháng nay. Lần thử cuối lúc đói là 6,0 mmol/L. Tái khám trạm y tế gần nhất 8 tháng trước, bác sĩ nói đường tốt, giữ thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự theo dõi đường huyết, lần khám cuối"
+    },
+    {
+     "id": "tieu_dem",
+     "noi_dung": "Tiểu đêm hai ba lần vì chiều tối hay uống trà đặc, nước tiểu bình thường, không khát nhiều, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Tự làm mọi việc, tự đi chợ, tự uống thuốc bằng hộp chia ngày; nhớ rõ giá hàng và tiền nong. Ở với con gái, con đi làm cả ngày nên không ai nhắc ăn uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng, nhận thức, hỗ trợ xã hội"
+    },
+    {
+     "id": "khop",
+     "noi_dung": "Đau mỏi hai gối khi đi lâu, lên cầu thang chậm; không dùng thuốc giảm đau thường xuyên.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "mat",
+     "noi_dung": "Chữ nhỏ hơi mờ, đọc báo phải để xa; chưa khám mắt chuyên khoa bao giờ kể từ khi bị đái tháo đường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa khám mắt chuyên khoa"
+    },
+    {
+     "id": "tim_phoi",
+     "noi_dung": "Không đau ngực, không khó thở, không phù chân, không ho. Huyết áp chưa bao giờ cao. Không hút thuốc, không uống rượu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói nhanh. Da hơi nhợt, ẩm mồ hôi ở trán và lòng bàn tay; tay run nhẹ khi cầm bút. Cân nặng 60 kg, cao 152 cm, BMI 26,0. Không gai đen, không mất nước.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "HA nằm 124/70 mmHg; đứng 1 phút 118/68, đứng 3 phút 116/66 mmHg. Không chóng mặt khi đứng.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p, T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran. Nhịp thở 18 l/p.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 l/p, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không sờ thấy khối. Không bàng quang căng.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Hai bàn chân khô, nứt gót, móng dày vàng. Bàn chân phải: chai dày dưới đầu xương bàn chân I; ngay tại đó có ổ loét tròn 1,0 × 0,8 cm, sâu tới mô dưới da, không thấy gân hay xương; nền hồng có hạt, ít dịch trong; viền chai dày, màu trắng ngà. Không đỏ lan quanh ổ loét (dưới 0,5 cm), không sưng, không nóng, không mủ, không mùi. Que kim loại vô trùng thăm dò không chạm xương. Không phù hai cẳng chân. Chân ấm đều hai bên.",
+     "k": 1,
+     "hien": "Mặt gan bàn chân phải, ngay dưới gốc ngón cái, có một vết trợt lõm, quanh viền da dày. Chân trái da khô, nứt gót."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng. Sức cơ 5/5. Monofilament 10 g: không cảm nhận ở 6/10 điểm mỗi bàn chân; rung âm thoa 128 Hz mất ở mắt cá hai bên; phản xạ gân gót hai bên mất. Không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay rõ. Mạch mu chân hai bên yếu nhưng sờ được, mạch chày sau sờ được. Đổ đầy mao mạch ngón chân 2 giây. Không tái khi nâng chân, không tím khi buông thõng. Không âm thổi động mạch đùi.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Đục thủy tinh thể nhẹ hai mắt làm khó soi. Không thấy xuất huyết hay xuất tiết võng mạc rõ trong vùng soi được.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi chậm, bước ngắn, hơi loạng choạng khi quay người; đứng dậy khỏi ghế không cần vịn tay.",
+     "k": 0
+    },
+    "nhan_thuc_moca": {
+     "a": "MoCA 25/30; mất điểm ở trí nhớ trì hoãn và vẽ đồng hồ. Ngưỡng chuẩn của MoCA: không có trong tài liệu đã tải.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo, gấp hơi hạn chế, không sưng nóng, không tràn dịch. Cột sống không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "Lần 1 (lúc mới đến, 8 giờ 10, chưa ăn sáng, đã uống thuốc): 3,4 mmol/L (61 mg/dL). Nếu đã xử trí và đo lại sau 15 phút: 5,7 mmol/L.",
+     "n": "Hạ glucose mức 1: dưới 3,9 và từ 3,0 mmol/L trở lên (QĐ 5481 Phần 6 mục 2, tr. 40). Mọi người dùng sulfonylurea nên được hỏi và kiểm tra hạ glucose mỗi lần khám (QĐ 5481 Phần 6 mục 1a–b; ADA 2026 KC 6.10). Triệu chứng và thời điểm đo khớp với cơn đêm bà giấu."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose huyết tương 3,6 mmol/L (lấy cùng lúc đo mao mạch lần 1).",
+     "n": "Cho cùng kết luận với đo mao mạch; không cần chờ kết quả để xử trí hạ glucose."
+    },
+    "hba1c": {
+     "v": "e",
+     "r": "6,2% (44 mmol/mol)",
+     "n": "Thấp hơn mọi mục tiêu cho tuổi và tình trạng của bà (xem xu_tri): quá chặt, không phải thành tích. HbA1c làm mỗi 3 tháng khi đổi thuốc hoặc chưa đạt mục tiêu (QĐ 5481 Phần 3 Bảng 2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,0 mmol/L · Creatinin 80 µmol/L · eGFR 65 mL/ph/1,73m²",
+     "n": "Creatinin, eGFR ít nhất mỗi năm (QĐ 5481 Phần 3 Bảng 2; ADA 2026 KC 11.1a). Metformin dùng được khi eGFR ≥ 30, giảm liều khi 30–45 (QĐ 5481 PL01 mục 2; ADA 2026 mục 13): eGFR 65, giữ nguyên liều."
+    },
+    "uacr": {
+     "v": "u",
+     "r": "18 mg/g",
+     "n": "UACR và eGFR ít nhất mỗi năm ở mọi người ĐTĐ típ 2 (ADA 2026 KC 11.1a); dưới 30 mg/g: chưa có albumin niệu."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Glucose âm tính · Ceton âm tính · Protein âm tính · Bạch cầu âm tính",
+     "n": "Tổng phân tích nước tiểu mỗi lần khám (QĐ 5481 Phần 3 Bảng 2). Không ceton: phù hợp ĐTĐ típ 2."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 124 g/L · BC 7,1 G/L · TC 268 G/L",
+     "n": "Không bạch cầu tăng; Hb ổn nên HbA1c 6,2% đáng tin hơn. Mất máu gần đây, suy thận hay dùng erythropoietin có thể làm HbA1c kém tin cậy (ADA 2026 mục 13)."
+    },
+    "crp": {
+     "v": "u",
+     "r": "CRP 3 mg/L",
+     "n": "Không gợi ý nhiễm trùng. CRP, tốc độ lắng cao hỗ trợ viêm xương (IWGDF 2023 Practical mục 4.1.1); ở đây bình thường."
+    },
+    "mau_lang": {
+     "v": "u",
+     "r": "VS giờ đầu 22 mm",
+     "n": "Không gợi ý viêm xương (IWGDF 2023 Practical mục 4.1.1). Ngưỡng số của tốc độ lắng: không có trong tài liệu đã tải."
+    },
+    "abi": {
+     "v": "u",
+     "r": "ABI bên phải 1,02; bên trái 1,05",
+     "n": "ABI 0,9–1,3 ít nghĩ bệnh động mạch ngoại biên (IWGDF 2023 Practical mục 4.1.1). ABI có thể sai ở người ĐTĐ do mạch không nén được, nên bổ sung áp lực ngón chân (ADA 2026 tr. S269)."
+    },
+    "tbi": {
+     "v": "a",
+     "r": "TBI bên phải 0,78; bên trái 0,80",
+     "n": "TBI ≥ 0,70 ít nghĩ bệnh động mạch ngoại biên (IWGDF 2023 Practical mục 4.1.1). Làm hay không đều chấp nhận ở tuyến này."
+    },
+    "xq_khop": {
+     "v": "a",
+     "r": "X-quang bàn chân phải thẳng, nghiêng: không dấu hủy xương, không khí trong mô mềm, không dị vật. Không thấy bất thường khớp.",
+     "n": "IWGDF 2023 Practical mục 4.1.1: chụp X-quang khi ổ loét sâu hơn da, có khí hoặc dị vật. Ổ loét này chỉ tới mô dưới da nên chụp hay không đều chấp nhận. Không có CT; nghi viêm xương thì cần MRI ở tuyến trên (cùng mục)."
+    },
+    "b12": {
+     "v": "a",
+     "r": "Vitamin B12 huyết thanh 290 pmol/L (trong giới hạn bình thường của phòng xét nghiệm).",
+     "n": "Dùng metformin lâu và có bệnh thần kinh nên cân nhắc xét nghiệm B12 định kỳ (ADA 2026 mục 9, phần metformin). Tần suất: không có trong tài liệu đã tải."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 5,0 · LDL-C 2,9 · HDL-C 1,3 · TG 1,6 mmol/L",
+     "n": "Ở người > 75 tuổi chưa dùng statin, có thể cân nhắc statin sau khi thảo luận lợi hại (ADA 2026 KC 10.23). Không gấp hôm nay."
+    },
+    "gad_cpep": {
+     "n": "Không có chỉ định: khởi phát 64 tuổi, BMI 26,0, 14 năm không cần insulin, không ceton, không bệnh tự miễn (ADA 2026 KC 2.5 và các tiêu chí phân biệt típ 1; QĐ 5481 Phần 2 Bảng 1)."
+    },
+    "ct_bung": {
+     "n": "Cơ sở không có CT và không cần: không có triệu chứng bụng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái tháo đường típ 2 ở người rất cao tuổi, điều trị quá chặt bằng glibenclamid gây hạ glucose; kèm bệnh thần kinh ngoại biên mất cảm giác bảo vệ và loét bàn chân thần kinh chưa nhiễm trùng",
+     "ok": 1,
+     "n": "Phân loại típ 2 (ADA 2026 mục 2; QĐ 5481 Phần 2 Bảng 1). HbA1c 6,2% với glucose mao mạch 3,4 mmol/L và cơn đêm. Mất cảm giác bảo vệ cộng ổ loét 1,0 × 0,8 cm không nhiễm trùng (IWGDF/IDSA 2023 Bảng 1: độ 1)."
+    },
+    {
+     "t": "Đái tháo đường típ 1 hoặc LADA",
+     "n": "Khởi phát 64 tuổi, BMI 26,0, 14 năm kiểm soát bằng thuốc viên, không ceton, không bệnh tự miễn (ADA 2026 mục 2: tuổi, tự miễn, thể trạng, tiền sử, mục tiêu điều trị, bệnh kèm; QĐ 5481 Phần 2 Bảng 1). Không cần đo kháng thể."
+    },
+    {
+     "t": "Đái tháo đường thứ phát (bệnh tụy, bệnh nội tiết khác, thuốc)",
+     "n": "Không dùng corticoid, thiazide hay thuốc khác gây tăng đường huyết; không đau bụng, không bệnh tụy, không dấu Cushing hay to đầu chi (QĐ 5481 Phần 2 mục 2.4f–g)."
+    },
+    {
+     "t": "Nhiễm trùng bàn chân đái tháo đường",
+     "n": "Cần ≥ 2 dấu: sưng, đỏ quanh ổ 0,5–2 cm, đau, nóng, mủ (IWGDF/IDSA 2023 Bảng 1); bà không có dấu nào, CRP, tốc độ lắng, bạch cầu bình thường. Thần kinh có thể làm mờ dấu hiệu nên phải dặn tái đánh giá (IWGDF 2023 Practical mục 4.1.1)."
+    },
+    {
+     "t": "Viêm xương bàn chân",
+     "n": "Que thăm dò không chạm xương, X-quang không hủy xương, CRP và tốc độ lắng bình thường (IWGDF 2023 Practical mục 4.1.1). Nếu nghi cần MRI: cơ sở không có CT, MRI ở tuyến trên."
+    },
+    {
+     "t": "Bệnh động mạch ngoại biên làm loét thiếu máu",
+     "n": "Mạch mu chân sờ được, ABI 1,02–1,05, TBI 0,78–0,80, chân ấm (IWGDF 2023 Practical mục 4.1.1: ABI 0,9–1,3, TBI ≥ 0,70). Loét thần kinh."
+    },
+    {
+     "t": "Tăng glucose máu mất bù",
+     "n": "HbA1c 6,2%, glucose 3,4 mmol/L, không ceton niệu; tiểu đêm do trà chiều chứ không do đường cao."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xử trí hạ glucose ngay trước khi làm việc khác: cho uống 15–20 g glucose pha nước hoặc thức ăn có đường, đo lại glucose sau 15 phút; khi đã lên bình thường thì cho ăn nhẹ ngay",
+     "v": "c",
+     "n": "QĐ 5481 Phần 6 mục 1c (tr. 40): 15–20 g glucose, thử lại sau 15 phút, nếu còn thấp thì nhắc lại, về bình thường thì ăn nhẹ để tránh hạ lại. Mức 1 (tỉnh, uống được), không cần tiêm."
+    },
+    {
+     "t": "Ngưng glibenclamid hôm nay; thay bằng bỏ hẳn sulfonylurea (giữ metformin) hoặc đổi sang sulfonylurea tác dụng ngắn liều thấp (glipizid, gliclazid)",
+     "v": "c",
+     "n": "ADA 2026 KC 6.6, 13.14a: giảm hoặc đổi thuốc gây hạ glucose ở người nguy cơ cao; mục 13: glyburid (glibenclamid) nên tránh ở người cao tuổi, nếu dùng sulfonylurea thì chọn loại ngắn như glipizid. QĐ 5481 PL03 (tr. 73): glibenclamid chống chỉ định > 60 tuổi. AGS Beers 2023 Bảng 2: tránh sulfonylurea bậc 1–2, nếu dùng thì chọn loại ngắn. Hai cách cùng đúng (sổ mâu thuẫn, mục MT-0364)."
+    },
+    {
+     "t": "Giữ metformin 850 mg × 2 lần/ngày sau ăn, không tăng, không ngưng",
+     "v": "c",
+     "n": "eGFR 65: dùng được, giảm liều khi eGFR 30–45 (QĐ 5481 PL01 mục 2, tr. 59; ADA 2026 mục 13). Metformin ít hạ glucose, đơn giản (ADA 2026 mục 13, phần metformin)."
+    },
+    {
+     "t": "Đặt mục tiêu HbA1c: dưới 8,0% cho người nhiều bệnh, sức khỏe trung bình (HbA1c 6,2% không cần thêm thuốc); nếu coi bà là người khỏe thì dưới 7,5% (QĐ 5481) hoặc dưới 7,0–7,5% (ADA 2026)",
+     "v": "c",
+     "n": "QĐ 5481 Phần 4 Bảng 5 (tr. 19): < 8,0% nhiều bệnh sức khỏe trung bình, < 7,5% mạnh khỏe. ADA 2026 Bảng 13.2, KC 13.7a–b: < 7,0–7,5% (khỏe) và < 8,0% (phức tạp/trung bình, trong đó có ngã là bệnh kèm); mục tiêu thấp hơn chỉ khi không hạ glucose tái diễn hay nặng (Bảng 13.2 chú thích *). Cùng hướng, khác ngưỡng nhóm khỏe (mục MT-0335)."
+    },
+    {
+     "t": "Tháo băng cá nhân, rửa ổ loét bằng nước muối sinh lý, không ngâm; băng gạc không dính giữ ẩm; không tự nặn, không tự cạo chai",
+     "v": "c",
+     "n": "Rửa, không ngâm (IWGDF 2023 Practical mục 4.2.3B); băng giữ ẩm, kiểm soát dịch. Cắt lọc chai do người được huấn luyện (IWGDF 2023 Practical mục 4.2.3B; mục MT-1061). Dung dịch rửa, số lần thay băng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm tải áp lực lên ổ loét: ngưng đứng bán cả ngày, đi giày hay dép rộng mềm, không đi chân đất; thiết bị giảm tải (bó bột tiếp xúc toàn bộ hoặc giày đi bộ) do tuyến trên lắp",
+     "v": "c",
+     "n": "Giảm tải là nền tảng điều trị loét thần kinh gan chân; thiết bị ưu tiên là bó bột tiếp xúc toàn bộ hoặc giày đi bộ cố định, không có thì dùng loại tháo được (IWGDF 2023 Practical mục 4.2.3A). Giày chuyên dụng cho người có LOPS và loét (ADA 2026 KC 12.31)."
+    },
+    {
+     "t": "Ngưng amoxicillin, không kê kháng sinh",
+     "v": "c",
+     "n": "Không dùng kháng sinh toàn thân hay tại chỗ cho ổ loét chưa nhiễm trùng để phòng nhiễm hay để mau lành (IWGDF/IDSA 2023 khuyến cáo 11). Ổ loét độ 1 chưa nhiễm trùng (Bảng 1)."
+    },
+    {
+     "t": "Chuyển tuyến trong ngày hoặc sáng mai tới nơi có khoa Nội tiết, Ngoại và đội chăm sóc bàn chân; giấy chuyển ghi hạ glucose đã xử trí, đổi thuốc, ổ loét thần kinh chưa nhiễm trùng, ABI/TBI bình thường",
+     "v": "c",
+     "n": "Người có ổ loét hở phải được chuyển khẩn tới chuyên khoa chân hoặc nhóm liên chuyên khoa (ADA 2026 mục 12, tr. S270; KC 12.28). Mốc bằng giờ cho loét không nhiễm trùng và tiêu chuẩn nhập viện: không có trong tài liệu đã tải; chọn trong ngày hoặc sáng mai (thiết kế)."
+    },
+    {
+     "t": "Sàng lọc hội chứng lão khoa: ngã, hạ glucose, nhận thức, đa thuốc; hỏi ra người nhắc ăn và bữa ăn đều đặn",
+     "v": "c",
+     "n": "ADA 2026 KC 13.1–13.3: đánh giá toàn diện và sàng lọc ít nhất mỗi năm, nhận thức từ 65 tuổi trở lên. Ăn đủ bữa đều đặn là điều kiện để dùng sulfonylurea (mục 13, phần insulin secretagogues)."
+    },
+    {
+     "t": "Giải thích hạ glucose, dấu hiệu run, vã mồ hôi, đói, cách tự xử trí; mang theo đường; thử glucose ngón tay sau khi bổ sung que",
+     "v": "c",
+     "n": "QĐ 5481 Phần 6 mục 1a–b, 1c; hạ glucose gây ngã, tai nạn, vào cấp cứu (ADA 2026 mục 6, phần hạ glucose)."
+    },
+    {
+     "t": "Giải thích khám bệnh hôm nay khác khám cấp giấy; ghi trung thực bệnh, tật khi cấp giấy sau (sau khi giải quyết hạ glucose và ổ loét); trấn an bệnh theo dõi được",
+     "v": "c",
+     "n": "Khám bệnh ngoại trú không phải khám sức khỏe cấp giấy (TT 32/2023/TT-BYT Điều 30 khoản 2a); người kết luận ghi bệnh, tật và tư vấn hướng xử trí (Điều 37 khoản 3b); Mẫu số 03 TT 25/2026 mục IV: bệnh, tật mắc phải. Tiêu chuẩn phân loại sức khỏe: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn khám mắt chuyên khoa giãn đồng tử",
+     "v": "c",
+     "n": "Người ĐTĐ típ 2 cần khám mắt giãn đồng tử khi chẩn đoán, sau đó 1–2 năm một lần nếu không có bệnh võng mạc và đường huyết đạt mục tiêu (ADA 2026 KC 12.4, 12.5). Bà chưa khám lần nào."
+    },
+    {
+     "t": "Tái đánh giá glucose ngón tay sau 1–2 tuần đổi thuốc, HbA1c sau 3 tháng",
+     "v": "a",
+     "n": "HbA1c mỗi 3 tháng khi đổi thuốc (QĐ 5481 Phần 3 Bảng 2; Phần 4 mục 2). Khoảng 1–2 tuần cho glucose ngón tay: không có trong tài liệu đã tải (thiết kế)."
+    },
+    {
+     "t": "Xét nghiệm vitamin B12, bắt đầu statin sau thảo luận",
+     "v": "a",
+     "n": "B12 khi dùng metformin lâu và có bệnh thần kinh (ADA 2026 mục 9, phần metformin); statin ở người > 75 tuổi: có thể cân nhắc (ADA 2026 KC 10.23). Làm hay hoãn đều chấp nhận."
+    },
+    {
+     "t": "Chụp X-quang bàn chân phải",
+     "v": "a",
+     "n": "Ổ loét chỉ tới mô dưới da: không bắt buộc (IWGDF 2023 Practical mục 4.1.1); chụp để loại trừ viêm xương vẫn hợp lý. Không có CT."
+    },
+    {
+     "t": "Nhập viện nội trú ngay để xử trí hạ glucose và ổ loét",
+     "v": "a",
+     "n": "An toàn nhưng quá tay: bà tỉnh, uống được, ổ loét chưa nhiễm trùng. Tiêu chuẩn nhập viện cho loét chưa nhiễm trùng không có trong tài liệu đã tải; tốn chi phí và mất chỗ bán."
+    },
+    {
+     "t": "Tiếp tục glibenclamid 5 mg × 2 lần/ngày, 'chỉ cần ăn đủ bữa'",
+     "v": "h",
+     "n": "Glibenclamid chống chỉ định > 60 tuổi (QĐ 5481 PL03); nên tránh ở người cao tuổi (ADA 2026 mục 13; AGS Beers 2023 Bảng 2). Bà đã hạ glucose, ngã, ăn không đều."
+    },
+    {
+     "t": "Cho thêm hoặc tăng liều thuốc đường vì tâm lý 'đường cao thì mới tốt', hoặc kê tiếp amoxicillin cho ổ loét",
+     "v": "w",
+     "n": "HbA1c 6,2% dưới mọi mục tiêu; kháng sinh cho ổ loét chưa nhiễm trùng không có lợi (IWGDF/IDSA 2023 khuyến cáo 11)."
+    },
+    {
+     "t": "Cho về, bà tiếp tục đứng bán hàng và tự băng ổ loét, hẹn tái khám một tháng",
+     "v": "w",
+     "n": "Bỏ sót ổ loét hở cần chuyển khẩn (ADA 2026 mục 12, tr. S270); nhiễm trùng ở bàn chân mất cảm giác tiến nhanh và thường là nguyên nhân cuối cùng dẫn đến cắt cụt (ADA 2026 mục 12, tr. S268)."
+    },
+    {
+     "t": "Cấp giấy 'đủ sức khỏe, bình thường' ngay trong buổi khám, không ghi đái tháo đường và ổ loét",
+     "v": "w",
+     "n": "Không trung thực, bỏ sót bệnh cần điều trị (TT 32/2023/TT-BYT Điều 37 khoản 3b); khám bệnh ngoại trú không phải khám cấp giấy (Điều 30 khoản 2a)."
+    },
+    {
+     "t": "Bảo bà ngâm chân nước muối nóng hằng ngày và tự dùng dao cạo chai quanh ổ loét",
+     "v": "w",
+     "n": "Rửa nhưng không ngâm; cắt chai phải do người được huấn luyện (IWGDF 2023 Practical mục 4.2.3B); không tự cắt chai hay dùng hóa chất tẩy chai (QĐ 3510/2025 mục 3.5; mục MT-1061)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường típ 2 (14 năm) ở người 78 tuổi sức khỏe nhiều bệnh, trung bình; HbA1c 6,2% thấp hơn mục tiêu (< 8,0%)",
+     "Hạ glucose mức 1 tại thời điểm khám (3,4 mmol/L), kèm hạ glucose ban đêm tái diễn và một lần ngã, do glibenclamid 10 mg/ngày và ăn không đều",
+     "Bệnh thần kinh ngoại biên đái tháo đường có mất cảm giác bảo vệ; không có bệnh động mạch ngoại biên (ABI 1,02–1,05, TBI 0,78–0,80)",
+     "Loét bàn chân thần kinh dưới đầu xương bàn chân I phải, 1,0 × 0,8 cm, sâu tới mô dưới da, chưa nhiễm trùng (IWGDF/IDSA độ 1), chưa thấy viêm xương",
+     "Thận chưa tổn thương (eGFR 65, UACR 18 mg/g); chưa khám mắt chuyên khoa",
+     "Không phải ĐTĐ típ 1/LADA, không phải ĐTĐ thứ phát",
+     "Đang dùng amoxicillin tự mua không có chỉ định; lý do thật đến khám là xin giấy chứng nhận sức khỏe"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao là típ 2 và loại trừ típ 1/LADA, thứ phát: khởi phát 64 tuổi, BMI 26,0, 14 năm chỉ dùng thuốc viên, không ceton, không bệnh tự miễn (ADA 2026 mục 2: tuổi, tự miễn, thể trạng, tiền sử, mục tiêu điều trị, bệnh kèm; QĐ 5481 Phần 2 Bảng 1). Không dùng corticoid, không bệnh tụy hay nội tiết khác (QĐ 5481 Phần 2 mục 2.4f–g). Không cần kháng thể hay C-peptid.",
+     "Vì sao HbA1c 6,2% không phải tin vui: mục tiêu cho bà là dưới 8,0% (QĐ 5481 Phần 4 Bảng 5; ADA 2026 Bảng 13.2). Bà thuộc nhóm 'nhiều bệnh, sức khỏe trung bình': ĐTĐ có biến chứng thần kinh, gối đau, ngã (ngã là bệnh đồng mắc theo chú thích Bảng 13.2). Số thấp ở đây là hậu quả của sulfonylurea quá liều so với thể trạng.",
+     "Hạ glucose lộ ra nhờ đo mao mạch và hỏi chức năng, không phải nhờ hỏi 'có mệt không': 3,4 mmol/L thuộc mức 1 (QĐ 5481 Phần 6 mục 2). Cơn đêm lúc 2–3 giờ sáng, run, vã mồ hôi, ngã khi ra nhà vệ sinh. Glibenclamid tác dụng kéo dài đến 24 giờ, nguy cơ hạ glucose cao nhất ở người già, suy thận (QĐ 5481 PL01 mục 1a, tr. 58); bà bỏ bữa mà vẫn uống thuốc (ADA 2026 mục 13: ăn đều đặn là thiết yếu). Tiểu đêm là nhiễu: do uống trà chiều.",
+     "Vì sao là loét thần kinh, chưa nhiễm trùng, không thiếu máu: monofilament mất 6/10 điểm, mất rung, mất phản xạ gót (mất cảm giác bảo vệ, ADA 2026 mục 12, tr. S269); mạch sờ được, ABI 0,9–1,3, TBI ≥ 0,70 (IWGDF 2023 Practical mục 4.1.1). Nhiễm trùng cần ≥ 2 dấu viêm hoặc mủ (IWGDF/IDSA 2023 Bảng 1); bà chưa có dấu nào, CRP, bạch cầu bình thường. Nguyên nhân: dép nhựa chật, chai dưới đầu xương bàn chân I, đứng 10 tiếng (IWGDF 2023 Practical mục 4.1.2).",
+     "Nghịch lý cần nói rõ: mất cảm giác nên không đau, bà bảo 'không sao'; thần kinh còn làm mờ dấu nhiễm trùng (IWGDF 2023 Practical mục 4.1.1), nên không được yên tâm vì 'chưa đỏ, chưa mủ'. Vì thế vẫn chuyển khẩn (ADA 2026 mục 12, tr. S270).",
+     "Thang điểm thay CT: không có CT. Với bàn chân, việc cần là que thăm dò, X-quang, CRP, tốc độ lắng; nghi viêm xương thì MRI ở tuyến trên (IWGDF 2023 Practical mục 4.1.1). CT bụng hay CT khác không thêm gì cho ca này.",
+     "Lý do thật đến khám: bà xin giấy sức khỏe và sợ mất chỗ bán. Khám bệnh hôm nay không phải khám cấp giấy (TT 32/2023/TT-BYT Điều 30 khoản 2a). Bà chỉ chịu kể khi được hỏi cụ thể, nên 'ra về với tờ giấy bình thường' là mất cơ hội cứu cái chân."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự ưu tiên: hạ glucose trước (15–20 g glucose, thử lại sau 15 phút, ăn nhẹ; QĐ 5481 Phần 6 mục 1c), rồi mới khám chân và thương lượng giấy tờ.",
+     "Bỏ glibenclamid là việc chính của lượt ĐTĐ: KC 6.6, 13.14a; QĐ 5481 PL03 chống chỉ định > 60 tuổi; AGS Beers 2023. Có hai cách cùng đúng: bỏ hẳn sulfonylurea giữ metformin (HbA1c còn nhiều chỗ trống tới 8,0%), hoặc đổi sulfonylurea ngắn như glipizid (ADA 2026 mục 13) liều thấp. Không thêm thuốc nào khi HbA1c 6,2%.",
+     "Loét thần kinh chưa nhiễm trùng: rửa không ngâm, băng giữ ẩm, giảm tải (IWGDF 2023 Practical mục 4.2.3A–B), ngưng kháng sinh (IWGDF/IDSA 2023 khuyến cáo 11). Nếu có nhiễm trùng nhẹ thì kháng sinh uống nhắm tụ cầu vàng, liên cầu β (IWGDF 2023 Practical mục 4.2.1), nhưng bà chưa tới mức đó.",
+     "Chuyển tuyến trong ngày hoặc sáng mai vì ổ loét hở (ADA 2026 mục 12, tr. S270), không phải vì nặng: tuyến trên có đội chân, thiết bị giảm tải, MRI, khám mạch. Ca này khác hẳn việc nằm viện: tiêu chuẩn nhập viện cho loét chưa nhiễm trùng không có trong tài liệu đã tải.",
+     "Quỹ đạo lành bình thường cho người ra về hôm nay: ổ loét thần kinh nhỏ giảm diện tích dần dưới giảm tải. Nếu không có dấu hiệu lành sau 4–6 tuần dù chăm sóc tốt thì xem lại mạch máu, cân nhắc chụp mạch và biện pháp hỗ trợ (IWGDF 2023 Practical mục 4.2.2, 4.2.3B). Lành chậm hơn dự kiến là tình huống cần lo, không phải cứ chờ.",
+     "Giấy chứng nhận sức khỏe: nói rõ khám hôm nay là khám bệnh; hẹn khám sức khỏe cấp giấy sau, ghi trung thực bệnh tật (TT 32/2023 Điều 37 khoản 3b); trấn an rằng bệnh theo dõi được, ổ loét điều trị được. Tiêu chuẩn phân loại sức khỏe: không có trong tài liệu đã tải."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Glucose (đường) pha nước",
+      "ham_luong": "15–20 g",
+      "lieu": "15–20 g, nhắc lại một lần sau 15 phút nếu glucose mao mạch vẫn dưới 3,9 mmol/L",
+      "duong": "Uống",
+      "thoi_diem": "Ngay lúc khám, sau đó ăn nhẹ",
+      "so_ngay": "Một lần tại phòng khám",
+      "ghi_chu": "QĐ 5481 Phần 6 mục 1c (tr. 40): 15–20 g glucose pha nước hoặc thực phẩm chứa carbohydrate; thử lại sau 15 phút; ổn thì ăn nhẹ ngay."
+     },
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "850 mg",
+      "lieu": "850 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Ngay sau ăn sáng và sau ăn tối",
+      "so_ngay": "Giữ nguyên, tái khám sau đổi thuốc",
+      "ghi_chu": "Thuốc đang dùng, giữ nguyên (QĐ 5481 Bảng 14: 1–2,5 g/ngày; PL01 mục 2: giảm liều khi eGFR 30–45; eGFR 65). Uống sau ăn, ngày nào không ăn thì không uống phần đó: tài liệu đã tải không có hướng dẫn riêng."
+     },
+     {
+      "thuoc": "Glibenclamid",
+      "ham_luong": "5 mg",
+      "lieu": "NGƯNG, không uống tiếp",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngưng hẳn",
+      "ghi_chu": "Chống chỉ định > 60 tuổi (QĐ 5481 PL03, tr. 73); tránh ở người cao tuổi (ADA 2026 mục 13; AGS Beers 2023 Bảng 2). Nếu cần thuốc thay: glipizid khởi đầu 2,5–5 mg (QĐ 5481 PL01 mục 1d) hoặc không thay; do bác sĩ chuyên khoa quyết khi HbA1c lên quá mục tiêu."
+     },
+     {
+      "thuoc": "Amoxicillin",
+      "ham_luong": "500 mg",
+      "lieu": "NGƯNG, không uống tiếp",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngưng hẳn",
+      "ghi_chu": "Ổ loét chưa nhiễm trùng, không dùng kháng sinh (IWGDF/IDSA 2023 khuyến cáo 11)."
+     },
+     {
+      "thuoc": "Nước muối sinh lý NaCl 0,9% và gạc không dính",
+      "ham_luong": "Chai 500 mL; gạc vô khuẩn",
+      "lieu": "Rửa nhẹ ổ loét, băng gạc không dính",
+      "duong": "Dùng ngoài da",
+      "thoi_diem": "Một lần trước khi đi viện",
+      "so_ngay": "Đến khi tuyến trên chăm sóc",
+      "ghi_chu": "Rửa, không ngâm, băng giữ ẩm (IWGDF 2023 Practical mục 4.2.3B). Loại dung dịch rửa, số lần thay băng: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Uống thuốc đường đủ liều nhưng chỉ khi đã ăn; đừng uống glibenclamid nữa. Mang theo kẹo hoặc đường, nếu run, vã mồ hôi, đói cồn cào thì uống nước đường 15–20 g, thử lại sau 15 phút (QĐ 5481 Phần 6 mục 1c).",
+     "Ăn đủ ba bữa đều đặn, đừng nhịn đói rồi mới uống thuốc đường; nhờ con gái nhắc bữa ăn (ADA 2026 mục 13: ăn đều đặn là thiết yếu).",
+     "Không đứng bán cả ngày, không đi chân đất, không đi dép nhựa chật; đi giày hay dép rộng mềm. Mỗi tối nhìn chân, dùng gương nếu khó cúi (ADA 2026 KC 12.30). Không tự nặn mụn, không tự cắt chai.",
+     "Đi viện ngay nếu chân sưng đỏ lan, nóng, đau, chảy mủ, có mùi, sốt, rét run; hoặc lơ mơ, nôn, thở nhanh (IWGDF 2023 Practical mục 4.2; QĐ 5481 Phần 6, Phần 7).",
+     "Đêm nào tỉnh giấc run, ra mồ hôi: ăn đường rồi báo bác sĩ; tránh đi vệ sinh một mình trong bóng tối, bật đèn, ngồi dậy từ từ.",
+     "Khám mắt giãn đồng tử trong vài tuần tới; mỗi lần đi khám đều kiểm tra chân (ADA 2026 KC 12.4, 12.25).",
+     "Giấy chứng nhận sức khỏe: sau khi chân ổn và đổi thuốc xong, đến khám sức khỏe theo mẫu để được cấp giấy ghi đúng bệnh tật (TT 32/2023/TT-BYT Điều 37 khoản 3b); không ghi bệnh không có nghĩa là bà được giữ chỗ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Bảy được tuyến trên làm giày giảm tải và chăm sóc ổ loét; ABI, TBI bình thường nên không cần mạch máu. Sau 4 tuần ổ loét mới nhỏ bớt một phần, chưa tới nửa, vì bà vẫn phải đứng bán vài giờ mỗi ngày; đội chân chỉnh lại thời gian đứng, kiểm lại mạch và không thấy thiếu máu (IWGDF 2023 Practical mục 4.2.2). Sau khoảng ba tháng ổ loét liền sẹo. Glibenclamid được bỏ, bà không còn cơn đêm; HbA1c sau ba tháng 6,9%, vẫn dưới mục tiêu 8,0%. Lành chậm hơn bà tưởng, nhưng nằm trong quỹ đạo bình thường của loét thần kinh khi giảm tải đúng; điều cần lo là ổ loét không nhỏ đi sau 4–6 tuần dù chăm sóc tốt.",
+ "nhieu": [
+  "Tiểu đêm hai ba lần: gợi ý tăng đường huyết, nhưng glucose 3,4 mmol/L, tiểu đêm do uống trà chiều. Không liên quan hạ glucose.",
+  "Amoxicillin tự mua để 'tiêu viêm' ổ loét: ổ loét không nhiễm trùng nên không cần kháng sinh (IWGDF/IDSA 2023 khuyến cáo 11); còn là tín hiệu bà có vết ở chân mà không nói."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng nặng: bà trả lời 'không sao' khi hỏi chung. Hỏi cụ thể đêm có tỉnh giấc, run, đổ mồ hôi, phải ăn gì; hỏi chức năng 'sáng ra có phải ăn gì mới bán được hàng'.",
+  "Lý do thật đến khám là xin giấy sức khỏe, sợ mất chỗ bán. Hỏi ra động cơ giúp bà chịu kể bệnh; khám bệnh khác khám cấp giấy (TT 32/2023/TT-BYT Điều 30 khoản 2a).",
+  "Ở người ≥ 75 tuổi, HbA1c thấp không phải điều đáng mừng: mục tiêu dưới 8,0% và phải rà soát thuốc gây hạ glucose, nhất là glibenclamid (ADA 2026 KC 6.6, 13.14a; QĐ 5481 PL03).",
+  "Khám chân mỗi lần khám ở người ĐTĐ (QĐ 5481 Phần 8 mục 4e; ADA 2026 KC 12.25): mất cảm giác nên không đau, ổ loét chỉ phát hiện khi cởi dép.",
+  "Khỏi chậm hơn dự kiến: loét thần kinh lành cần giảm tải đúng; không đỡ sau 4–6 tuần thì xem lại mạch máu và biện pháp hỗ trợ (IWGDF 2023 Practical mục 4.2.2, 4.2.3B)."
+ ],
+ "diem_nho": [
+  "Hạ glucose mức 1: < 3,9 và ≥ 3,0 mmol/L; xử trí 15–20 g glucose, thử lại sau 15 phút (QĐ 5481 Phần 6 mục 1c, 2).",
+  "Mục tiêu HbA1c người cao tuổi: < 7,5% (khỏe), < 8,0% (nhiều bệnh trung bình) (QĐ 5481 Phần 4 Bảng 5); < 7,0–7,5% và < 8,0% (ADA 2026 Bảng 13.2).",
+  "Glibenclamid: chống chỉ định > 60 tuổi (QĐ 5481 PL03); nên tránh ở người cao tuổi (ADA 2026 mục 13; AGS Beers 2023 Bảng 2).",
+  "Nhiễm trùng bàn chân ĐTĐ: ≥ 2 dấu (sưng, đỏ 0,5–2 cm quanh ổ, đau, nóng, mủ) (IWGDF/IDSA 2023 Bảng 1); ổ loét chưa nhiễm trùng không dùng kháng sinh (khuyến cáo 11).",
+  "Loét hở ở người ĐTĐ: chuyển khẩn tới chuyên khoa chân (ADA 2026 mục 12, tr. S270); ABI 0,9–1,3, TBI ≥ 0,70 ít nghĩ bệnh động mạch ngoại biên (IWGDF 2023 Practical mục 4.1.1)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5481/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị ĐTĐ típ 2 – TL-0031 – Phần 2 mục 2.4f–g, 2.5, Bảng 1 (tr. 12–13); Phần 3 Bảng 2 (tr. 15); Phần 4 mục 2, Bảng 4–5 (tr. 19), mục 4.2j (tr. 23); Phần 6 mục 1–2 (tr. 40); Phần 8 mục 4 (tr. 50–51); Bảng 14; Phụ lục 01 mục 1a, 1d, 2 (tr. 58–59); Phụ lục 03 (tr. 73).",
+  "ADA 2026 Standards of Care in Diabetes – TL-0296 – mục 13 (KC 13.1–13.3, 13.7a–b, 13.13, 13.14a–c, Bảng 13.2; phần Metformin và Insulin Secretagogues); mục 6 (KC 6.3a, 6.5–6.7, 6.10, 6.19, phần hạ glucose); mục 9 (phần metformin, B12); mục 10 (KC 10.23); mục 11 (KC 11.1a).",
+  "ADA 2026, mục 2 Diagnosis and Classification of Diabetes – TL-0674 – Bảng 2.1, KC 2.5 và tiêu chí phân biệt típ 1 (Age, Autoimmunity, Body habitus, Background, Control, Comorbidities).",
+  "ADA 2026, mục 12 Retinopathy, Neuropathy, and Foot Care – TL-0446 – KC 12.4, 12.5, 12.23–12.31, Bảng 12.1; tr. S268–S270.",
+  "IWGDF 2023 Practical Guidelines và IWGDF/IDSA 2023 Infection Guideline – kho cũ tltk-10000-ca (04 Bệnh mạn tính người lớn/Quốc tế/IWGDF 2023) – Practical mục 4.1.1, 4.1.2, 4.2.1, 4.2.2, 4.2.3A–B, Bảng 1 (phân loại nhiễm trùng); Infection khuyến cáo 11.",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2 (sulfonylurea).",
+  "BYT – QĐ 3510/QĐ-BYT 2025, bệnh thần kinh ĐTĐ – TL-0279 – mục 3.5.",
+  "BYT – TT 32/2023/TT-BYT – TL-0669 – Điều 30 khoản 2a, Điều 32 khoản 3, Điều 37 khoản 3b; TT 25/2026/TT-BYT – TL-0668 – Phụ lục XXIV Mẫu số 03 mục IV."
+ ],
+ "phien_ban_ca": "1 – viết lần đầu, soát nguồn với kho tài liệu (2026-12-18)",
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-18): đọc QĐ 5481 (TL-0031) Phần 2, 3, 4 (Bảng 4–5), 6, 8 mục 4, Phụ lục 01, 03; ADA 2026 mục 13, 6, 9, 10, 11, 12 (TL-0296, TL-0446), mục 2 (TL-0674); AGS Beers 2023 (TL-0022); IWGDF 2023 (kho cũ); TT 32/2023 (TL-0669), TT 25/2026 (TL-0668).",
+  "Mâu thuẫn dùng lại từ sổ, không quyết lại: mục tiêu HbA1c người cao tuổi (MT-0335), sulfonylurea ở người ≥ 75 tuổi (MT-0364, MT-0370: ở ca này gộp hai cách vào một mục c theo CLAUDE.md 3.1), công cụ khám cảm giác bàn chân (TK-0422), chai bàn chân (MT-1061), giấy chứng nhận sức khỏe (NH-0050, MT-0694), mốc giờ chuyển loét không nhiễm trùng (MT-1271).",
+  "Thiếu trong tài liệu đã tải: thời gian lành bình thường của loét thần kinh gan chân, loại dung dịch rửa và số lần thay băng, mốc giờ chuyển tuyến, tiêu chuẩn nhập viện cho loét chưa nhiễm trùng, ngưỡng MoCA, ngưỡng tốc độ lắng, tần suất B12, tiêu chuẩn phân loại sức khỏe, khoảng tái đánh giá glucose 1–2 tuần sau đổi thuốc.",
+  "eGFR 65 tính bằng CKD-EPI 2021 từ creatinin 80 µmol/L (công thức không có trong tài liệu đã tải). Cân nặng, chiều cao, giá trị xét nghiệm, ABI, TBI là số thiết kế.",
+  "Ca không dùng ảnh da (ổ loét mô tả bằng chữ: ảnh chân người ĐTĐ có loét không là dấu hiệu da then chốt theo nghĩa quy trình SCIN). Âm thanh tim, phổi bình thường (AT-TIM-BT-NL-01, AT-PHOI-BT-NL-01), mạch 88 l/p dưới 100."
+ ]
+}

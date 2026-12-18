@@ -1,0 +1,832 @@
+{
+ "ma_ca": "MT-0155",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Tự ngưng thuốc đang dùng",
+  "thuoc_dang_dung": "Statin đang dùng",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Lợi",
+  "tuoi": 79,
+  "gioi": "Nam",
+  "nghe": "Hưu trí (nguyên kế toán trưởng hợp tác xã nông nghiệp, nghỉ hưu 19 năm, sống cùng gia đình con gái út)",
+  "can_nang": 58,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác' hoặc 'ông Lợi'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ', gọi con gái là 'con Chi'.",
+  "tinh_cach": "Cẩn thận, thích tra cứu, ghi sổ chi tiêu và sổ huyết áp bằng bút bi. Nói chậm, lập luận từng bước như đối chiếu sổ sách; tự trọng, không thích bị nói 'bác đọc mạng nhiều quá'. Sợ bệnh mà không biết, sợ uống nhầm thuốc.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: đưa hai tờ in, gạch chân, đọc từng đoạn và hỏi 'có đúng không?'. Tin mình bị suy tim hoặc ung thư phổi vì ho khan kéo dài, tin thuốc huyết áp, thuốc mỡ hại phổi, hại thận. Bị gạt đi thì khép lại; được công nhận chỗ đúng rồi giải thích bằng khám và kết quả cụ thể thì cởi mở.",
+  "nguoi_nha": "Chị Kim Chi, 47 tuổi, con gái út, nhân viên văn phòng, đưa ông đi sau giờ làm. Biết ba ho kéo dài, biết số HA trong sổ (chị mua máy đo bắp tay). KHÔNG biết ba đã tự bỏ perindopril, không biết ba in bài từ mạng. Trả lời được về bữa ăn trong nhà; ông tự xếp thuốc vào hộp chia ngày.",
+  "ten_nguoi_nha": "Chị Kim Chi (con gái út)",
+  "ngoai_hinh": {
+   "da": "#cf9f7a",
+   "toc": "#d6d6d6",
+   "kieuToc": "ngan",
+   "ao": "#6f8a99",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 4,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d9aa85",
+    "toc": "#1f1814",
+    "kieuToc": "dai",
+    "ao": "#4a6a8a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho khan kéo dài, nghi suy tim hoặc ung thư phổi",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (19 giờ 30 tối): kỹ thuật viên xét nghiệm và X-quang đã về. Tối nay phòng khám không làm được xét nghiệm máu, X-quang, siêu âm (kéo theo không CT, nội soi); mẫu gửi đi chỉ có kết quả sáng hôm sau, X-quang chụp được sáng mai ở khoa chẩn đoán hình ảnh bệnh viện huyện. Còn dùng được: huyết áp kế, ống nghe, đèn soi đáy mắt, máy điện tim, máy đo đường huyết mao mạch, que thử nước tiểu, tủ thuốc. Quyết định phải đưa ra trước khi có kết quả."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 79 tuổi, hưu trí (nguyên kế toán trưởng hợp tác xã), đến lúc 19 giờ 30 tối cùng con gái vì ho khan hơn hai tháng. Ông mang theo hai tờ giấy in từ mạng, hỏi có phải suy tim hoặc ung thư phổi không. Điều dưỡng Linh: ngoài giờ rồi, kỹ thuật viên xét nghiệm và X-quang đã về, tối nay chỉ có máy điện tim, máy đo đường mao mạch và que thử nước tiểu. Sinh hiệu lúc tiếp đón: HA 168/88 mmHg, mạch 76 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Ông Lợi bị chuyển cấp cứu vì HA 168/88 mmHg và nỗi sợ 'suy tim, ung thư phổi', trong khi không có tiêu chuẩn cấp cứu: HA dưới 180/110, không đau ngực, không dấu thần kinh (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1). Ông thức khuya ở cấp cứu rồi về mà chưa có đơn đổi thuốc ho.",
+    "nhap_vien": "Ông Lợi nhập viện để hạ áp dù HA 168/88 mmHg không kèm tổn thương cơ quan đích cấp; THA không tổn thương cấp được chỉnh thuốc uống ngoại trú (AHA/ACC 2025 mục 6.2). Ông tốn kém, con gái nghỉ làm, còn việc cần làm là đổi perindopril và giảm simvastatin.",
+    "theo_doi": "Ông Lợi được trấn an 'ho do tuổi, HA cao nhẹ' rồi về không đổi thuốc. Ông vẫn nghi thuốc nên tiếp tục bỏ perindopril, HA nhà còn 160–175 mmHg, đau cơ còn do simvastatin 40 mg dùng chung amlodipin (QĐ 5904 Phần 3 mục G). HA ≥ 140/90 mmHg ở người dưới 80 tuổi là phải khởi trị (QĐ 5904 Phần 1 Bước 5 mục A.5); nguy cơ đột quỵ vẫn cao và ông mất tin tưởng.",
+    "chuyen_tuyen": "Ông Lợi bị gửi lên khoa tim mạch tuyến trên 'để loại trừ suy tim, ung thư phổi' dù chưa có dấu suy tim hay ung thư; ho và đau cơ nhận ra ngay tại phòng khám bằng cách hỏi từng thuốc (QĐ 4235/2012 Ho kéo dài mục 2.3; QĐ 5904 Phần 3 mục G). Ông chờ nhiều ngày mà không ai nói perindopril gây ho."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi ho khan hơn hai tháng nay, đêm càng ho. Tôi tra trên mạng thì bài nào cũng nói ho kéo dài là dấu hiệu suy tim hoặc ung thư phổi, tôi in ra đây. Bác sĩ xem giúp có đúng như vậy không.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "168/88",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho khan hơn hai tháng, đêm ho nhiều hơn. Đọc trên mạng thấy ho kéo dài có thể là suy tim hoặc ung thư phổi nên rất lo; in hai bài mang theo. Con gái đưa đi sau giờ làm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám và nỗi lo từ bài tra mạng"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho khan, ngứa rát họng, không đờm, không ra máu, không khò khè, không khó thở. Ho thành cơn ngắn lúc nằm và lúc nói nhiều. Ho bắt đầu khoảng bốn tuần sau khi thêm perindopril và đỡ chừng một phần ba từ khi ông tự bỏ thuốc này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm ho: khô, ngứa họng, liên quan thời điểm thêm thuốc"
+    },
+    {
+     "id": "tu_ngung",
+     "noi_dung": "Ba tuần nay ông tự bỏ viên perindopril vì đọc thấy 'thuốc men chuyển gây ho kéo dài, hại phổi, hại thận'. Vẫn uống amlodipin 5 mg buổi sáng và simvastatin 40 mg buổi tối. Chưa nói với con gái hay bác sĩ nào.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'thuốc huyết áp uống đều chứ' thì trả lời 'đều cả'. Chỉ nói ra khi bác sĩ hỏi từng thuốc trong đơn, hỏi đếm viên, hoặc hỏi 'có thuốc nào bác tự bỏ không'. Nếu con gái đang đứng cạnh thì ngập ngừng vì sợ bị trách.",
+     "k": 1,
+     "y": "Tự ngưng perindopril ba tuần"
+    },
+    {
+     "id": "tien_su_tha",
+     "noi_dung": "Tăng huyết áp 12 năm; amlodipin 5 mg buổi sáng đã 5 năm. Ba tháng trước HA nhà 150–160 mmHg, bác sĩ phòng khám tư thêm perindopril 5 mg buổi sáng và tăng simvastatin từ 20 lên 40 mg buổi tối vì LDL cao. Không đái tháo đường, chưa từng nhồi máu cơ tim hay đột quỵ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử THA và thay đổi đơn ba tháng trước"
+    },
+    {
+     "id": "xn_cu",
+     "noi_dung": "Tờ xét nghiệm 4 tháng trước (trước khi thêm perindopril): creatinin 96 µmol/L (eGFR 69 mL/ph/1,73 m²), kali 4,2, natri 140 mmol/L, glucose đói 5,4 mmol/L, LDL-C 4,1 mmol/L, HDL-C 1,2, TG 1,6 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nền creatinin, kali, mỡ máu từ tờ cũ"
+    },
+    {
+     "id": "mo_co",
+     "noi_dung": "Hai tháng nay mỏi và nhức âm ỉ hai bắp đùi, nhất là khi leo cầu thang, buổi tối rõ hơn. Không yếu liệt. Ông nghĩ 'tuổi già mỏi chân là thường', không nghĩ liên quan thuốc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có đau nhức gì không' thì nói 'không, chỉ ho thôi'. Chỉ kể khi bác sĩ hỏi riêng về đau mỏi cơ, bắp đùi, leo cầu thang, hoặc hỏi thuốc mỡ có gây gì không.",
+     "k": 1,
+     "y": "Đau cơ khi dùng simvastatin 40 mg cùng amlodipin"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Nước tiểu vàng trong như mọi khi, không sẫm màu; đi tiểu đêm một lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại dấu tiêu cơ vân"
+    },
+    {
+     "id": "suy_tim_am",
+     "noi_dung": "Không khó thở khi nằm, không phải kê cao gối, không giật mình đêm vì khó thở. Đi bộ 40 phút mỗi sáng không phải dừng, leo hai tầng không mệt. Không phù chân. Cân nặng 58 kg, không đổi hai năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc suy tim (nỗi lo từ mạng)"
+    },
+    {
+     "id": "ho_khac",
+     "noi_dung": "Không sốt, không đổ mồ hôi đêm, không sụt cân, không ho ra máu, không tiếp xúc người ho kéo dài. Không ợ chua, không nghẹt mũi, không chảy dịch xuống họng. Chưa bao giờ hút thuốc lá, thuốc lào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lao, ung thư, trào ngược, mũi xoang"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Hai tuần nay thỉnh thoảng nặng đầu vùng chẩm lúc mới ngủ dậy, vài chục phút rồi hết. Không dữ dội, không nôn, không nhìn mờ, không yếu hay tê tay chân, không nói khó.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có đau đầu không' thì nói 'không đáng kể'. Chỉ kể khi bác sĩ hỏi buổi sáng, vùng gáy, hoặc hỏi cụ thể dấu hiệu thần kinh.",
+     "k": 1,
+     "y": "Triệu chứng THA, loại tổn thương cơ quan đích cấp"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Máy bắp tay con gái mua, ông ghi vở hai tháng. Khi còn uống đủ ba thuốc HA nhà 135–145/78–85 mmHg; ba tuần nay sáng 160–175/85–92, tối 150–165/82–88.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "HA nhà tăng sau khi bỏ thuốc"
+    },
+    {
+     "id": "te_nga",
+     "noi_dung": "Không chóng mặt khi đứng dậy, không ngất, không té ngã trong một năm qua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người ≥ 75 tuổi: hạ HA tư thế, té ngã"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Tự lo vệ sinh, thay đồ, đi chợ; tự xếp thuốc vào hộp chia ngày; không dùng gậy. Trí nhớ tốt. Sống cùng gia đình con gái út.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá suy yếu: còn độc lập"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Điều ông lo nhất: thuốc huyết áp và thuốc mỡ có thể đang hại phổi, hại thận. Nhưng bạn cùng tổ hưu trí mất vì đột quỵ năm ngoái nên ông cũng sợ bỏ thuốc. Ông muốn biết 'ho này do thuốc hay do bệnh' và có phải bỏ thuốc không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều ông lo nhất, vì sao hôm nay quyết định đi khám, hoặc ông nghĩ nguyên nhân là gì.",
+     "k": 1,
+     "y": "Lý do thật: nghi thuốc gây hại nhưng sợ bỏ thuốc"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Tay phải 170/88, tay trái 168/86 mmHg (ngồi nghỉ 5 phút). Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm nghỉ 5 phút: 168/88 mmHg, mạch 76. Đứng 1 phút: 160/86; đứng 3 phút: 162/86; không chóng mặt. Giảm tối đa 8/2 mmHg: không có hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, nhanh nhẹn, đi lại tự nhiên không dùng gậy. Cao 162 cm, nặng 58 kg, BMI 22,1. Vòng eo 84 cm. Niêm mạc hồng.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, không dịch chảy xuống thành sau họng. Niêm mạc mũi hồng, không polyp.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi. Tuyến giáp không to. Không sờ thấy hạch cổ, hạch thượng đòn.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái. T1, T2 rõ, không âm thổi, không T3, không T4.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm hai phế trường, không ran ẩm, ran nổ, ran rít. Rung thanh đều.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù hai cổ chân, ấn không lõm. Không giãn tĩnh mạch. Bắp chân mềm, ấn không đau.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không to, không âm thổi cạnh rốn.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mu chân đều hai bên. Không âm thổi động mạch cảnh.",
+     "k": 0
+    },
+    "suc_co": {
+     "a": "Sức cơ gốc chi và ngọn chi 5/5. Ngồi xổm rồi đứng dậy được không cần vịn. Ấn bắp đùi hai bên đau nhẹ, không teo, không sưng.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc hẹp nhẹ, bắt chéo động–tĩnh mạch độ I. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 76 l/p, trục trung gian. PR 0,18 giây, QRS 90 ms, QTc 420 ms. Sokolow-Lyon 31 mm. Không ST chênh, không sóng T đảo, không sóng Q bệnh lý, không rung nhĩ.",
+     "n": "Điện tim cho mọi người THA (QĐ 5904 Phần 1 Bước 2 mục 10). Sokolow-Lyon > 35 mm mới là dày thất trái (VSH/VNHA 2024 Bảng 11). ECG bình thường chưa loại trừ hẳn suy tim; tối nay không có siêu âm, NT-proBNP."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 6,0 mmol/L, khoảng 1 giờ sau bữa tối.",
+     "n": "Chỉ tham khảo (QĐ 5904 Phần 3 Bước 3 mục C); glucose đói làm sáng mai (QĐ 5904 Phần 1 Bước 2 mục 5)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Que thử: protein âm tính, hồng cầu âm tính, glucose âm tính.",
+     "n": "Protein niệu thuộc xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2 mục 9)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Tối nay không làm được (ngoài giờ, kỹ thuật viên đã về). Gửi mẫu sáng mai: kết quả khoảng 9–10 giờ. Tờ cũ 4 tháng trước (nếu hỏi): creatinin 96 µmol/L, eGFR 69 mL/ph/1,73 m².",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2 mục 7); kiểm lại 2–4 tuần sau đổi thuốc chặn RAS (AHA/ACC 2025 mục 5.2.8–5.2.9). Đã có tờ cũ nên không cần kết quả mới để kê thuốc tối nay."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Tối nay không làm được (ngoài giờ, kỹ thuật viên đã về). Tờ cũ 4 tháng trước (nếu hỏi): natri 140, kali 4,2 mmol/L.",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2 mục 7); nền theo dõi chẹn thụ thể (AHA/ACC 2025 mục 5.2.8)."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Tối nay không làm được (ngoài giờ, kỹ thuật viên đã về). Tờ cũ 4 tháng trước (nếu hỏi): LDL-C 4,1 mmol/L khi đang dùng simvastatin 20 mg.",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2 mục 6); không cần tối nay."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Tối nay không làm được. X-quang ngực chỉ chụp được sáng mai ở bệnh viện huyện. Nếu làm: bóng tim không to, hai phổi sáng, không tổn thương nhu mô.",
+     "n": "Ho trên 8 tuần cần loại các nguyên nhân khác (QĐ 4235/2012 mục 2.1–2.3); ho trên 2 tuần là triệu chứng nghi lao quan trọng nhất (QĐ 162/2024 mục 1.1 Bảng 1). Không gấp tối nay: không có dấu cấp tính."
+    },
+    "ck": {
+     "n": "Không cần: mỏi cơ nhẹ, sức cơ 5/5, nước tiểu bình thường (ACC/AHA 2026 mục 5.1 khuyến cáo 5; mục 4.2.11 khuyến cáo 1 chỉ đo CK khi đau cơ nặng hoặc yếu cơ)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2, chưa kiểm soát do tự ngưng perindopril (người 79 tuổi còn khỏe, chưa thấy tổn thương cơ quan đích)",
+     "ok": 1,
+     "n": "HATT 168 mmHg: độ 2 (QĐ 5904 Phần 1 Bước 3A). HA nhà tăng từ 135–145 lên 160–175 mmHg sau khi bỏ perindopril; ECG không dày thất trái, không hạ HA tư thế."
+    },
+    {
+     "t": "Ho khan do thuốc ức chế men chuyển (perindopril)",
+     "ok": 1,
+     "n": "Ho khan, ngứa họng, bắt đầu sau khi thêm thuốc, đỡ khi ngưng; phổi trong (QĐ 5904 Phần 3 mục G; ESH 2023 mục 11.1.1; QĐ 4235/2012 mục 2.3). Còn chờ X-quang ngực và diễn tiến sau ngưng."
+    },
+    {
+     "t": "Đau cơ do tương tác amlodipin và simvastatin 40 mg, chưa có dấu tiêu cơ vân",
+     "ok": 1,
+     "n": "Simvastatin tối đa 20 mg/ngày khi dùng với amlodipin (QĐ 5904 Phần 3 mục G; ACC/AHA 2026 Bảng 27). Sức cơ 5/5, nước tiểu không sẫm màu."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Ông tự tra mạng nghi suy tim. Không khó thở khi nằm, không phù, tĩnh mạch cổ không nổi, phổi không ran, ECG bình thường (QĐ 5904 Phần 1 Bước 2 mục 3). Theo dõi tiếp khi tái khám."
+    },
+    {
+     "t": "Ung thư phổi hoặc lao phổi",
+     "n": "Không sốt, sụt cân, ho máu; phổi trong; ho đỡ khi ngưng thuốc. Ho trên 2 tuần vẫn là triệu chứng nghi lao (QĐ 162/2024 mục 1.1 Bảng 1) nên chụp X-quang ngực sáng mai."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Không có chỉ điểm ở VSH/VNHA 2024 Bảng 9: HA đáp ứng khi uống đủ thuốc, kali 4,2 mmol/L (tờ cũ), không âm thổi cạnh rốn, không kháng trị."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 168/88 mmHg dưới 180/110, không đau ngực, đau đầu dữ dội, nhìn mờ, dấu thần kinh (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đổi perindopril sang chẹn thụ thể: losartan 25 mg × 1 lần/ngày (hoặc telmisartan 40 mg), bắt đầu tối nay (đã có creatinin 96 µmol/L, kali 4,2 mmol/L tờ cũ) HOẶC sáng mai sau khi lấy máu; không dùng lại perindopril và các thuốc ức chế men chuyển khác",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục G: losartan khởi đầu 25 mg, telmisartan 40 mg, ít gây ho hơn ức chế men chuyển nên dùng thay khi ho nhiều; QĐ 4235/2012 Bảng 1.1: ho do ức chế men chuyển thì dừng, thay nhóm khác. 'Bắt đầu tối nay': QĐ 5904 chỉ ghi kiểm creatinin, kali trước cho ức chế men chuyển. 'Chờ máu sáng mai': AHA/ACC 2025 mục 5.2.8–5.2.9 kiểm 2–4 tuần sau khởi. Không nguồn nào nói cách kia gây hại; ngưỡng creatinin, kali phải ngưng thuốc: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục amlodipin 5 mg buổi sáng (phối hợp chẹn thụ thể + chẹn kênh canxi liều thấp)",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 16 (I, B): RAS + chẹn kênh canxi là cặp ưu tiên; QĐ 5904 Phần 1 mục C: THA độ 2 bắt đầu từ 2 thuốc; VSH/VNHA 2024 Hình 15: mức suy yếu 1–5 phối hợp liều thấp là hợp lý. Ở người ≥ 80 tuổi không bắt buộc phối hợp sớm (QĐ 5904 mục B.2); ông 79 tuổi, còn khỏe."
+    },
+    {
+     "t": "Giảm simvastatin 40 mg xuống 20 mg buổi tối khi còn dùng chung amlodipin, HOẶC đổi atorvastatin 10–20 mg",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục G và ACC/AHA 2026 Bảng 27: simvastatin tối đa 20 mg/ngày khi dùng với amlodipin; AHA/ACC 2025 Bảng 16: amlodipin làm tăng nồng độ simvastatin, atorvastatin (không nêu liều). Atorvastatin khởi đầu 10 mg (QĐ 5904 mục G); giới hạn liều atorvastatin khi dùng chung amlodipin: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Mục tiêu HA: HATT 130 đến dưới 140 mmHg (QĐ 5904) HOẶC dưới 130/80 mmHg hướng tới 120–129 mmHg nếu dung nạp (VSH/VNHA 2024, ESC 2024); nới khi hạ HA tư thế hoặc suy yếu",
+     "v": "c",
+     "n": "QĐ 5904 (2019) Phần 1 mục A.2: người ≥ 65 tuổi HATT 130 đến < 140, HATTr 70 đến < 80 mmHg. VSH/VNHA 2024 Bảng 4: < 130/80 nếu dung nạp. ESC 2024 Bảng khuyến cáo 18: 120–129 mmHg. ESH 2023 Hình 10: đến 79 tuổi ≤ 130 nếu dung nạp. Khác năm và bối cảnh (QĐ 5904 viết cho trạm y tế xã); không nguồn nào nói cách kia gây hại."
+    },
+    {
+     "t": "Lấy máu sáng mai lúc đói (creatinin, eGFR, natri, kali, glucose, mỡ máu), hẹn kiểm lại creatinin, kali sau 2–4 tuần",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 2 mục 4–7; AHA/ACC 2025 mục 5.2.8–5.2.9 và KDIGO 2024 điểm thực hành 3.6.2: kiểm creatinin, kali 2–4 tuần sau khởi hoặc chỉnh liều."
+    },
+    {
+     "t": "Chụp X-quang ngực thẳng sáng mai ở bệnh viện huyện (ho đã trên 8 tuần) và theo dõi ho sau ngưng ức chế men chuyển",
+     "v": "c",
+     "n": "QĐ 4235/2012 mục 2.1–2.3: ho trên 8 tuần là ho mạn, hỏi thuốc ức chế men chuyển rồi loại nguyên nhân khác; QĐ 162/2024 mục 1.1 Bảng 1: ho trên 2 tuần nghi lao; QĐ 4235 mục 3.1: ho thường hết sau dừng thuốc 1–6 tuần."
+    },
+    {
+     "t": "Giải thích bằng chuyện của ông: ho nhiều khả năng do perindopril nên đổi thuốc là đúng, nhưng bỏ thuốc mà không thay thì HA lên 168/88 mmHg; khám, điện tim chưa thấy dấu suy tim; sẽ chụp phim để chắc",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 5 mục D.2: không tự ý bỏ thuốc; VSH/VNHA 2024 Đ4.2: hỏi tác dụng phụ như ho khan và đổi thuốc; ACC/AHA 2026 mục 4.2.11 khuyến cáo 2: ghi nhận lo lắng, nói rõ nguy cơ khi ngưng thuốc."
+    },
+    {
+     "t": "Tái khám sau 2–4 tuần cùng sổ HA và kết quả xét nghiệm",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Đ4.1: tái khám 2–4 tuần/lần trong 2–3 tháng đầu; QĐ 5904 Phần 1 Bước 2 mục 3: theo dõi sát tháng đầu khi đổi phác đồ."
+    },
+    {
+     "t": "Dặn dấu hiệu đi cấp cứu ngay: yếu liệt, méo miệng, nói khó, đau ngực, ho ra máu, đau cơ nặng kèm yếu cơ hoặc nước tiểu sẫm",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1; ACC/AHA 2026 mục 4.2.11 khuyến cáo 1: đau cơ nặng hoặc yếu cơ cần đánh giá, đo CK."
+    },
+    {
+     "t": "Ngưng hẳn statin vì tuổi 79 hoặc vì đau cơ nhẹ",
+     "v": "a",
+     "n": "ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1: quyết định theo ưu tiên, chức năng, đa bệnh, suy yếu, không chỉ tuổi; ngưng statin phòng ngừa tiên phát chấp nhận được khi hợp ý người bệnh sau tư vấn. Đau cơ nhẹ do tương tác nên sửa tương tác trước (mục 4.2.11)."
+    },
+    {
+     "t": "Dùng lại perindopril liều thấp hoặc đổi sang ức chế men chuyển khác (enalapril, ramipril)",
+     "v": "w",
+     "n": "QĐ 4235/2012 Bảng 1.1: ho do ức chế men chuyển thì dừng, thay nhóm khác; ESH 2023 mục 11.1.1: ho là tác dụng cả nhóm."
+    },
+    {
+     "t": "Cho ngậm nifedipin tác dụng nhanh để hạ áp ngay",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh (uống hoặc ngậm) vì hạ HA mạnh, khó kiểm soát; ở tuổi 79 nguy cơ té ngã (ESC 2024 mục 8.7.3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2 (HA 168/88 mmHg), chưa kiểm soát do tự ngưng perindopril; HA nhà 160–175/85–92 mmHg",
+     "Ho khan do thuốc ức chế men chuyển (perindopril), chờ X-quang ngực và diễn tiến sau ngưng thuốc",
+     "Đau mỏi cơ đùi do tương tác amlodipin + simvastatin 40 mg, chưa có dấu tiêu cơ vân",
+     "Người 79 tuổi còn khỏe, không hạ HA tư thế, chưa thấy tổn thương cơ quan đích; ECG không dày thất trái",
+     "Không có dấu suy tim; không phải cơn THA cấp cứu; chưa có chỉ điểm THA thứ phát"
+    ],
+    "phan_tich_chan_doan": [
+     "THA độ 2 chưa kiểm soát do ngưng thuốc: HA nhà 135–145/78–85 mmHg khi uống đủ ba thuốc, lên 160–175/85–92 mmHg sau khi bỏ perindopril; HA 168/88 mmHg là độ 2 (QĐ 5904 Phần 1 Bước 3A). Tự bỏ thuốc trái QĐ 5904 Phần 1 Bước 5 mục D.2.",
+     "Ho do ức chế men chuyển: ho khan, ngứa họng, không đờm, bắt đầu sau khi thêm perindopril, đỡ khi ngưng; phổi trong. Tỉ lệ ho 1–2% (QĐ 5904 Phần 3 mục G) hoặc khoảng 5–10%, hay gặp hơn ở nữ và người gốc Á (ESH 2023 mục 11.1.1): khác vì QĐ 5904 viết cho trạm y tế xã còn ESH tổng hợp thử nghiệm lớn, không đổi cách xử trí. Ho thường hết sau ngưng thuốc 1–6 tuần (QĐ 4235/2012 mục 3.1).",
+     "Chưa nghĩ ung thư phổi hay lao: không sốt, sụt cân, ho máu; phổi trong. Nhưng ho trên 2 tuần là triệu chứng nghi lao (QĐ 162/2024 mục 1.1 Bảng 1) và ho trên 8 tuần là ho mạn (QĐ 4235/2012 mục 2.1) nên chụp X-quang ngực sáng mai.",
+     "Chưa nghĩ suy tim: không khó thở khi nằm, không phù, không T3, phổi không ran, Sokolow-Lyon 31 mm (dày thất trái khi > 35 mm, VSH/VNHA 2024 Bảng 11). Ông đúng khi nghi thuốc gây ho, sai khi nghĩ là suy tim.",
+     "Đau cơ do tương tác: simvastatin tăng từ 20 lên 40 mg ba tháng trước, đang dùng amlodipin; tối đa 20 mg/ngày khi dùng chung (QĐ 5904 Phần 3 mục G; ACC/AHA 2026 Bảng 27). Đau cơ gốc chi hai bên sau tăng liều là điển hình, tuổi ≥ 65 là yếu tố nguy cơ (ACC/AHA 2026 mục 4.2.11, Bảng 24). Sức cơ 5/5, nước tiểu bình thường nên chưa tiêu cơ vân; không đo CK thường quy (ACC/AHA 2026 mục 5.1 khuyến cáo 5).",
+     "Không phải cơn THA cấp cứu: HA dưới 180/110 mmHg, không tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1). Chưa nghĩ THA thứ phát: không có chỉ điểm ở VSH/VNHA 2024 Bảng 9.",
+     "Người ≥ 75 tuổi: đo HA tư thế trước khi khởi hoặc tăng thuốc (ESC 2024 khuyến cáo I, B; VSH/VNHA 2024 Đ1.4): đứng 1 phút giảm 8/2 mmHg, chưa đạt ngưỡng ≥ 20/10 mmHg. Ông còn độc lập, đi bộ 40 phút mỗi sáng: mức suy yếu 1–5, điều trị gần như người trẻ (VSH/VNHA 2024 Hình 15; ESC 2024 mục 8.7.3). Người ≥ 75 tuổi ít có trong thử nghiệm; mục tiêu nới ở ≥ 85 tuổi hoặc suy yếu vừa–nặng (VSH/VNHA 2024 Bảng 4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Đổi nhóm thuốc, không bỏ thuốc: losartan khởi đầu 25 mg (tối ưu 100 mg) hoặc telmisartan 40 mg ít gây ho hơn, dùng thay khi ho nhiều (QĐ 5904 Phần 3 mục G); không dùng ức chế men chuyển khác (QĐ 4235/2012 Bảng 1.1).",
+     "Khởi chẹn thụ thể tối nay hay sau khi lấy máu sáng mai: QĐ 5904 chỉ ghi kiểm creatinin, kali trước cho ức chế men chuyển; ông đã dùng nhóm này 3 tháng và có tờ cũ 4 tháng. AHA/ACC 2025 mục 5.2.8–5.2.9 kiểm sau 2–4 tuần. Không nguồn nào nói cách kia gây hại.",
+     "Giữ amlodipin 5 mg: chẹn thụ thể + chẹn kênh canxi là cặp ưu tiên (ESC 2024 Bảng khuyến cáo 16); THA độ 2 bắt đầu từ 2 thuốc (QĐ 5904 Phần 1 mục C); ông 79 tuổi còn khỏe nên phối hợp liều thấp là hợp lý (VSH/VNHA 2024 Hình 15).",
+     "Simvastatin giảm còn 20 mg hoặc đổi atorvastatin 10–20 mg; giữ 40 mg là sai. Không ngưng hẳn chỉ vì tuổi (ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "25 mg",
+      "lieu": "25 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng amlodipin; bắt đầu tối nay hoặc sáng mai",
+      "so_ngay": "Dùng lâu dài; tái khám sau 2–4 tuần",
+      "ghi_chu": "Khởi đầu 25 mg, tối ưu 100 mg (QĐ 5904 Phần 3 mục G); 50 mg theo AHA/ACC 2025 Bảng 13. Kiểm creatinin, kali sau 2–4 tuần (AHA/ACC 2025 mục 5.2.8–5.2.9). Không dùng cùng ức chế men chuyển. Hàm lượng viên tại Việt Nam không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Đang dùng, giữ nguyên (QĐ 5904 Phần 3 mục G: 5–10 mg; tác dụng phụ phù mắt cá, đỏ mặt)."
+     },
+     {
+      "thuoc": "Simvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày (giảm từ 40 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dùng lâu dài; xét nghiệm mỡ máu lúc tái khám",
+      "ghi_chu": "Tối đa 20 mg/ngày khi dùng với amlodipin (QĐ 5904 Phần 3 mục G; ACC/AHA 2026 Bảng 27). Hoặc atorvastatin 10–20 mg buổi tối (khởi đầu 10 mg, QĐ 5904 Phần 3 mục G); giới hạn liều khi dùng chung amlodipin không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Perindopril",
+      "ham_luong": "5 mg",
+      "lieu": "Ngừng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "Không dùng lại",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "Ho do ức chế men chuyển (QĐ 4235/2012 Bảng 1.1; QĐ 5904 Phần 3 mục G); ghi vào hồ sơ để nơi khác không kê lại."
+     }
+    ],
+    "dan_do": [
+     "Uống đủ ba thuốc mỗi ngày; không tự bỏ hoặc giảm liều. Nghi thuốc gây khó chịu thì gọi hoặc đến khám để đổi thuốc (QĐ 5904 Phần 1 Bước 5 mục D.2).",
+     "Ho có thể còn vài tuần sau khi ngưng perindopril, thường hết sau 1–6 tuần (QĐ 4235/2012 mục 3.1). Quá 6 tuần còn ho, hoặc sốt, sụt cân, ho ra máu: khám lại sớm (QĐ 162/2024 mục 1.1 Bảng 1).",
+     "Đau mỏi bắp đùi nặng lên, yếu chân hoặc nước tiểu sẫm màu: đi khám ngay (ACC/AHA 2026 mục 4.2.11 khuyến cáo 1).",
+     "Đo HA tại nhà bằng máy bắp tay: ngồi nghỉ 5 phút, đo 2 lần cách 1–2 phút, sáng (trước khi uống thuốc) và tối, 7 ngày trước tái khám, ghi sổ (VSH/VNHA 2024 Hình 10; ESC 2024 Bảng khuyến cáo 35).",
+     "Giảm muối còn khoảng 5 g muối (2 g natri) mỗi ngày: bớt nước mắm, hạn chế dưa cà muối, cá muối (ESC 2024 Bảng khuyến cáo 15; QĐ 5904 Phần 3 mục F.1).",
+     "Đi cấp cứu ngay nếu yếu liệt, méo miệng, nói khó, đau ngực, ho ra máu (QĐ 5904 Phần 3 mục D.1). Sáng mai lấy máu lúc đói và chụp X-quang ngực ở bệnh viện huyện, mang kết quả đến tái khám sau 2–4 tuần cùng sổ HA (VSH/VNHA 2024 Đ4.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Tái khám sau 4 tuần, con gái đưa đi lúc 19 giờ tối. Ông Lợi nói uống thuốc đều, ho đã hết nhưng HA đo ở nhà vẫn 150–165 mmHg, và đang lo vì tờ xét nghiệm mới ghi creatinin cao hơn lần trước. Ông mang theo sổ HA và hai tờ xét nghiệm. Sinh hiệu lúc tiếp đón: HA 158/84 mmHg, mạch 72 l/p, SpO₂ 97%. Điều dưỡng Linh: ngoài giờ như lần trước, chỉ có máy điện tim, máy đo đường mao mạch và que thử nước tiểu.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông Lợi được gửi lên tuyến trên với chẩn đoán 'THA kháng trị' hoặc 'suy thận do thuốc'. Ông mới dùng 2 thuốc liều thấp, chưa đủ tiêu chuẩn kháng trị (≥ 3 thuốc có ít nhất 1 lợi tiểu, QĐ 5904 Phần 1 Bước 4 mục A.3; AHA/ACC 2025 mục 5.6) và creatinin chỉ tăng 12%, trong mức dự kiến (AHA/ACC 2025 mục 5.2.9). Chuyển tuyến làm ông tốn kém và càng tin rằng thuốc hại thận.",
+    "nhap_vien": "Ông Lợi nhập viện để hạ áp và xem thận vì HA 158/84 mmHg và creatinin tăng nhẹ. HA này không phải cơn cấp cứu (AHA/ACC 2025 mục 6.2) và creatinin không báo hiệu tổn thương thận (KDIGO 2024 điểm thực hành 3.6.4). Ông nằm viện vô ích, trong khi việc cần làm là tăng liều losartan, giảm muối và giữ ông không tự bỏ thuốc.",
+    "theo_doi": "Ông Lợi chỉ được 'theo dõi thêm', không tăng liều, không giải thích tờ xét nghiệm. HA 158/84 mmHg còn trên mục tiêu (QĐ 5904 Phần 1 mục A.2; VSH/VNHA 2024 Bảng 4); ông nghi thuốc nên có thể tự ngưng losartan như lần trước (QĐ 5904 Phần 1 Bước 5 mục D.2), HA tăng lại, nguy cơ đột quỵ tăng. Cần hẹn rõ 2–4 tuần cùng kiểm lại creatinin, kali (AHA/ACC 2025 mục 5.2.9)."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi uống thuốc đều mà đo ở nhà vẫn 150, 160. Còn tờ xét nghiệm này creatinin lên rồi, tôi đọc trên mạng nói thuốc chẹn thụ thể làm hỏng thận. Hay tôi bỏ thuốc mới này, về uống lại thuốc cũ?",
+   "sinh_hieu": {
+    "mach": 72,
+    "ha": "158/84",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "HA nhà vẫn 150–165 mmHg dù uống thuốc đều; ho đã hết. Tờ xét nghiệm mới ghi creatinin cao hơn lần trước nên ông sợ thuốc mới hại thận (đọc trên mạng) và muốn biết có nên uống tiếp không.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám và nỗi lo về thận"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống đều: sáng amlodipin 5 mg và losartan 25 mg, tối simvastatin 20 mg, xếp vào hộp chia ngày. Hộp thuốc còn đúng số viên theo ngày, chưa bỏ ngày nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ: đếm viên đúng"
+    },
+    {
+     "id": "ho_het",
+     "noi_dung": "Ho giảm dần rồi hết hẳn vào khoảng tuần thứ năm kể từ ngày ngưng perindopril; không ho lại từ khi uống losartan. Đau mỏi bắp đùi hết sau khi giảm simvastatin còn 20 mg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho và đau cơ đã hết: xác nhận nguyên nhân"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Sổ HA bốn tuần: sáng 150–165/80–88 mmHg, tối 145–158/78–84 mmHg, máy bắp tay, ngồi nghỉ 5 phút, đo 2 lần. Không chóng mặt khi đứng dậy, không nặng đầu, không té ngã.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "HA nhà và cách đo"
+    },
+    {
+     "id": "muoi",
+     "noi_dung": "Từ khi hết ho, ông ăn lại món ưa thích: cá kho tộ mặn, dưa cải muối, chấm thêm nước mắm, ngày 1–2 bữa. Con gái nấu nhạt 'ăn không ngon' nên ông tự thêm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'ăn có mặn không' thì nói 'ăn nhạt như bác sĩ dặn'. Chỉ kể khi bác sĩ hỏi cụ thể bữa nào ăn món gì, có chấm nước mắm, ăn dưa muối, cá kho không. Con gái có mặt thì bổ sung 'ba hay thêm nước mắm'.",
+     "k": 1,
+     "y": "Ăn mặn trở lại"
+    },
+    {
+     "id": "xn_a",
+     "noi_dung": "Sáng hôm sau lượt 1 ông lấy máu và chụp phim ở bệnh viện huyện (tờ A): creatinin 98 µmol/L (eGFR 68 mL/ph/1,73 m²), kali 4,2, natri 140 mmol/L, glucose đói 5,6 mmol/L, LDL-C 3,4 mmol/L (khi dùng simvastatin 40 mg). X-quang ngực thẳng: bóng tim không to, hai phổi sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kết quả sáng hôm sau lượt 1: nền creatinin, kali, X-quang ngực"
+    },
+    {
+     "id": "xn_b",
+     "noi_dung": "Ba tuần sau khi dùng losartan, ông đi lấy máu lại theo hẹn (tờ B): creatinin 110 µmol/L (eGFR 59 mL/ph/1,73 m²), kali 4,6 mmol/L, natri 139 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Creatinin tăng 12% sau chẹn thụ thể, kali bình thường"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không dùng thuốc giảm đau, thuốc cảm, thuốc nam hay thảo dược. Không uống thêm thuốc ho vì ho đã hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại thuốc làm tăng HA"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Ông đã định không uống losartan từ sáng mai và 'uống lại thuốc cũ' perindopril còn dư trong ngăn kéo, vì tin thuốc cũ không hại thận. Chưa kể với con gái, và cũng quên mất là perindopril đã làm ông ho hai tháng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông định làm gì với tờ xét nghiệm, ông còn thuốc cũ không, hoặc ông lo điều gì nhất. Hỏi chung 'bác có uống tiếp không' thì nói 'tôi đang nghĩ'.",
+     "k": 1,
+     "y": "Sắp tự ngưng losartan và quay lại perindopril"
+    },
+    {
+     "id": "bai_in",
+     "noi_dung": "Bài in mới: 'Thuốc chẹn thụ thể angiotensin có thể gây suy thận'. Ông gạch chân câu 'creatinin tăng là dấu hiệu tổn thương thận' và đối chiếu từng số trên hai tờ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Tay phải 160/84, tay trái 158/82 mmHg (ngồi nghỉ 5 phút).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm nghỉ 5 phút: 160/84 mmHg, mạch 70. Đứng 1 phút: 150/80; đứng 3 phút: 152/82; không chóng mặt. Giảm tối đa 10/4 mmHg: không có hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, nhanh nhẹn, đi lại tự nhiên. Cân nặng 58 kg, không đổi. Không phù mặt.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 72 l/p. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 72 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù hai cổ chân.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không âm thổi cạnh rốn.",
+     "k": 1
+    },
+    "suc_co": {
+     "a": "Sức cơ 5/5. Ấn bắp đùi hai bên không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 72 l/p. Sokolow-Lyon 31 mm. Không ST–T bất thường, không loạn nhịp. Không thay đổi so với lượt 1.",
+     "n": "Không bắt buộc lặp lại (VSH/VNHA 2024 Bảng 11)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Que thử: protein âm tính, hồng cầu âm tính, glucose âm tính.",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2 mục 9)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Tối nay không làm được (ngoài giờ, kỹ thuật viên đã về). Ông mang theo hai tờ kết quả (hỏi bệnh): tờ A creatinin 98 µmol/L; tờ B 110 µmol/L.",
+     "n": "Tăng 12% sau chẹn thụ thể: đáp ứng dự kiến (AHA/ACC 2025 mục 5.2.9; KDIGO 2024 điểm thực hành 3.6.4); kiểm lại 2–4 tuần sau tăng liều (AHA/ACC 2025 mục 5.2.8)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Tối nay không làm được (ngoài giờ, kỹ thuật viên đã về). Tờ B (nếu hỏi): natri 139, kali 4,6 mmol/L.",
+     "n": "Kali 4,6 mmol/L bình thường dù dùng chẹn thụ thể; kiểm lại sau tăng liều (AHA/ACC 2025 mục 5.2.8; KDIGO 2024 điểm thực hành 3.6.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát chưa đạt mục tiêu (HA 158/84 mmHg), tuân thủ tốt; nguyên nhân: liều chẹn thụ thể còn thấp và ăn mặn trở lại",
+     "ok": 1,
+     "n": "Đếm viên đúng, đo đúng cách, không dùng thuốc làm tăng HA (AHA/ACC 2025 Bảng 11); losartan 25 mg là liều khởi đầu (QĐ 5904 Phần 3 mục G)."
+    },
+    {
+     "t": "Creatinin tăng 12% (98 → 110 µmol/L) sau khởi chẹn thụ thể: đáp ứng dự kiến, không phải tổn thương thận do thuốc",
+     "ok": 1,
+     "n": "eGFR có thể giảm tới 30% sau khởi thuốc chặn RAS, chỉ ngưng khi giảm kéo dài > 30% (AHA/ACC 2025 mục 5.2.9; KDIGO 2024 điểm thực hành 3.6.4). Kali 4,6 mmol/L."
+    },
+    {
+     "t": "Ho do ức chế men chuyển đã hết sau ngưng thuốc; đau cơ đã đỡ sau giảm simvastatin (xác nhận nguyên nhân ở lượt 1)",
+     "ok": 1,
+     "n": "Ho hết khoảng tuần thứ năm, trong khoảng 1–6 tuần (QĐ 4235/2012 mục 3.1); đau cơ hết sau giảm liều (ACC/AHA 2026 mục 4.2.11, Bảng 27)."
+    },
+    {
+     "t": "Tăng huyết áp kháng trị",
+     "n": "Chỉ nghĩ khi HA vượt mục tiêu dù ≥ 3 thuốc có ít nhất 1 lợi tiểu (QĐ 5904 Phần 1 Bước 4 mục A.3; AHA/ACC 2025 mục 5.6). Ông mới dùng 2 thuốc liều thấp."
+    },
+    {
+     "t": "Không tuân thủ điều trị",
+     "n": "Hộp thuốc còn đúng số viên theo ngày; nguy cơ là ông sắp tự ngưng lần nữa vì sợ thận (QĐ 5904 Phần 1 Bước 5 mục D.2)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát (kể cả hẹp động mạch thận)",
+     "n": "Kali 4,2–4,6 mmol/L, đáp ứng thuốc, không âm thổi cạnh rốn, creatinin không xấu đi cấp sau chẹn thụ thể (VSH/VNHA 2024 Bảng 9)."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 158/84 mmHg, không triệu chứng, không tổn thương cơ quan đích cấp (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tăng losartan từ 25 lên 50 mg × 1 lần/ngày, giữ amlodipin 5 mg; chưa thêm thuốc thứ ba",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục G: losartan khởi đầu 25 mg, tối ưu 100 mg; AHA/ACC 2025 Bảng 13: 50–100 mg/ngày. QĐ 5904 Phần 1 mục C.6: chưa đạt mục tiêu thì xem lại việc dùng thuốc, lối sống và phối hợp thuốc; VSH/VNHA 2024 Đ4.1: đạt mục tiêu trong 1–3 tháng."
+    },
+    {
+     "t": "Giải thích creatinin 98 → 110 µmol/L (tăng 12%) là đáp ứng dự kiến của chẹn thụ thể, tiếp tục losartan, không quay lại perindopril; kiểm lại creatinin, kali sau 2–4 tuần kể từ khi tăng liều",
+     "v": "c",
+     "n": "AHA/ACC 2025 mục 5.2.9: eGFR giảm tới 30% là dự kiến, chỉ ngưng nếu giảm kéo dài > 30%; KDIGO 2024 điểm thực hành 3.6.2, 3.6.4: kiểm creatinin, kali trong 2–4 tuần, tiếp tục trừ khi creatinin tăng > 30% trong 4 tuần; QĐ 4235/2012 Bảng 1.1: không dùng lại thuốc gây ho."
+    },
+    {
+     "t": "Giảm muối còn khoảng 5 g muối (2 g natri) mỗi ngày: bớt nước mắm, cá kho mặn, dưa cải muối; con gái nấu vừa miệng bằng gia vị tươi",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 15 (I, A): natri khoảng 2 g/ngày; QĐ 5904 Phần 3 mục F.1: bớt nước mắm, hạn chế dưa cà muối, cá muối."
+    },
+    {
+     "t": "Rà nguyên nhân HA chưa đạt mục tiêu trước khi tăng bậc: đếm viên, cách đo HA, thuốc làm tăng HA, muối",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 mục C.6: xem lại việc dùng thuốc, lối sống; AHA/ACC 2025 mục 5.6 và Bảng 11; ESH 2023 mục 12.2 và Bảng 20."
+    },
+    {
+     "t": "Mục tiêu HA: HATT 130 đến dưới 140 mmHg (QĐ 5904) HOẶC dưới 130/80 mmHg hướng tới 120–129 mmHg nếu dung nạp (VSH/VNHA 2024, ESC 2024); HA 158/84 mmHg chưa đạt theo cả hai",
+     "v": "c",
+     "n": "QĐ 5904 (2019) Phần 1 mục A.2; VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 18; ESH 2023 Hình 10. Khác năm và bối cảnh; không nguồn nào nói cách kia gây hại."
+    },
+    {
+     "t": "Nói thẳng về nỗi sợ thận và việc sắp tự ngưng: ông nghi perindopril gây ho là đúng, nhưng losartan khác; không tự bỏ thuốc, nếu nghi tác dụng phụ thì gọi hoặc đến khám để đổi",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 5 mục D.2: không tự ý bỏ thuốc; VSH/VNHA 2024 Đ4.2: hỏi tác dụng phụ và đổi thuốc khi không dung nạp."
+    },
+    {
+     "t": "Giữ simvastatin 20 mg buổi tối, không ngưng statin",
+     "v": "c",
+     "n": "Đã đỡ đau cơ sau giảm liều (ACC/AHA 2026 Bảng 27; QĐ 5904 Phần 3 mục G); không ngưng chỉ vì tuổi (ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1)."
+    },
+    {
+     "t": "Thêm lợi tiểu thiazide-like liều thấp (indapamide SR 1,5 mg)",
+     "v": "a",
+     "n": "QĐ 5904 Phần 3 mục G: indapamide SR 1,5 mg; nên làm sau khi tối ưu hai thuốc đầu; ở người 79 tuổi cần theo dõi natri, kali vì thiazide gây hạ kali, hạ natri (AHA/ACC 2025 mục 5.2.8)."
+    },
+    {
+     "t": "Ngưng losartan vì creatinin tăng, quay lại perindopril",
+     "v": "w",
+     "n": "Creatinin tăng 12% dưới 30% (AHA/ACC 2025 mục 5.2.9; KDIGO 2024 điểm thực hành 3.6.4); perindopril làm ông ho hai tháng (QĐ 4235/2012 Bảng 1.1)."
+    },
+    {
+     "t": "Gọi là THA kháng trị và chuyển tuyến",
+     "v": "w",
+     "n": "Chưa đủ ≥ 3 thuốc có 1 lợi tiểu (QĐ 5904 Phần 1 Bước 4 mục A.3; AHA/ACC 2025 mục 5.6); chưa sửa muối và liều thuốc."
+    },
+    {
+     "t": "Uống thêm perindopril (còn trong ngăn kéo) cùng losartan",
+     "v": "h",
+     "n": "AHA/ACC 2025 mục 5.2.8: không dùng đồng thời ức chế men chuyển và chẹn thụ thể vì tăng nguy cơ tổn thương thận cấp, tăng kali; perindopril đã gây ho (QĐ 4235/2012 Bảng 1.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát chưa đạt mục tiêu (HA 158/84 mmHg, HA nhà 150–165/80–88 mmHg), tuân thủ thuốc tốt",
+     "Nguyên nhân chưa đạt: losartan còn ở liều khởi đầu 25 mg và ăn mặn trở lại; chưa phải kháng trị",
+     "Creatinin tăng 12% (98 → 110 µmol/L) sau khởi chẹn thụ thể: đáp ứng dự kiến; kali 4,6 mmol/L",
+     "Ho do ức chế men chuyển đã hết sau ngưng thuốc; đau cơ đã hết sau giảm simvastatin",
+     "Không phải cơn THA cấp cứu; chưa có chỉ điểm THA thứ phát; không hạ HA tư thế"
+    ],
+    "phan_tich_chan_doan": [
+     "Không đỡ không phải do người bệnh hay thuốc làm tăng HA: hộp thuốc đúng số viên, đo bằng máy bắp tay đúng cách, không dùng thuốc cảm, NSAID, thảo dược (AHA/ACC 2025 Bảng 11). Còn hai nguyên nhân sửa được: losartan 25 mg là liều khởi đầu (QĐ 5904 Phần 3 mục G: khởi đầu 25 mg, tối ưu 100 mg) và ăn mặn trở lại. HA 168/88 xuống 158/84 mmHg, chưa đến mục tiêu.",
+     "Chưa gọi là kháng trị: cần HA vượt mục tiêu dù ≥ 3 thuốc phối hợp có ít nhất 1 lợi tiểu (QĐ 5904 Phần 1 Bước 4 mục A.3; AHA/ACC 2025 mục 5.6; ESH 2023 mục 12.1–12.2); ông mới dùng 2 thuốc liều thấp.",
+     "Creatinin tăng 12% chấp nhận được: eGFR có thể giảm tới 30% sau khi bắt đầu thuốc chặn RAS, chỉ ngưng khi giảm kéo dài > 30% (AHA/ACC 2025 mục 5.2.9; KDIGO 2024 điểm thực hành 3.6.4). Ông tăng từ 98 lên 110 µmol/L, kali 4,6 mmol/L. Chỉ điểm hẹp động mạch thận là creatinin xấu đi cấp sau thuốc chặn RAS (VSH/VNHA 2024 Bảng 9), mức này chưa phải.",
+     "Chưa nghĩ THA thứ phát: kali 4,2–4,6 mmol/L, đáp ứng khi dùng đủ thuốc, không âm thổi cạnh rốn. Sàng lọc aldosteron khi hạ kali hoặc kháng trị (AHA/ACC 2025 mục 3.2.3.1 khuyến cáo 1); chưa có chỉ định.",
+     "Ho và đau cơ đã giải quyết: ho hết khoảng tuần thứ năm sau ngưng perindopril, trong khoảng 1–6 tuần (QĐ 4235/2012 mục 3.1), xác nhận ho do thuốc; đau cơ hết sau giảm simvastatin còn 20 mg, phù hợp bệnh cơ do tương tác với amlodipin (ACC/AHA 2026 mục 4.2.11, Bảng 27).",
+     "Người ≥ 75 tuổi: đứng 1 phút giảm 10/4 mmHg, chưa đạt ngưỡng hạ HA tư thế ≥ 20/10 mmHg (VSH/VNHA 2024 Đ1.4; ESC 2024 khuyến cáo I, B), nên tăng liều được, theo dõi chóng mặt, té ngã (ESC 2024 mục 8.7.3). Nguy cơ thật là ý định tự ngưng thuốc lần nữa (QĐ 5904 Phần 1 Bước 5 mục D.2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Tăng liều chẹn thụ thể thay vì thêm thuốc thứ ba: QĐ 5904 Phần 3 mục G (losartan 25–100 mg), AHA/ACC 2025 Bảng 13 (50–100 mg/ngày); mới dùng hai thuốc liều thấp và còn ăn mặn. QĐ 5904 Phần 1 mục C.6: chưa đạt mục tiêu thì xem lại việc dùng thuốc, lối sống và phối hợp thuốc. Thêm indapamide SR 1,5 mg (QĐ 5904 Phần 3 mục G) chấp nhận được nhưng ở tuổi 79 phải theo dõi natri, kali (AHA/ACC 2025 mục 5.2.8).",
+     "Giảm muối: natri khoảng 2 g/ngày, tương đương khoảng 5 g muối (ESC 2024 Bảng khuyến cáo 15, I, A); bớt nước mắm, hạn chế dưa cà muối, cá muối (QĐ 5904 Phần 3 mục F.1). Ông thích cá kho, dưa cải nên bàn món thay thế vừa miệng, không chỉ cấm.",
+     "Xử trí nỗi lo thận: giải thích creatinin 12% là dự kiến, hẹn kiểm lại creatinin, kali sau 2–4 tuần kể từ khi tăng liều (AHA/ACC 2025 mục 5.2.8–5.2.9; KDIGO 2024 điểm thực hành 3.6.2). Công nhận ông đúng khi nghi perindopril, sai khi cho rằng mọi thuốc mới đều hại thận.",
+     "Không dùng perindopril thay hoặc cùng losartan: ho do ức chế men chuyển thì dừng, thay nhóm khác (QĐ 4235/2012 Bảng 1.1); dùng đồng thời với chẹn thụ thể tăng nguy cơ tổn thương thận cấp (AHA/ACC 2025 mục 5.2.8)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg/ngày (tăng từ 25 mg)",
+      "lieu": "50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng amlodipin",
+      "so_ngay": "Dùng lâu dài; kiểm creatinin, kali sau 2–4 tuần",
+      "ghi_chu": "Khởi đầu 25 mg, tối ưu 100 mg (QĐ 5904 Phần 3 mục G); 50–100 mg/ngày (AHA/ACC 2025 Bảng 13). Không dùng cùng ức chế men chuyển (AHA/ACC 2025 mục 5.2.8). Hàm lượng viên tại Việt Nam không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Đang dùng, giữ nguyên (QĐ 5904 Phần 3 mục G: 5–10 mg)."
+     },
+     {
+      "thuoc": "Simvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Đang dùng, giữ nguyên; tối đa 20 mg/ngày khi dùng với amlodipin (QĐ 5904 Phần 3 mục G; ACC/AHA 2026 Bảng 27)."
+     }
+    ],
+    "dan_do": [
+     "Uống đều ba thuốc; không tự ngưng losartan và bỏ hẳn viên perindopril cũ. Khó chịu thì gọi hoặc đến khám để đổi thuốc (QĐ 5904 Phần 1 Bước 5 mục D.2; QĐ 4235/2012 Bảng 1.1).",
+     "Giảm muối còn khoảng 5 g muối (2 g natri) mỗi ngày: chấm nhẹ tay, ăn cá kho và dưa cải ít lần hơn (ESC 2024 Bảng khuyến cáo 15; QĐ 5904 Phần 3 mục F.1).",
+     "Tiếp tục đo HA tại nhà sáng và tối, ghi sổ, mang theo khi tái khám (VSH/VNHA 2024 Hình 10; ESC 2024 Bảng khuyến cáo 35). Mới tăng liều: đứng dậy từ từ; chóng mặt, ngất, té ngã thì báo ngay (ESC 2024 mục 8.7.3). Tránh thuốc giảm đau NSAID (AHA/ACC 2025 Bảng 17).",
+     "Đi cấp cứu ngay nếu yếu liệt, méo miệng, nói khó, đau ngực dữ dội (QĐ 5904 Phần 3 mục D.1). Tái khám sau 2–4 tuần cùng sổ HA và kết quả creatinin, kali; khi HA đạt mục tiêu thì khám mỗi 1–3 tháng (VSH/VNHA 2024 Đ4.1; QĐ 5904 Phần 1 Bước 2 mục 3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Con gái đổi cách nấu, ông giảm muối được khoảng một nửa. Sau 4 tuần uống losartan 50 mg và amlodipin 5 mg, HA nhà còn 128–136/74–80 mmHg; creatinin 106 µmol/L, kali 4,5 mmol/L. Ho không trở lại, đau cơ hết, không té ngã. Ông dán tờ đơn thuốc lên tủ lạnh và nói với người bạn hưu trí đang định bỏ thuốc rằng cái hại là tự bỏ thuốc chứ không phải thuốc.",
+ "nhieu": [
+  "Hai bài in từ mạng và nỗi sợ suy tim, ung thư phổi: ông đúng một phần (ho do thuốc), sai phần còn lại. Phổi trong, không phù, tĩnh mạch cổ không nổi, điện tim bình thường trả lời tốt hơn lời trấn an.",
+  "Tờ xét nghiệm creatinin tăng 12% ở lượt 2 và bài 'chẹn thụ thể gây suy thận': tra mạng dễ hiểu sai con số; mức tăng này nằm trong giới hạn dự kiến (AHA/ACC 2025 mục 5.2.9)."
+ ],
+ "bai_hoc_bien": [
+  "Mang chẩn đoán tự tra trên mạng: không hạ thấp người bệnh. Công nhận phần ông đúng (ho do thuốc), dùng khám và kết quả cụ thể để trả lời phần sai (suy tim, ung thư phổi, 'mọi thuốc đều hại thận').",
+  "Ngoài giờ, không có kỹ thuật viên: quyết định đổi thuốc trước khi có kết quả, dựa vào tờ xét nghiệm cũ, và hẹn lấy máu sáng mai; vẫn phải kiểm lại creatinin, kali sau 2–4 tuần.",
+  "Người ≥ 75 tuổi (ghi chú áp dụng): ít có trong thử nghiệm; đo HA tư thế và đánh giá suy yếu trước khi khởi hoặc tăng thuốc (ESC 2024 mục 8.7.3; VSH/VNHA 2024 Hình 15).",
+  "Tương tác thuốc dễ bỏ sót: simvastatin tối đa 20 mg/ngày khi dùng với amlodipin; hỏi về đau cơ bằng câu hỏi cụ thể vì người bệnh hay cho rằng 'tuổi già mỏi chân'."
+ ],
+ "diem_nho": [
+  "Ho khan sau khi thêm ức chế men chuyển: ngưng thuốc, đổi chẹn thụ thể (QĐ 5904 Phần 3 mục G; QĐ 4235/2012 Bảng 1.1); ho thường hết sau 1–6 tuần (QĐ 4235/2012 mục 3.1).",
+  "Simvastatin tối đa 20 mg/ngày khi dùng với amlodipin (QĐ 5904 Phần 3 mục G; ACC/AHA 2026 Bảng 27). Không đo CK thường quy (ACC/AHA 2026 mục 5.1).",
+  "eGFR giảm đến 30% sau khi bắt đầu thuốc chặn RAS là dự kiến; kiểm creatinin, kali sau 2–4 tuần (AHA/ACC 2025 mục 5.2.8–5.2.9; KDIGO 2024 điểm thực hành 3.6.2, 3.6.4).",
+  "Người ≥ 75 tuổi: đo HA tư thế trước khi khởi hoặc tăng thuốc (ESC 2024 khuyến cáo I, B); người còn khỏe điều trị như người trẻ (ESC 2024 mục 8.7.3)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, 3A, 4 mục A.3, Bước 5 mục A.2, A.3, A.5, B.2, C, D.2); Phần 3 mục D.1, F.1, G (bảng thuốc); Phụ lục 1.1.",
+  "BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp – TL-0131 – bài Ho kéo dài, mục 2.1–2.3, 3.1, Bảng 1.1.",
+  "BYT – QĐ 162/QĐ-BYT 2024, Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao – TL-0123 – mục 1.1, Bảng 1.",
+  "VSH/VNHA 2024 – Chiến lược quản lý THA tại Việt Nam – TL-0288 – Bảng 4, 8, 9, 11; Hình 7, 10, 15; Đ1.4, Đ4.1, Đ4.2.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – Bảng khuyến cáo 15, 16, 18, 35 và khuyến cáo đo HA tư thế (I, B); mục 8.7.3, 10.1.1.",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – mục 11.1.1, 12.1–12.2, Bảng 20; Hình 10.",
+  "2025 AHA/ACC Guideline for High BP in Adults – TL-0297 – mục 3.2.3.1, 5.2.8, 5.2.9, 5.6, 6.2; Bảng 11, 13, 16, 17.",
+  "2026 ACC/AHA Guideline on Dyslipidemia – TL-0292 – mục 4.2.8.3, 4.2.11 (Bảng 24), 5.1, 5.2 (Bảng 27).",
+  "KDIGO 2024 Clinical Practice Guideline for CKD – TL-0308 – điểm thực hành 3.6.2, 3.6.4."
+ ],
+ "phien_ban_ca": "1 – viết lần đầu 2026-12-18",
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-18): viết theo đặc tả sổ cái MT-0155 (THA nguyên phát, nam 79 tuổi hưu trí, 2 lượt, không đỡ, nhiễu tự tra mạng, ngoài giờ không kỹ thuật viên, tự ngưng thuốc, statin đang dùng, nghi tác dụng phụ). Gắn âm thanh tim, phổi bình thường (AT-TIM-BT-NL-01, AT-PHOI-BT-NL-01).",
+  "Tài liệu đã đọc và đối chiếu bằng rg: TL-0284 (Phần 1 Bước 2–5, Phần 3 mục D.1, F, G, Phụ lục 1.1); TL-0131 (Ho kéo dài); TL-0123 (mục 1.1); TL-0288 (Bảng 3–4, Hình 15, Đ1.4, Đ4); TL-0305 (Bảng khuyến cáo 15–18, mục 8.7); TL-0312 (mục 11.1.1, 12.2, Bảng 20); TL-0297 (mục 3.2.3.1, 5.2.8–5.2.9, Bảng 11, 13, 16, 17); TL-0292 (mục 4.2.8.3, 4.2.11, 5.1, 5.2); TL-0308 (3.6.2–3.6.4).",
+  "Mâu thuẫn ghi cả hai cách theo sổ: mục tiêu HA ≥ 65 tuổi (QĐ 5904 / VSH 2024 / ESC 2024 / ESH 2023); khởi chẹn thụ thể khi chưa có creatinin, kali (tối nay hoặc sáng mai); simvastatin 20 mg hoặc đổi atorvastatin; tỉ lệ ho do ức chế men chuyển (QĐ 5904 1–2%, ESH 2023 5–10%).",
+  "Thiếu tài liệu: hàm lượng viên chẹn thụ thể tại Việt Nam; ngưỡng creatinin, kali phải ngưng chẹn thụ thể; giới hạn liều atorvastatin khi dùng chung amlodipin; QĐ 4235/2012 ghi 'chẹn thụ thể angiotensin' ở mục 2.2 và 3.1 nhưng Bảng 1.1 ghi 'ức chế men chuyển' (lỗi gọi tên của văn bản, ca theo ESH 2023 và QĐ 5904)."
+ ]
+}

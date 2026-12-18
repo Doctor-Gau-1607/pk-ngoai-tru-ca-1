@@ -1,0 +1,695 @@
+{
+ "ma_ca": "HH-0714",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "HH_viem_phe_quan_cap_nu_lap_trinh_vien_so_dot_quy",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phế quản cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi cộng đồng",
+   "Ho gà"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Lập trình viên",
+  "yeu_to_khoi_phat": "Sau đi du lịch vùng dịch",
+  "thuoc_dang_dung": "Thuốc ho long đờm",
+  "ly_do_that_su_den_kham": "Sợ đột quỵ"
+ },
+ "benh_nhan": {
+  "ten": "Đoàn Mai Phương",
+  "tuoi": 29,
+  "gioi": "Nữ",
+  "nghe": "Lập trình viên backend ở công ty phần mềm, làm ở nhà 3 ngày/tuần, ngồi máy 10–12 giờ mỗi ngày, hay thức khuya chạy dự án",
+  "can_nang": 52,
+  "chieu_cao": 160,
+  "xung_ho": "Phương xưng 'em', gọi bác sĩ là 'bác sĩ'. Bác sĩ gọi chị là 'chị Phương' hoặc 'chị'.",
+  "tinh_cach": "Thông minh, cẩn thận, quen tra cứu và nghĩ tới kịch bản xấu nhất như khi tìm lỗi chương trình. Nói nhanh, hay nhìn điện thoại, nhắn tin cho chồng liên tục. Không muốn bị coi là 'làm quá', nên thường mở đầu bằng chuyện ho và chuyện dịch bệnh.",
+  "kieu_nhieu": "Sợ hãi quá mức: nói dồn, hỏi lặp 'có nặng không bác sĩ', 'chắc chắn không sao chứ', nghe tên bệnh nào thì hỏi 'vậy em có bị không'. Đòi kháng sinh thật mạnh, chụp phổi, xét nghiệm ho gà; muốn đo huyết áp ngay từ đầu. Nỗi sợ thật (đột quỵ) không tự nói, chỉ lộ khi bác sĩ hỏi mở 'chị lo nhất điều gì' hoặc hỏi về người quen bệnh nặng. Dịu đi khi được giải thích từng bước, nghe kết quả cụ thể (huyết áp, khám thần kinh) và có mốc quay lại; nghe nhiều tên bệnh lạ thì hoảng thêm.",
+  "nguoi_nha": "Đến một mình. Chồng (anh Khoa, 31 tuổi, cũng làm IT) ở nhà làm việc, nhắn tin hỏi kết quả liên tục.",
+  "ten_nguoi_nha": "",
+  "ngoai_hinh": {
+   "da": "#e8c4a0",
+   "toc": "#1c1512",
+   "kieuToc": "dai",
+   "ao": "#6b7fa3",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Ho 6 ngày sau chuyến đi vùng có dịch; muốn kháng sinh, chụp phổi và đo huyết áp",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (nên cũng không có CT, MRI hay nội soi; muốn chụp phải chuyển bệnh viện tuyến trên cách khoảng 20 km). Còn làm được: xét nghiệm máu, CRP, test nhanh, X-quang ngực, điện tim, ống nghe, máy đo SpO₂, nhiệt kế, huyết áp kế do điều dưỡng Linh thực hiện."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Đoàn Mai Phương, 29 tuổi, lập trình viên, đến một mình vì ho 6 ngày sau chuyến du lịch 5 ngày ở một tỉnh miền núi phía Bắc đang có thông báo dịch ho gà và cúm. Chị nói nhanh, hay nhìn điện thoại, liên tục hỏi 'có nặng không bác sĩ'. Sinh hiệu: nhiệt độ 36,9 °C, mạch 88 l/p, huyết áp 124/80 mmHg, nhịp thở 18 l/p, SpO₂ 99% khí trời, cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Phương không sốt, mạch 88, thở 18, SpO₂ 99%, phổi chỉ ran ngáy thưa: không có tiêu chí nghĩ viêm phổi (ACP/CDC 2016, tr. 426) nên không có chỉ định nhập viện. Nằm viện truyền dịch, kháng sinh tiêm không rút ngắn bệnh mà chỉ thêm tiêu chảy, buồn nôn (NICE NG120 1.1.10; AWaRe 2022 tr. 35). Chị bỏ cả tuần giữa lúc dự án đang chạy, việc 'phải nằm viện' củng cố niềm tin mình bệnh nặng, còn nỗi sợ đột quỵ vẫn chưa ai hỏi tới.",
+    "chuyen_tuyen": "Chuyển chị lên tuyến trên chỉ để chụp phim phổi và 'xem đầu' là quá tay: chị không có tiêu chí chụp X-quang (QĐ 708/2015 mục 2; CHEST 2020 khuyến cáo 1) và không có cờ đỏ đau đầu hay dấu thần kinh (SNNOOP10, TL-0476 2019). Kết quả 'bình thường' tốn một ngày làm việc, chi phí, và chị dễ mang về thêm đơn kháng sinh 'cho chắc' vì đã lên viện lớn (NICE NG120 1.1.9–1.1.10), trong khi nỗi sợ thật vẫn chưa được nói ra."
+   },
+   "loi_mo": "Bác sĩ ơi em ho sáu ngày rồi, càng lúc càng sợ. Em mới đi chơi về, chỗ đó đang có dịch ho gà với cúm, em ho dữ thế này chắc không phải cảm thường đâu. Bác sĩ cho em kháng sinh thật mạnh, chụp phổi, xét nghiệm ho gà luôn nhé. Mà bác sĩ đo huyết áp cho em trước đi, em sợ lắm.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "124/80",
+    "nhiet": "36,9",
+    "nhip_tho": 18,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho 6 ngày. Chị đi du lịch 5 ngày ở một tỉnh miền núi phía Bắc, về nhà cách đây 7 ngày (gọi là ngày 0). Ngày 1: ngứa rát họng, sổ mũi. Ngày 2: bắt đầu ho khan. Từ ngày 3 ho có đờm trắng đục, ít. Hôm nay là ngày 7. Chị tự lục tin tức thấy nơi mình đi có thông báo dịch ho gà và cúm nên đến khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, diễn tiến, yếu tố khởi phát"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Ở nhà nghỉ gia đình tại một thị trấn miền núi, ngày cuối đi chơi dưới mưa, ngủ xe khách lạnh. Chủ nhà nói địa phương có nhiều trẻ ho kéo dài, 'cúm mùa', báo có thông báo ổ dịch ho gà ở trẻ em. Chị ăn chung bàn với gia đình chủ nhà, không ôm hay chăm đứa trẻ ho nào. Không tiếp xúc người ho kéo dài, người lao hay ca ho gà xác định.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phơi nhiễm vùng dịch; tiếp xúc ho gà, lao"
+    },
+    {
+     "id": "tinh_chat_ho",
+     "noi_dung": "Ho từng chặp ngắn 3–4 tiếng rồi dừng, thở bình thường giữa các chặp; nhiều nhất lúc nằm xuống và buổi sáng. Khạc ít đờm trắng đục, không vàng xanh, không máu. Không ho rũ đến tím mặt, không nôn sau ho, không tiếng hú khi hít vào, không khò khè, ho không đánh thức nhiều lần ban đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất ho (loại trừ ho gà, hen, viêm phổi)"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sốt 37,8 °C (nhiệt kế điện tử đo nách) ở ngày 2 và 3, kèm mỏi người; tự hết từ ngày 4, không sốt lại, không rét run. Sáng nay đo 36,8 °C.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt"
+    },
+    {
+     "id": "dau_hieu_nang",
+     "noi_dung": "Không khó thở lúc nghỉ hay khi leo hai tầng cầu thang, không đau ngực nhói khi hít sâu (chỉ ê tức dưới xương ức sau chặp ho), không ho ra máu, không sụt cân, không sốt chiều, không ra mồ hôi đêm. Ăn uống được; ngủ kém vì lo và vì ho lúc nằm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng, dấu nghi viêm phổi hoặc lao"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Từ ngày 3 chị tự mua ở nhà thuốc thuốc ho long đờm acetylcystein 200 mg dạng gói, uống 3 gói/ngày, khoảng 5 ngày, không đỡ rõ. Không uống kháng sinh, thuốc ho codein, corticoid. Uống paracetamol 500 mg 1 lần vì đau đầu. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng (thuốc ho long đờm tự mua)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không hen, dị ứng, bệnh tim, tăng huyết áp, đái tháo đường; không hút thuốc, không ở chung người hút thuốc. Không mang thai, kinh nguyệt đều (kỳ cuối cách 2 tuần). Tiêm chủng lúc nhỏ nhớ là đủ nhưng mất sổ; chưa tiêm cúm, chưa tiêm nhắc người lớn. Bố 62 tuổi tăng huyết áp đang uống thuốc, chưa từng đột quỵ. Uống 3–4 ly cà phê/ngày, ngủ 4–5 giờ khi chạy dự án, ít vận động.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử bản thân, tiêm chủng, gia đình"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Hai năm nay chị hay đau đầu âm ỉ hai bên thái dương và gáy, cảm giác bó chặt, khoảng 3/10, 3–4 ngày mỗi tháng, thường sau ngày ngồi máy lâu hoặc thức khuya; paracetamol thì đỡ. Tính chất y như cũ, không nặng hơn. Cơn đau không do ho gây ra, ho mạnh không làm đau tăng; không đột ngột dữ dội, không nôn, không sợ ánh sáng, không yếu hay tê tay chân, không nói khó, không nhìn đôi, không méo miệng. Mấy hôm nay đầu 'nặng nặng' vì thiếu ngủ và lo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất đau đầu (loại cờ đỏ đau đầu thứ phát, dấu hiệu đột quỵ)"
+    },
+    {
+     "id": "so_hai",
+     "noi_dung": "Chị tra mạng cả đêm: 'ho gà người lớn', 'viêm phổi không sốt', 'ho ra máu'. Chị tin ho nhiều ngày sau chuyến đi vùng dịch là bất thường, hỏi lặp 'em có bị ho gà không, có lây cho chồng không, có thành viêm phổi không', đòi kháng sinh mạnh và chụp phổi.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Sợ hãi quá mức, đòi kháng sinh và chụp phổi"
+    },
+    {
+     "id": "noi_lo_that",
+     "noi_dung": "Một tuần trước anh Tuấn, trưởng nhóm của chị (36 tuổi, cùng công ty), bị đột quỵ nhồi máu não, đang nằm viện, liệt nửa người. Trước đó anh kể 'nhức đầu, mệt, ngủ ít vì deadline'. Chị cũng thức khuya, ho nhiều, đầu nặng; trong nhóm chat có người chuyền bài 'ho dữ dội có thể làm vỡ mạch máu não'. Chị sợ mình là người kế tiếp nhưng chưa nói với ai, kể cả chồng, vì sợ bị cho là nghĩ quẩn; muốn bác sĩ đo huyết áp, 'xem cái đầu' mà ngại nói thẳng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung chị chỉ nói 'em sợ lắm'. Chị kể chuyện anh Tuấn khi bác sĩ hỏi mở 'chị lo nhất điều gì', 'chị nghe ai bị bệnh nặng gần đây không', 'vì sao chị muốn đo huyết áp', hoặc hỏi riêng về đau đầu và giấc ngủ. Khi kể thì khóc nhẹ, hỏi 'ho mạnh có làm đứt mạch máu não thật không'.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Lý do thật đến khám (sợ đột quỵ)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, lo lắng rõ (nói nhanh, bàn tay hơi lạnh ẩm). Da hồng, niêm mạc ẩm, không tím, không co kéo cơ hô hấp, nói câu dài không phải dừng lấy hơi. Cân nặng 52 kg, cao 160 cm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, nhầy trong chảy xuống thành sau họng, amidan không to, không xuất tiết. Màng nhĩ hai bên bình thường. Niêm mạc mũi phù nhẹ, có ít dịch trong.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, không rút lõm lồng ngực. Rung thanh hai bên đều, gõ trong. Rì rào phế nang rõ hai bên; vài tiếng ran ngáy thưa ở vùng giữa phổi phải phía sau, giảm sau khi ho; không ran ẩm, ran nổ, không tiếng thở phế quản, không giảm rì rào khu trú, không ran rít.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Không rút lõm lồng ngực. Gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Giữa phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy thưa, thoáng qua."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, T1 T2 rõ, không âm thổi, không tiếng cọ màng ngoài tim, không tiếng ngựa phi.",
+     "k": 0,
+     "hien": "Tim đều.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 bình thường, không âm thổi."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói rõ. Mặt cân đối, nhăn trán và nhe răng đều hai bên. Giơ hai tay 10 giây không rơi, sức cơ 5/5 bốn chi, cảm giác nông bình thường. Ngón tay–mũi chính xác, đi thẳng một đường không loạng choạng. Không nhìn đôi, cổ mềm.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Huyết áp tay phải 124/80 mmHg, tay trái 122/78 mmHg, giống lúc tiếp đón. Mạch quay hai bên đều, rõ.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, không hạch thượng đòn. Tuyến giáp không to. Tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tỉnh, hợp tác, lo âu rõ khi nhắc bệnh nặng, tư duy mạch lạc, không ý tưởng tự hại. Hỏi riêng: ngủ 4–5 giờ/đêm, hay giật mình nghĩ 'lỡ mình bị bệnh gì'.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "crp": {
+     "v": "a",
+     "r": "4 mg/L",
+     "bang": {
+      "crp": 4
+     },
+     "n": "Chấp nhận, không bắt buộc: NICE NG237 2025 khuyến cáo 1.3.4 chỉ dùng CRP khi sau khám còn chưa rõ có cần kháng sinh (< 20 mg/L: không kê thường quy); CHEST 2020 khuyến cáo 1 không làm thường quy; AWaRe 2022 tr. 33: tốn kém, độ nhạy và đặc hiệu hạn chế."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Test nhanh cúm A/B và SARS-CoV-2: âm tính.",
+     "n": "Chấp nhận vì vừa về từ nơi có thông báo dịch: AWaRe 2022 tr. 33 cho phép cân nhắc test cúm, SARS-CoV-2 khi có ổ dịch; NICE NG237 2025 khuyến cáo 1.3.3 không dùng test nhanh để quyết định kháng sinh, nhưng test có thể chỉ định để giám sát, kiểm soát lây nhiễm. Không đổi xử trí (QĐ 708/2015 mục 4.1b: oseltamivir chỉ thể nặng, trong 48 giờ)."
+    },
+    "pcr_ho_ga": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Chưa cần: ho 6 ngày, không cơn rũ, không nôn sau ho; ACCP 2006 khuyến cáo 5 chỉ nghĩ ho gà khi ho > 2 tuần kèm các dấu đó; khuyến cáo 6b: PCR chưa chuẩn hóa."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phổi sáng, rốn phổi đậm nhẹ, không đám mờ, góc sườn hoành nhọn, bóng tim bình thường.",
+     "n": "Không cần: không có tiêu chí nào (mạch > 100, thở > 24, nhiệt > 38 °C, ran ẩm, ran nổ, đông đặc, tuổi > 75: QĐ 708/2015 mục 2); ACP/CDC 2016 Advice 1; CHEST 2020 khuyến cáo 1. X-quang viêm phế quản thường bình thường hoặc dày thành phế quản (QĐ 4235/2012 mục 2.1.2). Chụp chỉ để chiều lòng."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 6,8 G/L · Neutrophil 58% · Hb 128 g/L · TC 265 G/L",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 58,
+      "neu": 3.94,
+      "lym_pct": 32,
+      "lym": 2.18,
+      "hgb": 128,
+      "plt": 265
+     },
+     "n": "Không cần: AWaRe 2022 tr. 33–34 (đa số viêm phế quản không cần xét nghiệm); CHEST 2020 khuyến cáo 1."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 88 l/p, trục bình thường, không thay đổi ST–T.",
+     "n": "Không cần: không đau ngực, không hồi hộp, tim đều, huyết áp bình thường. Điện tim không giúp loại trừ đột quỵ; tiêu chuẩn chỉ định điện tim khi lo đột quỵ: không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phế quản cấp do virus ở nữ 29 tuổi khỏe mạnh, ngày bệnh thứ 7 (ho 6 ngày), sau chuyến đi vùng có dịch, chưa biến chứng; đau đầu căng thẳng nền; lo âu quá mức về bệnh nặng",
+     "ok": 1,
+     "n": "Khởi phát viêm long đường hô hấp trên rồi ho khan, ít đờm trắng; sốt nhẹ 2 ngày rồi hết; phổi chỉ ran ngáy thưa (QĐ 4235/2012, Viêm phế quản cấp, mục 2.1.1; QĐ 708/2015 mục 2). AWaRe 2022 tr. 32–33: khởi phát < 2 tuần, ho > 5 ngày, thường không nhanh tim, nhanh thở; màu đờm không cho biết vi khuẩn. Virus chiếm 50–90% (QĐ 4235/2012 mục 2.3.1). CHEST 2020: ho ≤ 3 tuần, không dấu hiệu viêm phổi."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Ít nghĩ: không sốt, mạch 88, thở 18, khám phổi không ran ẩm, ran nổ, đông đặc (ACP/CDC 2016, tr. 426: người < 70 tuổi khỏe thiếu cả bốn tiêu chí mạch > 100, thở > 24, nhiệt > 38 °C, phổi bất thường; CHEST 2020: mạch ≥ 100, thở ≥ 30, nhiệt ≥ 37,8 °C; QĐ 2147/2026 mục 3.1.1). Chị dưới mọi ngưỡng. Nghĩ lại nếu sốt lại, thở nhanh, ran ẩm (NICE NG120 1.1.19)."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Ít nghĩ: ho 6 ngày, chặp ngắn, không nôn sau ho; ACCP 2006 khuyến cáo 5 nghĩ khi ho > 2 tuần kèm cơn rũ, nôn sau ho, tiếng hú (người lớn thường không có tiếng hú). Đi vùng dịch tăng nghi ngờ nên đặt mốc 2 tuần; xét nghiệm và macrolid sớm khi nghi (khuyến cáo 6a, 9). Hướng dẫn ho gà riêng của Bộ Y tế: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cúm hoặc COVID-19",
+     "n": "Có thể là căn nguyên virus: sốt nhẹ 2 ngày, mỏi người; test nhanh âm tính. Dương tính cũng không cần kháng virus ở thể nhẹ (QĐ 708/2015 mục 4.1b: chỉ thể nặng, trong 48 giờ)."
+    },
+    {
+     "t": "Hen phế quản hoặc ho do tăng đáp ứng đường thở",
+     "n": "Chưa nghĩ: không khò khè, không ho đêm đánh thức, không dị ứng, phổi không ran rít (QĐ 4235/2012 mục 2.2). Đánh giá lại nếu ho quá 3–4 tuần (NICE NG120 1.1.5)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Chưa nghĩ: ho chưa quá 2 tuần, không sụt cân, sốt chiều, mồ hôi đêm, ho máu (QĐ 162/2024, Phần II mục 1.1, Bảng 1)."
+    },
+    {
+     "t": "Đột quỵ hoặc đau đầu thứ phát (xuất huyết dưới nhện, bệnh mạch máu não, Chiari)",
+     "n": "Không nghĩ và không cần hình sọ: thần kinh bình thường, huyết áp hai tay 124/80, 122/78 mmHg (dưới mục tiêu < 140/90 mmHg của QĐ 5331/2020, Chương 4 mục I). Không cờ đỏ SNNOOP10 (TL-0476 2019): không khiếm khuyết thần kinh, không khởi phát sét đánh, không mới hoặc đổi kiểu (2 năm), không do ho hay gắng sức, không tư thế, không mang thai. Dấu hiệu gọi cấp cứu: QĐ 5331/2020 Chương 5 mục I. Ho dữ có làm vỡ mạch máu não: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đau đầu căng thẳng nguyên phát (nền)",
+     "n": "Phù hợp ICHD-3 2018 mục 2.2: ≥ 10 cơn, 1–14 ngày/tháng trên 3 tháng, hai bên, ép chặt, nhẹ–vừa, không tăng khi đi lại, không buồn nôn. Chỉ là nền, không phải lý do khám; thuốc dự phòng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Rối loạn lo âu hoặc cơn hoảng",
+     "n": "Lo âu nổi bật nhưng đáp ứng khi được giải thích; chưa đủ dữ kiện gọi tên rối loạn (tiêu chuẩn: không có trong tài liệu đã tải). Là phần nhiễu bệnh nhân, cần trấn an có cấu trúc, không dùng thuốc an thần."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi mở về nỗi lo thật, đo huyết áp hai tay, khám thần kinh, nói rõ kết quả; dạy dấu hiệu gọi cấp cứu (FAST và các dấu kèm theo)",
+     "v": "c",
+     "n": "Lý do thật là sợ đột quỵ (anh Tuấn). Huyết áp hai tay 124/80, 122/78 mmHg; thần kinh bình thường; đau đầu không cờ đỏ (SNNOOP10, TL-0476 2019). Dấu hiệu gọi cấp cứu: QĐ 5331/2020 Chương 5 mục I (tê hoặc yếu mặt, tay, chân một bên, rối loạn ý thức, khó nói, mất thị lực, mất thăng bằng, đau đầu dữ dội; FAST). Ho dữ có làm đứt mạch máu não không và cách trấn an có cấu trúc: không có trong tài liệu đã tải, nói thật điều đó."
+    },
+    {
+     "t": "Không kê kháng sinh, giải thích vì sao, kể cả khi chị đòi 'thật mạnh' hoặc vì đi vùng dịch",
+     "v": "c",
+     "n": "CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9–1.1.10, 1.1.12; AWaRe 2022 tr. 30, 35; ACP/CDC 2016 Advice 1. QĐ 708/2015 mục 4.1a: chị không cải thiện chậm, đờm không mủ, không bệnh nền. Mốc ho > 7 ngày của QĐ 4235/2012 mục 3 chưa tới (ho 6 ngày); sau mốc đó hai văn bản BYT cho phép còn nguồn quốc tế không."
+    },
+    {
+     "t": "Chăm sóc hỗ trợ: uống đủ nước, nghỉ ngơi, giữ ấm, mật ong; cho biết ho thường kéo dài tới 3–4 tuần",
+     "v": "c",
+     "n": "QĐ 708/2015 mục 4.3, mục 2; QĐ 4235/2012 mục 3; NICE NG120 1.1.5, 1.2.1; NICE NG237 2025 khuyến cáo 1.1.2 (nói thời gian bệnh, khi nào tìm trợ giúp). Lượng nước mỗi ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Paracetamol khi đau đầu hoặc sốt: 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày; hoặc thận trọng hơn ≤ 60 mg/kg/ngày (≈ 3 g với 52 kg)",
+     "v": "c",
+     "n": "AWaRe 2022 tr. 35 (Bảng 4.2) và QĐ 708/2015, Viêm màng não mủ, mục 4.2: ghi cả hai, 60 mg/kg thận trọng hơn. Ibuprofen 200–400 mg mỗi 6–8 giờ chấm a (AWaRe tr. 35); CHEST 2020 khuyến cáo 3 không kê NSAID uống thường quy."
+    },
+    {
+     "t": "Thuốc long đờm acetylcystein đang dùng: ngưng được, HOẶC dùng tiếp ngắn ngày 200 mg × 3 gói/ngày; không thêm giãn phế quản, corticoid",
+     "v": "c",
+     "n": "Cả hai đều đúng. Ngưng: NICE NG120 1.1.7 không kê tiêu nhầy; QĐ 708/2015 mục 4.3 không có thử nghiệm ủng hộ. Dùng tiếp: QĐ 4235/2012 mục 3 (acetylcystein 200 mg × 3 gói/24 giờ khi có đờm), AWaRe 2022 tr. 34 cho phép cân nhắc. Khác nhau vì năm và bằng chứng. Giãn phế quản, corticoid: NICE NG120 1.1.6; CHEST 2020 khuyến cáo 3. Số ngày dùng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Quyết định bằng lâm sàng, không chuyển tuyến, không chụp phim; hẹn tái khám sau 7 ngày hoặc ngay khi xấu đi, nêu rõ các mốc (sốt lại, khó thở, ho máu, ho > 2 tuần kèm cơn rũ hoặc nôn sau ho, 3–4 tuần chưa hết)",
+     "v": "c",
+     "n": "CHEST 2020 khuyến cáo 1–2; NICE NG120 1.1.5, 1.1.19; ACCP 2006 khuyến cáo 5 (ho > 2 tuần + cơn rũ, nôn sau ho: nghĩ ho gà); QĐ 162/2024 Phần II Bảng 1 (ho > 2 tuần: nghi lao). Hẹn 7 ngày: ca chọn theo QĐ 708/2015 mục 2 (triệu chứng thường hết sau khoảng 1 tuần) và mốc 7 ngày QĐ 4235/2012 mục 3; số ngày hẹn cụ thể: không có trong tài liệu đã tải. Không có siêu âm phổi: thay bằng tiêu chí lâm sàng, hẹn có mốc."
+    },
+    {
+     "t": "Dextromethorphan 10–20 mg/24 giờ khi ho khan gây mất ngủ, hoặc salbutamol ngắn ngày vì có ran ngáy",
+     "v": "a",
+     "n": "QĐ 4235/2012 mục 3 (dextromethorphan; salbutamol khi co thắt phế quản); QĐ 708/2015 mục 4.2 (giãn phế quản khi có ran rít, ngáy); NICE NG120 1.2.1. Không bắt buộc: NICE NG120 1.1.6 và CHEST 2020 khuyến cáo 3 không thường quy; salbutamol gây run, hồi hộp làm chị lo thêm. Số ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh (azithromycin, amoxicillin…) vì chị đòi, vì đi vùng dịch hoặc 'phòng ho gà'",
+     "v": "w",
+     "n": "Chưa có chỉ định (CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9). Chưa nghĩ ho gà (ACCP 2006 khuyến cáo 5), chị không tiếp xúc gần ca xác định; tiêu chuẩn phơi nhiễm cần dự phòng: không có trong tài liệu đã tải. Macrolid, doxycyclin chỉ khi đã có chỉ định (QĐ 708/2015 Bảng II.1)."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT, MRI sọ hoặc X-quang ngực 'cho chắc'",
+     "v": "w",
+     "n": "Không cờ đỏ, thần kinh bình thường (SNNOOP10, TL-0476 2019); không tiêu chí chụp ngực (QĐ 708/2015 mục 2; CHEST 2020 khuyến cáo 1). Phòng khám không có CT, MRI. Chiều theo nỗi sợ làm nỗi sợ lớn thêm; liều tia, phát hiện tình cờ: không có trong tài liệu đã tải."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phế quản cấp do virus, ngày bệnh thứ 7 (ho 6 ngày), sau chuyến đi vùng có thông báo dịch, chưa biến chứng",
+     "Chưa có dấu hiệu viêm phổi (không sốt, mạch 88, thở 18, SpO₂ 99%, không ran ẩm, ran nổ, không đông đặc); chưa nghĩ ho gà, lao, hen; test nhanh cúm, SARS-CoV-2 âm tính",
+     "Đau đầu căng thẳng nền 2 năm, không cờ đỏ; thần kinh và huyết áp hai tay bình thường, không dấu đột quỵ",
+     "Lo âu quá mức về bệnh nặng; lý do thật đến khám là sợ đột quỵ sau chuyện đồng nghiệp"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi bệnh (khởi phát, ho, sốt, dấu hiệu nặng, phơi nhiễm, thuốc, tiền sử, đau đầu, nỗi lo thật) → khám (tổng trạng, họng, phổi, tim, huyết áp hai tay, thần kinh, tâm thần) → cận lâm sàng (chỉ CRP, test cúm chấp nhận được) → chẩn đoán → xử trí.",
+     "Vì sao viêm phế quản cấp: ngứa họng, sổ mũi rồi ho, đờm trắng ít, sốt nhẹ 2 ngày hết, phổi chỉ ran ngáy thưa (QĐ 4235/2012 mục 2.1.1; QĐ 708/2015 mục 2); khởi phát < 2 tuần, ho > 5 ngày, thường không nhanh tim, nhanh thở; màu đờm không cho biết nhiễm khuẩn (AWaRe 2022 tr. 32–33). Virus chiếm 50–90% (QĐ 4235/2012 mục 2.3.1).",
+     "Loại viêm phổi bằng tiêu chí lâm sàng vì không có siêu âm: ACP/CDC 2016 (tr. 426): người < 70 tuổi khỏe thiếu cả bốn tiêu chí (mạch > 100, thở > 24, nhiệt > 38 °C, phổi bất thường) thì viêm phổi khó xảy ra; CHEST 2020 ngưỡng thận trọng hơn (mạch ≥ 100, thở ≥ 30, nhiệt ≥ 37,8 °C, tiếng bất thường); chị dưới mọi ngưỡng. QĐ 2147/2026 mục 3.1.1: viêm phổi điển hình sốt cao, rét run, đờm mủ, hội chứng đông đặc.",
+     "Loại ho gà: ACCP 2006 khuyến cáo 5 (ho > 2 tuần + cơn rũ, nôn sau ho, tiếng hú; người lớn thường không có tiếng hú). Đi vùng dịch buộc phải hỏi tiếp xúc, tiêm chủng và đặt mốc 2 tuần, chưa đổi chẩn đoán ở ngày 7; xét nghiệm chỉ khi nghi (khuyến cáo 6a–6b).",
+     "Nỗi sợ đột quỵ lộ khi hỏi mở. Thần kinh bình thường, huyết áp hai tay 124/80 và 122/78 mmHg; đau đầu căng thẳng (ICHD-3 2018 mục 2.2) không cờ đỏ SNNOOP10: ho gây đau đầu mới sẽ là cờ đỏ, chị không có. Ho – đột quỵ: không có trong tài liệu đã tải. Chị đòi kháng sinh, chụp phổi: trả lời bằng kết quả cụ thể và mốc quay lại, không chiều bằng xét nghiệm không cần (trừ 2 điểm mỗi xét nghiệm)."
+    ],
+    "phan_tich_xu_tri": [
+     "Không kháng sinh: CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9–1.1.10; AWaRe 2022 tr. 30, 35. QĐ 708/2015 mục 4.1a chỉ định khi cải thiện chậm, đờm mủ, bệnh nền; QĐ 4235/2012 mục 3 lấy mốc ho > 7 ngày hoặc đờm mủ rõ: hôm nay chưa tới mốc.",
+     "Trấn an có cấu trúc: gọi tên nỗi sợ → làm điều đo được (huyết áp hai tay, khám thần kinh) → nói kết quả bằng số → nói điều chưa biết (ho dữ và mạch máu não: không có trong tài liệu đã tải) → dấu hiệu cấp cứu cụ thể (QĐ 5331/2020 Chương 5 mục I) → mốc quay lại.",
+     "Không chuyển tuyến, không chụp: không cờ đỏ, không tiêu chí chụp; không có siêu âm nên thay bằng khám kỹ và hẹn có mốc; CRP < 20 mg/L càng ủng hộ không kháng sinh (NICE NG237 2025 khuyến cáo 1.3.4).",
+     "Các mốc dặn: sốt lại, khó thở, ho máu: đến ngay (NICE NG120 1.1.19); ho > 2 tuần kèm cơn rũ hoặc nôn sau ho: xét nghiệm ho gà, macrolid sớm (ACCP 2006 khuyến cáo 5, 6a, 9); ho > 2 tuần cũng là mốc nghi lao (QĐ 162/2024 Phần II Bảng 1); ho 3–4 tuần chưa hết khám lại (NICE NG120 1.1.5). Ba mốc đo ba việc khác nhau nên dặn cả ba."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (viên)",
+      "ham_luong": "500 mg/viên",
+      "lieu": "500 mg/lần (≈ 10 mg/kg); AWaRe cho đến 1 g/lần",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau đầu hoặc sốt gây khó chịu; cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Những ngày còn đau đầu hoặc sốt; tối đa 4 lần/24 giờ (2 g/ngày ≈ 38 mg/kg)",
+      "ghi_chu": "AWaRe 2022 tr. 35: 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày; trần thận trọng ≤ 60 mg/kg/ngày ≈ 3,1 g cho 52 kg (QĐ 708/2015, Viêm màng não mủ mục 4.2); ca chọn tối đa 2 g/ngày. Ibuprofen 200–400 mg mỗi 6–8 giờ, tối đa 2,4 g/ngày (AWaRe tr. 35) chấp nhận được."
+     },
+     {
+      "thuoc": "Mật ong (tự chăm sóc, không phải thuốc)",
+      "ham_luong": "Mật ong nguyên chất",
+      "lieu": "Một thìa cà phê pha nước ấm (liều cụ thể: không có trong tài liệu đã tải)",
+      "duong": "Uống",
+      "thoi_diem": "Khi ho nhiều, nhất là trước khi ngủ",
+      "so_ngay": "Trong đợt ho",
+      "ghi_chu": "NICE NG120 2019 (tài liệu đã tải), khuyến cáo 1.2.1: một số người muốn dùng mật ong (người > 1 tuổi), bằng chứng hạn chế về giảm ho."
+     },
+     {
+      "thuoc": "Acetylcystein (thuốc chị đang tự dùng)",
+      "ham_luong": "Gói 200 mg",
+      "lieu": "Ngưng được; hoặc dùng tiếp 200 mg × 3 gói/ngày",
+      "duong": "Uống, hòa nước",
+      "thoi_diem": "Sau ăn nếu dùng tiếp",
+      "so_ngay": "Không có trong tài liệu đã tải; ngưng khi hết đờm",
+      "ghi_chu": "Hai cách đều đúng: NICE NG120 1.1.7 không kê tiêu nhầy; QĐ 708/2015 mục 4.3; QĐ 4235/2012 mục 3 (acetylcystein 200 mg × 3 gói/24 giờ khi có đờm); AWaRe 2022 tr. 34."
+     },
+     {
+      "thuoc": "Không kê kháng sinh, giãn phế quản, corticoid, thuốc an thần",
+      "ham_luong": "—",
+      "lieu": "—",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "CHEST 2020 khuyến cáo 3; NICE NG120 1.1.6, 1.1.9; AWaRe 2022 tr. 35."
+     }
+    ],
+    "dan_do": [
+     "Chị bị viêm phế quản cấp do virus: ho thường hết trong 1–3 tuần, có thể đến 3–4 tuần (AWaRe 2022 tr. 32–33; NICE NG120 1.1.1). Kháng sinh không làm ho ngắn hơn đáng kể mà còn gây tiêu chảy, buồn nôn (NICE NG120 1.1.10), nên chị không cần, dù vừa đi vùng có dịch.",
+     "Chị không viêm phổi: không sốt, thở 18 l/p, SpO₂ 99%, phổi không ran ẩm, ran nổ; test cúm, SARS-CoV-2 âm tính; CRP 4 mg/L (< 20: NICE NG237 2025 khuyến cáo 1.3.4). Chưa có dấu hiệu ho gà; nếu ho quá 2 tuần kèm cơn ho rũ hoặc nôn sau ho thì quay lại làm xét nghiệm (ACCP 2006 khuyến cáo 5).",
+     "Huyết áp hai tay 124/80 và 122/78 mmHg, khám thần kinh bình thường, đau đầu của chị là kiểu căng cơ quen thuộc 2 năm nay. Ho mạnh có gây đột quỵ không: không có trong tài liệu đã tải; chị không có dấu hiệu nguy hiểm. Gọi 115 ngay nếu đột ngột méo mặt, yếu hoặc tê một tay hoặc chân, nói khó, mất thị lực, chóng mặt mất thăng bằng, đau đầu dữ dội chưa từng có (QĐ 5331/2020 Chương 5 mục I).",
+     "Uống đủ nước, nghỉ ngơi, giữ ấm, mật ong khi ho (QĐ 708/2015 mục 4.3; NICE NG120 1.2.1). Thuốc long đờm đang dùng ngưng hoặc dùng tiếp ngắn ngày đều được. Không tự mua kháng sinh, thuốc ho codein, thuốc an thần. Paracetamol 500 mg khi đau đầu hoặc sốt, không quá 4 lần/ngày (AWaRe 2022 tr. 35).",
+     "Tái khám sau 7 ngày. Quay lại ngay nếu sốt lại, thở nhanh, khó thở, đau ngực kiểu nhói, ho ra máu, ho nặng lên nhanh (NICE NG120 1.1.19). Ho sau 2 tuần phải khám lại tìm ho gà, lao, hen (ACCP 2006 khuyến cáo 5; QĐ 162/2024 Phần II Bảng 1); 3–4 tuần chưa hết cũng khám lại (NICE NG120 1.1.5).",
+     "Ngủ đủ, bớt cà phê, đứng dậy vận động giữa giờ làm: lối sống lành mạnh giảm nguy cơ đột quỵ (QĐ 5331/2020 Chương 5 mục II.1; số giờ ngủ, lượng cà phê khuyến nghị: không có trong tài liệu đã tải). Chị nên kể nỗi sợ với chồng."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 7 ngày",
+   "tiep_don": "Chị Phương tái khám theo hẹn, ngày bệnh thứ 14. Chị làm theo dặn dò, không uống kháng sinh, đã ngưng thuốc long đờm. Ho giảm từ ngày 9 và hết hẳn từ 3 ngày nay, không sốt lại. Chị vui nhưng nói 'em hết ho rồi mà vẫn thấy đầu nặng nặng, em muốn chụp MRI đầu một lần cho chắc'. Sinh hiệu: nhiệt độ 36,6 °C, mạch 74 l/p, huyết áp 112/70 mmHg, nhịp thở 16 l/p, SpO₂ 99% khí trời, cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị Phương đã hết ho 3 ngày, không sốt, SpO₂ 99%, phổi sạch, thần kinh và huyết áp bình thường, đau đầu vẫn kiểu căng thẳng cũ không cờ đỏ (SNNOOP10, TL-0476 2019). Chuyển lên tuyến trên chụp MRI sọ hoặc phim phổi 'kiểm tra' là không cần: CHEST 2020 khuyến cáo 1–2 chỉ đánh giá lại khi ho kéo dài hoặc nặng thêm; chụp lại ngực sau viêm phổi (NICE NG250 2025 1.12.1–1.12.2) không áp dụng vì chị không viêm phổi. Chị mất một ngày làm, tốn chi phí, nếu có phát hiện tình cờ thì lo thêm, nỗi sợ 'đầu có vấn đề' được nuôi chứ không được giải quyết.",
+    "nhap_vien": "Nhập viện 'theo dõi' khi bệnh hô hấp đã khỏi, huyết áp 112/70 và thần kinh bình thường là không có chỉ định (nhập viện dành cho thể nặng: QĐ 2147/2026 mục 3.2). Chị nghỉ làm giữa lúc dự án, chịu xét nghiệm không cần, và rút ra bài học 'mình bệnh nặng mới phải nằm viện', nỗi sợ đột quỵ dai dẳng thêm thay vì được giải quyết bằng kết quả khám và lời giải thích."
+   },
+   "loi_mo": "Em hết ho rồi bác sĩ, cảm ơn bác sĩ. Nhưng em vẫn thấy hơi nặng đầu, em đọc ho ba tuần là ho gà hoặc lao. Bác sĩ cho em chụp MRI đầu và chụp phổi lại một lần cho chắc, em chịu chi phí được.",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "112/70",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Sau buổi khám trước chị ngưng thuốc long đờm, uống nước ấm với mật ong. Ho giảm từ ngày 9, hết hẳn từ ngày 11 (3 ngày nay không ho nào, không khạc đờm). Không sốt lại, ăn ngủ bình thường, đã đi làm đủ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến (đỡ hoàn toàn), thuốc đã ngưng"
+    },
+    {
+     "id": "dau_hieu",
+     "noi_dung": "Không ho khi gắng sức hay khi nằm, không khò khè, leo ba tầng cầu thang không khó thở, không đau ngực, không ho ra máu, không sụt cân, không sốt về chiều, không ra mồ hôi đêm. Không có ai ở nhà bị ho kéo dài; chồng chị không ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêu chí xác nhận khỏi; dấu hiệu nghi ho gà, lao, hen"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Tuần qua đau đầu 2 ngày, kiểu bó chặt hai bên thái dương, khoảng 3/10, y như trước, uống 1 viên paracetamol là đỡ. Không nặng hơn, không đột ngột dữ dội, không nôn, không yếu hay tê tay chân, không nói khó, không nhìn đôi, không méo miệng, ho đã hết nên không còn gì làm đau thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau đầu (không cờ đỏ)"
+    },
+    {
+     "id": "so_hai",
+     "noi_dung": "Chị vẫn muốn 'kiểm tra một lần cho chắc': chụp MRI đầu, chụp phổi lại, xét nghiệm ho gà xem có bị lây hay không. Chị đọc 'ho trên 3 tuần là ho gà hoặc lao' và hỏi 'lỡ ho tái lại thì sao', 'mình hết ho rồi nhưng có chắc phổi sạch chưa'.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Sợ hãi quá mức còn lại, đòi kiểm tra"
+    },
+    {
+     "id": "noi_lo_that",
+     "noi_dung": "Anh Tuấn đã qua cơn nguy, bắt đầu tập vật lý trị liệu, còn yếu tay trái. Chị đến thăm thấy rất sợ, đêm vẫn trằn trọc nghĩ 'đầu nặng là điềm báo'. Sau buổi khám trước chị đã kể với chồng; anh Khoa đo huyết áp cho chị ở nhà vài lần bằng máy điện tử, ghi trong sổ: 118/76, 122/80, 120/78 mmHg.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'còn gì nữa không' thì chị chỉ nói 'đầu hơi nặng'. Chị kể khi bác sĩ hỏi 'chị còn lo điều gì', 'chị ngủ thế nào', 'chuyện anh Tuấn thế nào rồi'. Chị mang theo sổ ghi huyết áp, đưa khi được hỏi 'ở nhà chị có đo huyết áp không'.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Nỗi sợ đột quỵ còn tồn tại"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Từ sau buổi khám chị ngủ được khoảng 6 giờ, giảm còn 2 ly cà phê, đi bộ 20 phút buổi sáng 3 ngày. Chị muốn biết 'còn cần uống thuốc hay tiêm gì nữa không'; chưa tiêm cúm mùa này.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lối sống, thuốc, tiêm phòng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi tỉnh hơn lượt trước, da hồng, niêm mạc ẩm, không tím. Cân nặng 52 kg.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p, không rút lõm. Rì rào phế nang rõ hai bên, không ran ngáy, ran rít, ran ẩm, ran nổ. Sau leo cầu thang 3 tầng tại phòng khám chị không ho, không khò khè, SpO₂ 99%.",
+     "k": 1,
+     "hien": "Nhịp thở 16 l/p. Không rút lõm lồng ngực. Gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 bình thường, không âm thổi."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, mặt cân đối, sức cơ 5/5 bốn chi, giơ hai tay không rơi, cảm giác bình thường, đi thẳng một đường không loạng choạng, không nhìn đôi. Cổ mềm.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Huyết áp tay phải 112/70 mmHg, tay trái 110/70 mmHg. Mạch quay hai bên đều, rõ. Con số khớp với sổ huyết áp chị đo ở nhà (118/76, 122/80, 120/78 mmHg).",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Tỉnh, hợp tác, khí sắc khá hơn, còn lo nhẹ khi nhắc anh Tuấn nhưng đã kể với chồng, tư duy mạch lạc, không ý tưởng tự hại. Ngủ khoảng 6 giờ mỗi đêm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "Phổi sáng, không đám mờ, góc sườn hoành nhọn, bóng tim bình thường.",
+     "n": "Không cần để xác nhận khỏi: hết ho, hết sốt, phổi sạch, SpO₂ 99%; CHEST 2020 khuyến cáo 1–2 chỉ đánh giá lại khi ho kéo dài hoặc nặng thêm. Chụp ngực kiểm tra sau 6 tuần chỉ xét ở người từng viêm phổi nhập viện có nguy cơ ung thư phổi (hút thuốc, > 50 tuổi) hoặc triệu chứng kéo dài (NICE NG250 2025 khuyến cáo 1.12.1–1.12.2): chị 29 tuổi, không hút thuốc, không viêm phổi."
+    },
+    "crp": {
+     "v": "n",
+     "r": "2 mg/L",
+     "bang": {
+      "crp": 2
+     },
+     "n": "Không cần: đã khỏi lâm sàng, CRP chỉ giúp quyết định kháng sinh khi chưa rõ (NICE NG237 2025 khuyến cáo 1.3.4); không đổi xử trí."
+    },
+    "pcr_ho_ga": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Không cần: ho chỉ 9 ngày rồi hết, không cơn ho rũ, không nôn sau ho, không tiếp xúc ca ho gà (ACCP 2006 khuyến cáo 5: nghĩ khi ho > 2 tuần kèm các dấu đó; khuyến cáo 6b: PCR chưa chuẩn hóa). Người đã khỏi không cần xét nghiệm 'xem có lây không'."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phế quản cấp do virus đã khỏi hoàn toàn (ngày bệnh thứ 14, hết ho 3 ngày); đau đầu căng thẳng nền; lo âu về đột quỵ còn một phần (chưa đủ tiêu chuẩn rối loạn lo âu: tiêu chuẩn không có trong tài liệu đã tải)",
+     "ok": 1,
+     "n": "Tiêu chí xác nhận khỏi (lâm sàng): hết sốt, hết ho, phổi hết ran, SpO₂ 99%, gắng sức nhẹ không ho, không dấu mới. Bệnh 'khỏi hoàn toàn không để lại di chứng' (QĐ 4235/2012 mục 1; QĐ 708/2015 mục 1); ho cấp thường khỏi trong 3–4 tuần (NICE NG120 1.1.1). Tiêu chí 'khỏi' theo số ngày: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Viêm phổi bị bỏ sót hoặc biến chứng",
+     "n": "Không: không sốt lại, phổi sạch, SpO₂ 99%. Không cần phim kiểm tra (CHEST 2020 khuyến cáo 1–2; NICE NG250 2025 khuyến cáo 1.12.1–1.12.2 chỉ cho người từng viêm phổi nhập viện)."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Không: ho chỉ khoảng 9 ngày rồi hết, không cơn rũ, không nôn sau ho (ACCP 2006 khuyến cáo 5: ho > 2 tuần kèm các dấu đó); chồng không ho. Nghĩ lại nếu ho tái phát kéo dài với các dấu này."
+    },
+    {
+     "t": "Hen, lao phổi hoặc ho kéo dài nguyên nhân khác",
+     "n": "Không: không khò khè, gắng sức không ho (QĐ 4235/2012 mục 2.2); không sụt cân, sốt chiều, mồ hôi đêm, ho đã hết (QĐ 162/2024 Phần II Bảng 1)."
+    },
+    {
+     "t": "Đột quỵ hoặc đau đầu thứ phát",
+     "n": "Không: thần kinh bình thường lần 2, huyết áp 112/70 mmHg khớp sổ ở nhà (< 140/90 mmHg: QĐ 5331/2020 Chương 4 mục I), đau đầu vẫn kiểu cũ, SNNOOP10 âm tính (TL-0476 2019). Không chỉ định hình ảnh sọ; phòng khám cũng không có MRI. Dấu hiệu cấp cứu: QĐ 5331/2020 Chương 5 mục I."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận khỏi bằng lâm sàng (hết sốt, hết ho, phổi sạch, SpO₂ bình thường, không dấu mới); không chụp phim hay xét nghiệm kiểm tra",
+     "v": "c",
+     "n": "CHEST 2020 khuyến cáo 1–2: không điều tra thường quy, chỉ đánh giá lại nếu ho kéo dài hoặc nặng thêm. NICE NG250 2025 khuyến cáo 1.12.1–1.12.2: X-quang 6 tuần sau viêm phổi nhập viện chỉ xét ở người > 50 tuổi, hút thuốc hoặc triệu chứng kéo dài; chị không thuộc nhóm nào."
+    },
+    {
+     "t": "Ngưng hẳn thuốc ho, long đờm; chỉ còn paracetamol khi đau đầu; không thuốc dự phòng",
+     "v": "c",
+     "n": "Hết triệu chứng thì ngưng thuốc điều trị triệu chứng (QĐ 4235/2012 mục 3; AWaRe 2022 tr. 34); thời điểm ngưng cụ thể: không có trong tài liệu đã tải. Paracetamol: AWaRe 2022 tr. 35."
+    },
+    {
+     "t": "Giải thích nỗi sợ đột quỵ bằng kết quả (huyết áp hai tay, sổ đo ở nhà, thần kinh bình thường, đau đầu không cờ đỏ); không chụp hình sọ; lặp lại dấu hiệu gọi cấp cứu",
+     "v": "c",
+     "n": "QĐ 5331/2020 Chương 5 mục I; SNNOOP10 (TL-0476 2019); huyết áp < 140/90 mmHg (Chương 4 mục I). Ho – đột quỵ và cách trấn an: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn khi nào quay lại: ho tái phát hoặc > 2 tuần (nghĩ ho gà, lao, hen), sốt lại, khó thở, ho máu; ho 3–4 tuần chưa hết khám lại; đau đầu đổi kiểu hoặc có dấu thần kinh thì gọi cấp cứu",
+     "v": "c",
+     "n": "ACCP 2006 khuyến cáo 5; QĐ 162/2024 Phần II Bảng 1; NICE NG120 1.1.5, 1.1.19; SNNOOP10 (đau đầu mới hoặc đổi kiểu là cờ đỏ); QĐ 5331/2020 Chương 5 mục I. Các mốc đo việc khác nhau nên dặn cả ba."
+    },
+    {
+     "t": "Khuyên lối sống (ngủ đủ, giảm cà phê, vận động đều, nghỉ giữa giờ ngồi máy); nhắc tiêm cúm hằng năm",
+     "v": "c",
+     "n": "QĐ 5331/2020 Chương 5 mục II.1 (lối sống lành mạnh, tập thể dục); QĐ 4235/2012 mục 4 (vaccine cúm, khuyến cáo mạnh cho bệnh phổi mạn, suy tim, > 65 tuổi: chị khỏe nên chỉ khuyến khích). Số giờ ngủ, lượng cà phê, lịch vận động: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chụp X-quang ngực hoặc xét nghiệm ho gà 'cho yên tâm' dù đã khỏi",
+     "v": "a",
+     "n": "Không hại ngoài chi phí và tia X, không đổi xử trí (CHEST 2020 khuyến cáo 1; ACCP 2006 khuyến cáo 5); làm trong CLS thì trừ điểm. Tác hại tia X cho người lớn khỏe: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh hoặc thuốc 'bổ phổi, tăng đề kháng' cho đủ liệu trình",
+     "v": "w",
+     "n": "Đã khỏi, không còn chỉ định (CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9). Thuốc 'bổ phổi, tăng đề kháng': không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuyển tuyến chụp MRI hoặc CT sọ, hoặc nhập viện theo dõi",
+     "v": "w",
+     "n": "Không cờ đỏ đau đầu (SNNOOP10, TL-0476 2019), thần kinh và huyết áp bình thường hai lượt; phòng khám không có CT, MRI. Nhập viện dành cho thể nặng (QĐ 2147/2026 mục 3.2). Chiều lòng làm nuôi nỗi sợ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phế quản cấp do virus đã khỏi hoàn toàn (ngày bệnh thứ 14, hết ho 3 ngày), không biến chứng",
+     "Không có dấu hiệu viêm phổi, ho gà, hen, lao phổi; không cần xét nghiệm hay chụp kiểm tra",
+     "Đau đầu căng thẳng nền; thần kinh bình thường hai lượt, huyết áp 112/70 mmHg, không dấu đột quỵ",
+     "Lo âu về đột quỵ giảm sau giải thích, còn một phần; đã kể với chồng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi bệnh (diễn tiến, ho gắng sức, dấu hiệu nặng, đau đầu, nỗi lo còn lại, sổ huyết áp) → khám (tổng trạng, phổi sau gắng sức nhẹ, tim, huyết áp, thần kinh, tâm thần) → cận lâm sàng (không cần) → chẩn đoán → xử trí.",
+     "Tiêu chí xác nhận khỏi: hết sốt, hết ho, phổi hết ran, SpO₂ bình thường, gắng sức nhẹ không ho khò khè, không dấu mới. Viêm phế quản cấp khỏi hoàn toàn không để lại di chứng (QĐ 4235/2012 mục 1); ho cấp thường tự khỏi trong 3–4 tuần (NICE NG120 1.1.1; AWaRe 2022 tr. 32–33: 10–20 ngày). Chị khỏi sau khoảng 9–10 ngày ho.",
+     "Khi nào cần chụp hoặc xét nghiệm dù đã khỏi: chỉ khi ho kéo dài hoặc nặng thêm (CHEST 2020 khuyến cáo 2); chụp ngực 6 tuần sau viêm phổi nhập viện chỉ xét ở người hút thuốc, > 50 tuổi hoặc triệu chứng kéo dài (NICE NG250 2025 khuyến cáo 1.12.2). Chị không thuộc các trường hợp này.",
+     "Ho gà: chưa từng đủ nghi ngờ; hết ho thì không cần PCR hay cấy (ACCP 2006 khuyến cáo 5–6). Nỗi sợ đột quỵ đã được trả lời ở lượt 1 bằng số đo và khám; lượt 2 lặp lại khám thần kinh và đối chiếu sổ huyết áp ở nhà để chị tin số liệu của mình thay vì chụp hình. Đau đầu căng thẳng (ICHD-3 2018 mục 2.2) vẫn như cũ, SNNOOP10 âm tính (TL-0476 2019)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng thuốc ho, long đờm khi hết ho; không kê thêm gì, không có liệu trình kháng sinh nào cần 'uống cho đủ' vì chưa từng kê (CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9). Thời điểm ngưng thuốc triệu chứng: không có trong tài liệu đã tải.",
+     "Không chụp phim, không xét nghiệm kiểm tra: mỗi cận lâm sàng không cần bị trừ điểm; nếu chị đòi thì giải thích bằng kết quả khám (CHEST 2020 khuyến cáo 1).",
+     "Dặn mốc quay lại và dấu hiệu cấp cứu (QĐ 5331/2020 Chương 5 mục I); ho tái phát kéo dài > 2 tuần kèm cơn rũ hoặc nôn sau ho thì xét nghiệm ho gà, macrolid sớm (ACCP 2006 khuyến cáo 5, 6a, 9).",
+     "Lối sống: ngủ đủ, giảm cà phê, vận động (QĐ 5331/2020 Chương 5 mục II.1); tiêm cúm hằng năm khuyến khích (QĐ 4235/2012 mục 4). Quyết định đúng không phụ thuộc kết cục: chị hết ho và bớt sợ nhờ hỏi nỗi lo thật, đo, khám và hẹn mốc, không nhờ thuốc hay phim."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (viên)",
+      "ham_luong": "500 mg/viên",
+      "lieu": "500 mg/lần",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi đau đầu; cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Khi cần; tối đa 4 lần/24 giờ",
+      "ghi_chu": "Giữ nguyên lượt 1: AWaRe 2022 tr. 35; trần thận trọng ≤ 60 mg/kg/ngày (QĐ 708/2015, Viêm màng não mủ mục 4.2). Dùng nhiều ngày mỗi tháng thì khám lại: lạm dụng thuốc giảm đau là một cờ đỏ (SNNOOP10, TL-0476 2019)."
+     },
+     {
+      "thuoc": "Không kê thuốc khác",
+      "ham_luong": "—",
+      "lieu": "—",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "—",
+      "ghi_chu": "Đã khỏi: ngưng thuốc long đờm, không kháng sinh, không thuốc ho (CHEST 2020 khuyến cáo 3; NICE NG120 1.1.7, 1.1.9)."
+     }
+    ],
+    "dan_do": [
+     "Chị đã khỏi viêm phế quản: hết sốt, hết ho, phổi sạch, SpO₂ 99%. Ho kiểu này thường hết trong 1–3 tuần, tối đa 3–4 tuần (AWaRe 2022 tr. 32–33; NICE NG120 1.1.1). Chị ngưng hẳn thuốc ho, long đờm, không cần uống thuốc nữa.",
+     "Chị không cần chụp phổi hay xét nghiệm kiểm tra vì đã khỏi hẳn và không thuộc nhóm cần theo dõi (CHEST 2020 khuyến cáo 1–2; NICE NG250 2025 1.12.2). Không có dấu hiệu ho gà, lao hay hen.",
+     "Huyết áp của chị ở phòng khám 112/70 và ở nhà 118–122/76–80 mmHg đều ổn; thần kinh bình thường hai lần; đau đầu kiểu căng cơ như cũ nên chị không cần chụp MRI đầu. Ho mạnh có gây đột quỵ không: không có trong tài liệu đã tải; chị không có dấu hiệu nguy hiểm. Gọi 115 ngay nếu đột ngột méo mặt, yếu hoặc tê một tay hoặc chân, nói khó, mất thị lực, chóng mặt mất thăng bằng, đau đầu dữ dội chưa từng có (QĐ 5331/2020 Chương 5 mục I). Đau đầu đổi kiểu, nặng dần hoặc đau mỗi khi ho: đến khám lại ngay (SNNOOP10, TL-0476 2019).",
+     "Quay lại nếu ho tái phát, ho quá 2 tuần (nhất là ho rũ hoặc nôn sau ho), sốt lại, khó thở, ho ra máu (ACCP 2006 khuyến cáo 5; QĐ 162/2024 Phần II Bảng 1); 3–4 tuần chưa hết cũng khám lại (NICE NG120 1.1.5).",
+     "Ngủ đủ, bớt cà phê, nghỉ giữa giờ ngồi máy, đi bộ đều; tiêm cúm hằng năm (QĐ 5331/2020 Chương 5 mục II.1; QĐ 4235/2012 mục 4). Chị tiếp tục chia sẻ nỗi sợ với chồng; lo âu kéo dài thì quay lại để nói chuyện."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Phương không ho lại, không cần kháng sinh, phim hay thuốc nào ngoài vài viên paracetamol khi đau đầu. Chị ngủ lại được 6–7 giờ, giảm cà phê, đau đầu căng thẳng thưa dần. Anh Tuấn xuất viện sau 3 tuần, tập phục hồi chức năng; chị đến thăm anh mà không còn thức trắng đêm, một tháng sau nhắn chồng 'đo huyết áp đều, em hết sợ rồi'. Mọi quyết định ở phòng khám đều đúng với dữ kiện lúc đó: không kháng sinh, không chụp, hỏi nỗi lo thật, nói thật điều chưa biết. Viêm phế quản cấp thường khỏi hoàn toàn không để lại di chứng (QĐ 4235/2012 mục 1; NICE NG120 1.1.1).",
+ "nhieu": [
+  "Sợ hãi quá mức: chị Phương đòi kháng sinh mạnh, chụp phổi, xét nghiệm ho gà, hỏi lặp 'có nặng không' sau chuyến đi vùng có thông báo dịch. Trả lời bằng từng kết quả cụ thể và mốc quay lại, không bằng xét nghiệm chiều lòng (CHEST 2020 khuyến cáo 1; ACCP 2006 khuyến cáo 5).",
+  "Lý do thật là sợ đột quỵ sau chuyện anh Tuấn: chỉ lộ khi hỏi mở; đau đầu căng thẳng nền 2 năm là red herring, cần SNNOOP10 để chắc không phải đau đầu thứ phát (TL-0476 2019).",
+  "Thuốc long đờm tự mua (acetylcystein) vừa là thuốc đang dùng, vừa là chỗ hai nguồn khác nhau (NICE NG120 1.1.7 không kê; QĐ 4235/2012 mục 3 cho dùng).",
+  "Phơi nhiễm vùng dịch làm tăng nghi ngờ ho gà nhưng ho 6 ngày chưa đủ tiêu chí (ACCP 2006 khuyến cáo 5): nghĩ tới và đặt mốc quay lại, không điều trị hay xét nghiệm ngay."
+ ],
+ "bai_hoc_bien": [
+  "Sợ hãi quá mức đáp ứng bằng cấu trúc: gọi tên nỗi sợ, đo và khám, nói kết quả bằng số, nói rõ điều chưa biết, cho dấu hiệu cấp cứu cụ thể (QĐ 5331/2020 Chương 5 mục I) và mốc quay lại.",
+  "Hỏi mở 'chị lo nhất điều gì' hoặc 'có ai quen bệnh nặng không' để lộ lý do thật; việc đòi đo huyết áp ngay từ đầu là manh mối.",
+  "Không kháng sinh cho viêm phế quản cấp dù đi vùng dịch hay bệnh nhân đòi; hai văn bản BYT cũ (QĐ 4235/2012, QĐ 708/2015) có tiêu chí kháng sinh khác nguồn quốc tế.",
+  "Không có siêu âm: loại viêm phổi bằng tiêu chí lâm sàng (ACP/CDC 2016; CHEST 2020) và hẹn có mốc.",
+  "Ho gà ở người lớn: tiếng hú thường không có; nghĩ khi ho > 2 tuần với cơn rũ hoặc nôn sau ho (ACCP 2006 khuyến cáo 5); đi vùng dịch chỉ nhắc phải hỏi và đặt mốc.",
+  "Khi đã khỏi: xác nhận bằng lâm sàng, không chụp hay xét nghiệm kiểm tra; chỉ chụp lại khi ho kéo dài hoặc nặng thêm (CHEST 2020 khuyến cáo 2); đau đầu mới, đổi kiểu hoặc do ho là cờ đỏ (SNNOOP10)."
+ ],
+ "diem_nho": [
+  "Viêm phế quản cấp: ho khởi phát < 2 tuần, > 5 ngày, thường không sốt, không nhanh tim, nhanh thở (AWaRe 2022 tr. 32–33); ho 10–20 ngày (QĐ 708/2015 mục 2), tối đa 3–4 tuần (NICE NG120 1.1.1).",
+  "Nghĩ viêm phổi ở người < 70 tuổi khỏe: mạch > 100, thở > 24, nhiệt > 38 °C, phổi bất thường (ACP/CDC 2016, tr. 426); CHEST 2020: mạch ≥ 100, thở ≥ 30, nhiệt ≥ 37,8 °C, tiếng bất thường.",
+  "Kháng sinh: không thường quy (CHEST 2020 khuyến cáo 3; NICE NG120 1.1.9); QĐ 4235/2012 mục 3 (ho > 7 ngày, đờm mủ rõ, bệnh nền nặng); QĐ 708/2015 mục 4.1a (cải thiện chậm, đờm mủ, bệnh nền).",
+  "Ho gà: ho > 2 tuần + cơn rũ, nôn sau ho, tiếng hú (ACCP 2006 khuyến cáo 5); xét nghiệm khi nghi; macrolid sớm, cách ly 5 ngày (khuyến cáo 9).",
+  "Dấu hiệu gọi cấp cứu đột quỵ: tê hoặc yếu mặt, tay, chân một bên, rối loạn ý thức, khó nói, mất thị lực, mất thăng bằng, đau đầu dữ dội (QĐ 5331/2020 Chương 5 mục I). Cờ đỏ đau đầu SNNOOP10 (TL-0476 2019): khiếm khuyết thần kinh, sét đánh, mới hoặc đổi kiểu, do ho hoặc gắng sức, tư thế, kèm sốt, mang thai, lạm dụng thuốc giảm đau."
+ ],
+ "nguon": [
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012 – Bệnh hô hấp – Viêm phế quản cấp: mục 1, 2.1.1, 2.1.2, 2.2, 2.3.1, 3, 4 (tr. 30–33)",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh – Viêm phế quản cấp ở người lớn: mục 1, 2, 4.1a, 4.1b, 4.2, 4.3, Bảng II.1 (tr. 77–80); Viêm màng não mủ mục 4.2 (trần paracetamol)",
+  "TL-0146 · NICE NG237 2025 (xuất bản 10/2023, cập nhật 09/2025) – Suspected acute respiratory infection in over 16s: khuyến cáo 1.1.2, 1.3.1, 1.3.3, 1.3.4",
+  "TL-0151 · CHEST 2020 – Acute Cough Due to Acute Bronchitis in Immunocompetent Adult Outpatients: định nghĩa, khuyến cáo 1–4",
+  "TL-0156 · ACP/CDC 2016 – Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice 1, tiêu chí viêm phổi (tr. 426)",
+  "TL-0018 · WHO AWaRe Antibiotic Book 2022 – Bronchitis: tr. 30, 32–35 (Bảng 4.2)",
+  "NICE NG120 2019 (cập nhật 2025) – Cough (acute): antimicrobial prescribing: 1.1.1, 1.1.5–1.1.10, 1.1.12, 1.1.19, 1.2.1–1.2.2 (kho cũ tltk-10000-ca, 01 Hô hấp cấp tính/Quốc tế)",
+  "NICE NG250 2025 – Pneumonia: diagnosis and management: 1.12.1–1.12.2 (kho cũ tltk-10000-ca, 01 Hô hấp cấp tính/Quốc tế)",
+  "TL-0160 · ACCP 2006 – Postinfectious cough (Diagnosis and Management of Cough: ACCP Guidelines), phần Pertussis, khuyến cáo 5, 6a, 6b, 9",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 – Viêm phổi mắc phải cộng đồng ở người lớn: mục 3.1.1, 3.2",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Bệnh lao: Phần II mục 1.1, Bảng 1",
+  "TL-0030 · QĐ 5331/QĐ-BYT 2020 – Chẩn đoán và xử trí đột quỵ não: Chương 4 mục I; Chương 5 mục I (dấu hiệu, FAST), mục II.1 (lối sống)",
+  "TL-0476 · SNNOOP10 2019 – Red and orange flags for secondary headaches in clinical practice (Neurology 2019)",
+  "TL-0480 · ICHD-3 2018 – International Classification of Headache Disorders, 3rd edition: mục 2.1, 2.2, 2.2.1",
+  "Không có trong tài liệu đã tải: quan hệ ho dữ dội – đột quỵ; cách trấn an người lo âu, tiêu chuẩn rối loạn lo âu; tiêu chuẩn phơi nhiễm cần dự phòng ho gà; hướng dẫn ho gà riêng của Bộ Y tế; liều mật ong, số ngày acetylcystein, số ngày hẹn tái khám; số giờ ngủ, lượng cà phê khuyến nghị; thời điểm ngưng thuốc triệu chứng; tần suất phát hiện tình cờ trên hình ảnh; tác hại tia X cho người lớn khỏe"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-18: soạn bản 1 theo đặc tả sổ cái HH-0714 (viêm phế quản cấp, nữ 29 tuổi lập trình viên, 2 lượt, đỡ hoàn toàn khi tái khám, sợ hãi quá mức, không có siêu âm, sau đi du lịch vùng dịch, thuốc ho long đờm tự mua, lý do thật sợ đột quỵ). Ngày bệnh lượt 1 là 7 (ho 6 ngày), lượt 2 là 14 (hẹn sau 7 ngày). 'Vùng dịch' là một tỉnh miền núi phía Bắc có thông báo dịch ho gà và cúm (không nêu tên tỉnh; tình huống giả định). Không có người nhà đi cùng nên ten_nguoi_nha để trống.",
+  "Cố ý KHÔNG cho đau đầu do ho: SNNOOP10 coi đau đầu do ho là cờ đỏ (TL-0476 2019), sẽ biến ca thành ca cần hình ảnh. Đau đầu căng thẳng 2 năm là red herring; lý do thật dựng bằng anh Tuấn (trưởng nhóm bị nhồi máu não) và bài chuyền trong nhóm chat.",
+  "Đã tra sổ mâu thuẫn và theo mục cũ: HH-0671 số 2, 3, 4; HH-0650; HH-0727; HH-0610, HH-1368; HH-0187; HH-0076; HH-1355 (không có tài liệu nói ho – đột quỵ); kho ho gà 'chỉ loại trừ lâm sàng' (ACCP 2006 khuyến cáo 5). Tài liệu đã mở lại bằng rg trước khi ghi: các mục ghi trong nguon.",
+  "Số liệu phụ do người soạn thiết kế: công thức máu, CRP (4 và 2 mg/L), huyết áp hai tay, sổ huyết áp ở nhà, tên nhân vật, chuyến đi, tiêm chủng, ngày bệnh. Không có ảnh da nên không có media hình. Âm thanh: lượt 1 ran ngáy giữa phổi phải (AT-PHOI-RAN-NGAY-01), còn lại bình thường; mạch 88 và 74 nên dùng tệp tim bình thường, không ghi tần số trong chữ.",
+  "Không có mục danh mục mới; mọi id khám và cận lâm sàng có sẵn. Không có siêu âm: khoa_cls khóa sieu_am, app tự khóa CT, MRI, nội soi, nên không chọn được MRI sọ; ca chấm việc 'chuyển tuyến chụp MRI, CT' ở xu_tri (w)."
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "ma_ca": "MT-0013",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Sai lầm của người đi trước",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Thợ cắt tóc",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Văn Lộc",
+  "tuoi": 51,
+  "gioi": "Nam",
+  "nghe": "Thợ cắt tóc",
+  "can_nang": 72,
+  "chieu_cao": 166,
+  "xung_ho": "Bác sĩ gọi ông là 'anh'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Vợ xưng 'tôi', gọi chồng là 'ổng'.",
+  "tinh_cach": "Thợ cắt tóc nam ở chợ, ít nói, hay đùa cho qua chuyện, ngại nói chuyện vợ chồng và sợ làm phiền người khác. Tin lời người quen, hiểu 'bệnh có tính gia đình' thành 'bệnh lây'. Ít hiểu biết y khoa, gọi huyết áp là 'áp huyết'.",
+  "kieu_nhieu": "Thân nhân trả lời thay: chị Hạnh nói trước, ngắt lời chồng ('ổng không hút không bia', 'thuốc đau đầu có mấy viên', 'cho nhập viện truyền nước'). Anh Lộc ngồi im, gật hoặc nhìn đi chỗ khác. Chỉ khi bác sĩ quay sang hỏi thẳng anh, hoặc mời chị ra ngoài (chị hơi phật ý nhưng đồng ý) thì anh mới khai thật số viên paracetamol, thuốc lá, bia, nỗi sợ lây và chuyện đau đầu sau quan hệ.",
+  "nguoi_nha": "Chị Hạnh, 48 tuổi, vợ, bán rau ở chợ gần tiệm, đưa chồng đi khám. Chị lo cuống, nói nhanh, hay nói thay. Chị biết chồng 'bị cao huyết áp độ 3' và tưởng anh chỉ uống vài viên thuốc đau đầu. Chị KHÔNG biết anh hút thuốc ở cửa tiệm, uống 8 viên paracetamol mỗi ngày; chị thấy anh ngủ phòng khách, ăn riêng nhưng nghĩ anh cáu vì đau đầu. Hỏi về giờ giấc, việc nhà, tiệm cắt tóc thì chị trả lời đúng.",
+  "ten_nguoi_nha": "Chị Hạnh (vợ)",
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#1f1814",
+   "kieuToc": "ngan",
+   "ao": "#4a5560",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d8a888",
+    "toc": "#1a1411",
+    "kieuToc": "dai",
+    "ao": "#9a5a6a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau đầu, hồi hộp, được nói 'cao huyết áp độ 3'",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám tư nhân chỉ làm xét nghiệm cơ bản tại chỗ: công thức máu, glucose, mỡ máu, ure–creatinin, điện giải, men gan, acid uric, tổng phân tích nước tiểu và điện tim. Không có X-quang, siêu âm, CT, nội soi; không đo HA 24 giờ. TSH, aldosteron–renin, UACR phải gửi labo bệnh viện huyện cách khoảng 14 km, kết quả sau 2–3 ngày."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 51 tuổi, thợ cắt tóc, vợ đưa đi khám vì đau đầu và hồi hộp từng cơn vài lần trong ba tuần. Ba tuần trước anh khám ở phòng khám gần nhà, được nói 'cao huyết áp độ 3' và cho thuốc ngậm; vợ cầm theo tờ toa cũ. Anh ngồi im, hơi ngượng, vợ nói thay. Sinh hiệu lúc tiếp đón: HA 158/98 mmHg, mạch 86 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Anh Lộc bị đưa đi cấp cứu như một cơn tăng huyết áp vì toa cũ ghi 'độ 3', trong khi HA đo đúng chỉ 146/92 mmHg và không có tổn thương cơ quan đích cấp (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1; AHA/ACC 2025 mục 6.2). Anh mất một ngày công, có nguy cơ bị hạ áp nhanh không cần. Về nhà anh vẫn chưa biết mình có thật sự bị THA không, vẫn uống 8 viên paracetamol mỗi ngày và vẫn ăn ngủ riêng vì sợ lây cho vợ con.",
+    "nhap_vien": "Anh Lộc nhập viện 'để hạ áp' dù HA 146/92 mmHg, không đau ngực, không dấu thần kinh, ECG bình thường. THA chưa có tổn thương cơ quan đích cấp không cần hạ áp nhanh hay thuốc tiêm (AHA/ACC 2025 mục 6.2). Anh bỏ tiệm nhiều ngày, ra viện với toa nhiều thuốc khi chưa xác nhận bằng HA ngoài phòng khám (ESC 2024 Bảng khuyến cáo 6), còn paracetamol và nỗi sợ lây vẫn nguyên.",
+    "chuyen_tuyen": "Anh Lộc được gửi lên tuyến trên để đo HA 24 giờ, định lượng aldosteron–renin, metanephrin. Anh 51 tuổi, kali bình thường, không cơn vã mồ hôi–tái nhợt, không chỉ điểm thứ phát (VSH/VNHA 2024 Đ2.4; QĐ 5904 Phần 1 Bước 4 mục A), còn việc cần làm ngay (đo HA tại nhà, giảm paracetamol) làm được tại phòng khám. Chuyển tuyến chỉ làm anh mất thêm ngày công, tốn kém, lo bệnh nặng hơn."
+   },
+   "loi_mo": "Chào bác sĩ. Chồng tôi bị cao huyết áp độ ba, bên phòng khám gần nhà nói nặng lắm, cho thuốc ngậm mà ổng cứ đau đầu hoài, mấy lần tim đập thình thịch toàn sau chuyện vợ chồng. Ổng không hút thuốc, không rượu bia gì hết, thuốc đau đầu thì uống chút xíu thôi. Bác sĩ cho ổng làm hết xét nghiệm, truyền nước cho yên tâm giùm tôi.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "158/98",
+    "nhiet": "36,8",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi khám vì đau đầu và hồi hộp từng cơn, ba lần trong ba tuần. Vợ đưa đi; anh không muốn đi vì ngại.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "toa_cu",
+     "noi_dung": "Toa cũ (ba tuần trước): HA 192/116 đo một lần, chẩn đoán 'tăng huyết áp độ 3, cơn cao huyết áp'. Ngậm nifedipin 10 mg tại chỗ, kê nifedipin 10 mg 'ngậm khi nhức đầu hoặc hồi hộp, tối đa 3 viên/ngày'. Không xét nghiệm, không dặn đo HA ở nhà, không hẹn tái khám. Bác sĩ đó nói bệnh 'có tính gia đình, vợ con ăn chung ăn mặn cũng dễ bị theo'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chẩn đoán và toa của nơi trước"
+    },
+    {
+     "id": "cach_do_cu",
+     "noi_dung": "Hôm đó anh vừa hút điếu thuốc, chạy xe máy tới, vừa đo vừa nói chuyện. Băng nhỏ quấn ngoài tay áo dài, đo một lần tay trái, ngồi chưa đầy một phút; sáng đó đã uống hai ly cà phê.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi cụ thể cách đo lần trước: có nghỉ không, có hút thuốc hay cà phê trước đó không, băng quấn thế nào, đo mấy lần. Hỏi chung 'bên kia đo huyết áp thế nào' thì nói 'cao lắm'.",
+     "k": 1,
+     "y": "Số đo cũ sai kỹ thuật, đo một lần"
+    },
+    {
+     "id": "nifedipin",
+     "noi_dung": "Đã ngậm khoảng 7 lần trong ba tuần, có hôm ngậm hai viên. Sau mỗi lần mặt nóng bừng, tim đập mạnh hơn, choáng nhẹ, rồi đầu càng nhức. Anh tưởng thuốc chưa đủ mạnh. Còn 4 viên ở nhà.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ khai khi hỏi cụ thể: đã dùng thuốc ngậm bao nhiêu lần, sau ngậm cảm thấy thế nào, còn mấy viên. Hỏi chung 'thuốc có đỡ không' thì nói 'đỡ chút rồi lại đau'.",
+     "k": 1,
+     "y": "Dùng nifedipin tác dụng nhanh nhiều lần, tác dụng không mong muốn"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Uống paracetamol 500 mg (vỉ ghi thêm caffein 65 mg) khoảng 8 viên mỗi ngày, hầu như ngày nào cũng uống suốt bốn tháng nay, cho đau đầu gáy và đau mỏi lưng vai vì đứng cắt tóc 10 tiếng/ngày. Không dùng thuốc nào khác, không thuốc bắc, không corticoid, không thuốc cảm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Vợ nói 'uống có mấy viên'. Anh chỉ khai đúng khi bác sĩ hỏi riêng anh (mời vợ ra ngoài) về số viên mỗi ngày, số ngày mỗi tháng, hoặc xem vỉ thuốc. Hỏi chung 'có uống thuốc gì không' thì nói 'thuốc đau đầu thôi'.",
+     "k": 1,
+     "y": "Paracetamol ~4 g/ngày kéo dài, có caffein"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Đau âm ỉ vùng gáy chẩm, gần như mỗi ngày, nặng nhất buổi chiều; sáng thức dậy đã hơi đau. Uống thuốc đỡ vài giờ rồi đau lại. Không nôn, không nhìn mờ, không chóng mặt xoay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau đầu hằng ngày"
+    },
+    {
+     "id": "sau_quan_he",
+     "noi_dung": "Ba lần trong ba tuần, khoảng 15–20 phút sau chuyện vợ chồng: đau gáy tăng dần, tim đập nhanh, kéo dài 2–3 giờ rồi đỡ dần. Không đột ngột dữ dội, không nôn, không cứng cổ, không yếu tay chân, không đau ngực. Đây không phải lần đầu anh đau đầu; hai tuần nay anh tránh gần vợ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Anh ngượng, chỉ kể khi bác sĩ hỏi riêng, nhẹ nhàng, cụ thể: đau lúc nào, đột ngột hay tăng dần, kéo dài bao lâu, có nôn, yếu liệt không.",
+     "k": 1,
+     "y": "Đau đầu–hồi hộp sau quan hệ: không phải thunderclap"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Anh sợ 'bệnh áp huyết' lây cho vợ và hai con (con trai 19 tuổi, con gái 15 tuổi). Hai tuần nay anh ăn riêng chén đũa, ngủ ở phòng khách và tránh gần vợ. Cha anh mất vì tai biến năm 58 tuổi nên anh càng sợ. Anh đi khám để biết bệnh có lây không và có nặng không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng anh về điều lo nhất, vì sao hai tuần nay ăn ngủ riêng, hoặc hỏi về bố mẹ, con cái. Hỏi chung 'có lo gì không' thì nói 'lo bệnh nặng'.",
+     "k": 1,
+     "y": "Nỗi sợ thật: lây bệnh cho người thân"
+    },
+    {
+     "id": "thoi_quen",
+     "noi_dung": "Hút khoảng 10 điếu/ngày ở trước cửa tiệm, 3 ly cà phê sữa, bia 2–3 lon cuối tuần, ăn mặn (nước mắm, mì gói trưa). Vợ tin chồng 'không hút, không bia'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Vợ khẳng định 'ổng không hút không bia'. Anh chỉ thừa nhận khi hỏi riêng anh về thuốc lá, cà phê, bia, bữa trưa ở tiệm.",
+     "k": 1,
+     "y": "Yếu tố nguy cơ: thuốc lá, caffein, bia, muối"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Cha mất vì tai biến năm 58 tuổi, mẹ bị cao huyết áp uống thuốc. Chưa từng đo HA trước đây; không đái tháo đường, bệnh thận, bệnh tim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình, bệnh nền"
+    },
+    {
+     "id": "thu_phat_am",
+     "noi_dung": "Không cơn vã mồ hôi–tái nhợt–run từng đợt, không yếu cơ, chuột rút. Vợ nói thỉnh thoảng ngáy nhẹ, không ngưng thở. Không dùng cam thảo, thuốc cảm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc gợi ý tăng huyết áp thứ phát"
+    },
+    {
+     "id": "nhieu_vo",
+     "noi_dung": "Chị Hạnh tin chồng 'bệnh nặng' nên đòi truyền nước, chụp CT 'cho yên tâm'; nói thay: 'ổng không hút không bia, thuốc đau đầu có mấy viên'.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Ngồi nghỉ 10 phút, băng quấn cỡ M hợp chu vi cánh tay 32 cm (VSH/VNHA 2024 Đ1.2.1). Tay phải 148/94 rồi 144/92; tay trái 146/92 rồi 146/94. Trung bình hai lần cuối: 146/92 mmHg. Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Đứng 1 phút 142/92, 3 phút 144/94, không chóng mặt: không hạ HA tư thế.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, hơi ngượng, quần áo và hơi thở có mùi thuốc lá. Cân nặng 72 kg, cao 166 cm, BMI 26,1. Vòng eo 91 cm. Không mặt tròn, không rạn da tím.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch bẹn, mạch mu chân đều hai bên. Không âm thổi động mạch cảnh.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không to, không âm thổi cạnh rốn, không sờ thấy thận to.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, không dấu thần kinh khu trú, cổ mềm.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cơ thang và cơ cạnh sống thắt lưng hai bên căng, ấn đau; vận động cột sống đủ tầm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "Hb 150 g/L · BC 7,4 G/L · TC 255 G/L",
+     "bang": {
+      "wbc": 7.4,
+      "hgb": 150,
+      "plt": 255
+     },
+     "n": "Không thiếu máu (ESC 2024 Bảng 8)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,4 mmol/L (nhịn ăn 10 giờ)",
+     "n": "Dưới 5,6 mmol/L (QĐ 5904 Phần 2 Bước 3B)."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol TP 5,6 · LDL-C 3,4 · HDL-C 1,0 · TG 2,2 mmol/L",
+     "ab": 1,
+     "n": "Yếu tố nguy cơ kèm theo (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,6 mmol/L · Creatinin 84 µmol/L · eGFR 98 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.6,
+      "creat": 84,
+      "egfr": 98
+     },
+     "n": "Cần có trước khi dùng ức chế men chuyển hoặc chẹn thụ thể (QĐ 5904 Phần 3 mục G)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 4,1 · Cl 102 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.1,
+      "cl": 102
+     },
+     "n": "K bình thường không loại trừ cường aldosteron (AHA/ACC 2025 mục 3.2.3.1)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 38 · ALT 62 U/L",
+     "ab": 1,
+     "n": "ALT tăng nhẹ (theo ngưỡng phiếu xét nghiệm, không có trong tài liệu đã tải). Paracetamol có thể gây hại gan, chống chỉ định khi tăng men gan (QĐ 361/2014 Phụ lục giảm đau mục 3.1); còn bia cuối tuần nên không quy cho một nguyên nhân. 4 g/ngày ≈ 56 mg/kg/ngày, thấp hơn nhiều liều ngộ độc cấp > 150 mg/kg, nhưng dùng kéo dài vẫn có thể ngộ độc (QĐ 3610/2015 mục 2, 3). Đo lại sau 2–4 tuần (mốc do tác giả ca đặt)."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Không protein · Không glucose · Không hồng cầu",
+     "n": "Không protein niệu, không hồng cầu (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 86 l/p. Sokolow-Lyon 29 mm. Không ST–T bất thường, không sóng Q, không rối loạn nhịp.",
+     "n": "Dày thất trái khi Sokolow-Lyon > 35 mm (VSH/VNHA 2024 Bảng 11): chưa có."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Phòng khám không làm TSH; gửi labo bệnh viện huyện, kết quả sau khoảng 3 ngày.",
+     "n": "ESC 2024 Bảng 8, AHA/ACC 2025 mục 3.1.2: thường quy; QĐ 5904 không liệt kê. Chấm a, không trừ điểm."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Phòng khám không làm aldosteron–renin; gửi labo, kết quả sau khoảng 2–3 ngày.",
+     "n": "ESC 2024 Bảng khuyến cáo 13 (IIa, B): cân nhắc cho mọi người THA đã xác nhận; AHA/ACC 2025 mục 3.2.3.1: bắt buộc khi kháng trị, hạ kali. Nifedipin ngắn có thể gây âm tính giả (ESC 2024 Bảng 12). Chấm a."
+    },
+    "uacr": {
+     "v": "a",
+     "r": "Phòng khám không làm UACR; gửi labo, kết quả sau khoảng 2–3 ngày.",
+     "n": "VSH/VNHA 2024 Bảng 10, ESC 2024 Bảng 8: thường quy. Nước tiểu không protein nên chưa gấp."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "Không có máy đo HA 24 giờ ở cơ sở; gửi bệnh viện huyện phải hẹn nhiều ngày và tốn kém. Thay bằng đo HA tại nhà 7 ngày.",
+     "n": "VSH/VNHA 2024 Bảng 8 (I, B): nếu không đo được HA ngoài phòng khám thì đo lại HA phòng khám; HA tại nhà là cách rẻ, đủ dùng (Đ1.2.2)."
+    },
+    "metanephrin": {
+     "n": "Không cơn vã mồ hôi–tái nhợt–run; không đủ gợi ý u tủy thượng thận (VSH/VNHA 2024 Đ2.4; ICHD-3 mục 10.3.1). Cơ sở cũng không làm được."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp độ 1 theo HA phòng khám đo đúng kỹ thuật (146/92 mmHg), chờ xác nhận bằng HA tại nhà; nghi tăng huyết áp nguyên phát",
+     "ok": 1,
+     "n": "HA 140–159/90–99 là độ 1 (QĐ 5904 Phần 1 Bước 3A); chẩn đoán THA cần xác nhận bằng HA ngoài phòng khám hoặc đo lại ít nhất một lần khám khác (VSH/VNHA 2024 Hình 7; ESC 2024 Bảng khuyến cáo 6, I, B). Số 192/116 cũ không đủ để gọi độ 3."
+    },
+    {
+     "t": "Yếu tố làm tăng HA: paracetamol ~4 g/ngày gần như hằng ngày, caffein, thuốc lá, muối",
+     "ok": 1,
+     "n": "Paracetamol dùng gần như hằng ngày: nguy cơ tương đối 1,34 mắc THA (ESH 2023 Bảng 20); AHA/ACC 2025 Bảng 11 đưa acetaminophen vào thuốc có thể làm tăng HA, caffein nên dưới 300 mg/ngày."
+    },
+    {
+     "t": "Đau đầu do dùng thuốc giảm đau thường xuyên (nghi), kèm tăng ALT nhẹ",
+     "ok": 1,
+     "n": "Paracetamol ≥ 15 ngày/tháng quá 3 tháng (ICHD-3 mục 8.2.3.1); THA độ 1–2 mạn tính không gây đau đầu (ICHD-3 mục 10.3 ghi chú). Chẩn đoán dựa nhật ký đau đầu và đáp ứng sau giảm thuốc."
+    },
+    {
+     "t": "Hồi hộp, nhức đầu sau nifedipin tác dụng nhanh (nhịp nhanh phản xạ)",
+     "ok": 1,
+     "n": "Nhóm chẹn kênh canxi có đánh trống ngực, nhịp nhanh (QĐ 5904 Phần 3 mục G); tránh nifedipin tác dụng nhanh (Phần 3 mục D.1)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Không chỉ điểm: 51 tuổi, K 4,1, creatinin và nước tiểu bình thường, không cơn vã mồ hôi–tái nhợt, không âm thổi bụng, không thuốc làm tăng HA ngoài paracetamol/caffein (VSH/VNHA 2024 Đ2.4, Bảng 9). Nghĩ lại nếu kháng trị, hạ kali. TSH, ARR gửi labo."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 146–158/92–98, dưới 180/110, không đau ngực, không dấu thần kinh, đáy mắt bình thường, ECG bình thường (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Đau đầu sét đánh / xuất huyết dưới nhện, tách thành động mạch, co thắt mạch não có hồi phục",
+     "n": "Đau sau quan hệ tăng dần 15–20 phút, không đột ngột đạt đỉnh trong 1 phút, không nôn, cứng cổ, dấu thần kinh. Nếu đau đầu liên quan quan hệ xuất hiện lần đầu phải loại trừ các bệnh này (ICHD-3 2018 mục 4.3 ghi chú 1, mục 4.4). Dặn dấu hiệu đi cấp cứu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chưa khởi thuốc hạ áp hôm nay: xác nhận bằng HA tại nhà 3–7 ngày (sáng và tối, mỗi lần 2 số cách 1–2 phút, máy bắp tay đã kiểm định) rồi quyết định ở lần tái khám (không quá 1 tháng)",
+     "v": "c",
+     "n": "Cách B: ESC 2024 Bảng khuyến cáo 6 (I, B); VSH/VNHA 2024 Đ1.2.2 (3–7 ngày, ngưỡng ≥ 135/85), Bảng 8 (I, B). Số đo hôm nay nhiễu (caffein, thuốc lá, paracetamol) nên cả hai nguồn cùng muốn xác nhận lại (sổ MT-0756)."
+    },
+    {
+     "t": "Khởi phối hợp đôi liều thấp ngay hôm nay (chẹn kênh canxi + ức chế men chuyển/chẹn thụ thể)",
+     "v": "a",
+     "n": "Cách A: QĐ 5904 Phần 1 mục B.2, VSH/VNHA 2024 Bảng 4 (I, A), ESC 2024 Bảng khuyến cáo 17 (I, A). Chấp nhận vì chưa có HA ngoài phòng khám và còn nhiễu; không nguồn nào nói chờ vài ngày là có hại."
+    },
+    {
+     "t": "Ngưng nifedipin ngậm, không dùng 'khi nhức đầu'; hủy 4 viên còn lại",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh (uống hoặc ngậm) vì hạ HA mạnh, khó kiểm soát; AHA/ACC 2025 mục 6.2: THA nặng không tổn thương cấp không hạ áp mạnh."
+    },
+    {
+     "t": "Giảm paracetamol xuống dưới 3 g/ngày (tối đa 5 viên 500 mg) rồi giảm tiếp, đổi viên không caffein; dưới 4 g/ngày là mức tối đa theo AHA/ACC 2025",
+     "v": "c",
+     "n": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3; QĐ 3610/2015 mục 6) hoặc dưới 4 g/ngày (AHA/ACC 2025 Bảng 11; QĐ 361 Phụ lục giảm đau mục 3.1). Mức 3 g thận trọng hơn, chọn vì ALT tăng (sổ: liều paracetamol ở người THA)."
+    },
+    {
+     "t": "Giải thích đau đầu hằng ngày có thể do dùng thuốc giảm đau thường xuyên, hạn chế dùng dưới 15 ngày/tháng; giảm hoặc ngừng thuốc đơn giản, ghi nhật ký đau đầu",
+     "v": "c",
+     "n": "ICHD-3 mục 8.2.3.1; EAN 2020 (Tóm tắt): bước đầu là giáo dục và tư vấn; thuốc giảm đau đơn giản có thể giảm hoặc ngừng đột ngột."
+    },
+    {
+     "t": "Đau lưng vai: nghỉ giải lao, đổi tư thế; nếu cần dùng thuốc chống viêm bôi tại chỗ, tránh NSAID uống",
+     "v": "c",
+     "n": "AHA/ACC 2025 Bảng 11: tránh NSAID toàn thân khi có thể, cân nhắc thuốc giảm đau thay thế như NSAID bôi. Tên thuốc, nồng độ không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hỏi riêng anh, giải thích THA không lây qua ăn ở chung; nguy cơ chung của gia đình là ăn mặn và di truyền; mời vợ con đo HA",
+     "v": "c",
+     "n": "QĐ 5904 xếp THA vào bệnh không lây nhiễm; ESC 2024 Bảng khuyến cáo 5 (IIa, C): đo HA ít nhất mỗi năm cho người ≥ 40 tuổi, mỗi 3 năm cho người < 40. Tỉ lệ di truyền: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Lối sống: muối dưới 5 g/ngày, bỏ thuốc lá, bia ≤ 2 cốc/ngày và ≤ 10 cốc/tuần, caffein dưới 300 mg/ngày, vận động ≥ 150 phút/tuần",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 mục D.1 (c, d, e) và Phụ lục 3.2; AHA/ACC 2025 Bảng 11 (caffein < 300 mg/ngày). Muối: QĐ 3192/2010 ghi < 6 g, QĐ 5904 ghi < 5 g (bản mới thay bản cũ)."
+    },
+    {
+     "t": "Hẹn tái khám sau 7–10 ngày, mang sổ HA và xem kết quả TSH, ARR, UACR; đo lại ALT sau 2–4 tuần",
+     "v": "c",
+     "n": "Mốc 7–10 ngày do tác giả ca đặt (đủ 7 ngày đo và có kết quả labo); không quá 1 tháng (ESC 2024 Bảng khuyến cáo 6)."
+    },
+    {
+     "t": "Dặn dấu hiệu đi cấp cứu: đau đầu đột ngột dữ dội, nôn, cứng cổ, nhìn mờ, yếu tê, nói khó, đau ngực, khó thở",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1 (đau đầu dữ dội, nhìn mờ, dấu thần kinh, đau thắt ngực); ICHD-3 mục 4.4 (thunderclap)."
+    },
+    {
+     "t": "Giữ nguyên paracetamol 8 viên/ngày có caffein",
+     "v": "w",
+     "n": "Vượt 3 g/ngày; ALT tăng; QĐ 361/2014 chống chỉ định khi tăng men gan; AHA/ACC 2025 Bảng 11 giới hạn dưới 4 g/ngày và caffein dưới 300 mg."
+    },
+    {
+     "t": "Chuyển cấp cứu hoặc nhập viện hạ áp",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn: HA dưới 180/110, không tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; AHA/ACC 2025 mục 6.2; QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Cho ngậm hoặc uống nifedipin tác dụng nhanh để hạ áp ngay",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh; AHA/ACC 2025 mục 6.2: không hạ áp mạnh khi chưa có tổn thương cơ quan đích cấp."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp độ 1 theo HA phòng khám đo đúng kỹ thuật, 146/92 mmHg; nghi nguyên phát, chờ xác nhận bằng HA tại nhà",
+     "Số đo 192/116 ở nơi trước là một lần đo sai kỹ thuật: không đủ để chẩn đoán 'độ 3' hay 'cơn cao huyết áp'",
+     "Yếu tố làm tăng HA: paracetamol ~4 g/ngày gần như hằng ngày, caffein, thuốc lá, muối; thừa cân BMI 26,1, vòng eo 91 cm",
+     "Đau đầu hằng ngày nghi do dùng thuốc giảm đau thường xuyên; tăng ALT nhẹ (62 U/L)",
+     "Hồi hộp, nhức đầu sau nifedipin ngậm; đau đầu sau quan hệ không phải thunderclap",
+     "Không phải cơn THA cấp cứu; chưa có chỉ điểm THA thứ phát (TSH, ARR, UACR gửi labo)"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao chưa gọi 'độ 3': HA 192/116 đo một lần sau thuốc lá, cà phê, xe máy, nói chuyện, băng nhỏ ngoài áo. VSH/VNHA 2024 Hình 10: băng nhỏ +5–20 mmHg, băng ngoài áo +3–5, nói chuyện +4–19, điếu thuốc đầu +20, caffein +3–15. Đo đúng (QĐ 5904 Phụ lục 1.1; VSH/VNHA 2024 Đ1.2.1) cho 146/92, độ 1.",
+     "Vì sao vẫn chưa gọi là THA xác định: HA phòng khám 140–159/90–99 phải xác nhận bằng HA ngoài phòng khám (ESC 2024 Bảng khuyến cáo 6; VSH/VNHA 2024 Hình 7, Đ1.2.2: ngưỡng trung bình ≥ 135/85). Hôm nay còn nhiễu bởi caffein, thuốc lá, paracetamol.",
+     "Vì sao paracetamol và caffein góp phần: dùng gần như hằng ngày tăng nguy cơ THA 1,34 lần (ESH 2023 Bảng 20); AHA/ACC 2025 Bảng 11 giới hạn dưới 4 g/ngày. Mức tăng HA theo liều không có trong tài liệu đã tải.",
+     "Vì sao đau đầu hằng ngày nghi do thuốc: dùng ≥ 15 ngày/tháng quá 3 tháng (TL-0480 ICHD-3 mục 8.2.3.1); THA nhẹ–vừa mạn tính không gây đau đầu (TL-0480 mục 10.3). Xác lập sau khi giảm thuốc mà đau đầu bớt.",
+     "Vì sao đau đầu–hồi hộp sau quan hệ không phải nguy hiểm: tăng dần 15–20 phút, không đột ngột trong dưới 1 phút, không nôn, cứng cổ, yếu liệt (ICHD-3 mục 4.3, 4.4). Mức tăng HA khi quan hệ và hướng dẫn sinh hoạt ở người THA chưa điều trị: không có trong tài liệu đã tải.",
+     "Vì sao chưa nghĩ thứ phát/cấp cứu: không chỉ điểm (VSH/VNHA 2024 Đ2.4, Bảng 9), HA dưới 180/110 và chưa tổn thương cơ quan đích (ESC 2024 mục 10.1.1). Nếu sau này kháng trị hoặc hạ kali thì sàng lọc cường aldosteron (AHA/ACC 2025 mục 3.2.3.1).",
+     "Nỗi sợ thật: hiểu lầm câu 'bệnh có tính gia đình' thành 'lây'. Nói rõ là bệnh không lây nhiễm (QĐ 5904), cùng nhà dễ giống nhau vì ăn mặn và di truyền. VSH/VNHA 2024 Đ3.4 nhấn mạnh tìm hiểu niềm tin của người bệnh khi truyền đạt chẩn đoán."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng ve_hen: không cấp cứu, không cần chuyển tuyến; việc cần làm (xác nhận HA tại nhà, giảm thuốc, xét nghiệm) làm được ở phòng khám.",
+     "Hai cách đều hợp lệ: (A) khởi phối hợp đôi liều thấp ngay, ví dụ amlodipin 5 mg + perindopril 5 mg (QĐ 5904 Phần 1 mục B.2, sơ đồ mục C; VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 17); (B) xác nhận bằng HA tại nhà 3–7 ngày rồi quyết định, không quá 1 tháng (ESC 2024 Bảng khuyến cáo 6; VSH/VNHA 2024 Bảng 8). Khác nhau vì văn bản trong nước ưu tiên không chậm điều trị, ESC ưu tiên tránh gán nhãn THA khi chưa xác nhận. Đáp án chính là B vì số đo hôm nay còn nhiễu và còn nhiều yếu tố có thể bỏ ngay.",
+     "Ngưng nifedipin ngậm, bỏ thói quen dùng 'khi nhức đầu' (QĐ 5904 Phần 3 mục D.1): thuốc gây hồi hộp, nhịp nhanh, đau đầu thêm, tạo vòng luẩn quẩn.",
+     "Paracetamol: chọn mức thận trọng dưới 3 g/ngày vì ALT 62 và THA (QĐ 361/2014; QĐ 3610/2015 mục 6); AHA/ACC 2025 Bảng 11 cho dưới 4 g. Đổi viên không caffein, dùng dưới 15 ngày/tháng.",
+     "Tái khám 7–10 ngày vì cần số đo tại nhà để quyết định; xét nghiệm nền hoàn thành trong 3 tháng đầu (QĐ 5904 Phần 1 Bước 2). Mục tiêu khi đã xác nhận: dưới 130/80 (VSH/VNHA 2024 Bảng 4), tâm thu 120–129 (ESC 2024 Bảng khuyến cáo 18), 120 đến dưới 130 nếu < 65 tuổi (QĐ 5904 Bước 5 mục A.2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (viên 500 mg, loại không caffein)",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg/lần khi đau, tối đa 5 viên (2,5 g)/ngày, tiếp tục giảm dần",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, cách nhau ít nhất 6 giờ",
+      "so_ngay": "Đến lần tái khám sau 7–10 ngày; dùng dưới 15 ngày/tháng",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3; QĐ 3610/2015 mục 6) hoặc dưới 4 g/ngày (AHA/ACC 2025 Bảng 11); chọn dưới 3 g vì ALT tăng; chống chỉ định khi tăng men gan (QĐ 361 Phụ lục giảm đau mục 3.1). Liều giảm dần cụ thể không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Thuốc chống viêm không steroid dạng bôi tại chỗ",
+      "ham_luong": "Không có trong tài liệu đã tải",
+      "lieu": "Bôi vùng cơ vai gáy, thắt lưng khi đau",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Khi đau, sau giờ làm",
+      "so_ngay": "Ngắn ngày, ngưng khi hết đau",
+      "ghi_chu": "AHA/ACC 2025 Bảng 11: tránh NSAID toàn thân, cân nhắc NSAID bôi. Không kê hạ áp hôm nay (cách B); nếu chọn cách A: amlodipin 5 mg + perindopril 5 mg uống sáng (QĐ 5904 Phần 1 mục C; Phần 3 mục G)."
+     }
+    ],
+    "dan_do": [
+     "Số đo ở nơi trước không đáng tin vì cách đo; HA thật hôm nay cỡ 146/92, cần đo ở nhà để biết chắc (VSH/VNHA 2024 Đ1.2.2).",
+     "Đo HA tại nhà 7 ngày: sáng sau dậy và tối trước ngủ, ngồi nghỉ 5 phút, không thuốc lá, cà phê 30 phút trước, mỗi lần 2 số cách 1–2 phút, ghi sổ (VSH/VNHA 2024 Đ1.2.1–Đ1.2.2; QĐ 5904 Phụ lục 1.1).",
+     "Bỏ nifedipin ngậm. Giảm paracetamol, đổi viên không caffein, caffein dưới 300 mg/ngày (AHA/ACC 2025 Bảng 11). Ghi nhật ký đau đầu và số viên.",
+     "Cao huyết áp không lây qua ăn ở chung; anh có thể ăn chung, ngủ chung. Cả nhà ăn nhạt (muối dưới 5 g/ngày, QĐ 5904 Phụ lục 3.2); vợ đo HA mỗi năm, con trai 19 tuổi mỗi 3 năm (ESC 2024 Bảng khuyến cáo 5).",
+     "Giảm thuốc lá (bỏ hẳn là mục tiêu), bia không quá 2 cốc/ngày, 10 cốc/tuần (QĐ 5904 Phần 1 mục D.1c–d).",
+     "Cấp cứu ngay nếu đau đầu đột ngột dữ dội, nôn, cứng cổ, nhìn mờ, yếu tê, nói khó, đau ngực, khó thở (QĐ 5904 Phần 3 mục D.1; ICHD-3 mục 4.4).",
+     "Tái khám 7–10 ngày với sổ HA, vỉ thuốc; men gan đo lại sau 2–4 tuần (mốc do tác giả ca đặt, QĐ 361/2014 Phụ lục giảm đau mục 3.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Tái khám sau 10 ngày, vợ chồng đến sớm. Tối qua, sau chuyện vợ chồng, anh đau gáy tăng dần và hồi hộp; đo ở nhà thấy 188/116 hai lần liên tiếp nên chị Hạnh hốt hoảng đưa đi ngay. Sinh hiệu lúc tiếp đón: HA 184/114 mmHg, mạch 94 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Anh Lộc bị chuyển cấp cứu vì số 184/114, nhưng nghỉ 30 phút còn 173/107, anh tỉnh, không đau ngực, không dấu thần kinh, ECG, creatinin, nước tiểu bình thường: đây là THA nặng chưa có tổn thương cơ quan đích cấp, không phải cấp cứu (ESC 2024 mục 10.1.1; AHA/ACC 2025 mục 6.2). Ở cấp cứu anh có thể bị hạ áp nhanh bằng thuốc ngậm hoặc tiêm, dễ choáng, đau đầu tăng, mất một ngày công; về nhà vẫn chưa có thuốc uống đều.",
+    "nhap_vien": "Anh Lộc nhập viện hạ áp theo ý chị Hạnh dù không có tổn thương cơ quan đích cấp. AHA/ACC 2025 mục 6.2: THA nặng không tổn thương cấp không cần hạ áp mạnh hay thuốc tiêm, chỉnh thuốc uống ở ngoại trú. Anh nằm viện vài ngày, bỏ tiệm, ra viện với đúng toa thuốc uống mà phòng khám kê được ngay hôm nay.",
+    "chuyen_tuyen": "Anh Lộc được gửi tuyến trên để đo HA 24 giờ, siêu âm tim, định lượng aldosteron. HA tại nhà 7 ngày đã đủ khẳng định THA (VSH/VNHA 2024 Đ1.2.2), chưa có chỉ điểm thứ phát (QĐ 5904 Phần 1 Bước 4 mục A). Chuyển đi chỉ làm chậm thuốc uống thêm nhiều ngày khi HA tâm thu ở nhà vẫn trên 150."
+   },
+   "loi_mo": "Bác sĩ ơi, đêm qua ổng lại bị, đo ở nhà tới 188 trên 116, tôi sợ quá! Ổng bỏ thuốc ngậm rồi, thuốc đau đầu uống có hai viên thôi. Bác sĩ cho ổng nhập viện, truyền cho hạ xuống liền đi.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "184/114",
+    "nhiet": "36,9",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tối qua, sau chuyện vợ chồng (lần đầu sau hai tuần anh tránh vợ), đau gáy mức 5/10 tăng dần trong khoảng 20 phút, hồi hộp, đo ở nhà 188/116 hai lần. Sáng nay đau gáy còn nhẹ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám, HA ở nhà"
+    },
+    {
+     "id": "so_ha_nha",
+     "noi_dung": "Sổ đo 7 ngày bằng máy bắp tay: sáng trung bình 160/101, tối trung bình 152/95; trung bình chung 156/98 mmHg (ngày thấp nhất 146/92, cao nhất 168/104). Anh đo ngồi nghỉ 5 phút, không thuốc lá trước đó, mỗi lần 2 số.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "HA ngoài phòng khám xác nhận THA"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Sau lần khám trước anh giảm còn 4 viên/ngày, đổi viên không caffein, nhưng hôm qua đau nhiều uống tới 6 viên. Số ngày dùng thuốc trong 10 ngày qua: 8 ngày. Đau đầu hằng ngày bớt chút ít.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Vợ nói 'hai viên thôi'. Anh chỉ khai đúng khi bác sĩ hỏi riêng anh số viên mỗi ngày, hoặc đếm vỉ thuốc.",
+     "k": 1,
+     "y": "Paracetamol vẫn nhiều ngày, hôm qua 6 viên"
+    },
+    {
+     "id": "bo_nifedipin",
+     "noi_dung": "Anh đã bỏ thuốc ngậm. Tối qua cầm viên thuốc ngậm định ngậm nhưng nhớ lời dặn nên không dùng, còn 4 viên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng nifedipin ngậm"
+    },
+    {
+     "id": "trieu_chung_cap",
+     "noi_dung": "Đau gáy mức vừa, tăng từ từ, không đột ngột dữ dội, không nôn, không nhìn mờ hay nhìn đôi, không yếu tê, không nói khó, không đau ngực, không khó thở, không lú lẫn, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ triệu chứng tổn thương cơ quan đích cấp"
+    },
+    {
+     "id": "an_ngu",
+     "noi_dung": "Sau khi được giải thích bệnh không lây, anh ăn chung mâm, ngủ lại trong phòng từ năm ngày nay. Anh còn hút 6 điếu/ngày, cà phê 2 ly.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Vợ nói 'ổng bỏ thuốc lá rồi'. Anh chỉ nói thật số điếu và cà phê khi hỏi riêng anh.",
+     "k": 1,
+     "y": "Thuốc lá, caffein còn; nỗi sợ lây đã giải"
+    },
+    {
+     "id": "nhieu_vo",
+     "noi_dung": "Chị Hạnh đòi nhập viện, truyền cho hạ áp liền và xin thuốc hạ áp 'mạnh nhất'. Chị đứng chen ngang khi bác sĩ hỏi chồng.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Nghỉ yên 30 phút ở phòng khám yên tĩnh, băng cỡ M. Tay phải 174/108, tay trái 172/106; trung bình hai lần cuối 173/107 mmHg. Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran. Không ran ẩm hai đáy.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh táo, định hướng tốt, nói rõ, không dấu thần kinh khu trú, cổ mềm, không dấu màng não.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 94 l/p. Sokolow-Lyon 31 mm. Không ST chênh, không sóng T đảo, không sóng Q.",
+     "n": "Không thiếu máu cơ tim cấp, không dày thất trái (> 35 mm, VSH/VNHA 2024 Bảng 11). Cần khi nghi cơn THA cấp cứu (ESC 2024 mục 10.1.1)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,8 mmol/L · Creatinin 86 µmol/L · eGFR 96 mL/ph/1,73m²",
+     "bang": {
+      "ure": 4.8,
+      "creat": 86,
+      "egfr": 96
+     },
+     "n": "Không tổn thương thận cấp; nền trước khi dùng thuốc ức chế hệ renin–angiotensin (QĐ 5904 Phần 3 mục G)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 4,0 · Cl 101 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.0,
+      "cl": 101
+     },
+     "n": "K bình thường."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Không protein · Không glucose · Không hồng cầu",
+     "n": "Không tổn thương thận cấp."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 31 · ALT 47 U/L",
+     "ab": 1,
+     "n": "ALT giảm từ 62 còn 47 sau khi bớt paracetamol; chưa về bình thường, đo lại sau 2–4 tuần (mốc do tác giả ca đặt)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mUI/L · FT4 14 pmol/L (mẫu gửi labo từ lượt trước; chưa gửi thì lấy hôm nay, 3 ngày có kết quả)",
+     "n": "Bình thường: không gợi ý cường giáp (ESC 2024 Bảng 8). Làm hay không đều không trừ điểm."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Aldosteron 9 ng/dL · Renin hoạt tính 1,6 ng/mL/giờ · ARR 5,6 (dưới ngưỡng sàng lọc)",
+     "n": "Âm tính: renin ≥ 1 ng/mL/giờ, ARR < 30 (AHA/ACC 2025 mục 3.2.3.1). Lấy mẫu khi chưa dùng thuốc hạ áp nên không nhiễu (ESC 2024 Bảng 12). ESC 2024 Bảng khuyến cáo 13 (IIa): cân nhắc mọi người THA đã xác nhận. Chấm a."
+    },
+    "uacr": {
+     "v": "a",
+     "r": "UACR 14 mg/g",
+     "n": "Dưới 30 mg/g: chưa có albumin niệu (VSH/VNHA 2024 Bảng 11)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2 đã xác nhận (HA phòng khám sau nghỉ 173/107; HA tại nhà 7 ngày 156/98), chưa tổn thương cơ quan đích, nhiều yếu tố làm tăng HA",
+     "ok": 1,
+     "n": "HA 160–179/100–109 là độ 2 (QĐ 5904 Phần 1 Bước 3A); trung bình HA tại nhà ≥ 135/85 là THA bền vững (VSH/VNHA 2024 Đ1.1, Đ1.2.2). Yếu tố: paracetamol, caffein, thuốc lá, muối, thừa cân."
+    },
+    {
+     "t": "Đau đầu do dùng thuốc giảm đau thường xuyên (nghi), đang giảm",
+     "ok": 1,
+     "n": "ICHD-3 mục 8.2.3.1; ALT giảm, đau đầu bớt khi giảm thuốc. Đau gáy sau quan hệ lần này kèm HA lên (ICHD-3 mục 10.3.2: đau đầu do cơn tăng HA, chỉ khi ≥ 180/120)."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA lúc đến 184/114 nhưng không có triệu chứng hay bằng chứng tổn thương cơ quan đích cấp: ECG, creatinin, nước tiểu bình thường, đáy mắt và thần kinh bình thường; nghỉ 30 phút còn 173/107. Đây là THA nặng không có tổn thương cấp (ESC 2024 mục 10.1.1; AHA/ACC 2025 mục 6.2; QĐ 5904 Phần 3 mục D.1 cần kèm biểu hiện)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Sau khi có kết quả: TSH 2,1, ARR 5,6, K 4,0, creatinin và UACR bình thường; không cơn đặc hiệu (VSH/VNHA 2024 Đ2.4; ESC 2024 Bảng khuyến cáo 13; AHA/ACC 2025 mục 3.2.3.1)."
+    },
+    {
+     "t": "Xuất huyết dưới nhện hoặc nhồi máu, xuất huyết não",
+     "n": "Đau tăng dần, không nôn, không dấu thần kinh, cổ mềm, tỉnh táo (ICHD-3 mục 4.4; ESC 2024 mục 10.1.1)."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Không đau ngực, không khó thở, ECG không thiếu máu cơ tim."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không hạ áp nhanh: nghỉ yên, đo lại đúng kỹ thuật, điều trị bằng thuốc uống ngoại trú",
+     "v": "c",
+     "n": "AHA/ACC 2025 mục 6.2: THA nặng không tổn thương cấp không hạ áp mạnh, không thuốc tiêm, dùng thuốc uống ngoại trú; ESC 2024 mục 10.1.1 (hypertension urgency): thuốc uống theo Mục 8, review ngoại trú sớm."
+    },
+    {
+     "t": "Khởi phối hợp đôi liều thấp: chẹn thụ thể angiotensin (hoặc ức chế men chuyển) + amlodipin, ví dụ telmisartan 40 mg + amlodipin 5 mg uống sáng",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 mục C (THA độ 2 bắt đầu từ bước 2: amlodipin 5 mg + perindopril 5 mg), Phần 3 mục G (telmisartan khởi 40 mg); VSH/VNHA 2024 Bảng 4 (I, A); ESC 2024 Bảng khuyến cáo 16, 17 (I, A). Chẹn thụ thể có thể có lợi cho chức năng cương, lợi tiểu và chẹn beta liên quan rối loạn cương (ESC 2024 mục 8.7.1.3; AHA/ACC 2025 mục 6.3: chẹn thụ thể có hồ sơ thuận lợi nhất)."
+    },
+    {
+     "t": "Kiểm tra lại kali, creatinin sau 2–4 tuần; tái khám sớm sau 1 tuần với sổ HA rồi mỗi 2–4 tuần",
+     "v": "c",
+     "n": "AHA/ACC 2025 mục 5.2.8: điện giải, creatinin 2–4 tuần sau khi dùng ức chế hệ renin–angiotensin; VSH/VNHA 2024 Đ4.1: 2–4 tuần/lần trong 2–3 tháng đầu; mốc 1 tuần do tác giả ca đặt, theo ESC 2024 mục 10.1.1 (review sớm)."
+    },
+    {
+     "t": "Paracetamol dưới 3 g/ngày (hoặc dưới 4 g/ngày), số ngày dùng dưới 15/tháng, không viên caffein; tiếp tục giảm",
+     "v": "c",
+     "n": "Dưới 3 g: QĐ 361/2014 Phụ lục NSAID mục 3.3, QĐ 3610/2015 mục 6; dưới 4 g: AHA/ACC 2025 Bảng 11, QĐ 361/2014 Phụ lục giảm đau mục 3.1. Mức 3 g thận trọng hơn; ICHD-3 mục 8.2.3.1."
+    },
+    {
+     "t": "Giải thích mục tiêu HA: tâm thu 120–129 mmHg nếu dung nạp (dưới 130/80), đạt trong 1–3 tháng; cắt thuốc lá, muối, bia",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 18 (I, A); VSH/VNHA 2024 Bảng 4 (I, A); QĐ 5904 Phần 1 Bước 5 mục A.2–A.3, D.1. Ba nguồn cùng hướng."
+    },
+    {
+     "t": "Dặn dấu hiệu đi cấp cứu ngay: đau đầu dữ dội đột ngột, nôn, nhìn mờ, yếu tê, nói khó, đau ngực, khó thở",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1; ICHD-3 mục 4.4."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển cấp cứu để hạ áp",
+     "v": "w",
+     "n": "Không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Cho ngậm hoặc uống nifedipin tác dụng nhanh, tiêm hạ áp",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin nhanh; AHA/ACC 2025 mục 6.2: không thuốc tiêm khi chưa có tổn thương cấp."
+    },
+    {
+     "t": "Chỉ thay đổi lối sống 3 tháng, chưa dùng thuốc",
+     "v": "w",
+     "n": "HA tại nhà 156/98 và HA phòng khám độ 2: khởi thuốc cùng lối sống (QĐ 5904 Phần 1 Bước 5 mục A.5; ESC 2024 Bảng khuyến cáo 17, I, A)."
+    },
+    {
+     "t": "Kê chẹn beta (atenolol) đầu tay",
+     "v": "w",
+     "n": "Chỉ khi có chỉ định bắt buộc (ESC 2024 Bảng khuyến cáo 16); lợi tiểu và chẹn beta liên quan rối loạn cương (ESC 2024 mục 8.7.1.3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2 đã xác nhận: HA phòng khám sau nghỉ 173/107, HA tại nhà 7 ngày trung bình 156/98 mmHg",
+     "Chưa có tổn thương cơ quan đích; nguy cơ tim mạch còn các yếu tố thuốc lá, LDL-C 3,4, thừa cân, cha mất vì tai biến năm 58 tuổi",
+     "Số 184/114 lúc đến là THA nặng chưa có tổn thương cấp, không phải cấp cứu",
+     "Chưa có chỉ điểm thứ phát: TSH 2,1, ARR 5,6, K 4,0, UACR 14 mg/g",
+     "Đau đầu do thuốc giảm đau thường xuyên đang giảm; ALT 47 U/L đang về dần"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao nay đủ chẩn đoán THA: HA tại nhà trung bình 156/98 vượt 135/85 (VSH/VNHA 2024 Đ1.1, Đ1.2.2) và HA phòng khám sau nghỉ 173/107 đo đúng kỹ thuật (QĐ 5904 Bước 3A: độ 2). Đây là THA xác định, không phải áo choàng trắng (VSH/VNHA 2024 Hình 10).",
+     "Vì sao lượt trước chưa kê thuốc là hợp lý: xác nhận bằng HA tại nhà (ESC 2024 Bảng khuyến cáo 6) và bớt yếu tố nhiễu; khởi thuốc ngay cũng được chấp nhận. Kết quả nay cho thấy THA có thật; HA nặng hơn là diễn tiến của THA chưa điều trị cộng đỉnh HA sau quan hệ, không do xử trí trước.",
+     "Vì sao không phải cấp cứu: cần HA ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; AHA/ACC 2025 mục 6.2 'không hạ áp mạnh khi không tổn thương cấp'). QĐ 5904 Phần 3 mục D.1: chuyển khẩn khi ≥ 200/120, hoặc ≥ 180/110 kèm biểu hiện (đau thắt ngực, đau đầu dữ dội, nhìn mờ, dấu thần kinh); anh đau gáy mức vừa, không các biểu hiện đó nên cũng không chuyển. Trong tình huống chưa chắc, chuyển theo QĐ 5904 chấm a (sổ mâu thuẫn mục 2).",
+     "Vì sao 'đau đầu sau quan hệ' không đáng ngại: đau tăng dần, mức vừa, không đột ngột (ICHD-3 2018 mục 4.3, 4.4); lúc này HA lên 188/116 là yếu tố gây đau (mục 10.3.2 áp dụng khi HA ≥ 180/120). Không làm CT.",
+     "Không thứ phát: nếu sau này kháng trị (≥ 3 thuốc kể cả lợi tiểu) hay hạ kali thì chuyển (QĐ 5904 Bước 4 mục A.3; AHA/ACC 2025 mục 3.2.3.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Thuốc uống phối hợp đôi ngay vì độ 2 đã xác nhận (QĐ 5904 Phần 1 mục C.3: THA độ 2 bắt đầu từ bước 2; ESC 2024 Bảng khuyến cáo 17; VSH/VNHA 2024 Bảng 4). Chọn chẹn thụ thể + amlodipin, ưu tiên viên phối hợp cố định nếu có (hàm lượng viên tại Việt Nam không có trong tài liệu đã tải); ức chế men chuyển (perindopril 5 mg) thay được, ho thì đổi chẹn thụ thể (QĐ 5904 Phần 3 mục G).",
+     "Không dùng nifedipin tác dụng nhanh, không truyền tiêm: có thể gây hạ quá nhanh, thiếu máu não và tim (QĐ 5904 Phần 3 mục D.1; AHA/ACC 2025 mục 6.2).",
+     "Kali, creatinin lúc đầu bình thường; kiểm lại sau 2–4 tuần vì thêm thuốc ức chế renin–angiotensin (AHA/ACC 2025 mục 5.2.8).",
+     "Paracetamol: dưới 3 g/ngày (QĐ 361/2014; QĐ 3610/2015 mục 6) hoặc dưới 4 g/ngày (AHA/ACC 2025 Bảng 11); vừa vì THA vừa vì ALT còn cao, chọn 3 g; bỏ caffein.",
+     "Mục tiêu: dưới 130/80, tâm thu 120–129 (ESC 2024 Bảng khuyến cáo 18; VSH/VNHA 2024 Bảng 4; QĐ 5904 Bước 5 A.2), đạt trong 1–3 tháng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Telmisartan",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, giờ cố định, cùng amlodipin",
+      "so_ngay": "Dùng lâu dài; tái khám sau 1 tuần, rồi 2–4 tuần",
+      "ghi_chu": "Khởi 40 mg, tối ưu 80 mg; chống chỉ định có thai (QĐ 5904 Phần 3 mục G); kiểm tra creatinin, kali sau 2–4 tuần (AHA/ACC 2025 mục 5.2.8). Thay bằng perindopril 5 mg (sơ đồ QĐ 5904 Phần 1 mục C): ho, tăng kali, phù mạch."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, cùng telmisartan",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Khởi 5 mg, duy trì 5–10 mg; tác dụng phụ: phù mắt cá, đỏ mặt, đánh trống ngực, nhịp nhanh (QĐ 5904 Phần 3 mục G). Có viên phối hợp thì dùng một viên (QĐ 5904 Phần 1 mục C)."
+     },
+     {
+      "thuoc": "Paracetamol (viên 500 mg, không caffein)",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg/lần khi đau, tối đa 5 viên (2,5 g)/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, cách nhau ít nhất 6 giờ",
+      "so_ngay": "Dưới 15 ngày/tháng, giảm dần",
+      "ghi_chu": "Dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3) hoặc dưới 4 g/ngày (AHA/ACC 2025 Bảng 11); chọn dưới 3 g vì ALT 47 và THA; chống chỉ định khi tăng men gan (QĐ 361 Phụ lục giảm đau mục 3.1)."
+     }
+    ],
+    "dan_do": [
+     "Uống thuốc mỗi sáng, kể cả khi thấy khỏe; không tự ngưng hay tự ngậm thuốc (QĐ 5904 Phần 1 mục D.2, Phần 3 mục D.1).",
+     "Tiếp tục đo HA tại nhà sáng và tối, ghi sổ, mang theo; mục tiêu dưới 130/80 trong 1–3 tháng (VSH/VNHA 2024 Bảng 4; QĐ 5904 Bước 5 mục A.3).",
+     "Nếu HA ở nhà trên 180/110 kèm đau đầu dữ dội, nôn, nhìn mờ, yếu tê, nói khó, đau ngực, khó thở thì đi cấp cứu ngay; HA cao đơn thuần thì nghỉ, đo lại sau 30 phút, gọi phòng khám (AHA/ACC 2025 mục 6.2; QĐ 5904 Phần 3 mục D.1).",
+     "Giảm paracetamol, bỏ viên caffein; hút thuốc giảm dần rồi bỏ hẳn, cà phê dưới 300 mg caffein/ngày, bia không quá 2 cốc/ngày (QĐ 5904 Phần 1 mục D.1c–d; AHA/ACC 2025 Bảng 11).",
+     "Muối dưới 5 g/ngày, vận động ≥ 150 phút/tuần, vòng eo dưới 90 cm (QĐ 5904 Phần 1 mục D.1b, e; Phụ lục 3.2).",
+     "Chuyện vợ chồng: không có hướng dẫn riêng về HA khi quan hệ trong tài liệu đã tải. Nên nói thẳng với bác sĩ nếu thuốc ảnh hưởng chức năng tình dục, vì lo ngại đó làm giảm tuân thủ (AHA/ACC 2025 mục 6.3). Đau đầu đột ngột dữ dội thì đi cấp cứu (ICHD-3 mục 4.4).",
+     "Tái khám sau 1 tuần; sau 2–4 tuần xét nghiệm lại kali, creatinin, ALT (AHA/ACC 2025 mục 5.2.8; VSH/VNHA 2024 Đ4.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tám tuần sau, HA tại nhà trung bình 127/79 mmHg với telmisartan 40 mg + amlodipin 5 mg, kali 4,2, creatinin 88, ALT 34 U/L. Đau đầu hằng ngày hết sau ba tuần giảm thuốc; paracetamol còn dưới 6 ngày/tháng, bỏ viên caffein. Anh còn 3 điếu/ngày, ăn chung mâm, sinh hoạt vợ chồng bình thường, không còn cơn đau đầu sau quan hệ. Chị Hạnh và con trai được đo HA, bình thường. Không biến cố.",
+ "nhieu": [
+  "Chị Hạnh trả lời thay, nói sai: 'ổng không hút không bia', 'thuốc đau đầu có mấy viên'. Tin lời chị, bác sĩ bỏ sót paracetamol 4 g/ngày, thuốc lá, caffein và nỗi sợ lây. Phải hỏi riêng anh.",
+  "Toa cũ ghi 'độ 3, cơn cao huyết áp' từ một lần đo sai kỹ thuật (vừa hút thuốc, băng nhỏ ngoài áo, một lần). Neo vào nhãn đó dễ cho thuốc nhiều hoặc chuyển cấp cứu; phải hỏi cách đo cũ và xác nhận lại mà không chê đồng nghiệp.",
+  "Viên paracetamol có caffein 65 mg: 8 viên ≈ 520 mg caffein, cộng 3 ly cà phê; dễ chỉ tính liều paracetamol mà quên caffein (AHA/ACC 2025 Bảng 11: dưới 300 mg/ngày).",
+  "Đau đầu hằng ngày dễ gán cho THA, nhưng THA độ 1–2 mạn không gây đau đầu (ICHD-3 mục 10.3 ghi chú); nghĩ tới thuốc giảm đau."
+ ],
+ "bai_hoc_bien": [
+  "Sai lầm người đi trước: nhãn 'độ 3' dựa một số đo sai kỹ thuật. Xây lại từ đầu: đo đúng, xác nhận ngoài phòng khám, hỏi cách đo cũ, không phê phán đồng nghiệp.",
+  "Người nhà trả lời thay: mời ra ngoài hỏi riêng; thuốc, thuốc lá, bia và nỗi sợ thật chỉ lộ khi hỏi riêng.",
+  "Nỗi sợ thật 'lây bệnh': nếu không hỏi, anh về vẫn ăn ngủ riêng và dễ bỏ điều trị; câu giải thích 'THA không lây nhiễm' có giá trị như một liều thuốc.",
+  "Hỏi đủ thuốc không kê đơn: paracetamol + caffein vừa làm tăng HA, vừa gây đau đầu do thuốc, vừa tăng ALT.",
+  "Nặng hơn ở lượt 2: THA được xác nhận, không do lỗi xử trí. HA 184/114 không tổn thương cơ quan đích là THA nặng: thuốc uống, không cấp cứu, không hạ áp nhanh."
+ ],
+ "diem_nho": [
+  "HA phòng khám 140–159/90–99 cần HA ngoài phòng khám để chẩn đoán (ESC 2024 Bảng khuyến cáo 6); HA tại nhà 3–7 ngày, ≥ 135/85 là THA (VSH/VNHA 2024 Đ1.2.2).",
+  "Cấp cứu THA: ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1); tránh nifedipin tác dụng nhanh (QĐ 5904 Phần 3 mục D.1).",
+  "Paracetamol dùng gần như hằng ngày: nguy cơ THA tương đối 1,34 (ESH 2023 Bảng 20); giới hạn dưới 3–4 g/ngày; ≥ 15 ngày/tháng quá 3 tháng là ngưỡng đau đầu do lạm dụng thuốc (ICHD-3 mục 8.2.3.1).",
+  "THA là bệnh không lây nhiễm; người nhà cùng ăn mặn và có yếu tố di truyền nên cần đo HA (ESC 2024 Bảng khuyến cáo 5)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 1–5; mục A.2–A.5, B.2, C.3, D.1–D.2; Phụ lục 1.1, 1.2); Phần 2 Bước 3B; Phần 3 mục D.1, F, G; Phụ lục 3.2.",
+  "BYT – QĐ 3192/QĐ-BYT 2010, Chẩn đoán và điều trị THA – TL-0287 – mục 4.2 (muối < 6 g, bản cũ).",
+  "VSH/VNHA 2024 – Chiến lược quản lý THA tại Việt Nam – TL-0288 – Đ1.1, Đ1.2.1–Đ1.2.2, Hình 7, Hình 10, Bảng 4, Bảng 8–11, Đ2.4, Đ3.4, Đ4.1.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – mục 7.6.2, 8.7.1.3, 10.1.1; Bảng 8, 9, 12; Bảng khuyến cáo 5, 6, 13, 16, 17, 18.",
+  "AHA/ACC 2025 Guideline for High Blood Pressure – TL-0297 – mục 3.1.2, 3.2.3.1, 5.2.8, 6.2, 6.3; Bảng 11 (Hypertension 2025;82:e212).",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – Bảng 20 (thuốc và chất làm tăng HA).",
+  "BYT – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – TL-0286 – Phụ lục NSAID mục 3.3 (bảng nguy cơ cao); Phụ lục thuốc giảm đau mục 3.1 (tr. 202).",
+  "BYT – QĐ 3610/QĐ-BYT 2015, Hướng dẫn xử trí ngộ độc (kho tltk-10000-ca) – Ngộ độc paracetamol mục 2, 3, 6.",
+  "ICHD-3 2018 – TL-0480 – mục 4.3, 4.4, 8.2.3.1, 10.3 (10.3.1, 10.3.2).",
+  "EAN 2020, Medication-overuse headache – TL-0473 – Tóm tắt (giáo dục và tư vấn là bước đầu; thuốc giảm đau đơn giản có thể giảm hoặc ngừng đột ngột)."
+ ],
+ "phien_ban_ca": "1 – viết và soát nguồn (2026-12-18)",
+ "ghi_chu_bien_tap": [
+  "2026-12-18: viết bản 1, 2 lượt. Đã đọc: TL-0284, TL-0288, TL-0305, TL-0297, TL-0312, TL-0286 (Phụ lục), QĐ 3610/2015, TL-0480, TL-0473 (vị trí xem mục nguon).",
+  "Không có trong tài liệu đã tải: mức tăng HA khi quan hệ tình dục và hướng dẫn sinh hoạt ở người THA chưa điều trị; mức tăng HA theo liều paracetamol (chỉ có nguy cơ tương đối 1,34 ở ESH 2023); hàm lượng thuốc bôi chống viêm; hàm lượng viên phối hợp tại Việt Nam; liều giảm dần paracetamol; công cụ tính nguy cơ (PREVENT, SCORE2). Hàm lượng caffein 65 mg trong viên paracetamol là dữ kiện thiết kế của ca.",
+  "Mâu thuẫn áp dụng theo sổ, không quyết lại: xác nhận ngoài phòng khám trước hay khởi phối hợp ngay (MT-0181, MT-0756); paracetamol < 3 g hay < 4 g (TH-0295); tiêu chuẩn cấp cứu THA (MT-0058 mục 2); TSH, aldosteron, statin chấm a. Mục tiêu HA 120–129 (ESC), < 130/80 (VSH), 120 đến dưới 130 (QĐ 5904) cùng hướng cho người < 65 tuổi, không phải mâu thuẫn.",
+  "Số liệu phụ (kết quả xét nghiệm, HA tại nhà, tên nhân vật, mốc tái khám) do tác giả ca đặt."
+ ]
+}

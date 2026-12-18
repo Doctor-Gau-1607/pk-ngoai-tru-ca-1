@@ -1,0 +1,705 @@
+{
+ "ma_ca": "HH-0027",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn mới theo kho tài liệu (2026-12-18)",
+ "benh": "HH_viem_ho_hap_tren_virus",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm hô hấp trên cấp do virus (cảm lạnh)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm họng liên cầu nhóm A",
+   "Cúm mùa"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Tự ngưng thuốc đang dùng",
+  "thuoc_dang_dung": "Statin đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Tư",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Bán trái cây ở sạp nhỏ trước cổng chợ, ra sạp từ 4 giờ sáng đến trưa, chiều ở nhà",
+  "can_nang": 56,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'bác' hoặc 'ông'. Ông xưng 'tôi'. Con trai gọi ông là 'ba', xưng 'con' với ông và 'em' hoặc 'tôi' với bác sĩ.",
+  "tinh_cach": "Hiền, nói chậm, chu đáo, nghe lời bác sĩ, hay tin lời hàng xóm về thuốc ('thuốc mỡ uống lâu hại gan'). Tỉnh táo, định hướng tốt, nghe rõ.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: trả lời đủ, đúng thứ tự, không giấu, không nói giảm. Ông chỉ không tự kể chuyện ngưng thuốc mỡ và chuyện giấy khám sức khỏe vì nghĩ 'không liên quan cảm'; hỏi thuốc đang dùng và hỏi hôm nay ông muốn được gì là ông kể hết.",
+  "nguoi_nha": "Con trai, anh Hiếu, 47 tuổi, tài xế xe tải, chở ba sau giờ làm. Hiền, ít nói, ngồi ngoài chờ, chỉ vào khi được gọi. Biết ba ngưng thuốc mỡ nhưng không biết lý do; biết ba cần giấy khám sức khỏe cho một chuyến đi; không biết gì thêm.",
+  "ten_nguoi_nha": "Anh Hiếu (con trai)",
+  "ngoai_hinh": {
+   "da": "#c99c78",
+   "toc": "#d4d1cb",
+   "kieuToc": "hoi",
+   "ao": "#7f8a72",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#cf9f7a",
+    "toc": "#2b2019",
+    "kieuToc": "ngan",
+    "ao": "#4f5f78",
+    "aoKieu": "polo",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Hắt hơi, sổ mũi, hơi khàn tiếng, ăn không ngon mấy hôm nay",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (17 giờ 50 chiều thứ Sáu): kỹ thuật viên xét nghiệm và chẩn đoán hình ảnh đã về, phòng khám không làm được xét nghiệm máu, test nhanh, X-quang, siêu âm (kéo theo không CT, nội soi); mẫu gửi ngoài chỉ có kết quả sáng thứ Hai. Còn dùng được: nhiệt kế, ống nghe, huyết áp kế, máy đo SpO₂, đèn soi họng mũi, máy điện tim, thuốc thông thường. Bệnh viện huyện cách 12 km (có xét nghiệm, X-quang, cấp cứu trực đêm). Quyết định phải đưa ra trước khi có kết quả."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối thứ Sáu, ngày bệnh thứ 4",
+   "tiep_don": "Ông Huỳnh Văn Tư, 78 tuổi, bán trái cây ở sạp nhỏ trước chợ, con trai chở đến lúc 17 giờ 50 chiều thứ Sáu (ngoài giờ hành chính) vì hắt hơi, sổ mũi, hơi khàn tiếng, mệt và ăn không ngon từ thứ Ba. Sinh hiệu: nhiệt độ 37,3 °C, mạch 82 l/p, HA 136/78 mmHg, nhịp thở 18 l/p, SpO₂ 96% khí trời, cân nặng 56 kg, cao 163 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Giữ ông nằm viện hoặc truyền dịch tối nay là quá tay: ông tỉnh táo (4AT 0), thở 18 l/p, SpO₂ 96%, phổi sạch, CRB-65 chỉ 1 điểm do tuổi (NICE NG250 2025 Box 1), dưới mọi ngưỡng nghi viêm phổi (QĐ 708/2015 mục 2). Ông mất cả đêm, sạp trái cây sáng mai đóng cửa, thêm chi phí, trong khi việc cần làm là giải thích, hẹn lại có mốc và nói chuyện về thuốc mỡ.",
+    "chuyen_tuyen": "Chuyển ông lên bệnh viện huyện (12 km) tối nay để chụp X-quang không sai nặng: QĐ 708/2015 mục 2 nêu nên chụp khi tuổi > 75, NICE NG237 2024 khuyến cáo 1.3.2 hạ ngưỡng ở người yếu. Nhưng mạch 82, thở 18, nhiệt 37,3 °C, phổi sạch (CHEST 2020), phim nhiều khả năng sạch; ông đi đêm, tốn kém, còn việc cần làm (giải thích, dặn mốc, chuyện statin) vẫn chưa ai làm."
+   },
+   "loi_mo": "Tôi bị cảm mấy bữa nay, hắt hơi, sổ mũi, khàn khàn, ăn không thấy ngon. Bác sĩ coi giùm, cho tôi thuốc uống cho mau hết.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "136/78",
+    "nhiet": "37,3",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy bữa nay hắt hơi, sổ mũi, hơi khàn tiếng, mệt và ăn không ngon. Con trai chở đi lúc 17 giờ 50 chiều thứ Sáu, sau khi đóng sạp. Ông tự thấy 'chắc cảm thường thôi'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Ngày 1 (thứ Ba) ngứa mũi, hắt hơi vài cái. Ngày 2 sổ mũi nước trong, hơi nghẹt. Ngày 3 ho khan nhẹ từng tiếng, khàn tiếng, mệt, ăn nửa chén cơm. Hôm nay (ngày 4) vẫn vậy, không nặng thêm. Ho ít đờm trắng buổi sáng. Khởi phát từ từ, không đột ngột.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi bệnh bắt đầu thế nào, từ khi nào, mỗi ngày ra sao.",
+     "k": 1,
+     "y": "Dòng thời gian, khởi phát từ từ (khác cúm)"
+    },
+    {
+     "id": "sot_dau_hong",
+     "noi_dung": "Không thấy sốt, không ớn lạnh, không đau họng (nuốt bình thường), không nhức đầu nhiều, không đau mình mẩy. Chỉ thấy mệt và nhạt miệng. Không đo nhiệt độ ở nhà.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi có sốt, ớn lạnh, đau họng, đau cơ, nhức đầu không.",
+     "k": 1,
+     "y": "Không sốt, không đau họng, không đau cơ: chống cúm và liên cầu"
+    },
+    {
+     "id": "dau_hieu_nang",
+     "noi_dung": "Không khó thở kể cả khi gánh trái cây hay leo cầu thang, không đau ngực, không ho ra máu, không lú lẫn, không té ngã. Ăn được cơm hoặc cháo nửa chén, uống nước khá, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi khó thở, đau ngực, ho ra máu, lẫn, té ngã, ăn uống, tiểu tiện.",
+     "k": 1,
+     "y": "Dấu hiệu nặng (loại viêm phổi), ăn uống"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Thuốc đang dùng: atorvastatin 10 mg, uống 1 viên mỗi tối, đã 4 năm, bác sĩ trạm y tế kê vì mỡ máu cao (phát hiện lúc khám sức khỏe). Không thuốc nào khác, không thuốc cảm, kháng sinh, corticoid, thuốc ngủ tự mua. Ba tháng nay không dùng kháng sinh.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi thuốc đang uống, thuốc tự mua, kháng sinh gần đây.",
+     "k": 1,
+     "y": "Thuốc đang dùng (statin), kháng sinh gần đây"
+    },
+    {
+     "id": "ngung_statin",
+     "noi_dung": "Khoảng 12 ngày nay (thứ Hai tuần trước) ông tự ngưng atorvastatin. Lý do: nghe người quen nói 'thuốc mỡ uống lâu hại gan', lại sắp đi khám giấy sức khỏe nên muốn 'gan sạch, xét nghiệm đẹp'. Không đau mỏi bắp thịt, không yếu cơ, nước tiểu vàng trong, không vàng da, không đau bụng. Ông không nghĩ cảm là do ngưng thuốc hay do uống thuốc.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi còn uống thuốc mỡ đều không, hoặc hỏi có thuốc nào ngưng, đổi; hỏi tiếp thì kể lý do.",
+     "k": 1,
+     "y": "Tự ngưng statin (yếu tố khởi phát), không đau cơ"
+    },
+    {
+     "id": "ly_that",
+     "noi_dung": "Ông xin khám 'cảm' nhưng muốn thêm giấy chứng nhận sức khỏe để nộp cho hội người cao tuổi đăng ký chuyến đi Đà Lạt 5 ngày cuối tháng; hạn nộp thứ Hai tuần sau. Ông sợ 'đang cảm thì giấy không đạt' nên nhờ cho thuốc 'cho mau hết', mong khám giấy luôn hôm nay hoặc thứ Hai.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi hôm nay ông muốn khám xong được gì, có việc gấp, có cần giấy tờ gì không.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng bị tăng huyết áp, tiểu đường, bệnh tim, hen, bệnh phổi mạn, bệnh thận; không nhập viện nhiều năm nay. Hút thuốc lá khoảng nửa gói mỗi ngày trong 30 năm, bỏ được 10 năm. Không dị ứng thuốc, thức ăn. Chưa tiêm vắc xin cúm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi bệnh nền, hút thuốc, dị ứng, tiêm chủng.",
+     "k": 1,
+     "y": "Bệnh nền, dị ứng, hút thuốc"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Chị bán rau ngay cạnh sạp ho, sổ mũi cả tuần nay. Người nhà không ai bệnh. Không đi xa, không tiếp xúc ai sốt cao.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi có ai quanh ông bị ho, sổ mũi, sốt.",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói đủ câu, giọng hơi khàn. Gầy vừa (BMI 21,1). Môi lưỡi hơi khô, da niêm hồng. Không tím, không phù.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi: niêm mạc phù nề, hồng nhạt, dịch trong nhầy hai bên. Họng đỏ nhẹ lan tỏa, ít dịch nhầy trên thành sau họng; amidan teo nhỏ, không xuất tiết, không mủ. Màng nhĩ hai bên bình thường. Không đau khi gõ điểm xoang.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Cổ mềm, không hạch cổ, không hạch góc hàm, tuyến giáp không to, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, đều. Lồng ngực di động đều, rung thanh hai bên đều, gõ trong. Rì rào phế nang êm dịu hai phế trường, không ran, không tiếng thở phế quản.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, đều. Lồng ngực di động đều hai bên, gõ trong hai phế trường.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 82 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "di_bo_spo2": {
+     "a": "Đi bộ hành lang 40 m, không phải dừng. SpO₂ 96% → 95%, mạch 82 → 92, thở 18 → 20 l/p, hồi phục sau 1 phút. Không tím.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh táo, trả lời đúng tuổi, ngày tháng, nơi ở; đọc ngược các tháng được; không lẫn mới xuất hiện (theo lời ông và con trai).",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay.",
+     "n": "Không cần: cảm lạnh thường không cần xét nghiệm (QĐ 5643/2015, Viêm mũi họng cấp tính mục 3.1.2; NICE NG237 2024 khuyến cáo 1.3.1). Mẫu gửi ngoài có kết quả sáng thứ Hai, không đổi quyết định tối nay."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay.",
+     "n": "Không cần: NICE NG237 2024 khuyến cáo 1.3.4 chỉ dùng CRP khi nhiễm khuẩn hô hấp DƯỚI chưa rõ; ca này ở đường hô hấp trên."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay. Nếu làm: test nhanh cúm A/B và SARS-CoV-2 âm tính.",
+     "n": "Không cần: khởi phát từ từ, không sốt, không đau cơ (QĐ 1840/2025 mục II.1.1); NICE NG237 2024 khuyến cáo 1.3.3 không test cúm để quyết định kháng sinh. Tuổi > 65 thuộc nhóm nguy cơ nặng (QĐ 1840/2025 mục I): dặn quay lại sớm nếu sốt đột ngột."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay. Nếu làm: âm tính.",
+     "n": "Không cần: có ho, sổ mũi, khàn tiếng (IDSA 2012, khuyến cáo 4: không xét nghiệm khi có dấu hiệu virus); Centor 0, McIsaac −1 (IDSA 2025, Bảng 3: nhóm nguy cơ thấp 0–1 điểm)."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay (X-quang chỉ chụp ở bệnh viện huyện).",
+     "n": "Chưa cần: chưa nghi viêm phổi. QĐ 708/2015 mục 2 nêu nên chụp khi tuổi > 75; CHEST 2020 (phần định nghĩa) coi mạch < 100, thở < 30, nhiệt < 37,8 °C, phổi không ran là chưa có dấu lâm sàng viêm phổi. Ghi cả hai: không chụp mà có mốc quay lại rõ là đáp án, chuyển chụp chấm a."
+    },
+    "lipid": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay.",
+     "n": "Không cần để xử trí cảm lạnh; mỡ máu, ALT làm khi khám giấy sau khi khỏi. ACC/AHA 2026 mục 5.1: không đo CK, men gan thường quy khi không triệu chứng; ESC/EAS 2019 Bảng 13: đo ALT 8–12 tuần sau khởi trị. Đo hay không đều chấm a."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Cảm lạnh (viêm hô hấp trên cấp do virus, viêm mũi họng cấp), ngày bệnh thứ 4, mức nhẹ, chưa biến chứng, ở người 78 tuổi; biểu hiện không điển hình (mệt, ăn kém, không sốt, không đau họng)",
+     "ok": 1,
+     "n": "Hắt hơi, sổ mũi nước trong, ho khan, khàn tiếng, họng đỏ nhẹ, amidan sạch, phổi sạch, khởi phát từ từ sau tiếp xúc người ho cạnh sạp (QĐ 5643/2015, Viêm mũi họng cấp tính mục 3.1.1, 5.1; NICE NG237 2024 khuyến cáo 1.3.1). Triệu chứng có thể không điển hình ở người > 65 tuổi (QĐ 1840/2025 mục II.1.1). ICD-10 J00 (TT 06/2026)."
+    },
+    {
+     "t": "Tự ngưng atorvastatin khoảng 12 ngày",
+     "ok": 1,
+     "n": "Ngưng vì nghe 'hại gan', muốn xét nghiệm đẹp khi khám giấy, không do đau cơ; không liên quan cảm lạnh (tài liệu đã tải không nêu liên quan statin với nhiễm hô hấp trên). Quyết định dùng lại là thảo luận cùng người bệnh (ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1–2; ESC/EAS 2019 mục 9.3)."
+    },
+    {
+     "t": "Viêm họng liên cầu nhóm A",
+     "n": "Loại trừ: có ho, sổ mũi, khàn tiếng, không sốt, không hạch, amidan không xuất tiết; Centor 0, McIsaac −1 (tuổi ≥ 45 trừ 1 điểm), nhóm nguy cơ thấp (IDSA 2025 Bảng 3); IDSA 2012 khuyến cáo 4 không xét nghiệm khi có dấu hiệu virus."
+    },
+    {
+     "t": "Cúm mùa",
+     "n": "Loại trừ trên lâm sàng: khởi phát từ từ, không sốt, không ớn lạnh, không đau cơ (QĐ 1840/2025 mục II.1.1: cúm thường khởi phát đột ngột với sốt, ớn lạnh, đau đầu, đau cơ). Triệu chứng có thể không điển hình ở người > 65 tuổi nên dặn quay lại sớm; không test (NICE NG237 2024 khuyến cáo 1.3.3)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Loại trừ lâm sàng: mạch 82, thở 18, nhiệt 37,3 °C, SpO₂ 96% (95% sau đi bộ), phổi sạch, 4AT 0 (QĐ 708/2015 mục 2; CHEST 2020). CRB-65 = 1 điểm do tuổi (NICE NG250 2025 Box 1). Tổn thương có thể chưa hiện sớm: hẹn lại có mốc."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Chưa nghĩ: mới ngày 4, chưa xấu đi sau 5–7 ngày hay kéo dài > 10 ngày (QĐ 5643/2015, Viêm mũi xoang cấp tính mục 3.1.1; AAO-HNSF 2015 Statement 1A). Dịch mũi trong, không đau mặt. Dặn mốc quay lại."
+    },
+    {
+     "t": "Tác dụng phụ statin (bệnh cơ)",
+     "n": "Không có đau cơ, yếu cơ, nước tiểu sẫm: không cần CK (ACC/AHA 2026, mục 4.2.11, khuyến cáo 1: đo CK khi đau cơ nặng hoặc yếu cơ)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi riêng về việc ngưng statin và mong muốn thật hôm nay (giấy chứng nhận sức khỏe); giải thích cảm lạnh không do ngưng hay uống thuốc mỡ; không tự ngưng thuốc kê đơn",
+     "v": "c",
+     "n": "Phát hiện thuốc đang ngưng và động cơ thật. ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1 (thảo luận lợi ích–nguy cơ ở người cao tuổi theo ưu tiên, chức năng, bệnh kèm, tuổi thọ). Tài liệu đã tải không nêu liên quan statin với nhiễm hô hấp trên."
+    },
+    {
+     "t": "Cùng ông quyết định dùng lại atorvastatin 10 mg mỗi tối như đã kê, hoặc hẹn bác sĩ điều trị thường xuyên đánh giá lại có tiếp tục statin hay không; không bỏ thuốc vì lo xét nghiệm gan",
+     "v": "c",
+     "n": "ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1 (quyết định tiếp tục hay ngưng không chỉ dựa tuổi) và khuyến cáo 2 (> 75 tuổi, tuổi thọ ≥ 2,5 năm: statin cường độ vừa có thể hợp lý sau thảo luận; 2b). ESC/EAS 2019 mục 9.3: statin giảm biến cố mạch lớn kể cả > 75 tuổi, nhưng bằng chứng trực tiếp ở người chưa có bệnh mạch máu ít hơn. Cùng hướng nên cả hai cách đều đúng."
+    },
+    {
+     "t": "Chẩn đoán lâm sàng cảm lạnh; loại viêm phổi bằng sinh hiệu, khám phổi, SpO₂ sau đi bộ, 4AT khi không có X-quang, xét nghiệm; hẹn lại có mốc",
+     "v": "c",
+     "n": "NICE NG237 2024 khuyến cáo 1.3.1 (chẩn đoán lâm sàng), 1.1.2 (dặn thời gian bệnh, khi nào quay lại), 1.3.2 (ngưỡng thấp hơn ở người yếu); QĐ 708/2015 mục 2; CHEST 2020 (phần định nghĩa)."
+    },
+    {
+     "t": "Không kê kháng sinh, giải thích vì sao; HOẶC kháng sinh theo QĐ 5643 (viêm mũi họng đỏ cấp chưa có xét nghiệm)",
+     "v": "c",
+     "n": "Không kháng sinh: ACP/CDC 2016 Lời khuyên 4 (tr. 431), EPOS 2020 Bảng 1.4.1, NICE NG237 2024 khuyến cáo 1.3.1. Kháng sinh: QĐ 5643/2015 Viêm mũi họng cấp tính mục 4.1, 4.3.1 (penicillin V 3 triệu UI chia 3 lần × 10 ngày; dị ứng: macrolid 5–7 ngày), viết cho viêm mũi họng đỏ cấp chưa phân biệt virus hay liên cầu; ông Centor 0 nên nhánh này ít hợp. Không nguồn nào nói cách kia gây hại."
+    },
+    {
+     "t": "Điều trị triệu chứng: nghỉ ngơi, uống đủ nước, ăn đủ chất; paracetamol 0,5 g khi nhức đầu hoặc khó chịu (tối đa 4 viên mỗi ngày); rửa mũi nước muối sinh lý",
+     "v": "c",
+     "n": "QĐ 5643/2015 Viêm mũi họng cấp tính mục 4.3.2–4.3.3; Viêm mũi xoang cấp tính mục 4.2.1 (rửa mũi); ACP/CDC 2016 tr. 431. Trần paracetamol: 4 viên 0,5 g (QĐ 4235/2012 mục 3.4), < 3 g ở người cao tuổi gầy yếu (QĐ 361/2014 Phụ lục NSAID mục 3.3), 4 g (QĐ 361/2014 Phụ lục giảm đau mục 3.1): lấy mức thận trọng nhất."
+    },
+    {
+     "t": "Giải thích bệnh do virus, thường đỡ sau 3–5 ngày HOẶC kéo dài đến 1–2 tuần (có thể 14 ngày), ho có thể đến 6 tuần; dặn khi nào quay lại: sốt, khó thở, lú lẫn, đỡ rồi nặng lại, hoặc sau 10 ngày chưa hết",
+     "v": "c",
+     "n": "QĐ 5643/2015 Viêm mũi họng cấp tính mục 5.1 (3–5 ngày); ACP/CDC 2016 Bảng tr. 427 (đến 14 ngày), tr. 428 (1–2 tuần, ho đến 6 tuần); NICE NG237 2024 khuyến cáo 1.1.2; mốc 10 ngày: QĐ 5643 Viêm mũi xoang cấp tính mục 3.1.1, AAO-HNSF 2015 Statement 1A. Hai mốc khác đối tượng (sổ HH-0136)."
+    },
+    {
+     "t": "Hẹn khám giấy chứng nhận sức khỏe khi hết triệu chứng; khai đúng thuốc đang dùng (atorvastatin) vào giấy, không ngưng thuốc để kết quả 'đẹp'",
+     "v": "c",
+     "n": "TT 25/2026/TT-BYT Phụ lục XXIV Mẫu số 03, mục 3a: khai bệnh đang điều trị, thuốc và liều đang dùng. Quy định hoãn hay cấp giấy khi đang bệnh cấp: không có trong tài liệu đã tải; khám giấy hôm nay hoặc khi khỏi đều chấm a."
+    },
+    {
+     "t": "Chuyển bệnh viện huyện tối nay chụp X-quang, xét nghiệm",
+     "v": "a",
+     "n": "QĐ 708/2015 mục 2 (nên chụp khi > 75 tuổi), NICE NG237 2024 khuyến cáo 1.3.2: an toàn nhưng chưa cần vì sinh hiệu và phổi bình thường (CHEST 2020). Tốn thời gian, 12 km."
+    },
+    {
+     "t": "Thuốc cảm phối hợp có chlorpheniramin (kháng histamin thế hệ 1) tự mua hoặc kê",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: kháng histamin thế hệ 1 (chlorpheniramin) nên tránh ở người ≥ 65 tuổi (kháng cholinergic mạnh, nguy cơ lú lẫn, khô miệng)."
+    },
+    {
+     "t": "Truyền dịch hoặc kháng sinh tiêm theo yêu cầu cho 'mau khỏi'",
+     "v": "w",
+     "n": "Không tài liệu đã tải chỉ định truyền dịch cho cảm lạnh uống được; kháng sinh tiêm không có lợi ích (EPOS 2020 Bảng 1.4.1; ACP/CDC 2016 Lời khuyên 4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Cảm lạnh (viêm hô hấp trên cấp do virus, viêm mũi họng cấp; ICD-10 J00, TT 06/2026), ngày bệnh thứ 4, mức nhẹ, chưa biến chứng, ở người 78 tuổi, biểu hiện không điển hình (mệt, ăn kém, không sốt, không đau họng)",
+     "Tự ngưng atorvastatin 10 mg khoảng 12 ngày vì lo hại gan và muốn xét nghiệm 'đẹp' khi khám giấy sức khỏe; không đau cơ; không liên quan cảm lạnh",
+     "Đã loại trừ trên lâm sàng: viêm họng liên cầu nhóm A (Centor 0, McIsaac −1), cúm mùa, viêm phổi, viêm mũi xoang do vi khuẩn (chưa tới mốc), bệnh cơ do statin",
+     "Yếu tố nguy cơ: tuổi 78 (> 65 tuổi thuộc nhóm nguy cơ nặng của cúm, QĐ 1840/2025 mục I; ngưỡng điều trị hoặc chuyển có thể thấp hơn ở người yếu, NICE NG237 2024 khuyến cáo 1.3.2)"
+    ],
+    "phan_tich_chan_doan": [
+     "1) HỎI BỆNH. Dựng dòng thời gian theo ngày (thứ Ba ngứa mũi, hắt hơi; thứ Tư sổ mũi; thứ Năm ho khan, khàn tiếng, mệt, ăn kém): khởi phát từ từ, có tiếp xúc người ho cạnh sạp. Hỏi sốt, ớn lạnh, đau cơ, đau họng: đều không. Cúm thường khởi phát đột ngột với sốt, ớn lạnh, đau đầu, đau cơ (QĐ 1840/2025 mục II.1.1); khi đã có ho, sổ mũi, khàn tiếng thì nghiêng về virus, không cần xét nghiệm liên cầu (IDSA 2012 khuyến cáo 4). Hỏi dấu hiệu nặng, mọi thuốc đang dùng, và hôm nay ông muốn khám xong được gì: đó là cách tìm ra việc ngưng statin và nhu cầu giấy sức khỏe.",
+     "2) KHÁM. Sinh hiệu, họng mũi (đỏ nhẹ, amidan sạch), phổi, tim, SpO₂ sau đi bộ, 4AT 0, cổ. Người > 65 tuổi bệnh có thể không điển hình (QĐ 1840/2025 mục II.1.1; QĐ 2147/2026 mục 3.1.1): không lấy 'không sốt' làm lý do yên tâm mà dựa vào sinh hiệu, SpO₂, 4AT, khám phổi.",
+     "3) CẬN LÂM SÀNG NGOÀI GIỜ. Kỹ thuật viên đã về: không xét nghiệm, test nhanh, X-quang, siêu âm; mẫu gửi có kết quả sáng thứ Hai. Cũng không đổi quyết định: cảm lạnh không cần xét nghiệm (QĐ 5643/2015 mục 3.1.2), không test cúm hay vi sinh để quyết định kháng sinh (NICE NG237 2024 khuyến cáo 1.3.3), CRP chỉ cho nhiễm khuẩn hô hấp dưới chưa rõ (khuyến cáo 1.3.4).",
+     "4) LOẠI VIÊM PHỔI KHÔNG CÓ X-QUANG. Mạch 82, thở 18, nhiệt 37,3 °C, SpO₂ 96% (95% sau đi bộ), phổi sạch, 4AT 0: dưới mọi ngưỡng (QĐ 708/2015 mục 2: mạch > 100, thở > 24, nhiệt > 38 °C, ran; CHEST 2020: mạch ≥ 100, thở ≥ 30, nhiệt ≥ 37,8 °C). CRB-65 = 1 điểm do tuổi (NICE NG250 2025 Box 1). X-quang ở người > 75 tuổi: QĐ 708/2015 mục 2 nêu nên chụp, còn sinh hiệu và phổi bình thường cho phép chưa chụp nếu có mốc quay lại rõ: ghi cả hai, chuyển chụp chấm a.",
+     "5) GHI CHÚ KHẢ NĂNG ÁP DỤNG (APPLICABILITY NOTE) cho người ≥ 75 tuổi. ACP/CDC 2016 (tr. 425–426) chỉ viết cho người lớn khỏe mạnh, không bệnh phổi mạn hay suy giảm miễn dịch, không nêu mốc tuổi; EPOS 2020 và QĐ 5643/2015 không có số liệu riêng cho người > 75 tuổi. Số liệu riêng nhóm ≥ 75 tuổi: không có trong tài liệu đã tải. NICE NG237 2024 khuyến cáo 1.3.2: ngưỡng điều trị hoặc chuyển thấp hơn ở người yếu, nên ca có mốc quay lại rõ.",
+     "6) STATIN. Ông ngưng thuốc vì tin lời đồn và lo xét nghiệm gan; tài liệu đã tải không nêu statin làm dễ hay gây cảm lạnh. Ở người 78 tuổi, ACC/AHA 2026 (mục 4.2.8.3 khuyến cáo 1–2) dựa quyết định tiếp tục hay ngưng vào thảo luận, không chỉ tuổi; ESC/EAS 2019 (mục 9.3): statin có lợi kể cả > 75 tuổi nhưng bằng chứng ở người chưa có bệnh mạch máu còn ít. Khám giấy không phải lý do ngưng thuốc; giấy phải khai đúng thuốc (TT 25/2026 Phụ lục XXIV Mẫu 03 mục 3a)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: cho về, điều trị triệu chứng, hẹn lại có mốc (xem neu_sai). Tiêu chuẩn nhập viện hay chuyển tuyến riêng cho cảm lạnh: không có trong tài liệu đã tải.",
+     "Kháng sinh: ghi cả hai cách (không kê: ACP/CDC 2016 Lời khuyên 4, EPOS 2020, NICE NG237 2024; hoặc theo QĐ 5643/2015 mục 4.1, 4.3.1). Ông không sốt, Centor 0 nên nhánh không kháng sinh hợp hơn. Thời gian bệnh: 3–5 ngày (QĐ 5643 mục 5.1) hoặc đến 14 ngày, ho đến 6 tuần (ACP/CDC 2016): báo trước để ông không mất tin.",
+     "Thuốc: paracetamol 0,5 g khi khó chịu, tối đa 2 g/ngày (mức thận trọng nhất trong 2 g, < 3 g, 4 g); rửa mũi nước muối; tránh thuốc cảm có kháng histamin thế hệ 1 (AGS Beers 2023 Bảng 2). Giấy sức khỏe: khám khi đã khỏi và khai đúng thuốc (thời điểm cấp giấy khi đang bệnh cấp: không có trong tài liệu đã tải)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 0,5 g",
+      "lieu": "1 viên mỗi lần, cách ít nhất 6 giờ, tối đa 4 viên (2 g) mỗi ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi nhức đầu, khó chịu; sau ăn",
+      "so_ngay": "Khi cần, vài ngày",
+      "ghi_chu": "QĐ 4235/2012 mục 3.4 (0,5 g/lần, ≤ 4 viên/ngày); QĐ 361/2014 Phụ lục NSAID mục 3.3 (người cao tuổi gầy yếu < 3 g/ngày), Phụ lục giảm đau mục 3.1 (≤ 4 g); AWaRe 2022 tr. 63 (tối đa 4 g). Lấy mức thận trọng nhất."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai nhỏ hoặc bình xịt mũi",
+      "lieu": "Rửa hoặc xịt mỗi bên mũi khi nghẹt, khoảng 3 lần mỗi ngày",
+      "duong": "Rửa, xịt mũi",
+      "thoi_diem": "Khi nghẹt mũi, trước ăn và trước ngủ",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "QĐ 5643/2015 Viêm mũi xoang cấp tính mục 4.2.1; EPOS 2020 Bảng 1.4.1 (rửa mũi nước muối là một lựa chọn). Số lần mỗi ngày: không có trong tài liệu đã tải (lựa chọn thiết kế)."
+     },
+     {
+      "thuoc": "Atorvastatin (thuốc ông đang có; dùng lại nếu thống nhất)",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "1 viên mỗi tối như đã kê",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dài hạn; xem lại tại phòng khám bác sĩ điều trị thường xuyên",
+      "ghi_chu": "Không kê mới, không đổi liều. ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1–2; ESC/EAS 2019 mục 9.3. Liều và cường độ riêng cho người > 75 tuổi: không có trong tài liệu đã tải ngoài nội dung trên."
+     }
+    ],
+    "dan_do": [
+     "Bệnh của ông là cảm lạnh do virus, thường tự khỏi; kháng sinh không giúp mà còn gây tiêu chảy, nổi ban (ACP/CDC 2016 Lời khuyên 4, tr. 431). Có thể đỡ sau 3–5 ngày (QĐ 5643/2015 mục 5.1) nhưng cũng có thể đến 1–2 tuần, ho đến 6 tuần (ACP/CDC 2016 tr. 427–428).",
+     "Quay lại ngay (gọi con trai chở đi) nếu sốt, khó thở, đau ngực, lú lẫn hoặc lơ mơ, ăn uống kém hẳn, hoặc đỡ vài ngày rồi nặng lại; quay lại khám nếu chưa hết sau 10 ngày (NICE NG237 2024 khuyến cáo 1.1.2; QĐ 5643/2015 Viêm mũi xoang cấp tính mục 3.1.1).",
+     "Không ngưng thuốc mỡ vì lo xét nghiệm gan hay vì nghe nói; có thắc mắc thì hỏi bác sĩ (ACC/AHA 2026 mục 4.2.8.3). Không tự mua thuốc cảm có thuốc chống dị ứng (AGS Beers 2023 Bảng 2). Uống đủ nước, nghỉ ngơi; khám giấy khi hết triệu chứng, khai đúng thuốc."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tối thứ Sáu tuần sau, ngày bệnh thứ 11",
+   "tiep_don": "Ông Tư quay lại lúc 17 giờ 50 chiều thứ Sáu (ngày bệnh thứ 11). Ông nói đỡ nhiều từ thứ Bảy, nhưng từ thứ Tư lại nghẹt mũi, mũi chảy nước vàng xanh, tức má phải; ông đã làm theo dặn, dùng lại thuốc mỡ. Sinh hiệu: nhiệt độ 37,8 °C, mạch 88 l/p, HA 138/80 mmHg, nhịp thở 18 l/p, SpO₂ 96% khí trời.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chuyển ông ngay tối nay lên bệnh viện huyện chụp CT xoang, nội soi là quá tay: ông không có dấu báo động nào (mắt bình thường, không nhìn đôi, không đau đầu dữ dội, cổ mềm; EPOS 2020 Hình 1.4.1), hình ảnh không cần cho viêm xoang chưa biến chứng (AAO-HNSF 2015 Statement 1B). Ông đi đêm, tốn kém, chịu chiếu xạ mà xử trí không đổi, thứ Hai vẫn chưa kịp khám giấy.",
+    "nhap_vien": "Giữ ông nằm viện truyền kháng sinh tĩnh mạch là không cần: ông ăn uống được, SpO₂ 96%, sốt 37,8 °C, không dấu báo động (EPOS 2020 Hình 1.4.1; AWaRe 2022 tr. 63). Tiêu chuẩn nhập viện riêng cho viêm xoang chưa biến chứng: không có trong tài liệu đã tải. Ông mất cả đêm và chi phí, sạp trái cây cũng đóng cửa ngày mai."
+   },
+   "loi_mo": "Hôm đó bác dặn tôi làm theo hết rồi. Mấy bữa đầu đỡ lắm, tự nhiên mấy hôm nay lại bị lại, mũi chảy nước vàng xanh, tức bên má này. Bác sĩ coi dùm tôi.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "138/80",
+    "nhiet": "37,8",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ông quay lại lúc 17 giờ 50 chiều thứ Sáu tuần sau (ngày bệnh thứ 11): 'đỡ rồi lại bị lại', nghẹt mũi nặng, mũi chảy nước vàng xanh, tức má bên phải. Ông cũng nhắc hạn nộp giấy sức khỏe là thứ Hai.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám lượt 2"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Sau lượt 1 ông làm theo dặn. Ngày 6 đến 8 (thứ Bảy đến thứ Ba) đỡ rõ: hết khàn tiếng, ho ít, mũi thông, ăn ngon lại. Từ ngày 9 (thứ Tư) nặng lại: nghẹt mũi, mũi chảy nước vàng xanh, tức má phải, mệt. Đỡ rồi nặng lại là điều ông thấy lạ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi sau lượt trước ra sao, có đỡ không, bắt đầu nặng lại từ khi nào.",
+     "k": 1,
+     "y": "Hai pha: đỡ rồi nặng lại (triệu chứng mới)"
+    },
+    {
+     "id": "trieu_chung_moi",
+     "noi_dung": "Triệu chứng mới so với lượt 1: tức nặng ở má phải, cúi xuống nặng hơn, đau mức 3/10; dịch mũi vàng xanh đặc, bên phải nhiều hơn; ngửi mùi kém. Không đau răng. Ho vẫn ít, đờm trắng, ho nhiều về đêm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi có đau mặt, đau má, đau răng, mũi chảy dịch gì, ngửi mùi có bình thường không.",
+     "k": 1,
+     "y": "Đau tức má một bên, mủ mũi, ngửi kém"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Tối thứ Năm thấy ấm người, đo ở nhà 37,6 °C; không ớn lạnh, không rét run, không đau mình mẩy. Hôm nay tại phòng khám 37,8 °C.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi có sốt, ớn lạnh, rét run không.",
+     "k": 1,
+     "y": "Sốt nhẹ dưới 38 °C"
+    },
+    {
+     "id": "dau_hieu_nang",
+     "noi_dung": "Không nhìn đôi, mí mắt không sưng đỏ, không nhức quanh mắt, không đau đầu dữ dội, không cứng cổ, không lẫn. Không khó thở, không đau ngực. Ăn uống được cơm cháo, uống nước đủ, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi mắt, đau đầu, lẫn lộn, khó thở, đau ngực, ăn uống.",
+     "k": 1,
+     "y": "Dấu báo động biến chứng, dấu hiệu nặng"
+    },
+    {
+     "id": "thuoc_dung",
+     "noi_dung": "Sau lượt 1 ông đã dùng lại atorvastatin 10 mg mỗi tối từ tối thứ Bảy: không đau mỏi bắp thịt, không yếu cơ, nước tiểu vàng trong. Cả tuần uống paracetamol 3 viên, rửa mũi nước muối khoảng 3 lần mỗi ngày. Không xịt thuốc mũi nào khác, không thuốc cảm, không kháng sinh, không corticoid.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi đã uống thuốc gì từ lần khám trước, còn uống thuốc mỡ không, có đau cơ không.",
+     "k": 1,
+     "y": "Thuốc đã dùng; loại tác dụng phụ statin"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng penicillin hay thuốc nào; ba tháng qua chưa dùng kháng sinh. Chưa bao giờ bị viêm xoang, viêm mũi dị ứng, chảy máu mũi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi hỏi dị ứng thuốc, dùng kháng sinh gần đây, tiền sử xoang mũi.",
+     "k": 1,
+     "y": "Dị ứng thuốc, kháng sinh gần đây, tiền sử xoang (trước khi kê kháng sinh)"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói đủ câu, giọng không còn khàn, tươi hơn lượt trước nhưng mệt vì nghẹt mũi. Môi lưỡi hơi khô. Không tím, không phù.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi: niêm mạc cuốn mũi phù đỏ; khe giữa bên phải có dịch nhầy mủ vàng xanh, bên trái dịch nhầy trong ít. Họng đỏ nhẹ, vài vệt dịch vàng chảy xuống thành sau họng. Amidan teo, không mủ. Màng nhĩ hai bên bình thường. Gõ nhẹ vùng má phải hơi đau, vùng trán không đau.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Ấn vùng má phải đau nhẹ, má trái và trán không đau. Không sưng, không đỏ da má. Cổ mềm, không hạch cổ.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Không phù, không đỏ mí mắt, mắt không lồi, vận nhãn đủ hướng, không nhìn đôi, thị lực như thường lệ, đồng tử đều.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Răng hàm trên bên phải không đau khi gõ, không sâu răng mới, lợi bình thường, không áp xe.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, đều. Rung thanh hai bên đều, gõ trong. Rì rào phế nang êm dịu hai phế trường, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, đều. Lồng ngực di động đều hai bên, gõ trong hai phế trường.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 88 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay.",
+     "n": "Không cần: QĐ 5643/2015 (Viêm mũi xoang cấp tính mục 3.1.2) xét nghiệm không thực sự có giá trị đánh giá viêm mũi xoang cấp; không đổi xử trí tối nay."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay.",
+     "n": "CRP, ESR tăng là 1 trong 5 tiêu chuẩn nghĩ viêm xoang vi khuẩn của EPOS 2020 (Hình 1.4.1); không làm được nên chỉ đếm 4 tiêu chuẩn còn lại (ông có 2/5). Mẫu gửi chỉ có kết quả sáng thứ Hai. Ngưỡng CRP riêng cho viêm xoang: không có trong tài liệu đã tải."
+    },
+    "xq_xoang": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay.",
+     "n": "Không cần: AAO-HNSF 2015 Statement 1B (không chụp khi đã đủ tiêu chuẩn chẩn đoán, trừ khi nghi biến chứng); AWaRe 2022 tr. 62 (hình ảnh thường không cần)."
+    },
+    "ct_xoang": {
+     "v": "n",
+     "r": "Cơ sở không làm được tối nay (CT chỉ ở bệnh viện tỉnh).",
+     "n": "Không cần khi chưa biến chứng: AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.3. QĐ 5643/2015 mục 3.1.2 nêu CT là phương pháp được chọn nhưng hình ảnh viêm xoang cấp nhiễm khuẩn không rõ trừ khi có biến chứng; mục 4.2.1: CT, nội soi khi thất bại điều trị 72 giờ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp sau cảm lạnh (xoang hàm phải), mức nhẹ, chưa biến chứng, ngày bệnh thứ 11, diễn tiến hai pha, ở người 78 tuổi; cảm lạnh khỏi chậm hơn dự kiến",
+     "ok": 1,
+     "n": "Đỡ ngày 6–8 rồi nặng lại ngày 9 kèm mủ mũi, đau má một bên, ngửi kém: hai pha trong 10 ngày (AAO-HNSF 2015 Statement 1A b); QĐ 5643/2015 mục 3.1.1 (xấu đi sau 5–7 ngày hoặc > 10 ngày), mục 3.2.1 (một bên mặt); AWaRe 2022 tr. 62. EPOS 2020 Hình 1.4.1: ông có 2/5 tiêu chuẩn vi khuẩn. ICD-10 J01 (TT 06/2026)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Loại trừ lâm sàng: thở 18, SpO₂ 96%, nhiệt 37,8 °C, mạch 88, phổi sạch, tỉnh táo (QĐ 708/2015 mục 2; CHEST 2020)."
+    },
+    {
+     "t": "Biến chứng ổ mắt hoặc nội sọ của viêm xoang",
+     "n": "Loại trừ: không phù mí, không lồi mắt, vận nhãn bình thường, không nhìn đôi, không đau đầu dữ dội, cổ mềm (EPOS 2020 Hình 1.4.1, dấu báo động; AWaRe 2022 tr. 63)."
+    },
+    {
+     "t": "Tác dụng phụ statin (bệnh cơ) sau khi dùng lại",
+     "n": "Dùng lại 1 tuần, không đau cơ, không yếu cơ, nước tiểu trong; triệu chứng nằm ở mũi mặt (ACC/AHA 2026 mục 4.2.11 khuyến cáo 1: đo CK khi đau cơ nặng hoặc yếu cơ)."
+    },
+    {
+     "t": "Cúm mùa, viêm họng liên cầu",
+     "n": "Không sốt cao, không đau cơ (QĐ 1840/2025 mục II.1.1; IDSA 2012 khuyến cáo 4); ngày 11 đã quá giai đoạn cấp."
+    },
+    {
+     "t": "Đau răng hàm trên, u xoang",
+     "n": "Răng không đau gõ (QĐ 5643/2015 Viêm mũi xoang cấp tính mục 3.2.4); không chảy máu mũi một bên (mục 3.2.5: tắc mũi và chảy máu mũi một bên cần CT, nội soi). Nghĩ lại nếu không khỏi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chẩn đoán lâm sàng viêm mũi xoang cấp sau virus, chưa biến chứng; loại viêm phổi; kiểm dấu báo động mắt, thần kinh",
+     "v": "c",
+     "n": "AAO-HNSF 2015 Statement 1A; QĐ 5643/2015 Viêm mũi xoang cấp tính mục 3.1.1; EPOS 2020 Hình 1.4.1 (dấu báo động chuyển ngay); NICE NG237 2024 khuyến cáo 1.3.1, 1.3.2."
+    },
+    {
+     "t": "Không kê kháng sinh ngay: điều trị triệu chứng, theo dõi chờ có hẹn, kháng sinh khi không đỡ sau 7 ngày hoặc nặng lên bất cứ lúc nào; HOẶC kê amoxicillin–acid clavulanic 500 mg/125 mg uống mỗi 8 giờ × 5 ngày",
+     "v": "c",
+     "n": "Chờ: EPOS 2020 Hình 1.4.1 (< 3/5 tiêu chuẩn: tránh kháng sinh), AWaRe 2022 tr. 62–63 (chỉ xem xét kháng sinh khi khởi phát nặng, nguy cơ biến chứng, dấu báo động), AAO-HNSF 2015 Statement 4 (chờ chỉ khi chắc chắn tái khám; kháng sinh nếu không đỡ sau 7 ngày hoặc nặng lên). Kê: AAO-HNSF 2015 Statement 1A (hai pha đủ chẩn đoán), ACP/CDC 2016 Lời khuyên 3, QĐ 5643/2015 mục 3.1.1, 4.2.1; liều 500/125 mg mỗi 8 giờ × 5 ngày (AWaRe 2022 tr. 63); IDSA 2012 (viêm xoang) khuyến cáo 4, 14. Khác năm và định nghĩa; không nguồn nào nói cách kia gây hại. Ông 78 tuổi: NICE NG237 khuyến cáo 1.3.2 hạ ngưỡng, nên cách kê không kém hợp lý."
+    },
+    {
+     "t": "Điều trị triệu chứng: tiếp tục rửa mũi nước muối sinh lý, paracetamol 0,5 g khi đau mặt hoặc khó chịu (tối đa 4 viên mỗi ngày), uống đủ nước",
+     "v": "c",
+     "n": "QĐ 5643/2015 Viêm mũi xoang cấp tính mục 4.2.1 (rửa mũi); IDSA 2012 (viêm xoang) khuyến cáo 16; AWaRe 2022 tr. 63 (paracetamol); trần paracetamol như lượt 1."
+    },
+    {
+     "t": "Không chụp X-quang xoang, CT xoang hay nội soi mũi tối nay",
+     "v": "c",
+     "n": "AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.3; AWaRe 2022 tr. 62. CT, nội soi chỉ khi thất bại 72 giờ hoặc nghi biến chứng (QĐ 5643/2015 mục 4.2.1)."
+    },
+    {
+     "t": "Dặn dấu báo động phải đi ngay: sưng đỏ quanh mắt, lồi mắt, nhìn đôi, giảm thị lực, đau đầu dữ dội, sưng trán, cứng cổ, lú lẫn, sốt cao; hẹn khám lại sau 72 giờ",
+     "v": "c",
+     "n": "EPOS 2020 Hình 1.4.1; AWaRe 2022 tr. 63. Mốc 72 giờ: QĐ 5643/2015 mục 4.2.1 (thất bại 72 giờ thì đánh giá lại); khi chờ: AAO-HNSF 2015 Statement 4 (7 ngày). Chọn 72 giờ là lựa chọn của người biên soạn vì ông 78 tuổi."
+    },
+    {
+     "t": "Tiếp tục atorvastatin 10 mg mỗi tối (đã dùng lại, dung nạp, không đau cơ); không cần CK",
+     "v": "c",
+     "n": "ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1–2; mục 4.2.11 khuyến cáo 1 (CK khi đau cơ nặng, yếu cơ); mục 5.1."
+    },
+    {
+     "t": "Cấp giấy chứng nhận sức khỏe ngay hôm nay hoặc hẹn khám khi đã hết triệu chứng",
+     "v": "a",
+     "n": "TT 25/2026/TT-BYT Phụ lục XXIV Mẫu số 03 yêu cầu khai thuốc đang dùng. Quy định thời điểm cấp giấy khi đang bệnh cấp: không có trong tài liệu đã tải. Lỡ hạn thì đi chuyến sau, không phải lý do điều trị quá mức."
+    },
+    {
+     "t": "Amoxicillin 1 g uống mỗi 8 giờ × 5 ngày (không có clavulanate); hoặc liều cao amoxicillin–clavulanate 2 g mỗi 12 giờ vì tuổi > 65 (theo IDSA 2012)",
+     "v": "a",
+     "n": "AWaRe 2022 tr. 63 coi amoxicillin và amoxicillin–clavulanic ngang nhau; IDSA 2012 (viêm xoang) khuyến cáo 4 ưu tiên có clavulanate, khuyến cáo 5 liều cao 2 g mỗi 12 giờ cho nhóm nguy cơ (tuổi > 65, theo sổ HH-1035). Chỉnh liều theo thận khi chưa có creatinin: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Levofloxacin hoặc moxifloxacin làm kháng sinh đầu tay",
+     "v": "w",
+     "n": "AAO-HNSF 2015 (cảnh báo FDA 12/5/2016): tác dụng phụ nặng của fluoroquinolon thường lớn hơn lợi ích ở viêm xoang khi còn lựa chọn khác; EPOS 2020 mục 4.6.3.1.2 (theo sổ HH-1012 mục 3)."
+    },
+    {
+     "t": "Chụp CT xoang hoặc X-quang xoang ngay khi chưa có biến chứng",
+     "v": "w",
+     "n": "AAO-HNSF 2015 Statement 1B; EPOS 2020 mục 4.5.3.3; không đổi xử trí, tốn kém, chiếu xạ (sổ HH-1012 mục 4)."
+    },
+    {
+     "t": "Thuốc cảm có chlorpheniramin, truyền dịch hoặc kháng sinh tiêm theo yêu cầu",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2 (kháng histamin thế hệ 1 nên tránh ở người ≥ 65 tuổi). Truyền dịch, kháng sinh tiêm: không tài liệu đã tải chỉ định cho viêm mũi xoang cấp không biến chứng uống được thuốc (sổ HH-0007 mục 1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp sau cảm lạnh (xoang hàm phải; ICD-10 J01, TT 06/2026), mức nhẹ, chưa biến chứng, ngày bệnh thứ 11, diễn tiến hai pha, ở người 78 tuổi; đợt cảm lạnh khỏi chậm hơn dự kiến",
+     "Dùng lại atorvastatin 10 mg một tuần, dung nạp, không đau cơ",
+     "Đã loại trừ: viêm phổi, biến chứng ổ mắt hoặc nội sọ, bệnh cơ do statin, cúm, viêm họng liên cầu, đau răng, u xoang",
+     "Yếu tố nguy cơ: tuổi 78 (ngưỡng điều trị hoặc chuyển thấp hơn ở người yếu, NICE NG237 2024 khuyến cáo 1.3.2); chưa có bệnh nền mạn khác"
+    ],
+    "phan_tich_chan_doan": [
+     "1) VÌ SAO LÀ XOANG, KHÔNG CHỈ LÀ 'CẢM KÉO DÀI'. Cảm lạnh đỡ dần sau 3–5 ngày (QĐ 5643/2015 Viêm mũi họng cấp tính mục 5.1) hoặc có thể đến 14 ngày (ACP/CDC 2016 Bảng tr. 427). Ông đỡ rõ ngày 6–8 rồi nặng lại ngày 9 kèm mủ mũi vàng xanh, đau tức má phải, ngửi kém: hai pha trong 10 ngày (AAO-HNSF 2015 Statement 1A b), một bên mặt (QĐ 5643/2015 Viêm mũi xoang cấp tính mục 3.1.1, 3.2.1). Màu vàng xanh của dịch mũi đứng riêng không phải dấu của vi khuẩn (AWaRe 2022 tr. 61).",
+     "2) PHÂN TẦNG. EPOS 2020 Hình 1.4.1 cần ≥ 3/5 tiêu chuẩn (sốt > 38 °C, hai pha, một bên, đau nặng, CRP hoặc ESR tăng): ông có hai pha, một bên, nhiệt 37,8, đau 3/10, CRP không làm được: 2/5, tối đa 3/5 nếu CRP cao. AAO-HNSF 2015 Statement 1A coi hai pha là đủ chẩn đoán viêm xoang vi khuẩn nhưng Statement 4 vẫn cho chờ có hẹn. Hai cách khác do định nghĩa và năm, không do một bên sai.",
+     "3) LOẠI TRỪ. Viêm phổi (thở 18, SpO₂ 96%, phổi sạch); biến chứng ổ mắt, nội sọ (mắt, thần kinh bình thường; EPOS 2020 Hình 1.4.1); bệnh cơ do statin (không đau cơ). Đau răng (QĐ 5643/2015 mục 3.2.4) và u xoang (mục 3.2.5) chưa nghĩ.",
+     "4) GHI CHÚ KHẢ NĂNG ÁP DỤNG (APPLICABILITY NOTE) cho người ≥ 75 tuổi. EPOS 2020, AAO-HNSF 2015, AWaRe 2022 viết cho người lớn nói chung; số liệu riêng cho người ≥ 75 tuổi (biến chứng, lợi ích kháng sinh): không có trong tài liệu đã tải. AWaRe 2022 tr. 63 nêu người có bệnh nền mạn xem từng ca; NICE NG237 2024 khuyến cáo 1.3.2 hạ ngưỡng ở người yếu. Vì vậy ca chấp nhận cả hai cách.",
+     "5) QUỸ ĐẠO HỒI PHỤC. Bình thường: cảm lạnh giảm dần trong 1–2 tuần, ho đến 6 tuần (ACP/CDC 2016 tr. 428); viêm xoang sau virus có thể đến 4 tuần (AWaRe 2022 tr. 61). Cần lo: đỡ rồi nặng lại, > 10 ngày không đỡ, sốt cao, dấu báo động. Ông ngày 11 với hai pha: chậm hơn dự kiến nhưng chưa có dấu báo động."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: cho về, hẹn lại có mốc, dặn dấu báo động (xem neu_sai). Tiêu chuẩn nhập viện hay chuyển tuyến riêng cho viêm xoang không biến chứng: không có trong tài liệu đã tải (chỉ có dấu báo động: EPOS 2020 Hình 1.4.1).",
+     "Kháng sinh: ghi cả hai cách. Chờ có hẹn (EPOS 2020, AWaRe 2022, AAO-HNSF 2015 Statement 4) hoặc kê ngay amoxicillin–clavulanat (AAO-HNSF 2015 Statement 1A, ACP/CDC 2016 Lời khuyên 3, QĐ 5643/2015 mục 4.2.1). Thời gian 5 ngày (AWaRe 2022 tr. 63), 5–7 ngày (IDSA 2012 khuyến cáo 14), 10–14 ngày cho thể nặng (QĐ 5643/2015 mục 4.2.1): ông thể nhẹ nên ghi 5 ngày. Nếu chờ: hẹn lại 72 giờ, kháng sinh khi không đỡ sau 7 ngày hoặc nặng lên (AAO-HNSF 2015 Statement 4). Statin dung nạp, tiếp tục; không đo CK khi không đau cơ (ACC/AHA 2026 mục 4.2.11 khuyến cáo 1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cách chờ có hẹn: không kháng sinh. Paracetamol",
+      "ham_luong": "Viên 0,5 g",
+      "lieu": "1 viên mỗi lần, cách ít nhất 6 giờ, tối đa 4 viên (2 g) mỗi ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau tức má, nhức đầu; sau ăn",
+      "so_ngay": "Khi cần, vài ngày",
+      "ghi_chu": "AWaRe 2022 tr. 63 (500 mg–1 g mỗi 4–6 giờ, tối đa 4 g); QĐ 4235/2012 mục 3.4; QĐ 361/2014 Phụ lục NSAID mục 3.3 (< 3 g/ngày ở người cao tuổi gầy yếu). Lấy mức thận trọng nhất."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai nhỏ hoặc bình xịt mũi",
+      "lieu": "Rửa hoặc xịt mỗi bên mũi khoảng 3 lần mỗi ngày",
+      "duong": "Rửa, xịt mũi",
+      "thoi_diem": "Trước ăn và trước ngủ",
+      "so_ngay": "Đến khi hết dịch mủ và nghẹt mũi",
+      "ghi_chu": "QĐ 5643/2015 Viêm mũi xoang cấp tính mục 4.2.1; IDSA 2012 (viêm xoang) khuyến cáo 16. Thể tích, số lần: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Cách kê ngay: Amoxicillin–acid clavulanic",
+      "ham_luong": "Viên 500 mg/125 mg",
+      "lieu": "1 viên mỗi 8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Đầu bữa ăn",
+      "so_ngay": "5 ngày",
+      "ghi_chu": "AWaRe 2022 tr. 63 (500/125 mg mỗi 8 giờ × 5 ngày). Hoặc liều cao 2 g mỗi 12 giờ × 5–7 ngày vì > 65 tuổi (IDSA 2012 khuyến cáo 5, 14, theo sổ HH-1035). Chỉnh liều theo thận: không có trong tài liệu đã tải; chưa có creatinin ngoài giờ. Không dị ứng penicillin."
+     },
+     {
+      "thuoc": "Atorvastatin (tiếp tục)",
+      "ham_luong": "Viên 10 mg",
+      "lieu": "1 viên mỗi tối như đã kê",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dài hạn, bác sĩ điều trị thường xuyên đánh giá lại",
+      "ghi_chu": "Không đổi. ACC/AHA 2026 mục 4.2.8.3 khuyến cáo 1–2. Nếu có kê kháng sinh: tránh macrolid (clarithromycin, erythromycin) vì tăng nguy cơ bệnh cơ với statin chuyển hóa qua CYP3A4 (ESC/EAS 2019 mục 8.1.4.6, Bảng 10, theo sổ). Tương tác amoxicillin–clavulanat với statin: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Ông bị viêm mũi xoang sau cảm lạnh, mức nhẹ. Nhiều người tự khỏi, cũng có thể phải uống kháng sinh nếu không đỡ; hai cách đều hợp lý, ông cùng bác sĩ chọn (AAO-HNSF 2015 Statement 4; ACP/CDC 2016 Lời khuyên 3). Ho có thể còn tới 6 tuần (ACP/CDC 2016 tr. 428).",
+     "Quay lại NGAY nếu: sưng đỏ quanh mắt, nhìn đôi hoặc mờ, mắt lồi, đau đầu dữ dội, cứng cổ, lú lẫn, sốt cao, khó thở (EPOS 2020 Hình 1.4.1; AWaRe 2022 tr. 63). Khám lại sau 72 giờ; nếu chọn chờ mà sau 7 ngày chưa đỡ hoặc nặng lên bất cứ lúc nào thì dùng kháng sinh (AAO-HNSF 2015 Statement 4).",
+     "Tiếp tục rửa mũi, uống nước, paracetamol khi cần, không quá 4 viên mỗi ngày; xịt co mạch mũi không quá 3 ngày (QĐ 5643/2015 mục 4.2.1; EPOS 2020 Hình 1.4.1: dưới 10 ngày). Tiếp tục atorvastatin mỗi tối; báo nếu đau mỏi cơ nhiều, yếu cơ, nước tiểu sẫm. Khám giấy sức khỏe khi hết triệu chứng, khai đúng thuốc; lỡ hạn thì đi chuyến sau."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Tư nghe giải thích, chọn thử rửa mũi và theo dõi thêm, không uống kháng sinh, hẹn lại sau 72 giờ. Tối thứ Hai dịch mũi chuyển trong dần, tức má hết, ngửi mùi trở lại, không sốt. Ngày 16 hết triệu chứng ở mũi; ho khô buổi tối còn đến ngày 24 rồi hết. Ông khám giấy sau khi khỏi, khai atorvastatin, trễ hạn nộp đợt đầu và đi chuyến sau của hội. Đợt bệnh dài gấp nhiều lần 'vài ngày' ông nghe lúc đầu nhưng đúng quỹ đạo cảm lạnh rồi viêm xoang sau virus (mốc ngày là dữ kiện thiết kế; ACP/CDC 2016 tr. 428: ho đến 6 tuần). Nếu ông chọn kháng sinh thì cũng đúng.",
+ "nhieu": [
+  "Ông tự ngưng atorvastatin vì tin lời hàng xóm 'hại gan' và muốn xét nghiệm đẹp khi khám giấy; hợp tác, kể hết khi được hỏi thuốc đang dùng. Việc ngưng không liên quan cảm lạnh (tài liệu đã tải không nêu liên quan).",
+  "Lý do thật: xin giấy chứng nhận sức khỏe cho chuyến đi; chỉ lộ khi hỏi 'hôm nay ông muốn khám xong được gì'. Giấy phải khai đúng thuốc đang dùng (TT 25/2026 Phụ lục XXIV Mẫu 03 mục 3a).",
+  "Không điển hình: người 78 tuổi chỉ mệt, ăn kém, không sốt, không đau họng (QĐ 1840/2025 mục II.1.1)."
+ ],
+ "bai_hoc_bien": [
+  "Người ≥ 75 tuổi bị cảm lạnh có thể không điển hình (mệt, ăn kém, không sốt): dựa vào sinh hiệu, SpO₂ sau đi bộ, khám phổi, 4AT và mốc quay lại, không lấy 'không sốt' làm yên tâm (QĐ 1840/2025 mục II.1.1; NICE NG237 2024 khuyến cáo 1.3.2).",
+  "Hỏi mọi thuốc đang dùng và 'hôm nay ông muốn khám xong được gì': tìm ra việc tự ngưng statin và nhu cầu giấy sức khỏe mà ông không tự kể.",
+  "Quỹ đạo hồi phục: cảm lạnh đỡ dần trong 1–2 tuần, ho đến 6 tuần (ACP/CDC 2016). Đỡ rồi nặng lại (hai pha), > 10 ngày không đỡ hoặc dấu báo động là lúc cần lo (AAO-HNSF 2015 Statement 1A; EPOS 2020 Hình 1.4.1).",
+  "Chờ có hẹn và kê kháng sinh đều đúng cho viêm xoang hai pha mức nhẹ: nêu lý do khác nhau của các nguồn, không chọn một bên (AAO-HNSF 2015 Statement 4).",
+  "Statin ở người rất cao tuổi: quyết định chung sau thảo luận, không do lời đồn hay muốn xét nghiệm đẹp (ACC/AHA 2026 mục 4.2.8.3)."
+ ],
+ "diem_nho": [
+  "Cảm lạnh: không kháng sinh (ACP/CDC 2016 Lời khuyên 4; EPOS 2020 Bảng 1.4.1; NICE NG237 2024 khuyến cáo 1.3.1) hoặc theo QĐ 5643/2015 mục 4.1, 4.3.1; thời gian 3–5 ngày (QĐ 5643 mục 5.1) hay đến 14 ngày (ACP/CDC 2016).",
+  "Viêm xoang vi khuẩn: nghĩ khi > 10 ngày không đỡ hoặc hai pha (AAO-HNSF 2015 Statement 1A; QĐ 5643/2015 mục 3.1.1; AWaRe 2022 tr. 62); EPOS 2020 cần ≥ 3/5 tiêu chuẩn; không chụp hình ảnh khi chưa biến chứng (AAO-HNSF 2015 Statement 1B).",
+  "Quinolon không phải đầu tay cho viêm xoang (AAO-HNSF 2015, cảnh báo FDA 2016). Kháng histamin thế hệ 1 nên tránh ≥ 65 tuổi (AGS Beers 2023 Bảng 2). Giấy khám sức khỏe từ đủ 18 tuổi: Mẫu 03 (TT 25/2026 Phụ lục XXIV)."
+ ],
+ "nguon": [
+  "TL-0146 · NICE NG237 2024 – khuyến cáo 1.1.1–1.1.2, 1.3.1–1.3.4",
+  "TL-0156 · ACP/CDC 2016 – Appropriate Antibiotic Use for ARTI in Adults – tr. 425–431 (Bảng tr. 427), Lời khuyên 3, 4",
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 – Viêm mũi họng cấp tính mục 3.1.1–3.1.2, 4.1, 4.3.1–4.3.3, 5.1; Viêm mũi xoang cấp tính mục 3.1.1–3.1.2, 3.2.1, 3.2.4–3.2.5, 4.2.1",
+  "TL-0122 · QĐ 1840/QĐ-BYT 2025 – Cúm mùa – mục I, II.1.1",
+  "TL-0158 · IDSA 2012 (GAS) – khuyến cáo 4; TL-0140 · IDSA 2025 (GAS) – Bảng 3",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Viêm phế quản cấp ở người lớn mục 2; TL-0151 · CHEST 2020 – phần định nghĩa; NICE NG250 2025 (kho cũ) – Box 1; TL-0121 · QĐ 2147/2026 – mục 3.1.1",
+  "TL-0087 · EPOS 2020 – Bảng 1.4.1, Hình 1.4.1; mục 4.5.3.3, 4.6.3.1.2 (theo sổ); TL-0157 · AAO-HNSF 2015 – Statement 1A, 1B, 4, cảnh báo FDA 2016; TL-0159 · IDSA 2012 (viêm xoang) – khuyến cáo 4, 5, 14, 16, 18; TL-0018 · WHO AWaRe 2022 – tr. 61–63",
+  "TL-0292 · ACC/AHA 2026 (dyslipidemia) – mục 4.2.8.3, 4.2.11, 5.1; TL-0320 · ESC/EAS 2019 – mục 9.3, 8.1.4.6, Bảng 10, Bảng 13 (hai mục cuối theo sổ)",
+  "TL-0131 · QĐ 4235/2012 mục 3.4; TL-0286 · QĐ 361/2014 Phụ lục giảm đau mục 3.1, Phụ lục NSAID mục 3.3; TL-0022 · AGS Beers 2023 Bảng 2",
+  "TL-0668 · TT 25/2026/TT-BYT Phụ lục XXIV Mẫu 03; TL-0001 · TT 06/2026/TT-BYT – J00, J01",
+  "Không có trong tài liệu đã tải: số liệu riêng cho người ≥ 75 tuổi về cảm lạnh, viêm xoang; liên quan statin với nhiễm hô hấp trên; thời điểm cấp giấy khám sức khỏe khi đang bệnh cấp; tiêu chuẩn nhập viện, chuyển tuyến riêng cho cảm lạnh và viêm xoang không biến chứng; tên, liều corticoid xịt mũi; chỉnh liều amoxicillin–clavulanat theo thận khi chưa có creatinin; thể tích, số lần rửa mũi; tương tác amoxicillin–clavulanat với statin"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-18 – bản 1: ca 2 lượt (cảm lạnh ngày 4 → ngày 11 viêm mũi xoang sau virus hai pha), người 78 tuổi, hợp tác tốt, ngoài giờ không kỹ thuật viên, tự ngưng statin, lý do thật xin giấy khám sức khỏe, khỏi chậm. Có Applicability Note (lượt 1 mục 5; lượt 2 mục 4).",
+  "Tài liệu đã đọc: TL-0146 (1.1–1.3), TL-0156 (tr. 425–431), TL-0130 (Viêm mũi họng cấp tính; Viêm mũi xoang cấp tính), TL-0122 (mục I, II.1.1), TL-0015 (mục 2), TL-0157, TL-0159, TL-0018 (tr. 61–63), TL-0087 (Bảng 1.4.1, Hình 1.4.1), TL-0292 (4.2.8.3, 4.2.11), TL-0320 (9.3), TL-0668 (Mẫu 03), TL-0286, TL-0131, TL-0022. Vị trí lấy theo sổ mâu thuẫn, chưa đọc lại từng dòng: EPOS 4.5.3.3, 4.6.3.1.2; IDSA 2012 (viêm xoang) khuyến cáo 5 cho > 65 tuổi; ESC/EAS 2019 Bảng 10; ACC/AHA 2026 mục 5.1.",
+  "Dữ kiện thiết kế, không phải khuyến cáo: mốc hẹn 72 giờ; số lần rửa mũi; ngày hết triệu chứng; hội người cao tuổi, chuyến Đà Lạt; tiền sử hút thuốc; atorvastatin 10 mg.",
+  "Mâu thuẫn: không có mục mới; áp dụng các mục cũ (kháng sinh cho cảm lạnh HH-0136, thời gian cảm lạnh, X-quang > 75 tuổi, co mạch mũi HH-0007, trần paracetamol, kháng sinh viêm xoang HH-1012, liều amoxicillin–clavulanat HH-1035). Không thêm danh mục; không ảnh da."
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "ma_ca": "MT-0011",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Lê Văn Bảy",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Nông dân (trồng lúa, nuôi hai con bò)",
+  "can_nang": 54,
+  "chieu_cao": 161,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi' hoặc 'bác', gọi bác sĩ là 'bác sĩ'. Gọi con trai là 'thằng Hiếu'.",
+  "tinh_cach": "Nhà nông chất phác, giọng to, tin vào số đo trên máy. Anh ruột mất vì 'tai biến' năm 71 tuổi nên nghe tới huyết áp cao là hoảng. Thương con, sợ làm phiền nhưng khi sợ thì quên hết lịch sự. Coi thuốc xịt hen là 'ống xịt', không phải 'thuốc'.",
+  "kieu_nhieu": "Sợ hãi quá mức: nhìn con số huyết áp là run, nói gấp, ngắt lời, hỏi lặp 'tôi có chết không', đòi chụp đầu, truyền nước, nằm viện 'cho chắc'. Nếu bác sĩ im lặng khám mà không giải thích, hoặc dùng từ nặng (nguy hiểm, đột quỵ, tai biến), ông hoảng thêm. Nếu bác sĩ trấn an có cấu trúc (nói rõ từng bước sẽ làm, số đo hiện tại nghĩa là gì, điều gì đã loại trừ) thì ông bình tĩnh dần và trả lời đúng ý.",
+  "nguoi_nha": "Con trai, anh Hiếu, 48 tuổi, thợ hồ, chở bố đến sau giờ làm, đứng cạnh. Nói ngắn, hơi sốt ruột vì mai phải đi làm sớm, mang theo ống xịt và vỏ thuốc huyết áp của bố. Bổ sung khi bác sĩ hỏi thuốc, máy đo huyết áp, ho của bố (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Anh Hiếu (con trai)",
+  "ngoai_hinh": {
+   "da": "#b9835a",
+   "toc": "#cfcac2",
+   "kieuToc": "ngan",
+   "ao": "#6f7f5e",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c0885f",
+    "toc": "#1f1814",
+    "kieuToc": "ngan",
+    "ao": "#5b6f8a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Nặng đầu, tức ngực, sợ huyết áp cao",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ (18 giờ 50 tối thứ Sáu), không có kỹ thuật viên: phòng khám không làm được xét nghiệm máu, nước tiểu gửi phòng xét nghiệm, đờm, X-quang, siêu âm (kể cả creatinin, kali, mỡ máu, công thức máu, siêu âm tim). Phòng xét nghiệm mở lại 7 giờ sáng mai, kết quả máu sau khoảng 3 giờ. Còn dùng được: huyết áp kế, ống nghe, đèn soi đáy mắt, máy đo SpO₂, lưu lượng đỉnh kế, máy điện tim 12 chuyển đạo (điều dưỡng Linh làm), máy đo đường huyết mao mạch, que thử nước tiểu 10 thông số, máy đo HA lưu động 24 giờ (đọc sau 24 giờ). Quyết định tối nay phải đưa ra trước khi có kết quả máu."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 78 tuổi, nông dân, con trai chở đến phòng khám lúc 18 giờ 50 tối thứ Sáu vì chiều nay khiêng bao lúa lên xe thì nặng đầu, tức ngực, tim đập mạnh; sang nhà hàng xóm đo thấy gần 190. Ông run, nói gấp, hỏi có phải sắp 'tai biến' không. Sinh hiệu lúc tiếp đón: HA 186/102 mmHg, mạch 92 l/p, nhiệt 36,8 °C, nhịp thở 20 l/p, SpO₂ 96%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Ông Bảy, 78 tuổi, bị chuyển cấp cứu như một cơn tăng huyết áp cấp cứu, trong khi HA đo chuẩn 163/90 mmHg, thần kinh và đáy mắt bình thường, điện tim không thiếu máu: chưa đủ tiêu chuẩn (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1). Ông nằm cấp cứu cả đêm, có thể bị hạ áp nhanh không cần thiết (AHA/ACC 2025 mục 6.2: không hạ áp tích cực khi không tổn thương cơ quan đích cấp). Về nhà ông vẫn tin mình 'suýt tai biến' và vẫn đòi kháng sinh cho cơn ho.",
+    "nhap_vien": "Ông Bảy được giữ lại nằm viện để 'hạ huyết áp từ từ' dù chỉ cần uống đều thuốc và theo dõi ngoại trú (AHA/ACC 2025 mục 6.2). Hai con bò ở nhà không ai cho ăn, anh Hiếu phải nghỉ làm thợ hồ để trông bố, tốn viện phí. Ông ra viện vẫn không hiểu vì sao số đo hôm đó cao.",
+    "chuyen_tuyen": "Ông Bảy bị chuyển ngay lên bệnh viện tuyến trên trong đêm để 'chụp đầu, làm xét nghiệm', dù không thuộc tiêu chuẩn chuyển tuyến: không nghi THA thứ phát, không biến chứng, chưa dùng đủ ba thuốc mà không đạt mục tiêu (QĐ 5904 Phần 1 Bước 4 mục A). Xét nghiệm nền lấy sáng mai là đủ (QĐ 5904 Phần 1 Bước 2). Đi xa đêm khuya khiến cụ 78 tuổi mệt, tốn kém, và ông về vẫn không có sổ theo dõi HA tại nhà."
+   },
+   "loi_mo": "Bác sĩ ơi, cứu tôi với! Hồi chiều khiêng lúa tôi nặng đầu, tức ngực, sang nhà hàng xóm đo lên gần hai trăm. Anh tôi hồi xưa cũng vậy rồi 'tai biến' mất. Bác sĩ cho tôi chụp đầu, nhập viện liền đi!",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "186/102",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chiều nay khiêng bao lúa lên xe thì nặng đầu, tức ngực, tim đập mạnh. Sang nhà hàng xóm có máy đo thì thấy 190/100. Thằng Hiếu về, chở đi khám ngay vì sợ 'tai biến'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám, số HA đo ở nhà hàng xóm"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 4 giờ chiều khiêng liền 8–9 bao lúa, mỗi bao chừng 40 kg, từ sân lên xe công nông. Bao cuối thì nặng đầu vùng gáy, tức bên ngực trái, tim đập mạnh. Ngồi nghỉ khoảng 20 phút thì bớt nặng đầu, còn hơi tức ngực khi xoay người.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: gắng sức nặng đột ngột"
+    },
+    {
+     "id": "nang_dau",
+     "noi_dung": "Chỉ nặng nặng vùng gáy, không đau dữ dội, không chóng mặt, không nhìn mờ, không buồn nôn. Không yếu tay chân, không méo miệng, nói không khó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc triệu chứng thần kinh, đau đầu dữ dội"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Tức ở ngực trái dưới vú, tăng khi xoay mình hoặc giơ tay trái, ấn vào thấy đau đúng chỗ đó. Không lan lên cổ, hàm hay tay, không vã mồ hôi, không buồn nôn, không khó thở. Đi bộ ra ruộng, leo dốc bờ ruộng bình thường không bao giờ bị tức ngực.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có đau ngực không' thì ông kêu 'đau lắm, chắc nhồi máu cơ tim rồi'. Chỉ kể chi tiết khi bác sĩ vừa trấn an vừa hỏi từng ý: chỗ nào, tăng khi nào, ấn có đau không, leo dốc có bị không.",
+     "k": 1,
+     "y": "Đặc điểm đau ngực: đau thành ngực, không liên quan gắng sức đi bộ"
+    },
+    {
+     "id": "tien_su_tha",
+     "noi_dung": "Bị huyết áp cao 4 năm nay. Trạm y tế xã cho amlodipin 5 mg uống mỗi sáng. Uống gần như đều, hay quên những hôm ra ruộng sớm. Nhà không có máy đo. Ba tháng trước đo ở trạm được 148/84, người ta nói 'cũng được'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã biết THA, thuốc đang dùng, mức HA gần nhất"
+    },
+    {
+     "id": "thuoc_xit",
+     "noi_dung": "Bị hen từ năm 60 tuổi. Mỗi sáng và tối xịt 2 nhát ống xịt màu đỏ (budesonid–formoterol 160/4,5 µg, thằng Hiếu mua theo toa bệnh viện tỉnh). Khi khò khè xịt thêm ống xanh (salbutamol). Tuần này ho nên xịt ống xanh khoảng 3–4 lần, thấy tim đập mạnh sau mỗi lần xịt.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'đang uống thuốc gì' thì ông chỉ kể thuốc huyết áp, vì 'ống xịt là để thở, đâu phải thuốc'. Chỉ kể khi bác sĩ hỏi thêm thuốc xịt, thuốc hít, hoặc bệnh hen, hoặc anh Hiếu bổ sung.",
+     "k": 1,
+     "y": "Thuốc xịt hen và thuốc cắt cơn đang dùng"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho 4 ngày nay, khạc ít đờm trắng trong, dính. Không sốt, không ớn lạnh, không đau họng, không khó thở. Ban đêm không thức giấc vì ho hay khò khè. Cháu nội 6 tuổi ho sổ mũi tuần trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất ho, đờm, sốt: gợi ý viêm hô hấp trên nhẹ, không nhiễm khuẩn nặng"
+    },
+    {
+     "id": "ky_vong_ks",
+     "noi_dung": "Thật ra ông muốn xin ít thuốc kháng sinh cho hết ho. Lần trước ho, trạm cho amoxicillin 5 ngày thì hết, nên ông tin phải uống kháng sinh mới khỏi, nhất là người bị hen và đã 78 tuổi, sợ ho nặng thành viêm phổi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông mong muốn gì hôm nay, ngoài chuyện huyết áp còn lo gì, hoặc khi bác sĩ nhắc tới cơn ho. Nếu bị từ chối thẳng, không giải thích thì ông thất vọng, nói 'tốn tiền đi khám mà không được gì'.",
+     "k": 1,
+     "y": "Lý do thật đến khám: muốn được kê kháng sinh"
+    },
+    {
+     "id": "noi_so",
+     "noi_dung": "Anh ruột của ông mất vì 'tai biến' năm 71 tuổi, trước đó cũng nói 'huyết áp lên gần hai trăm'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi điều gì làm bác lo nhất, bác nghĩ mình bị gì, trong nhà có ai bị bệnh tương tự không.",
+     "k": 1,
+     "y": "Nỗi sợ thật: giống anh ruột bị đột quỵ"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Không có cơn đau đầu vã mồ hôi hồi hộp từng đợt. Không yếu cơ, không chuột rút. Ngáy nhẹ, ban ngày không buồn ngủ. Tiểu đêm 2 lần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc gợi ý THA thứ phát (cơn, hạ kali, ngưng thở khi ngủ)"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc giảm đau, thuốc xương khớp, thuốc nam, thuốc cảm hay thuốc bổ. Không dùng thuốc nhỏ mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc làm tăng HA, thuốc nên tránh ở người hen"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Không đái tháo đường, bệnh thận, bệnh tim. Chưa từng thử máu từ khi được báo cao huyết áp. Bỏ thuốc lá 10 năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh đồng mắc, yếu tố nguy cơ tim mạch"
+    },
+    {
+     "id": "an_ruou",
+     "noi_dung": "Ăn mặn: chấm mắm, cá khô, dưa mắm, canh nào cũng húp. Uống rượu đế 2–3 chén mỗi chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Muối, rượu"
+    },
+    {
+     "id": "te_nga",
+     "noi_dung": "Không té ngã, không chóng mặt khi đứng dậy. Tự đi ra ruộng, tự chăm hai con bò, tự đi vệ sinh, tắm giặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá suy yếu, nguy cơ té ngã, hạ HA tư thế"
+    },
+    {
+     "id": "dau_vai",
+     "noi_dung": "Hai vai và lưng mỏi nhẹ sau khi khiêng bao lúa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Sau khi được giải thích, ngồi ghế tựa nghỉ 10 phút, tay đặt ngang tim, băng quấn đúng cỡ. Tay phải: 164/90 rồi 162/90 mmHg. Tay trái: 160/88 rồi 162/88 mmHg. Hai tay chênh dưới 10 mmHg, dùng tay phải (cao hơn): trung bình 163/90 mmHg, mạch 90 l/p. HA đo lúc tiếp đón (186/102) là lúc ông vừa hoảng, vừa chạy xe đến.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm nghỉ 5 phút: 166/90 mmHg, mạch 88. Đứng 1 phút: 160/88. Đứng 3 phút: 156/86 mmHg, mạch 94. Tụt tối đa 10/4 mmHg, không chóng mặt: không có hạ HA tư thế.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, nói to, hơi run tay lúc đầu, bình tĩnh dần sau khi được giải thích. Cân 54 kg, cao 161 cm, BMI 20,8. Da hồng, không phù, không tím.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi. Tuyến giáp không to. Không âm thổi động mạch cảnh. Cổ mềm.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Soi được. Động mạch võng mạc hẹp nhẹ, bắt chéo động–tĩnh mạch độ I. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p. Mỏm tim khoang liên sườn V ngoài đường trung đòn trái 1 cm. T1, T2 rõ, không âm thổi, không T3, T4.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phế trường, không ran rít, không ran ẩm, không ran nổ. Thở ra không kéo dài. Nhịp thở 20 l/p, nói được câu dài.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, không co kéo cơ hô hấp phụ, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không khối đập, không âm thổi cạnh rốn, không sờ thấy thận to.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay đều, đều hai bên. Mạch mu chân bắt được hai bên. Không âm thổi động mạch đùi.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Không giãn tĩnh mạch rõ.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng. Sức cơ 5/5 bốn chi, cảm giác bình thường, phản xạ gân xương đều hai bên, Babinski âm tính. Nghiệm pháp ngón–mũi bình thường. Không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "mat_giong_chu_viet": {
+     "a": "Mặt cân đối, nếp mũi má đều hai bên, thè lưỡi giữa. Nói rõ, mạch lạc. Làm theo lệnh. Giơ hai tay không rơi.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn vào sụn sườn V–VI bên trái, ngay dưới vú: đau đúng cảm giác 'tức ngực' ông kể, tái hiện khi xoay thân và giơ tay trái. Không sưng đỏ, không đau cột sống ngực. Cơ thang và cơ vai hai bên căng nhẹ.",
+     "k": 1
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi vững, bước đều, quay người không cần vịn. Đứng lên khỏi ghế 5 lần liên tiếp không cần chống tay.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 90 l/p, đều, không rung nhĩ. Trục trung gian. Sokolow-Lyon 29 mm, Cornell 17 mm: chưa đạt tiêu chuẩn dày thất trái. Không ST chênh, không sóng Q, không biến đổi sóng T. QTc 420 ms.",
+     "ab": 0,
+     "n": "Điện tim thường quy khi đánh giá THA (QĐ 5904 Phần 1 Bước 2 mục 10; ESC 2024 Bảng 8) và công cụ duy nhất tối nay khi có tức ngực (ACC/AHA 2025 ACS mục 3.1.1, khuyến cáo 1: nghi hội chứng vành cấp thì ghi ECG trong 10 phút). Dày thất trái khi Sokolow-Lyon > 35 mm hoặc Cornell > 28 mm ở nam (VSH/VNHA 2024 Bảng 11)."
+    },
+    "pef": {
+     "v": "u",
+     "r": "PEF 330 L/phút (khoảng 89% mốc tốt nhất 370 L/phút ghi trong sổ hen của ông).",
+     "ab": 0,
+     "n": "Không có đợt cấp hen: SpO₂ 96%, nói câu dài, LLĐ > 60–80% mốc cá nhân (QĐ 1851/2020 Bảng 9)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "7,2 mmol/L (khoảng 2 giờ sau bữa chiều).",
+     "ab": 0,
+     "n": "Đo mao mạch ngẫu nhiên không chẩn đoán đái tháo đường (QĐ 5904 Phần 2 Bước 3 mục C)."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Protein âm tính, glucose âm tính, hồng cầu âm tính, bạch cầu và nitrit âm tính, tỷ trọng 1.016.",
+     "ab": 0,
+     "n": "Phân tích nước tiểu thường quy (QĐ 5904 Phần 1 Bước 2 mục 9; ESC 2024 Bảng 8); UACR làm sáng mai."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "Đọc sau 24 giờ: HA trung bình 24 giờ 142/82 mmHg; ban ngày 146/84; ban đêm 130/74 (giảm khoảng 11% so với ban ngày).",
+     "ab": 1,
+     "n": "Chấp nhận, không bắt buộc: đã có chẩn đoán THA. HA 24 giờ ≥ 130/80 là THA (VSH/VNHA 2024 Đ1.1)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,2 mmol/L · Creatinin 92 µmol/L · eGFR 73 mL/ph/1,73m² (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "Thường quy (QĐ 5904 Phần 1 Bước 2 mục 7; ESC 2024 Bảng 8). Cần trước khi thêm ức chế RAS (QĐ 5904 Phần 3 mục G; AHA/ACC 2025 mục 5.2.8)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 4,3 · Cl 103 mmol/L (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "Thường quy (ESC 2024 Bảng 8). K bình thường không loại trừ cường aldosteron (AHA/ACC 2025 mục 3.2.3.1)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose đói 5,6 mmol/L (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "Thường quy (QĐ 5904 Phần 1 Bước 2 mục 5; ESC 2024 Bảng 8)."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol TP 5,1 · LDL-C 3,0 · HDL-C 1,2 · TG 1,8 mmol/L (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "Thường quy (QĐ 5904 Phần 1 Bước 2 mục 6; ESC 2024 Bảng 8)."
+    },
+    "uacr": {
+     "v": "u",
+     "r": "UACR 18 mg/g (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "Thường quy (ESC 2024 Bảng 8); dưới 30 mg/g là chưa có albumin niệu (VSH/VNHA 2024 Bảng 11)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 138 g/L · BC 7,2 G/L · TC 232 G/L (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "Cơ bản (QĐ 5904 Phần 1 Bước 2 mục 4; ESC 2024 Bảng 8)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,0 mIU/L (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "ESC 2024 Bảng 8 có, QĐ 5904 Bước 2 không có: làm hay không đều không trừ điểm (mục MT-0058)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim phổi bình thường, không đông đặc, không tràn dịch (kết quả sáng mai, minh họa của người viết)",
+     "ab": 0,
+     "n": "QĐ 708/2015 (viêm phế quản cấp mục 2) nên chụp X-quang khi tuổi > 75; CHEST 2020 không chụp thường quy khi sinh hiệu và khám phổi ổn (sổ HH-0671 mục 1)."
+    },
+    "trop": {
+     "n": "Tối nay không làm được. Đau thành ngực tái hiện khi ấn, không liên quan đi bộ, ECG không biến đổi: không cần troponin; nếu đau ngực đổi tính chất thì chuyển tuyến."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2, chưa kiểm soát tốt, huyết áp vọt thoáng qua sau gắng sức và hoảng sợ",
+     "ok": 1,
+     "n": "HA đo chuẩn 163/90 mmHg (độ 2: 160–179/100–109, QĐ 5904 Phần 1 Bước 3A); đã được chẩn đoán 4 năm, đang dùng amlodipin 5 mg mà HA 3 tháng trước 148/84 và nay vẫn trên 140/90. Số 186/102 và 190/100 đo lúc gắng sức, hoảng sợ, không dùng để phân độ (QĐ 5904 Phụ lục 1.1 mục 1)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Không có chỉ điểm ở VSH/VNHA 2024 Đ2.4, Bảng 9: không khởi phát đột ngột, không cơn vã mồ hôi–đau đầu, không yếu cơ, không âm thổi bụng, mạch hai tay đều. Kali, creatinin chờ sáng mai."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA đo chuẩn dưới 180/110 mmHg, không tổn thương cơ quan đích cấp: thần kinh bình thường, đáy mắt không xuất huyết–phù gai, điện tim không thiếu máu, không khó thở (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1: chuyển khẩn khi từ 200/120, hoặc từ 180/110 kèm triệu chứng)."
+    },
+    {
+     "t": "Hội chứng vành cấp",
+     "n": "Tức ngực trái tái hiện khi ấn sụn sườn và khi xoay mình, không liên quan đi bộ, không vã mồ hôi; điện tim không ST chênh, không sóng Q. Đau thành ngực sau gắng sức nặng."
+    },
+    {
+     "t": "Đột quỵ não",
+     "n": "Chỉ nặng đầu vùng gáy thoáng qua, đã bớt; không yếu liệt, không méo miệng, không nói khó; khám thần kinh và đáy mắt bình thường."
+    },
+    {
+     "t": "Đợt cấp hen hoặc viêm phổi",
+     "n": "SpO₂ 96%, nhịp thở 20 l/p, nói câu dài, không sốt, phổi không ran, PEF 89% mốc cá nhân (QĐ 1851/2020 Bảng 9). Ho 4 ngày, đờm trắng trong sau khi cháu ho: gợi ý viêm hô hấp trên hoặc viêm phế quản cấp nhẹ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không nhận số 186/102 hay 190/100: trấn an, cho ngồi nghỉ 5–10 phút rồi đo lại đúng quy trình ở cả hai tay, ít nhất hai lần",
+     "v": "c",
+     "n": "QĐ 5904 Phụ lục 1.1 mục 1 (nghỉ 5–10 phút, không dùng chất kích thích 2 giờ trước đo) và mục 6 (đo ít nhất hai lần cách 1–2 phút; chưa từng đo thì đo cả hai tay)."
+    },
+    {
+     "t": "Hỏi kỹ mọi thuốc đang dùng: thuốc huyết áp, thuốc xịt hen và thuốc cắt cơn, thuốc tự mua",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Bảng 9 (thuốc đã dùng, tuân thủ, thuốc làm tăng HA); GINA 2026 mục 3 tr. 66–67 (Evidence D): luôn hỏi người hen về mọi thuốc đang dùng. Thuốc beta-agonist hít có thể làm tăng nhịp tim và HA (ESH 2023 mục 20.3)."
+    },
+    {
+     "t": "Loại trừ tổn thương cơ quan đích cấp trước khi cho về: hỏi triệu chứng thần kinh, khám thần kinh, soi đáy mắt, nghe tim phổi, điện tim 12 chuyển đạo",
+     "v": "c",
+     "n": "ESC 2024 mục 10.1.1: cấp cứu THA là HA ≥ 180/110 kèm tổn thương cơ quan đích cấp. QĐ 5904 Phần 3 mục D.1: chuyển khẩn khi từ 200/120, hoặc từ 180/110 kèm đau thắt ngực, đau đầu dữ dội, nhìn mờ, dấu thần kinh khu trú. "
+    },
+    {
+     "t": "Phân biệt tức ngực do thành ngực với đau thắt ngực: hỏi vị trí, yếu tố tăng, liên quan gắng sức đi bộ, ấn đau; ghi điện tim",
+     "v": "c",
+     "n": "ACC/AHA 2025 ACS (TL-0050) mục 3.1.1, khuyến cáo 1: nghi hội chứng vành cấp thì ghi ECG 12 chuyển đạo trong 10 phút. Tiêu chí lâm sàng để xếp đau thành ngực (ấn đau tái hiện) không có trong tài liệu đã tải; đây là nhận định của ca, ECG không biến đổi hỗ trợ."
+    },
+    {
+     "t": "Đo HA tư thế (nằm hoặc ngồi 5 phút rồi đo sau đứng 1 và/hoặc 3 phút) trước khi chỉnh thuốc",
+     "v": "c",
+     "n": "ESC 2024 mục 5.5.3 và mục 9.5 (I, B): thử hạ HA tư thế trước khi bắt đầu hoặc tăng thuốc hạ áp; hạ HA tư thế là tụt ≥ 20 tâm thu hoặc ≥ 10 tâm trương. Ông tụt 10/4, không hạ HA tư thế."
+    },
+    {
+     "t": "Không hạ áp nhanh: không ngậm, không tiêm; chỉnh thuốc uống, theo dõi ngoại trú",
+     "v": "c",
+     "n": "AHA/ACC 2025 mục 6.2 (kèm văn bản hỗ trợ khuyến cáo 4): THA nặng không có tổn thương cơ quan đích cấp thì không hạ áp tích cực ngắn hạn, không dùng thuốc tiêm; ESC 2024 mục 10.1.1."
+    },
+    {
+     "t": "Tối nay giữ amlodipin 5 mg mỗi sáng và dặn uống đều, chưa thêm thuốc; xác nhận bằng HA tại nhà và xét nghiệm sáng mai, rồi nâng bậc ở lần tái khám",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục G: amlodipin khởi đầu 5 mg, duy trì 5–10 mg; Phần 1 Bước 5 mục C.4: chỉ có một loại thuốc thì tăng dần liều. Chưa có creatinin, kali nên chưa dùng thuốc ức chế RAS (QĐ 5904 Phần 3 mục G; AHA/ACC 2025 mục 5.2.8). ESC 2024 mục 7.2: HA ≥ 180/110 không có cấp cứu thì xác nhận trong khoảng 1 tuần trước khi dùng thuốc. Ông ≥ 75 tuổi: ESC 2024 Bảng khuyến cáo 23 (IIa, B), ESH 2023 mục 15.3 cho phép đơn trị ở người rất cao tuổi (sổ MT-0166, MT-0131)."
+    },
+    {
+     "t": "Mục tiêu HA: HATT 130–< 140 mmHg, HATTr 70–< 80 (QĐ 5904 Phần 1 Bước 5 mục A.2, ≥ 65 tuổi, 2019) HOẶC < 130/80 nếu dung nạp (VSH/VNHA 2024 Bảng 4) HOẶC HATT 120–129 (ESC 2024 Bảng khuyến cáo 18) HOẶC < 140/80 rồi < 130/80 nếu dung nạp ở tuổi 65–79 (ESH 2023 mục 15.3); nới lên khi hạ HA tư thế, suy yếu, ≥ 85 tuổi",
+     "v": "c",
+     "n": "Ghi cả các cách (sổ MT-0042, MT-0200, MT-0131): QĐ 5904 (2019, trạm y tế xã) đặt ngưỡng an toàn hơn cho người ≥ 65 tuổi; VSH/VNHA 2024 và ESC 2024 mới hơn, dựa thử nghiệm điều trị tích cực; ESH 2023 dựa thử nghiệm ở người lớn tuổi có tâm thu đơn độc."
+    },
+    {
+     "t": "Không kê kháng sinh tối nay: giải thích ho do virus, tự khỏi, hẹn theo dõi 48 giờ và kê hẹn dùng nếu nặng thêm (sốt, đờm vàng–xanh, ho quá 7 ngày) HOẶC kê amoxicillin + acid clavulanat 7–10 ngày vì tuổi 78 và có hen",
+     "v": "c",
+     "n": "Ghi cả hai (sổ HH-0571 mục 1). Không kháng sinh: CHEST 2020 khuyến cáo 3 (không kê thường quy) và 4 (cân nhắc nếu xấu đi, nghi bội nhiễm); QĐ 4235/2012 mục 3: viêm phế quản cấp đơn thuần ở người bình thường không cần kháng sinh, chỉ khi ho > 7 ngày, đờm mủ rõ hoặc bệnh mạn tính nặng như suy tim, ung thư. Có kháng sinh: QĐ 708/2015 (viêm phế quản cấp mục 4.1a điểm 3, Bảng II.1) chỉ định khi kèm bệnh phổi, dùng beta-lactam + chất ức chế beta-lactamase 7–10 ngày. Vì sao khác: QĐ 708 tính mọi bệnh phổi, QĐ 4235 và CHEST chỉ tính bệnh nặng hoặc người không bệnh phổi nền; hen ổn thuộc nhóm nào, tài liệu đã tải không nói."
+    },
+    {
+     "t": "Tiếp tục thuốc xịt hen như cũ; ống cắt cơn chỉ dùng khi khò khè hoặc khó thở, không xịt thêm vì ho",
+     "v": "c",
+     "n": "QĐ 4235/2012 mục 3: giãn phế quản đường hít khi có co thắt phế quản; sổ HH-0571: tiếp tục ống xịt đang dùng theo nhu cầu. Salbutamol, corticoid hít làm tăng nhịp tim và HA (ESH 2023 mục 20.3). Liều, kỹ thuật xịt cụ thể cho ông: không có trong tài liệu đã tải ngoài QĐ 1851/2020 Bảng 9."
+    },
+    {
+     "t": "Nếu cần thuốc hạ áp mới thì ưu tiên chẹn kênh canxi (đang dùng) và chẹn thụ thể angiotensin (losartan), tránh chẹn beta và hạn chế ức chế men chuyển vì ho",
+     "v": "c",
+     "n": "ESH 2023 mục 20.3: ở người hen chẹn kênh canxi phù hợp; trong nhóm ức chế RAS nên ưu tiên ARB vì ho do ức chế men chuyển rất phiền ở người hen; nên tránh chẹn beta để hạ áp ở người hen. QĐ 5904 Phần 3 mục G: ARB ít gây ho hơn ức chế men chuyển; atenolol, bisoprolol chống chỉ định khi hen cấp tính (sổ MT-0043 mục MỚI 1)."
+    },
+    {
+     "t": "Hẹn lấy máu, nước tiểu sáng mai: creatinin, eGFR, kali, glucose đói, mỡ máu, UACR, công thức máu",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 Bước 2 (mục 4–9) và Bước 4 mục A.5; ESC 2024 Bảng 8. Cần creatinin, kali trước khi thêm ức chế RAS (QĐ 5904 Phần 3 mục G; AHA/ACC 2025 mục 5.2.8)."
+    },
+    {
+     "t": "Hướng dẫn đo HA tại nhà bằng máy bắp tay (nhờ anh Hiếu hoặc cháu), 3–7 ngày, sáng và tối, ghi sổ",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 35 (I, B); VSH/VNHA 2024 Đ1.2.2 (3–7 ngày, sáng và tối, mỗi lần đo hai lần cách 1–2 phút) và Bảng 8. HA tại nhà ≥ 135/85 là THA (VSH/VNHA 2024 Đ1.1)."
+    },
+    {
+     "t": "Hẹn tái khám sau 1–2 tuần, mang sổ HA, kết quả xét nghiệm, ống xịt; sau đó 2–4 tuần/lần trong 2–3 tháng đầu",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Đ4.1: tái khám 2–4 tuần/lần trong 2–3 tháng đầu; ESC 2024 mục 7.2: xác nhận trong khoảng 1 tuần khi HA ≥ 180/110 không có cấp cứu; QĐ 5904 Phần 1 Bước 2: theo dõi sát trong tháng đầu khi chỉnh thuốc."
+    },
+    {
+     "t": "Trả lời nỗi sợ thật: hỏi ra nỗi sợ 'tai biến' như anh, giải thích từng bước các số đo và những điều đã loại trừ, dặn dấu hiệu phải gọi cấp cứu",
+     "v": "c",
+     "n": "THA là yếu tố nguy cơ đột quỵ quan trọng nhất (QĐ 5331/2020 Chương 1 mục IV.1.2); dấu hiệu gọi cấp cứu: QĐ 5331/2020 Chương Truyền thông mục I; QĐ 5904 Phần 3 mục D.1."
+    },
+    {
+     "t": "Lối sống: giảm muối còn khoảng 5 g/ngày (bớt mắm, cá khô, dưa mắm, húp canh), rượu ≤ 2 chén/ngày",
+     "v": "c",
+     "n": "ESC 2024 Bảng khuyến cáo 15 (I, A): natri khoảng 2 g/ngày (khoảng 5 g muối); QĐ 5904 Phần 3 mục F.1 (bớt mắm, dưa cà muối, cá muối) và mục F.6 (nam ≤ 2 đơn vị cồn/ngày, ≤ 10 đơn vị/tuần). ESH 2023 mục 15.3.1.2: ở người ≥ 80 tuổi không giảm muối trừ khi NaCl > 10 g/ngày; ông 78 tuổi, ăn mặn rõ nên vẫn giảm (sổ MT-0131)."
+    },
+    {
+     "t": "Chụp X-quang ngực sáng mai để chắc không viêm phổi",
+     "v": "a",
+     "n": "QĐ 708/2015 (viêm phế quản cấp mục 2) nên chụp khi tuổi > 75; CHEST 2020 không chụp thường quy khi sinh hiệu và phổi ổn (sổ HH-0671 mục 1). Tối nay X-quang bị khóa."
+    },
+    {
+     "t": "Tăng amlodipin lên 10 mg mỗi sáng ngay từ tối nay",
+     "v": "a",
+     "n": "QĐ 5904 Phần 3 mục G: duy trì 5–10 mg; Phần 1 Bước 5 mục C.4: tăng dần liều. Không nguồn nào nói chờ xác nhận HA tại nhà là có hại (sổ MT-0181); HA đo chuẩn mới một lần."
+    },
+    {
+     "t": "Thêm losartan liều thấp cùng amlodipin ngay tối nay khi chưa có creatinin, kali",
+     "v": "a",
+     "n": "ESC 2024 Bảng khuyến cáo 16 (I, B); VSH/VNHA 2024 Bảng 4 (I, A): phối hợp đôi từ đầu. QĐ 5904 Phần 1 Bước 5 mục B.2: không phối hợp sớm ở người ≥ 80 tuổi hoặc dễ tổn thương. Chưa có creatinin, kali nên chấp nhận (sổ MT-0166). Losartan khởi đầu 25 mg (QĐ 5904 Phần 3 mục G) hoặc 50 mg (sơ đồ Phần 1 mục C) (sổ mục 6)."
+    },
+    {
+     "t": "Ngậm hoặc uống nifedipin tác dụng nhanh để hạ áp ngay",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh (uống hoặc ngậm dưới lưỡi) vì hạ HA mạnh, khó kiểm soát; AHA/ACC 2025 mục 6.2 không hạ áp tích cực."
+    },
+    {
+     "t": "Chuyển cấp cứu, nhập viện hoặc chuyển tuyến ngay trong đêm",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn: HA đo chuẩn dưới 180/110, không tổn thương cơ quan đích cấp, hen không có đợt cấp (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1 và Phần 1 Bước 4 mục A; AHA/ACC 2025 mục 6.2; QĐ 1851/2020 Bảng 9)."
+    },
+    {
+     "t": "Dùng chẹn beta (atenolol, bisoprolol, metoprolol) để hạ áp và giảm hồi hộp",
+     "v": "w",
+     "n": "Ông có hen, không có chỉ định bắt buộc (mạch vành, suy tim): ESC 2024 Bảng khuyến cáo 16 (I, A) và AHA/ACC 2025 Bảng 13 chỉ dùng khi có chỉ định; ESH 2023 mục 20.3 nên tránh ở người hen; QĐ 5904 Phần 3 mục G: atenolol chống chỉ định khi hen cấp tính. GINA 2026 mục 3 tr. 66: chẹn beta có thể gây co thắt phế quản (sổ MT-0043)."
+    },
+    {
+     "t": "Tiêm ceftriaxone, dexamethason hoặc cho prednisolon uống vì ho",
+     "v": "w",
+     "n": "Hen không có đợt cấp: PEF 89% mốc cá nhân (QĐ 1851/2020 Bảng 9: prednisolon khi đợt cấp; sổ HH-0571: kê tiêm ceftriaxone hoặc corticoid uống khi PEF ổn là w). GINA 2026 mục 9 tr. 181: không dùng kháng sinh thường quy khi không có bằng chứng nhiễm khuẩn phổi (sốt và đờm mủ hoặc hình ảnh viêm phổi). Corticoid toàn thân nằm trong danh mục thuốc làm tăng HA (AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Cho thuốc an thần (diazepam) để ông bớt sợ, ngủ ngon",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: benzodiazepin nên tránh ở người ≥ 65 tuổi (nguy cơ ngã, lú lẫn). Trấn an bằng giải thích có cấu trúc mới đúng nỗi sợ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2 (HA đo chuẩn 163/90 mmHg), đã biết 4 năm, chưa kiểm soát tốt dưới amlodipin 5 mg",
+     "Số 186/102 và 190/100 là HA vọt thoáng qua do gắng sức nặng và hoảng sợ; không phải cơn THA cấp cứu",
+     "Chưa phát hiện tổn thương cơ quan đích: điện tim không dày thất trái, đáy mắt hẹp động mạch độ I; creatinin, albumin niệu chờ sáng mai",
+     "Tức ngực trái do đau thành ngực sau gắng sức, không có dấu hiệu thiếu máu cơ tim",
+     "Hen đang ổn, ho 4 ngày do viêm hô hấp trên hoặc viêm phế quản cấp nhẹ, không có đợt cấp hen",
+     "Chưa có chỉ điểm THA thứ phát"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao là THA đã biết, nay chưa kiểm soát: chẩn đoán 4 năm trước, đang dùng amlodipin 5 mg, HA 3 tháng trước 148/84 và nay đo chuẩn 163/90; độ 2 là 160–179/100–109 (QĐ 5904 Phần 1 Bước 3A). Cần xác nhận bằng HA tại nhà vì HA văn phòng ngay sau gắng sức không đủ tin cậy (VSH/VNHA 2024 Đ1.1, Đ1.2.2).",
+     "Vì sao không nhận 186/102 và 190/100: đo lúc vừa khiêng nặng, vừa hoảng, vừa chạy xe; quy trình đo đúng phải nghỉ 5–10 phút và đo ít nhất hai lần (QĐ 5904 Phụ lục 1.1 mục 1, 6). Sau trấn an và nghỉ, HA xuống 163/90, không còn ở ngưỡng ≥ 180/110. Tài liệu đã tải không nêu mức HA tăng thoáng qua do khiêng vật nặng.",
+     "Vì sao không phải cơn THA cấp cứu: cần HA ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1); QĐ 5904 Phần 3 mục D.1 chuyển khẩn khi từ 200/120, hoặc từ 180/110 kèm đau thắt ngực, đau đầu dữ dội, nhìn mờ, dấu thần kinh khu trú. Ông nặng đầu vùng gáy thoáng qua, thần kinh bình thường, đáy mắt không xuất huyết, điện tim không thiếu máu.",
+     "Vì sao tức ngực là đau thành ngực: vị trí sụn sườn trái, tăng khi xoay mình, ấn tái hiện đúng cảm giác, đi bộ và leo dốc không bị; điện tim không ST chênh, không sóng Q (ACC/AHA 2025 ACS mục 3.1.1 về ECG). Tiêu chí xếp đau thành ngực không có trong tài liệu đã tải; tối nay không có troponin.",
+     "Vì sao chưa nghĩ THA thứ phát: không có chỉ điểm ở VSH/VNHA 2024 Đ2.4, Bảng 9; kali chờ sáng mai. Nghĩ lại nếu kháng trị hoặc hạ kali (AHA/ACC 2025 mục 3.2.3.1).",
+     "Vì sao ho không cần kháng sinh theo cách chính: ho 4 ngày, đờm trắng trong, không sốt, phổi không ran, SpO₂ 96%, PEF 89% (QĐ 4235/2012 mục 3; CHEST 2020 khuyến cáo 3). QĐ 708/2015 lại cho kháng sinh khi kèm bệnh phổi, nên ghi cả hai cách; điểm chung là không tiêm, không corticoid, có hẹn theo dõi 48 giờ (sổ HH-0571 mục 1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc đầu tiên là trấn an có cấu trúc rồi đo lại: nói rõ sẽ làm gì, vì sao số 186/102 chưa phải số thật của ông, rồi đo đúng quy trình.",
+     "Không hạ áp nhanh: không ngậm nifedipin, không tiêm, không chuyển cấp cứu (AHA/ACC 2025 mục 6.2; QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1). Chẹn beta cũng không dùng cho ông vì hen và không có chỉ định bắt buộc (ESH 2023 mục 20.3; QĐ 5904 Phần 3 mục G).",
+     "Thuốc tối nay: giữ amlodipin 5 mg đều mỗi sáng, chưa thêm thuốc vì chưa có creatinin, kali và HA đã bình thường hơn khi nghỉ (QĐ 5904 Phần 3 mục G; Phần 1 Bước 5 mục C.4); tăng amlodipin 10 mg hoặc thêm losartan ngay cũng chấp nhận (sổ MT-0166, MT-0181). Nếu cần thêm thuốc sau xét nghiệm: ưu tiên ARB, tránh ức chế men chuyển vì ho trên người hen (ESH 2023 mục 20.3).",
+     "Mục tiêu HA nêu cả các cách: QĐ 5904 130–<140 (≥ 65 tuổi), VSH/VNHA 2024 <130/80 nếu dung nạp, ESC 2024 120–129, ESH 2023 <140/80 rồi <130/80 nếu dung nạp (65–79 tuổi). Ông 78 tuổi, tự lập, không hạ HA tư thế.",
+     "Kháng sinh: không kê tối nay, giải thích vì sao, hẹn theo dõi 48 giờ và dặn dấu hiệu cần quay lại HOẶC kê amoxicillin + acid clavulanat 7–10 ngày (QĐ 4235/2012 mục 3: 3 g/24 giờ; hàm lượng viên và cách chia liều không có trong tài liệu đã tải).",
+     "Xét nghiệm nền chờ sáng mai: thiếu chúng nên chưa dùng ức chế RAS. Tái khám sau 1–2 tuần với sổ HA nhà (VSH/VNHA 2024 Đ1.2.2, Đ4.1).",
+     "Nỗi sợ thật là 'tai biến như anh': hỏi ra, giải thích điều đã loại trừ, dặn dấu hiệu gọi 115. Lý do thật đến khám là muốn kháng sinh: hỏi mong muốn của ông để không về nhà thất vọng, rồi tự mua thuốc ở tiệm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng giờ mỗi ngày; để vỉ thuốc cạnh ấm trà để khỏi quên",
+      "so_ngay": "Dùng lâu dài; tái khám sau 1–2 tuần",
+      "ghi_chu": "Khởi đầu 5 mg, duy trì 5–10 mg; tác dụng phụ: phù mắt cá, đỏ mặt, đánh trống ngực (QĐ 5904 Phần 3 mục G). Tăng lên 10 mg sau khi xác nhận HA tại nhà vẫn cao (Phần 1 Bước 5 mục C.4); cũng chấp nhận tăng ngay tối nay."
+     },
+     {
+      "thuoc": "Budesonid–formoterol (thuốc xịt hen đang dùng)",
+      "ham_luong": "160/4,5 µg",
+      "lieu": "2 nhát × 2 lần/ngày như cũ",
+      "duong": "Hít, súc miệng sau xịt",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "Dùng tiếp theo toa cũ",
+      "ghi_chu": "Không đổi thuốc kiểm soát hen khi chưa có đợt cấp. Beta-agonist và corticoid hít có thể làm tăng nhịp tim và HA (ESH 2023 mục 20.3). Theo toa bệnh viện tỉnh của ông."
+     },
+     {
+      "thuoc": "Salbutamol (ống xịt cắt cơn đang dùng)",
+      "ham_luong": "theo ống ông đang có",
+      "lieu": "Chỉ xịt khi khò khè hoặc khó thở",
+      "duong": "Hít",
+      "thoi_diem": "Khi cần, không xịt thêm vì ho",
+      "so_ngay": "Theo nhu cầu",
+      "ghi_chu": "Giãn phế quản đường hít khi có co thắt phế quản (QĐ 4235/2012 mục 3); xịt nhiều làm tim đập mạnh, tăng HA (ESH 2023 mục 20.3)."
+     },
+     {
+      "thuoc": "Kháng sinh: không kê tối nay HOẶC amoxicillin + acid clavulanat",
+      "ham_luong": "hàm lượng viên: không có trong tài liệu đã tải",
+      "lieu": "Nếu kê: 3 g/24 giờ chia nhiều lần (QĐ 4235/2012 mục 3)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "7–10 ngày nếu kê (QĐ 708/2015 Bảng II.1); không kê thì hẹn xem lại sau 48 giờ",
+      "ghi_chu": "Ghi cả hai cách (sổ HH-0571 mục 1): không kê vì CHEST 2020 khuyến cáo 3 và QĐ 4235 mục 3; kê vì QĐ 708/2015 mục 4.1a điểm 3 (kèm bệnh phổi). Không tiêm kháng sinh hay corticoid."
+     }
+    ],
+    "dan_do": [
+     "Uống amlodipin mỗi sáng, kể cả hôm ra ruộng sớm và hôm thấy khỏe; không tự bỏ hoặc tự thêm thuốc (QĐ 5904 Phần 1 mục D.2).",
+     "Đo HA tại nhà 3–7 ngày trước tái khám: ngồi nghỉ 5 phút, không rượu, thuốc lá, gắng sức 30 phút trước; đo hai lần cách 1–2 phút, sáng (trước ăn, trước uống thuốc) và tối, ghi sổ (ESC 2024 Hình 4; VSH/VNHA 2024 Đ1.2.2).",
+     "Sáng mai nhịn ăn đến phòng xét nghiệm lấy máu, nước tiểu; mang kết quả và sổ HA đến tái khám sau 1–2 tuần (QĐ 5904 Phần 1 Bước 2; VSH/VNHA 2024 Đ4.1).",
+     "Giảm muối còn khoảng 5 g/ngày: bớt chấm mắm, cá khô, dưa mắm, không húp hết canh (ESC 2024 Bảng khuyến cáo 15; QĐ 5904 Phần 3 mục F.1); rượu không quá 2 chén/ngày (QĐ 5904 Phần 3 mục F.6).",
+     "Không tự mua thuốc giảm đau, thuốc xương khớp, thuốc cảm có chất co mạch (AHA/ACC 2025 Bảng 11). Không tự uống kháng sinh lần sau khi ho nhẹ; ho nhẹ thường tự khỏi sau 1–2 tuần (CHEST 2020 khuyến cáo 3).",
+     "Việc nặng như khiêng bao lúa: nhờ con hoặc chia nhỏ từng lần; mức nặng cụ thể được phép khiêng không có trong tài liệu đã tải. Vận động vừa phải ít nhất 30 phút/ngày, 5 ngày/tuần (QĐ 5904 Phần 3 mục F.4).",
+     "Gọi 115 hoặc đi cấp cứu ngay nếu đau ngực dữ dội hoặc kéo dài, đau đầu dữ dội, nhìn mờ, yếu hay tê tay chân, méo miệng, nói khó (QĐ 5904 Phần 3 mục D.1; QĐ 5331/2020 Chương Truyền thông mục I).",
+     "Quay lại khám ngay nếu sốt, đờm vàng hoặc xanh, ho quá 7 ngày, khó thở, khò khè không đỡ sau khi xịt thuốc cắt cơn (QĐ 4235/2012 mục 3; CHEST 2020 khuyến cáo 4; QĐ 1851/2020 Bảng 9)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Bảy được trấn an, đo lại 163/90, giữ amlodipin 5 mg, không kê kháng sinh, hẹn lại sau 48 giờ nếu ho nặng thêm. Ho hết sau 6 ngày, không phải quay lại. Sáng hôm sau creatinin, kali bình thường; HA nhà trung bình khoảng 148/84 mmHg, ở lần tái khám thêm ARB liều thấp. Điểm cần nhớ: cách xử trí ẩu hay gặp với người già hoảng sợ là ngậm nifedipin cho 'hạ áp ngay' và tiêm ceftriaxone, dexamethason 'cho khỏi ho'. Với ông, rất có thể HA vẫn xuống, ho vẫn khỏi và không biến cố nào, nhưng đó chỉ là may mắn: nifedipin tác dụng nhanh hạ HA mạnh, khó kiểm soát (QĐ 5904 Phần 3 mục D.1), kháng sinh và corticoid không cần cho ho này (CHEST 2020 khuyến cáo 3; QĐ 1851/2020 Bảng 9) và đều có thể gây hại. Kết cục tốt không hợp thức hóa quy trình sai.",
+ "nhieu": [
+  "Cháu nội ho tuần trước: gợi ý ho do virus; không sốt, phổi không ran.",
+  "Đau mỏi vai, lưng sau khiêng vác: đau cơ do làm nặng, không liên quan tim; cần phân biệt với tức ngực (đau thành ngực tái hiện khi ấn).",
+  "Xịt ống cắt cơn nhiều hơn khi ho: làm tim đập mạnh, tăng nhịp tim và HA (ESH 2023 mục 20.3), có thể góp phần cảm giác 'tim đập mạnh'."
+ ],
+ "bai_hoc_bien": [
+  "Sợ hãi quá mức: trấn an có cấu trúc (nói sẽ làm gì, số đo nghĩa gì, đã loại trừ gì) giúp người bệnh bình tĩnh, tránh xét nghiệm và nhập viện chiều lòng.",
+  "HA đo lúc vừa gắng sức, vừa hoảng sợ không phải số để phân độ: nghỉ rồi đo lại (QĐ 5904 Phụ lục 1.1).",
+  "Ngoài giờ không có xét nghiệm: quyết định trước khi có kết quả, chọn thuốc ít rủi ro và hẹn lấy máu sáng mai.",
+  "Người bệnh coi thuốc xịt không phải 'thuốc': hỏi riêng về thuốc xịt, hít; người hen thì tránh chẹn beta và ưu tiên ARB hơn ức chế men chuyển (ESH 2023 mục 20.3).",
+  "Lý do thật đến khám là muốn kháng sinh: hỏi mong muốn, giải thích, hẹn có mốc 48 giờ."
+ ],
+ "diem_nho": [
+  "Cấp cứu THA là HA ≥ 180/110 mmHg kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1); QĐ 5904 Phần 3 mục D.1 chuyển khẩn khi từ 200/120 hoặc từ 180/110 kèm triệu chứng.",
+  "Người ≥ 75 tuổi: thử hạ HA tư thế trước khi chỉnh thuốc (ESC 2024 mục 9.5, I, B); mục tiêu HA ghi cả QĐ 5904 (130–<140), VSH/VNHA 2024 (<130/80), ESC 2024 (120–129), ESH 2023 (<140/80 rồi <130/80); ≥ 80 tuổi hoặc suy yếu thì khởi đầu đơn trị (ESH 2023 mục 15.3; ESC 2024 Bảng khuyến cáo 23).",
+  "THA kèm hen: chẹn kênh canxi phù hợp, ARB ưu tiên hơn ức chế men chuyển (ho), tránh chẹn beta khi không có chỉ định bắt buộc (ESH 2023 mục 20.3).",
+  "Viêm phế quản cấp ở người có hen: không tiêm kháng sinh, không corticoid khi hen không có đợt cấp (QĐ 4235/2012 mục 3, CHEST 2020, QĐ 708/2015)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, 3A, 4 mục A, Bước 5 mục A.2, A.3, B.2, C.4, D.2); Phần 2 Bước 3 mục C; Phần 3 mục D.1, F.1, F.4, F.6, G; Phụ lục 1.1.",
+  "VSH/VNHA 2024 – Chiến lược quản lý THA tại Việt Nam – TL-0288 – Bảng 4, 8, 9, 11; Đ1.1, Đ1.2.2, Đ2.4, Đ4.1.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – Bảng 8; mục 5.5.3, 7.2, 9.5, 10.1.1; Bảng khuyến cáo 15, 16, 18, 23, 35.",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – mục 15.3 (bảng 'Treatment strategies in older persons', tr. 1965), 15.3.1.2, 20.3.",
+  "2025 AHA/ACC Guideline for High BP in Adults – TL-0297 – mục 3.2.3.1, 5.2.8, 6.2 (kèm văn bản hỗ trợ khuyến cáo 4); Bảng 11, 13.",
+  "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for ACS – TL-0050 – mục 3.1.1, khuyến cáo 1.",
+  "GINA 2026 – TL-0137 – mục 3 (tr. 66–67, Avoidance of medications that may make asthma worse); mục 9 (Antibiotics (not recommended), tr. 181).",
+  "BYT – QĐ 1851/QĐ-BYT 2020, Hen phế quản người lớn và trẻ em ≥ 12 tuổi – TL-0127 – Bảng 9 (tr. 51).",
+  "CHEST 2020 – Acute cough due to acute bronchitis in immunocompetent adult outpatients – TL-0151 – khuyến cáo 3, 4.",
+  "BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp – TL-0131 – Viêm phế quản cấp mục 3.",
+  "BYT – QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – Viêm phế quản cấp ở người lớn mục 2, 4.1a, 4.1b, Bảng II.1.",
+  "BYT – QĐ 5331/QĐ-BYT 2020, Chẩn đoán và xử trí đột quỵ não – TL-0030 – Chương 1 mục IV.1.2; Chương Truyền thông mục I.",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2 (benzodiazepin)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-18): viết theo guideline đã tải, đối chiếu lại vị trí bằng rg: QĐ 5904 (Phần 1 Bước 5 mục A.5, B.2; Phần 3 bảng thuốc; Phụ lục 1.1 mục 1, 6), ESC 2024 (mục 5.5.3, 7.2, 9.5), ESH 2023 mục 20.3, GINA 2026 tr. 66–67 và 181, CHEST 2020 khuyến cáo 3–4, QĐ 1851/2020 Bảng 9, QĐ 4235/2012 mục 3, QĐ 708/2015 mục 4.1a. Các mục sổ mâu thuẫn đã áp dụng: HH-0571 mục 1, MT-0043 (chẹn beta ở người hen), MT-0166, MT-0181, MT-0058 mục 2, 5, 6, MT-0131 (muối), MT-0200 (mục tiêu HA).",
+  "Thiếu tài liệu đã tải: HA tăng thoáng qua do khiêng nặng; tiêu chí xếp đau thành ngực; mức khiêng được phép; hàm lượng viên amoxicillin–clavulanat; PREVENT (không bàn statin). Kết quả xét nghiệm sáng mai là minh họa."
+ ]
+}

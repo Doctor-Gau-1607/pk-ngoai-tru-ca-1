@@ -1,0 +1,792 @@
+{
+ "ma_ca": "HH-1408",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới theo đặc tả sổ cái (2026-12-22)",
+ "benh": "HH_dot_cap_gian_phe_quan",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Đợt cấp giãn phế quản",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "COPD"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Mở lại chẩn đoán",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Phạm Thị Nhạn",
+  "tuoi": 81,
+  "gioi": "Nữ",
+  "nghe": "Nông dân đã nghỉ (làm ruộng gần 60 năm, nấu bếp rơm củi), ở với vợ chồng con trai út",
+  "can_nang": 40,
+  "chieu_cao": 148,
+  "xung_ho": "Bác sĩ gọi 'bà'. Bà xưng 'tôi', gọi 'bác sĩ'. Con gái cả Loan gọi bà là 'má'; con dâu Hạnh cũng gọi 'má', xưng 'con'.",
+  "tinh_cach": "Hiền, ít than, trả lời thật và đúng câu hỏi; sợ con cái cãi nhau và sợ tốn tiền của con.",
+  "kieu_nhieu": "Hợp tác tốt: trả lời rành mạch. Cái khó là hai người nhà tranh nhau kể và đổ lỗi; bà coi ho đờm là 'ho người già' nên không tự nêu. Bà từ chối xét nghiệm một cách lễ phép.",
+  "nguoi_nha": "Con gái cả Loan (58 tuổi, buôn bán ở thị trấn) và con dâu út Hạnh (44 tuổi, làm ruộng, người chăm hằng ngày). Loan nói Hạnh để má uống nước bẩn rồi gọi người tới truyền; Hạnh nói Loan cả năm không về.",
+  "ten_nguoi_nha": "Loan",
+  "ngoai_hinh": {
+   "da": "#b98a66",
+   "toc": "#e8e5df",
+   "kieuToc": "bui",
+   "ao": "#5b4a3f",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d6a882",
+    "toc": "#2a1d15",
+    "kieuToc": "ngan",
+    "ao": "#8c3f4a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, ăn kém, ngủ nhiều hơn mươi ngày sau khi uống nước bể mưa; con nói 'ngộ độc nước', đã truyền dịch ở nhà mà không đỡ",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · Sáng ngày đầu",
+   "ket_luan": "ve_hen",
+   "tiep_don": "Bà Phạm Thị Nhạn, 81 tuổi, nông dân đã nghỉ, con gái và con dâu cùng đưa đến lúc 8 giờ 30. Người nhà ghi: 'mệt, ăn không được, uống nước bẩn, truyền rồi không đỡ'. Sinh hiệu: nhiệt độ 37,7 °C, mạch 94 l/p, HA 128/72 mmHg, nhịp thở 22 l/p, SpO₂ 95% khí trời, cân nặng 40 kg.",
+   "neu_sai": {
+    "nhap_vien": "Bà Nhạn bị giữ nằm viện ngay dù còn tỉnh, SpO₂ 95%, huyết động ổn, uống được và chưa thấy dấu hiệu đợt cấp nặng (ERS 2025, câu hỏi tường thuật 2). Bà 81 tuổi, từ chối xét nghiệm, hai người con tiếp tục cãi nhau ai nuôi bệnh; bà đòi về và có thể không quay lại tái khám.",
+    "chuyen_tuyen": "Bà bị gửi lên tỉnh chụp CT trong khi từ chối cả xét nghiệm tại chỗ, đi xa, tốn kém, thêm một trận cãi xem ai đưa đi. Kháng sinh cho đợt cấp bị chậm (ERS 2025, câu hỏi tường thuật 2 khuyến cáo cho kháng sinh khi đợt cấp).",
+    "theo_doi": "Bà nằm theo dõi vài giờ ở phòng khám rồi về mà không có hẹn đánh giá lại và kế hoạch kháng sinh rõ ràng. Sinh hiệu sau vài giờ hầu như không đổi, còn đáp ứng kháng sinh chỉ đánh giá được sau 48–72 giờ (QĐ 2147/2026 mục 5.2)."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi mệt, ăn không vô. Hai đứa nó nói tôi uống nước bể mưa bị ngộ độc. Bác sĩ coi cho tôi, cho tôi ít thuốc bổ rồi tôi về.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "128/72",
+    "nhiet": "37,7",
+    "nhip_tho": 22,
+    "spo2": 95,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, ăn kém, ngủ ngày nhiều hơn khoảng 10 ngày; con gái nói 'ngộ độc nước'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám nêu ra"
+    },
+    {
+     "id": "nuoc",
+     "noi_dung": "9 ngày trước, sau mưa ngập, bà uống nước bể mưa chưa đun. Hôm sau buồn nôn, đi ngoài lỏng 2–3 lần/ngày trong 2 ngày rồi hết; không đau bụng, không máu. Cả nhà uống cùng bể, không ai ốm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát theo lời nhà; tiêu chảy đã tự hết, không giải thích được mệt kéo dài",
+     "dieu_kien_lo": "Hỏi uống nước gì, sau đó đi ngoài ra sao, người cùng nhà có ốm không.",
+     "nhieu": 1
+    },
+    {
+     "id": "ho_nen",
+     "noi_dung": "Ho khạc đờm mỗi sáng hơn 20 năm, bà gọi là 'ho người già', đờm trắng đục 1–2 thìa/ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho đờm mạn, bà không tự nêu",
+     "dieu_kien_lo": "Hỏi 'bà có ho không, có khạc đờm mỗi ngày không, từ bao giờ'."
+    },
+    {
+     "id": "dom",
+     "noi_dung": "10 ngày nay đờm nhiều gấp đôi (5–6 thìa/ngày), đặc, vàng xanh, không hôi; ho dày hơn, ra vườn là hụt hơi; chiều hâm hấp. Chưa ho ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đờm tăng, đổi màu, khó thở khi gắng sức: đợt cấp",
+     "dieu_kien_lo": "Hỏi đờm gần đây thay đổi số lượng, màu; khó thở; ho ra máu."
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Năm 1998 bị lao phổi, uống thuốc đủ 8 tháng ở trạm, được báo khỏi. Không sụt cân rõ, không ra mồ hôi đêm; trong nhà hiện không ai mắc lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử lao: nguyên nhân giãn phế quản và phải loại tái phát",
+     "dieu_kien_lo": "Hỏi trước đây mắc bệnh phổi gì, có điều trị lao không."
+    },
+    {
+     "id": "vien_cu",
+     "noi_dung": "Khoảng 14 tháng trước nằm bệnh viện tỉnh 9 ngày vì 'viêm phổi', bác sĩ nói phổi 'giãn cái gì đó'. Giấy ra viện chị Loan cất ở nhà trên thị trấn, hôm nay không mang. Trong 12 tháng còn một đợt ho đờm vàng, Hạnh mua thuốc cho uống 5 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã từng nằm viện, có giấy cũ: phải xin xem",
+     "dieu_kien_lo": "Hỏi từng nằm viện vì phổi chưa, có giấy ra viện, phim cũ không."
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Ba ngày trước và hôm qua, một người quen từng làm y tá đến nhà truyền mỗi lần một chai natri clorid 0,9% và một chai glucose 5% 500 ml 'cho khỏe'. Không truyền kèm thuốc gì khác, không đo huyết áp. Hạnh giữ vỏ chai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: tự truyền dịch tại nhà, làm chậm đi khám",
+     "dieu_kien_lo": "Hỏi ở nhà đã làm gì, có truyền nước, truyền đạm, uống thuốc gì."
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Loan và Hạnh cãi nhau từ hôm ngập: Loan bảo Hạnh để má uống nước bẩn và cho truyền bậy; Hạnh bảo Loan cả năm không về. Đến khám hôm nay chủ yếu để bác sĩ 'nói xem lỗi tại ai'. Bà nói nhỏ: 'Tôi đau đầu vì tụi nó, bác sĩ đừng nói đứa nào sai'.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật đến khám: mâu thuẫn gia đình",
+     "dieu_kien_lo": "Mời người nhà ra ngoài rồi hỏi riêng bà, hoặc hỏi 'gia đình mong buổi khám này giúp điều gì'."
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi bác sĩ đề nghị thử máu, chụp phim hay khạc đờm vào lọ, bà từ chối: sợ tốn tiền của con và sợ con lại cãi ai trả. Giải thích thì bà hiểu nhưng vẫn không làm; đồng ý đo SpO₂ và quay lại đúng hẹn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm: tôn trọng, ghi hồ sơ, có phương án B",
+     "dieu_kien_lo": "Bộc lộ khi đề nghị xét nghiệm."
+    },
+    {
+     "id": "khac",
+     "noi_dung": "Không hút thuốc. Nấu bếp rơm củi khoảng 50 năm. Không tiểu đường, không bệnh tim đã biết, không dị ứng thuốc. Ăn uống nuốt không sặc. Nằm một gối, đêm không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Phơi nhiễm khói bếp (cân nhắc COPD), loại sặc và suy tim",
+     "dieu_kien_lo": "Hỏi hút thuốc, khói bếp, bệnh nền, dị ứng, sặc khi ăn, khó thở khi nằm."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, gầy (BMI 18,3), mệt, môi hơi khô, không tím, không phù; nói được cả câu.",
+     "k": 1,
+     "hien": "Tỉnh, gầy, mệt, nói được cả câu."
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co kéo. Ran nổ to hạt và ran ẩm đáy phải, cả nền dưới xương bả vai phải; đỉnh phải thở giảm; phổi trái thông khí êm. Không ran rít.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Lồng ngực di động đều, không co kéo cơ hô hấp phụ.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-TO-01",
+       "chu": "Ran nổ to hạt đáy phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 94 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, khoảng 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi, không hạch cổ, hạch trên đòn.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau. Vị trí truyền ở mu tay không sưng đỏ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không gan lách to; nhu động bình thường.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT: tỉnh, đúng tuổi, ngày sinh, nơi ở, năm; chú ý đạt. Không gợi ý sảng.",
+     "k": 0
+    },
+    "da_dau_mong": {
+     "a": "Móng tay khum nhẹ, chưa dùi trống.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi chậm 30 m: SpO₂ 95% → 93%, mạch 104, thở 26 l/p, nghỉ 2 phút thì về mức cũ.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "cay": {
+     "v": "e",
+     "r": "Bà Nhạn không đồng ý: 'Thử gì cũng tốn tiền, tụi nhỏ lại cãi nhau ai trả. Cho tôi thuốc thôi.' Đã giải thích lợi ích và rủi ro khi không làm; bà vẫn giữ ý, ghi vào hồ sơ.",
+     "n": "Lấy đờm vi sinh trước kháng sinh (ERS 2025, câu hỏi tường thuật 2; QĐ 708/2015, bài Giãn phế quản mục 3.2e). Bà từ chối: giải thích, ghi hồ sơ, để sẵn lọ và hẹn hỏi lại (phương án B: điều trị theo kinh nghiệm, hẹn sớm)."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Bà Nhạn không đồng ý: 'Thử gì cũng tốn tiền, tụi nhỏ lại cãi nhau ai trả. Cho tôi thuốc thôi.' Đã giải thích lợi ích và rủi ro khi không làm; bà vẫn giữ ý, ghi vào hồ sơ.",
+     "n": "Người có tiền sử lao, ho đờm trên 2 tuần (nền) cần xét nghiệm sinh học phân tử là xét nghiệm ban đầu (QĐ 162/2024, mục 3.2, Sơ đồ 2). Bị từ chối: chưa loại được lao tái phát, ghi rõ trong hồ sơ, tránh fluoroquinolon (Sơ đồ 1, chú thích *)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Bà Nhạn không đồng ý: 'Thử gì cũng tốn tiền, tụi nhỏ lại cãi nhau ai trả. Cho tôi thuốc thôi.' Đã giải thích lợi ích và rủi ro khi không làm; bà vẫn giữ ý, ghi vào hồ sơ.",
+     "n": "X-quang ngực giúp tìm viêm phổi, hang lao, so sánh sẹo cũ (QĐ 4235/2012, bài Giãn phế quản mục 2.1.2; 7–30% phim thường không thấy gì). Chưa làm được thì theo dõi sát."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bà Nhạn không đồng ý: 'Thử gì cũng tốn tiền, tụi nhỏ lại cãi nhau ai trả. Cho tôi thuốc thôi.' Đã giải thích lợi ích và rủi ro khi không làm; bà vẫn giữ ý, ghi vào hồ sơ.",
+     "n": "Đánh giá nhiễm khuẩn (QĐ 2147/2026 mục 3.1.2). Bà từ chối."
+    },
+    "crp": {
+     "v": "u",
+     "r": "Bà Nhạn không đồng ý: 'Thử gì cũng tốn tiền, tụi nhỏ lại cãi nhau ai trả. Cho tôi thuốc thôi.' Đã giải thích lợi ích và rủi ro khi không làm; bà vẫn giữ ý, ghi vào hồ sơ.",
+     "n": "Mốc theo dõi (QĐ 2147/2026 mục 3.1.2). Bà từ chối."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Bà Nhạn không đồng ý: 'Thử gì cũng tốn tiền, tụi nhỏ lại cãi nhau ai trả. Cho tôi thuốc thôi.' Đã giải thích lợi ích và rủi ro khi không làm; bà vẫn giữ ý, ghi vào hồ sơ.",
+     "n": "Cần để chỉnh liều ở người 81 tuổi (QĐ 2147/2026 mục 5.2 và Phụ lục 1) và tính CURB-65. Bà từ chối: chọn liều thận trọng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp giãn phế quản (nghi ngờ, nền sau lao; chẩn đoán lâm sàng), chưa có dấu hiệu nặng",
+     "ok": 1,
+     "n": "Ho khạc đờm mạn hơn 20 năm sau lao, ran nổ to hạt khu trú, đờm tăng và đổi màu, hụt hơi khi gắng sức: đợt cấp là triệu chứng nặng hơn dao động hằng ngày (ERS 2025, câu hỏi tường thuật 2; QĐ 4235/2012, bài Giãn phế quản mục 2.1.1). Chẩn đoán xác định cần CT lớp mỏng (QĐ 4235 mục 2.1.2); người già biểu hiện chủ yếu mệt, ăn kém (nhận xét, tài liệu đã tải không nêu)."
+    },
+    {
+     "t": "Lao phổi tái phát",
+     "n": "Tiền sử lao, sốt nhẹ chiều, mệt, ăn kém là gợi ý; không sụt cân, không mồ hôi đêm. Chưa loại được vì bà từ chối đờm và phim (QĐ 162/2024, mục 3.2)."
+    },
+    {
+     "t": "COPD",
+     "n": "Không hút thuốc nhưng phơi nhiễm khói bếp 50 năm. Cần hô hấp ký khi ổn định (FEV1/FVC < 0,7 sau giãn phế quản, QĐ 2767/2023, mục 1.2.2); không ran rít hôm nay. Không chẩn đoán trong đợt cấp."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Sốt nhẹ, ran nổ. Chưa có phim nên không loại chắc; ran khu trú trên nền đờm mạn nghiêng về đợt cấp giãn phế quản (QĐ 2147/2026 mục 3.4.4). Kháng sinh đã chọn cũng bao phủ phế cầu."
+    },
+    {
+     "t": "Rối loạn tiêu hóa cấp sau uống nước không sạch / 'ngộ độc nước'",
+     "n": "Đã tự hết sau 2 ngày, người cùng nhà không ốm, khám bụng bình thường; không giải thích đờm mủ tăng và ran phổi. Đây là khung 'ngộ độc' của gia đình, không phải chẩn đoán chính."
+    },
+    {
+     "t": "Suy tim / quá tải dịch sau truyền tại nhà",
+     "n": "Tĩnh mạch cổ không nổi, không phù, không T3, nằm một gối: hiện không ủng hộ. Theo dõi vì người 81 tuổi vừa truyền hơn 2 lít."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngoại trú có kiểm soát: hẹn đánh giá lại sau 48 giờ, sớm hơn nếu nặng; chỉ định một người chăm chính",
+     "v": "c",
+     "n": "Không có dấu hiệu đợt cấp nặng: không thở nhanh nhiều, SpO₂ 95%, không tím, huyết động ổn, tỉnh (ERS 2025, câu hỏi tường thuật 2). Đánh giá sau 48–72 giờ (QĐ 2147/2026 mục 5.2). CURB-65 ít nhất 1 (tuổi; ure chưa biết) (QĐ 2147/2026 mục 3.2.1) – thang dành cho viêm phổi, chỉ tham khảo."
+    },
+    {
+     "t": "Amoxicillin/acid clavulanic uống 875/125 mg mỗi 12 giờ hoặc 1 g × 3 lần/ngày, 14 ngày hoặc 10 ngày–2 tuần",
+     "v": "c",
+     "n": "Cho kháng sinh khi đợt cấp, dựa vi sinh trước đó, độ nặng (ERS 2025, câu hỏi tường thuật 2; QĐ 4235 mục 3.1; QĐ 708 mục 4.3.1). Nghi vi khuẩn tiết beta-lactamase (QĐ 708 mục 4.3.2b). Liều 875/125 mg mỗi 8–12 giờ (QĐ 2147/2026 Bảng 4.4) hoặc 1 g × 3 lần/ngày (QĐ 4235, bài Viêm phổi mắc phải ở cộng đồng mục 3.2.2); 12 giờ thận trọng hơn khi 81 tuổi, 40 kg, chưa có creatinin (Phụ lục 1 QĐ 2147). Thời gian: 14 ngày (ERS 2025) hoặc 10 ngày đến 2 tuần, tới 3 tuần khi nặng hay trực khuẩn mủ xanh (QĐ 708 mục 4.3.3)."
+    },
+    {
+     "t": "Ghi nhận bà từ chối xét nghiệm: giải thích lợi ích và rủi ro, ghi hồ sơ, hỏi lại ở lần tái khám, đưa sẵn lọ đờm",
+     "v": "c",
+     "n": "Đờm vi sinh trước kháng sinh và cấy lại khi không đáp ứng (ERS 2025, câu hỏi tường thuật 2). Thủ tục ghi nhận từ chối: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngừng truyền dịch tại nhà; khuyến khích uống đủ nước đun sôi, ăn lỏng nhiều bữa",
+     "v": "c",
+     "n": "Uống đủ nước giúp loãng đờm (QĐ 708/2015 mục 4.1). Mục này có nêu cả truyền dịch, nhưng bà đang uống được; truyền tại nhà không theo dõi ở người 81 tuổi là lựa chọn không nên (nhận định của người viết, tài liệu đã tải không nêu riêng)."
+    },
+    {
+     "t": "Dạy ho khạc có kiểm soát, dẫn lưu tư thế nhẹ và vỗ rung 2–3 lần/ngày trước bữa ăn",
+     "v": "c",
+     "n": "QĐ 4235 mục 3.2 (tăng dần 5–10–20 phút, trước bữa ăn, hằng ngày kể cả khi không bội nhiễm); QĐ 708 mục 4.1; ERS 2025, Bảng 1 khuyến cáo 2 (mạnh) và chỉnh cường độ trong đợt cấp. Bà già yếu: bắt đầu nhẹ, ngừng nếu hụt hơi."
+    },
+    {
+     "t": "Xin giấy ra viện, phim cũ ngay (Loan gửi trong 24 giờ) và ghi vào hồ sơ",
+     "v": "c",
+     "n": "Chọn kháng sinh theo vi sinh trước đó (ERS 2025, câu hỏi tường thuật 2). Đây là việc dễ bị bỏ quên khi cả nhà đang cãi nhau; phải giao đích danh người, có hạn."
+    },
+    {
+     "t": "Họp gia đình ngắn: nêu nước bể không gây ra tổn thương phổi nhiều năm, không đổ lỗi ai; thống nhất một người chăm và một người đưa tái khám",
+     "v": "c",
+     "n": "Xử lý lý do thật; bà hợp tác tốt nên mời bà tự nói điều mong muốn (nhận xét giao tiếp)."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại ngay: thở nhanh, khó thở tăng, tím, lơ mơ hay lẫn lộn, sốt cao, ho ra máu, bỏ ăn uống",
+     "v": "c",
+     "n": "Dấu hiệu đợt cấp nặng: thở nhanh, giảm SpO₂, ho máu, tím, rối loạn nhận thức (ERS 2025, câu hỏi tường thuật 2)."
+    },
+    {
+     "t": "Nhập viện ngay hôm nay",
+     "v": "a",
+     "n": "Chấp nhận được vì 81 tuổi, gầy, từ chối xét nghiệm, gia đình bất hòa; nhưng chưa có tiêu chuẩn nặng (ERS 2025, câu hỏi tường thuật 2)."
+    },
+    {
+     "t": "Levofloxacin hoặc moxifloxacin uống",
+     "v": "w",
+     "n": "Nhóm quinolon có trong phác đồ (QĐ 4235 mục 3.1; QĐ 708 mục 4.3.2a) nhưng lao chưa loại trừ ở người có tiền sử lao (QĐ 162/2024 Sơ đồ 1, chú thích *: kháng sinh ngoài lao trừ fluoroquinolon)."
+    },
+    {
+     "t": "Thuốc giảm ho (codein, dextromethorphan) hoặc thuốc ngủ cho bà nghỉ",
+     "v": "w",
+     "n": "Không nên dùng thuốc giảm ho khi nhiễm trùng hô hấp dưới (QĐ 4235, bài Ho kéo dài mục 3.2; QĐ 708, bài Viêm phế quản cấp mục 4.3); benzodiazepin tránh ở người ≥ 65 tuổi (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Cho về với thuốc bổ, truyền thêm dịch, không kháng sinh, không hẹn",
+     "v": "h",
+     "n": "Đợt cấp đờm mủ tăng cần kháng sinh (ERS 2025, câu hỏi tường thuật 2); truyền thêm ở người 81 tuổi không theo dõi có thể quá tải (nhận định), không có mốc đánh giá lại (QĐ 2147/2026 mục 5.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp giãn phế quản, nền sau lao cũ (chẩn đoán lâm sàng, chưa CT) (ERS 2025; QĐ 4235/2012, bài Giãn phế quản mục 2.1)",
+     "Mức độ: chưa có dấu hiệu nặng; người rất cao tuổi, gầy (BMI 18,3), biểu hiện mờ nhạt",
+     "Chưa loại trừ lao tái phát; COPD chưa đánh giá được (cần hô hấp ký khi ổn định)",
+     "Tiêu chảy sau uống nước bể: đã tự hết, không phải nguyên nhân chính",
+     "Vấn đề đi kèm: tự truyền dịch tại nhà; mâu thuẫn gia đình; từ chối xét nghiệm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: ho và đờm trước đây/hiện nay (lượng, màu, máu), khó thở, sốt → bệnh phổi cũ, lao, nằm viện, giấy cũ → nước uống và tiêu chảy → đã truyền, uống gì → khói bếp, thuốc lá, sặc → điều gia đình mong đợi, hỏi riêng bà.",
+     "Khám: SpO₂ nghỉ và khi đi bộ, nhịp thở, nghe phổi cả hai đáy, tĩnh mạch cổ, phù (vì vừa truyền), tỉnh táo (4AT). CLS: nên có đờm (Gram, cấy, Xpert), X-quang, CTM, CRP, creatinin; bà từ chối.",
+     "Cái bẫy: câu chuyện 'uống nước bẩn – ngộ độc' dễ tin vì có thời điểm và tiêu chảy thật; nhưng tiêu chảy đã hết còn mệt và đờm tăng vẫn kéo dài. Ho đờm lâu năm bị coi là 'ho người già' nên không ai nói.",
+     "Đây là chẩn đoán làm việc, chưa được xét nghiệm xác nhận: phải đặt mốc 48 giờ để mở lại hồ sơ nếu không đáp ứng (QĐ 2147/2026 mục 5.2, 5.5.2.2).",
+     "Ghi chú áp dụng: người trên 75 tuổi, yếu hầu như không có trong các thử nghiệm; khuyến cáo phải cân theo thể trạng, chức năng thận, mong muốn của bà."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú vì không có dấu hiệu nặng, có người chăm tại nhà, bà muốn về; bù lại bằng hẹn sớm và dấu hiệu quay lại rõ.",
+     "Kháng sinh: amoxicillin/clavulanat bao phủ phế cầu, H. influenzae, M. catarrhalis; chưa dùng fluoroquinolon (lao), chưa dùng aminoglycosid (81 tuổi, không biết creatinin).",
+     "Từ chối xét nghiệm: quyền của bà; bác sĩ ghi lại, giải thích, không ép và không bỏ mặc: đặt kế hoạch B."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin/acid clavulanic",
+      "ham_luong": "Viên 875 mg/125 mg",
+      "lieu": "875/125 mg mỗi 12 giờ (QĐ 2147/2026 Bảng 4.4: mỗi 8–12 giờ) hoặc 1 g × 3 lần/ngày (QĐ 4235/2012, bài VPMPCĐ mục 3.2.2)",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, sau ăn; liều đầu ngay tại phòng khám",
+      "so_ngay": "14 ngày (ERS 2025) hoặc 10 ngày đến 2 tuần (QĐ 708 mục 4.3.3); đánh giá lại sau 48–72 giờ",
+      "ghi_chu": "Phác đồ mỗi 12 giờ thận trọng hơn ở bà 40 kg chưa có creatinin. Nếu sau này Clcr 10–30 thì 500 mg mỗi 12 giờ (QĐ 2147 Phụ lục 1). Dặn báo nếu tiêu chảy lại nhiều."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 0,5 g",
+      "lieu": "1 viên mỗi lần, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt > 38,5 °C",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "Ngưỡng và liều: QĐ 4235/2012, bài VPMPCĐ mục 3.2.2 (hạ sốt khi > 38,5 °C), bài Viêm phổi bệnh viện mục 3.4. Hôm nay 37,7 °C nên chưa dùng."
+     }
+    ],
+    "dan_do": [
+     "Uống đủ kháng sinh, không bỏ giữa chừng dù đỡ; không tự mua thêm thuốc, không truyền dịch ở nhà.",
+     "Đun sôi nước uống; ăn lỏng nhiều bữa; dẫn lưu đờm 2–3 lần/ngày trước ăn (QĐ 4235 mục 3.2).",
+     "Đến ngay nếu thở nhanh, hụt hơi hơn, môi tím, lơ mơ, ho ra máu, sốt cao, không ăn uống được.",
+     "Chị Loan gửi giấy ra viện, phim cũ trong 24 giờ; tái khám sau 48 giờ (QĐ 2147/2026 mục 5.2), mang theo vỉ thuốc và lọ đờm nếu bà đổi ý."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · Sáng ngày thứ 3 (sau 48 giờ)",
+   "ket_luan": "nhap_vien",
+   "tiep_don": "Bà Nhạn trở lại đúng hẹn, đi xe lăn đẩy vào. Chị Hạnh và chị Loan cùng đi, chị Loan cầm một phong bì giấy. Sinh hiệu: nhiệt độ 38,4 °C, mạch 112 l/p, HA 108/62 mmHg, nhịp thở 28 l/p, SpO₂ 89% khí trời.",
+   "neu_sai": {
+    "ve_hen": "Bà Nhạn về với đơn kháng sinh đổi vội hay thêm vài ngày thuốc cũ, trong khi đã không đáp ứng sau 48 giờ kèm thiếu oxy và lơ mơ (QĐ 2147/2026 mục 5.2; ERS 2025, câu hỏi tường thuật 2). Ở người 81 tuổi, suy hô hấp và ho máu nặng lên tại nhà có thể không kịp cấp cứu.",
+    "theo_doi": "Bà nằm thở oxy ở phòng khám rồi về chiều khi SpO₂ tạm lên. Không có kháng sinh tĩnh mạch theo vi sinh, không theo dõi đêm; đợt cấp nặng cần xem xét nhập viện (ERS 2025, câu hỏi tường thuật 2).",
+    "chuyen_tuyen": "Chuyển thẳng bệnh viện tỉnh xa để chụp CT khi bà đang thiếu oxy, chưa thở oxy và chưa được bàn giao ổn định: đường dài làm nặng thêm, chậm kháng sinh tĩnh mạch. Bệnh viện gần có oxy và khoa Nội làm trước, chụp CT khi ổn định (nhận định; ERS 2025, câu hỏi tường thuật 2–3)."
+   },
+   "loi_mo": "Bác sĩ ơi, má không đỡ. Đêm qua má nói lẫn, hỏi giờ nào, ho ra chút máu. (Bà thều thào:) Tôi mệt quá... mà đừng cho tôi nằm viện, tốn tiền tụi nhỏ.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "108/62",
+    "nhiet": "38,4",
+    "nhip_tho": 28,
+    "spo2": 89,
+    "canh_bao": [
+     "SpO₂ 89%",
+     "Thở 28 l/p"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Dù uống thuốc đúng giờ, từ tối qua sốt tăng, đờm nhiều và xanh hơn, thở mệt, không ăn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến nặng hơn sau 48 giờ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Đã uống đủ 4 liều amoxicillin/clavulanat, nôn một ít không mất viên. Không truyền dịch thêm, không uống thuốc gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại thất bại do không tuân thủ hay truyền dịch",
+     "dieu_kien_lo": "Hỏi uống được bao nhiêu liều, có nôn, có truyền gì."
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Đêm qua ho ra đờm lẫn sợi máu 3 lần, tổng khoảng hai thìa cà phê.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho máu nhẹ",
+     "dieu_kien_lo": "Hỏi đờm có máu không, bao nhiêu."
+    },
+    {
+     "id": "lan",
+     "noi_dung": "Đêm qua hỏi giờ liên tục, gọi nhầm con dâu thành con gái; sáng nay còn nhầm ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thay đổi tri giác mới: dấu hiệu nặng",
+     "dieu_kien_lo": "Hỏi người nhà bà tỉnh táo thế nào so với hôm trước."
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Phong bì là giấy ra viện 14 tháng trước (tìm ra sau khi Loan và Hạnh thôi cãi): CT ngực giãn phế quản hình trụ và túi thùy trên, thùy dưới phải, xơ đỉnh phải do lao cũ, không khí phế thũng; đờm cấy Pseudomonas aeruginosa nhạy ceftazidim, ciprofloxacin, piperacillin/tazobactam, amikacin; kháng amoxicillin/clavulanat, cefuroxim. Dặn tái khám hô hấp sau 1 tháng, cấy đờm khi đợt cấp – chưa ai làm theo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thông tin bị bỏ sót: kháng sinh đang dùng không phủ P. aeruginosa",
+     "dieu_kien_lo": "Hỏi xem phong bì giấy chị Loan mang theo; hỏi kết quả cấy đờm cũ."
+    },
+    {
+     "id": "nam_vien",
+     "noi_dung": "Bà không muốn nằm viện vì tiền. Khi bác sĩ giải thích nguy cơ bằng lời dễ hiểu, hỏi về bảo hiểm y tế và hai con đồng ý chia việc, bà chịu đi và chịu lấy đờm, thử máu, chụp phim.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối nhập viện và xét nghiệm: giải quyết được khi nói rõ chi phí",
+     "dieu_kien_lo": "Hỏi vì sao bà ngại nằm viện."
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Loan nhận: giấy ra viện nằm trong tủ từ năm ngoái, giận Hạnh nên không đưa. Hai người đều sợ bị trách.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Mâu thuẫn gia đình là một mắt xích gây bỏ sót",
+     "dieu_kien_lo": "Hỏi nhẹ nhàng, không trách, vì sao giấy đến hôm nay mới có."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Mệt lả, môi và đầu chi hơi tím, da niêm khô nhẹ, gầy.",
+     "k": 1,
+     "hien": "Mệt lả, môi hơi tím."
+    },
+    "phoi": {
+     "a": "Nhịp thở 28 l/p, co kéo cơ liên sườn nhẹ. Ran nổ to hạt đáy phải lan lên giữa trường phổi, thêm ran ngáy; đáy trái vài ran ngáy. Không có hội chứng đông đặc.",
+     "k": 1,
+     "hien": "Nhịp thở 28 l/p, co kéo nhẹ cơ liên sườn.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-TO-01",
+       "chu": "Ran nổ to hạt đáy phải."
+      },
+      {
+       "vi_tri": "Phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, nhanh, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, khoảng 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân không sưng đau.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "Mất chú ý, nhầm ngày, ngủ gật rồi tỉnh khi gọi; người nhà xác nhận mới xuất hiện từ đêm qua: thay đổi tri giác cấp.",
+     "k": 1,
+     "hien": "Ngủ gật, gọi thì tỉnh, trả lời lạc ý."
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt khu trú, đồng tử đều, không cổ cứng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Mềm, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cay": {
+     "v": "e",
+     "r": "Bà đã đồng ý khạc đờm. Nhuộm Gram: nhiều bạch cầu đa nhân, trực khuẩn Gram âm. Cấy đang chờ (48–72 giờ); kết quả cũ: P. aeruginosa.",
+     "n": "Đờm lấy trước khi đổi kháng sinh, lặp lại khi không đáp ứng (ERS 2025, câu hỏi tường thuật 2; QĐ 2147/2026 mục 5.2)."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Xpert MTB/RIF đờm: không phát hiện MTB. Soi AFB: âm (1 mẫu).",
+     "n": "Loại lao phần lớn, nhưng một mẫu chưa loại hẳn; bệnh viện làm mẫu thứ hai, cấy lao (QĐ 162/2024 mục 3.2, Sơ đồ 2)."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Đỉnh phải dải xơ, vôi hóa cũ; thùy trên và đáy phải thành phế quản đường ray, đám mờ hình ống (nút nhầy) và vài mực nước nhỏ. Không đông đặc thùy, không hang mới, không tràn dịch; bóng tim không to.",
+     "n": "So với bệnh sử: phù hợp giãn phế quản bội nhiễm (QĐ 4235/2012, bài Giãn phế quản mục 2.1.2); không thấy tổn thương viêm phổi thùy hay hang lao."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bạch cầu 14,2 G/L, đa nhân 84%, Hb 118 g/L",
+     "n": "Nhiễm khuẩn (QĐ 2147/2026 mục 3.1.2, 5.5.2.2).",
+     "bang": {
+      "wbc": 14.2,
+      "neu_pct": 84,
+      "neu": 11.93,
+      "lym_pct": 9,
+      "lym": 1.28,
+      "mono_pct": 6,
+      "mono": 0.85,
+      "eos_pct": 0.8,
+      "eos": 0.11,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 4.0,
+      "hgb": 118,
+      "hct": 0.36,
+      "mcv": 90,
+      "mch": 29.5,
+      "mchc": 328,
+      "rdw": 14.2,
+      "plt": 345
+     }
+    },
+    "crp": {
+     "v": "u",
+     "r": "112 mg/L",
+     "n": "Tăng rõ; mốc theo dõi đáp ứng (QĐ 2147/2026 mục 5.5.2.2).",
+     "bang": {
+      "crp": 112
+     }
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 8,9 mmol/L; creatinin 92 µmol/L; eGFR 54",
+     "n": "Clcr Cockcroft–Gault ≈ 27 ml/phút (81 tuổi, 40 kg): phải chỉnh liều kháng sinh (QĐ 2147/2026 mục 5.2, Phụ lục 1). Ure > 7 mmol/L: thêm 1 điểm CURB-65 (mục 3.2.1).",
+     "bang": {
+      "ure": 8.9,
+      "creat": 92,
+      "egfr": 54
+     }
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 134, K 3,9, Cl 100 mmol/L",
+     "n": "Theo dõi nước–điện giải (QĐ 4235/2012, bài VPMPCĐ mục 3.2.1).",
+     "bang": {
+      "na": 134,
+      "k": 3.9,
+      "cl": 100
+     }
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "7,2 mmol/L",
+     "n": "Loại hạ, tăng đường huyết ở người lơ mơ (nhận định thường quy; tài liệu đã tải không nêu).",
+     "bang": {
+      "glu": 7.2
+     }
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang nhanh 112 l/p, không ST chênh, QTc 430 ms.",
+     "n": "QTc nền nếu dùng fluoroquinolon hay macrolid (QĐ 2147/2026 mục 4.4); phát hiện tâm phế mạn (QĐ 708/2015 mục 3.2e)."
+    },
+    "ct_nguc": {
+     "v": "a",
+     "r": "Không chụp tại phòng khám; đã có CT 14 tháng trước.",
+     "n": "Bệnh xấu nhanh thì đánh giá lại hình ảnh, chức năng phổi, vi sinh (ERS 2025, câu hỏi tường thuật 3): CT làm ở bệnh viện khi ổn định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp giãn phế quản mức nặng, nghi Pseudomonas aeruginosa (cấy cũ), ho máu nhẹ, thiếu oxy máu, rối loạn tri giác",
+     "ok": 1,
+     "n": "Dấu hiệu đợt cấp nặng: thở nhanh, giảm SpO₂, ho máu, rối loạn nhận thức (ERS 2025, câu hỏi tường thuật 2). Không đáp ứng sau 48 giờ; kháng thuốc đang dùng theo cấy cũ. CURB-65 = 3 (lơ mơ, ure > 7, tuổi) (QĐ 2147/2026 mục 3.2.1; thang cho viêm phổi, chỉ tham khảo)."
+    },
+    {
+     "t": "Lao phổi tái phát",
+     "n": "Xpert âm, phim không hang mới; lui xuống thấp nhưng chưa loại hẳn từ một mẫu (QĐ 162/2024 mục 3.2)."
+    },
+    {
+     "t": "COPD",
+     "n": "CT cũ không khí phế thũng, không hút thuốc; còn phơi nhiễm khói bếp. Đánh giá bằng hô hấp ký khi ổn định (QĐ 2767/2023 mục 1.2.2); trong lúc này thở oxy có kiểm soát."
+    },
+    {
+     "t": "Viêm phổi cộng đồng chồng lên",
+     "n": "Sốt, CRP cao, nhưng phim không đông đặc thùy; điều trị kháng sinh đã phủ trực khuẩn mủ xanh."
+    },
+    {
+     "t": "Suy tim / quá tải dịch",
+     "n": "Không tĩnh mạch cổ nổi, không T3, phim tim không to; đã ngừng truyền."
+    },
+    {
+     "t": "Sảng do thiếu oxy và nhiễm khuẩn",
+     "ok": 1,
+     "n": "Đi kèm, xử trí nguyên nhân; không dùng thuốc an thần (AGS Beers 2023, Bảng 2 về benzodiazepin)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện bệnh viện huyện (khoa Nội/Hô hấp) bằng xe cấp cứu, gọi điện bàn giao",
+     "v": "c",
+     "n": "Đợt cấp nặng và không đáp ứng kháng sinh uống cần kháng sinh tĩnh mạch, nhập viện (ERS 2025, câu hỏi tường thuật 2; QĐ 2147/2026 mục 3.2.1: CURB-65 = 3 điều trị nội trú)."
+    },
+    {
+     "t": "Thở oxy gọng kính 1–2 l/phút, đích SpO₂ khoảng 90–92%, nằm đầu cao, theo dõi trên đường đi",
+     "v": "c",
+     "n": "Oxy khi thiếu oxy (QĐ 708 mục 4.1; QĐ 4235 bài Khó thở mục 2.2: SpO₂ < 90% cần hỗ trợ). COPD chưa loại: tránh oxy cao (QĐ 2767/2023 mục 3.4.3, điều trị nội trú đợt cấp COPD: oxy có kiểm soát đích 88–92%), đích 90–92% thỏa cả hai."
+    },
+    {
+     "t": "Tại bệnh viện: ceftazidim (hoặc beta-lactam chống Pseudomonas khác), đơn trị hoặc phối hợp ciprofloxacin/amikacin, chỉnh liều theo thận; 14 ngày hoặc tới 3 tuần",
+     "v": "c",
+     "n": "Phủ P. aeruginosa theo cấy cũ nhạy ceftazidim; ceftazidim 3–6 g/ngày chia 3 (QĐ 4235 mục 3.1; QĐ 708 mục 4.3.2c, e), Clcr 10–50: 2 g mỗi 12–24 giờ (QĐ 2147/2026 Phụ lục 1). Phối hợp khi nhiễm khuẩn nặng (QĐ 708 mục 4.3.1). 14 ngày (ERS 2025) hoặc tới 3 tuần với trực khuẩn mủ xanh (QĐ 708 mục 4.3.3)."
+    },
+    {
+     "t": "Lấy đờm (Gram, cấy, Xpert) và gửi kèm giấy ra viện cũ; ghi rõ cấy P. aeruginosa, đơn đã uống, giờ liều cuối",
+     "v": "c",
+     "n": "Đờm trước kháng sinh mới (ERS 2025, câu hỏi tường thuật 2). Thông tin vi sinh cũ là điểm quyết định; đưa lên đầu giấy chuyển."
+    },
+    {
+     "t": "Ho máu nhẹ: nghỉ, ăn lỏng, đếm lượng máu; không dùng thuốc giảm ho hay an thần",
+     "v": "c",
+     "n": "QĐ 4235 bài Giãn phế quản mục 3.5 (< 50 ml/ngày: nghỉ, ăn lỏng) nhưng thuốc ngủ, giảm ho chỉ khi không co thắt, suy hô hấp (bà SpO₂ 89%) và ho kéo dài mục 3.2 không dùng khi nhiễm trùng hô hấp dưới."
+    },
+    {
+     "t": "Nói chuyện chi phí và nguy cơ với bà, hỏi bảo hiểm y tế, để bà đồng ý; phân công rõ Hạnh đi cùng, Loan lo giấy tờ; không đổ lỗi",
+     "v": "c",
+     "n": "Tôn trọng quyền tự quyết và giải quyết lý do thật; mức hưởng bảo hiểm: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Chuyển thẳng bệnh viện tỉnh (có CT, soi phế quản) nếu huyện không đủ khả năng",
+     "v": "a",
+     "n": "Chuyển chuyên khoa giãn phế quản khi xấu nhanh (ERS 2025, câu hỏi tường thuật 3); ưu tiên nơi gần có oxy, kháng sinh tĩnh mạch trước."
+    },
+    {
+     "t": "Cho về, tiếp tục amoxicillin/clavulanat hoặc tăng liều",
+     "v": "w",
+     "n": "Không đáp ứng, cấy cũ kháng thuốc này (QĐ 2147/2026 mục 5.2, 5.5.2.2)."
+    },
+    {
+     "t": "Đổi sang ciprofloxacin uống tại nhà rồi hẹn lại",
+     "v": "w",
+     "n": "Cấy cũ nhạy nhưng bà đang thiếu oxy, lơ mơ, ho máu: cần nằm viện (ERS 2025, câu hỏi tường thuật 2); Clcr ≈ 27 phải chỉnh liều (QĐ 2147 Phụ lục 1; AGS Beers 2023)."
+    },
+    {
+     "t": "Thuốc ngủ hoặc an thần cho bà đỡ quấy, đỡ ho",
+     "v": "w",
+     "n": "AGS Beers 2023 Bảng 2: tránh benzodiazepin ở ≥ 65 tuổi; ức chế hô hấp ở người thiếu oxy (nhận định)."
+    },
+    {
+     "t": "Thở oxy lưu lượng cao không theo dõi",
+     "v": "w",
+     "n": "COPD chưa loại: nguy cơ tăng CO₂; chỉnh oxy theo SpO₂ (QĐ 2767/2023)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp giãn phế quản mức nặng, nghi do P. aeruginosa, thất bại amoxicillin/clavulanat",
+     "Ho máu mức độ nhẹ (< 50 ml/ngày) (QĐ 4235/2012 mục 2.1.1)",
+     "Suy hô hấp (SpO₂ 89%) và rối loạn tri giác cấp",
+     "Giãn phế quản thùy trên, dưới phải sau lao (CT cũ)",
+     "Lao tái phát ít khả năng (Xpert âm); COPD chưa đánh giá được"
+    ],
+    "phan_tich_chan_doan": [
+     "Mốc mở lại hồ sơ: lần đánh giá 48 giờ (QĐ 2147/2026 mục 5.2), đúng thuốc đúng liều mà sốt tăng, đờm xanh hơn, SpO₂ từ 95% xuống 89%, lơ mơ. Không chỉ 'đợi thuốc ngấm'.",
+     "Thứ tự rà: tuân thủ → biến chứng (viêm phổi, tràn dịch, ho máu) → chẩn đoán khác (lao, suy tim do dịch, thuyên tắc, sặc) → vi khuẩn kháng (QĐ 2147/2026 mục 5.5.2.2).",
+     "Đọc giấy cũ: cấy P. aeruginosa kháng amoxicillin/clavulanat – điểm gãy của chuỗi quyết định. Người bệnh giãn phế quản có nguy cơ P. aeruginosa, tiền sử từng nhiễm càng cao (QĐ 2147/2026, bảng yếu tố nguy cơ tác nhân).",
+     "Truy nguyên: (1) ở nhà gọi là 'ngộ độc nước' và truyền dịch, chậm đi khám; (2) giấy ra viện bị cất vì giận nhau; (3) không ai cấy đờm ở đợt trước; (4) lần khám đầu bà từ chối đờm. Không ai đơn lẻ 'có lỗi'."
+    ],
+    "phan_tich_xu_tri": [
+     "Nhập viện là việc đầu tiên; oxy có kiểm soát; kháng sinh chọn theo vi sinh cũ nhưng lấy đờm mới trước.",
+     "Liều phải chỉnh theo thận ở 81 tuổi, 40 kg; amikacin độc thận – nếu dùng phải theo dõi creatinin 2 lần/tuần (QĐ 708 mục 4.3.3).",
+     "Sau ổn định: chuyên khoa hô hấp, diệt trừ hoặc điều trị nhiễm P. aeruginosa, dẫn lưu đờm, tiêm cúm hằng năm (QĐ 4235 mục 4), hô hấp ký."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftazidim",
+      "ham_luong": "Lọ 1 g hoặc 2 g (thuốc bệnh viện)",
+      "lieu": "2 g mỗi 12–24 giờ khi Clcr 10–50 (QĐ 2147/2026 Phụ lục 1); khi thận bình thường 3–6 g/ngày chia 3 (QĐ 4235 mục 3.1; QĐ 708 mục 4.3.2c)",
+      "duong": "Tiêm/truyền tĩnh mạch",
+      "thoi_diem": "Liều đầu ngay khi nhập viện, sau lấy đờm (trong 4 giờ, QĐ 2147 mục 5.2)",
+      "so_ngay": "14 ngày (ERS 2025) hoặc tới 3 tuần (QĐ 708 mục 4.3.3), theo đáp ứng",
+      "ghi_chu": "Chỉ dùng tại bệnh viện; đổi theo kháng sinh đồ mới. Phối hợp thêm ciprofloxacin hoặc amikacin (QĐ 4235 mục 3.1; QĐ 708 mục 4.3.1–4.3.2) do bác sĩ bệnh viện cân nhắc; Xpert âm một mẫu thì thận trọng với quinolon (QĐ 162/2024, Sơ đồ 1)."
+     },
+     {
+      "thuoc": "Ciprofloxacin (phương án phối hợp/đổi uống)",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "Uống 250–500 mg mỗi 12 giờ khi Clcr 10–50 (QĐ 2147 Phụ lục 1); liều thận bình thường: 1 g/ngày chia 2 (QĐ 4235 mục 3.1) hoặc 750 mg mỗi 12 giờ (QĐ 2147 Bảng 4.4)",
+      "duong": "Uống",
+      "thoi_diem": "Khi ổn định, theo bác sĩ bệnh viện",
+      "so_ngay": "Trong đợt kháng sinh",
+      "ghi_chu": "Liều thấp theo thận thận trọng hơn; Clcr < 30 ml/phút phải giảm liều ciprofloxacin (AGS Beers 2023, Bảng 6; QĐ 2147/2026 Phụ lục 1)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 0,5 g",
+      "lieu": "1 viên khi sốt > 38,5 °C, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Khi còn sốt",
+      "ghi_chu": "QĐ 4235/2012 bài VPMPCĐ mục 3.2.2. Hôm nay 38,4 °C: theo dõi."
+     }
+    ],
+    "dan_do": [
+     "Mang đủ giấy ra viện cũ, vỉ thuốc, bảo hiểm y tế; chị Hạnh đi cùng bà, chị Loan lo giấy tờ.",
+     "Trên đường: ngồi/nằm đầu cao, giữ oxy, báo ngay nếu khó thở hơn, ho máu nhiều hơn hay không đánh thức được.",
+     "Sau ra viện: tái khám hô hấp, cấy đờm khi ho đờm tăng trước khi uống kháng sinh, dẫn lưu đờm hằng ngày, tiêm cúm hằng năm.",
+     "Giấy tờ y tế của bà để một chỗ cả nhà biết, không giấu vì giận."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Nhạn nhập viện huyện, được thở oxy, ceftazidim chỉnh liều theo thận. Cấy đờm mới mọc P. aeruginosa vẫn nhạy ceftazidim. Ngày 4 bà tỉnh táo, ho máu hết; ngày 7 cai oxy; dùng đủ 14 ngày. Bà ra viện sau 15 ngày, yếu hơn trước và sụt 2 kg, phải tập vận động lại. Đây là biến chứng do bỏ sót: kết quả cấy P. aeruginosa 14 tháng trước không đến tay người điều trị nên đơn đầu không phủ được; thêm thời gian truyền dịch ở nhà và từ chối đờm. Đơn đầu hợp lý với dữ kiện lúc đó; hẹn 48 giờ và đòi giấy cũ là thứ giữ bà khỏi nặng hơn. Loan và Hạnh thống nhất để một cuốn sổ bệnh cho má.",
+ "nhieu": [
+  "Câu chuyện 'uống nước bể – ngộ độc' có thời điểm và tiêu chảy thật, kéo mọi người sang tiêu hóa trong khi vấn đề ở phổi.",
+  "Ho đờm hơn 20 năm bị coi là 'ho người già' nên không ai kể.",
+  "Truyền dịch tại nhà làm cả nhà tưởng đã 'chữa rồi', chậm đi khám.",
+  "Hai người nhà tranh nhau kể và đổ lỗi, che mất việc hỏi giấy tờ cũ."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi: mệt, ăn kém, ngủ nhiều có thể là biểu hiện của nhiễm khuẩn; đừng dừng ở lời kể của người nhà.",
+  "Từ chối xét nghiệm: giải thích, ghi hồ sơ, đặt phương án B và mốc đánh giá lại; hỏi lý do (tiền, con cái cãi nhau) rồi giải quyết.",
+  "Mở lại chẩn đoán: không đáp ứng sau 48–72 giờ thì xem lại tuân thủ, biến chứng, chẩn đoán khác và vi khuẩn kháng (QĐ 2147/2026 mục 5.2, 5.5.2.2).",
+  "Giãn phế quản: kết quả cấy đờm cũ quyết định kháng sinh; luôn xin giấy ra viện, lưu chỗ dễ lấy (ERS 2025, câu hỏi tường thuật 2)."
+ ],
+ "diem_nho": [
+  "Đợt cấp: ho, đờm, mủ, khó thở, mệt, ho máu nặng hơn dao động hằng ngày và đòi đổi xử trí (ERS 2025).",
+  "Đờm lấy trước kháng sinh và lấy lại khi không đáp ứng.",
+  "Đợt kháng sinh chuẩn 14 ngày (ERS 2025) hoặc 10 ngày–2 tuần, tới 3 tuần khi Pseudomonas (QĐ 708/2015 mục 4.3.3).",
+  "Tiền sử lao + chưa loại lao: tránh fluoroquinolon (QĐ 162/2024, Sơ đồ 1)."
+ ],
+ "nguon": [
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012 – Bệnh hô hấp – bài Giãn phế quản mục 2.1.1, 2.1.2, 2.2, 3.1, 3.2, 3.5, 4; bài VPMPCĐ mục 3.2.1, 3.2.2; bài Viêm phổi bệnh viện mục 3.4; bài Khó thở mục 2.2; bài Ho kéo dài mục 3.2",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Giãn phế quản mục 3.2e, 4.1, 4.3.1–4.3.3; bài Viêm phế quản cấp mục 4.3",
+  "TL-0142 · ERS 2025 – Management of adult bronchiectasis – Bảng 1 khuyến cáo 2; câu hỏi tường thuật 2, 3",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 – mục 3.1.2, 3.2.1, 3.4.4, 4.4, 5.2, 5.5.2.2, Bảng 4.4, Phụ lục 1",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Bệnh lao – mục 3.2, Sơ đồ 1, 2",
+  "TL-0125 · QĐ 2767/QĐ-BYT 2023 – COPD – mục 1.2.2, đích SpO₂ đợt cấp",
+  "TL-0022 · AGS Beers 2023 – Bảng 2 (benzodiazepin), phần chỉnh liều theo thận (ciprofloxacin)",
+  "Không có trong tài liệu đã tải: liều uống amoxicillin/clavulanat riêng cho giãn phế quản; thủ tục ghi nhận từ chối xét nghiệm; mức hưởng bảo hiểm y tế; hướng dẫn riêng về truyền dịch tại nhà ở người cao tuổi"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-22 (viết: Sonnet 5.6): bản 1. Lượt 1 cho về hẹn 48 giờ; lượt 2 nhập viện (P. aeruginosa kháng amoxicillin/clavulanat, biết qua giấy cũ). Cặp tương phản P-0088 vai A với HH-1468 (viêm phổi hít). Tài liệu đã đọc: TL-0131 bài Giãn phế quản; TL-0015 chương Giãn phế quản; TL-0142 Bảng 1, câu hỏi tường thuật 1–3; TL-0121 mục 3.2.1, 3.4.4, 5.2, 5.5.2, Bảng 4.4, Phụ lục 1; TL-0123 mục 3.2, Sơ đồ 1, 2; TL-0125 mục 1.2.2. Chỗ thiếu tài liệu: xem mục cuối nguon.",
+  "Số liệu phụ do người viết dựng (không phải số liệu tài liệu): công thức máu, creatinin, CRP, kháng sinh đồ, giấy ra viện, lượng máu ho. Đã áp dụng mục sổ mâu thuẫn HH-0916, HH-1413, HH-0842 mục 5, HH-1409, HH-1398. Không có mục mới. Không có ảnh da."
+ ]
+}

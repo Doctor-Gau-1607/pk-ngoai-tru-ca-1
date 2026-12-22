@@ -1,0 +1,930 @@
+{
+ "ma_ca": "HH-0838",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – 22/12/2026",
+ "benh": "HH_viem_phoi_cong_dong",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phổi cộng đồng",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "Thuyên tắc phổi"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Giấu triệu chứng thật vì ngại ngùng"
+ },
+ "benh_nhan": {
+  "ten": "Phan Nhật Khang",
+  "tuoi": 12,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 7",
+  "can_nang": 36,
+  "chieu_cao": 148,
+  "xung_ho": "Bác sĩ gọi em là 'em' hoặc 'con', gọi mẹ là 'chị'. Khang xưng 'con', gọi 'bác sĩ'. Mẹ xưng 'tôi', gọi con là 'thằng Khang' hoặc 'thằng nhỏ'.",
+  "tinh_cach": "Khang ít nói, hay cúi mặt, gật hoặc lắc, liếc mẹ trước khi trả lời; ngại làm mẹ giận, sợ bị chích, sợ bạn chê. Mẹ (chị Lụa, 37 tuổi, bán đồ ăn sáng ngoài chợ, đi từ 4 giờ sáng) nói nhanh, sốt ruột, thương con nhưng hay la.",
+  "kieu_nhieu": "Kể lể lộn xộn: mẹ kể nhảy cóc ngày tháng, sửa đi sửa lại, chen chuyện đá banh, ăn kem, bà ngoại ho, cậu Tư, lịch kiểm tra; gộp nhiều việc trong một câu, trả lời lạc đề, nói chen khi bác sĩ hỏi con. Được dẫn dắt từng mốc ngày và tóm ý cho xác nhận thì kể được gọn. Chuyện đờm máu, thuốc lá điện tử và không nuốt được thuốc chỉ Khang nói khi được hỏi riêng, không trách.",
+  "nguoi_nha": "Mẹ đi cùng, trả lời thay hầu hết câu hỏi chung (nguoi_noi = nguoi_nha); biết lịch sốt, thuốc đã cho, bệnh cũ của con. Lúc đầu mẹ KHÔNG biết đờm có máu và chuyện vape (biết sau khi bác sĩ cùng em nói ở lượt 1), và không biết chuyện con bỏ thuốc. Khi bác sĩ mời mẹ ra ngoài thì Khang tự trả lời.",
+  "ten_nguoi_nha": "Chị Lụa (mẹ)",
+  "ngoai_hinh": {
+   "da": "#d3a27a",
+   "toc": "#16110e",
+   "kieuToc": "ngan",
+   "ao": "#e8ecef",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d9a884",
+    "toc": "#241a14",
+    "kieuToc": "bui",
+    "ao": "#7f8f5a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Con sốt, ho mấy ngày, kêu đau bụng bên phải khi ho; mẹ sợ con không kịp đi kiểm tra",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, CRP, sinh hóa nền, tổng phân tích nước tiểu) và đo SpO₂. Không có X-quang, siêu âm, CT, nội soi; không làm vi sinh, Xpert, Mycoplasma, D-dimer. Trung tâm Y tế huyện cách 8 km có X-quang và khoa Nhi."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Em Phan Nhật Khang, 12 tuổi, nam, học sinh lớp 7, mẹ đưa đến vì sốt, ho và đau bụng bên phải khi ho. Sinh hiệu: nhiệt độ 39,2 °C, mạch 118 l/p, huyết áp 116/74 mmHg, nhịp thở 32 l/p, SpO₂ 96% khí trời, cân nặng 36 kg, cao 148 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Khang uống được, tỉnh, không rút lõm, SpO₂ 96%: chưa phải viêm phổi nặng nên điều trị tại nhà được (QĐ 101/2014 mục V.2, VII.1). Nằm viện khi chưa cần làm em nghỉ học lâu hơn, mẹ phải bỏ buổi chợ, tốn thêm chi phí, và dễ bị chích kháng sinh không cần thiết.",
+    "chuyen_tuyen": "Chuyển hẳn lên tuyến huyện ngay hôm nay làm chậm liều kháng sinh đầu và mẹ con có thể ngại đi rồi về mua thuốc lẻ. Với viêm phổi không nặng, việc cần là uống thuốc đúng ngay và hẹn khám lại sớm (QĐ 101/2014 mục VII.1; QĐ 708/2015 Phụ lục 1 khuyến cáo 5.3); chụp phim, nếu muốn, chỉ cần gửi đi chụp rồi về.",
+    "cap_cuu": "Gọi xe cấp cứu cho một em tỉnh táo, môi hồng, SpO₂ 96% là quá mức: tiêu chuẩn nặng là không uống được, rối loạn tri giác, co giật, thở rên, rút lõm rất nặng, tím hoặc SpO₂ < 90% (QĐ 101/2014 mục V.2). Em hoảng sợ, càng giấu chuyện đờm máu và thuốc lá điện tử."
+   },
+   "loi_mo": "Bác sĩ ơi, thằng nhỏ nhà tôi nóng, mà nói nóng là từ thứ Bảy, à đâu, thứ Sáu đá banh về nó đã than mỏi giò, hôm sau ăn đám cưới, ăn cây kem, rồi ho, hôm Chủ nhật kêu đau hông, à không, đau bụng. Bà ngoại nó cũng ho quài, bà uống thuốc huyết áp bị ho, tôi sợ nó bị vậy, mà tối qua nó đau dữ hơn, tuần sau nó kiểm tra nữa chứ...",
+   "sinh_hieu": {
+    "mach": 118,
+    "ha": "116/74",
+    "nhiet": "39,2",
+    "nhip_tho": 32,
+    "spo2": 96,
+    "canh_bao": [
+     "nhiet",
+     "nhip_tho",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ kể lộn xộn: con nóng, ho mấy ngày, kêu đau bụng bên phải mỗi khi ho (tối qua đau nhiều); nhân tiện kể chuyện đá banh, ăn kem, bà ngoại ho, lịch kiểm tra.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: sốt, ho, đau bụng khi ho"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Xếp lại theo ngày (hôm nay ngày 4, thứ Ba): ngày 1 (thứ Bảy) mệt, nhức đầu, chiều sốt cao đột ngột; ngày 2 ho khan, đau bên phải khi ho; ngày 3 ho đờm vàng đặc; hôm nay vẫn sốt, ho nhiều, mệt. Trước đó không sổ mũi, không đau họng. Không rõ yếu tố khởi phát (không mắc mưa, không sặc).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát cấp, diễn tiến theo ngày",
+     "dieu_kien_lo": "Khi bác sĩ tóm ý hoặc hỏi lần lượt 'ngày đầu thế nào, ngày sau thế nào' thì mẹ mới xếp lại được."
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sốt 39–39,5 °C (mẹ kẹp nách), chiều tối thứ Bảy rét run đắp mền. Uống thuốc hạ sốt thì xuống 38 rồi lên lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt cao, rét run"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đau nhói ngực phải phía dưới lan xuống hạ sườn phải khi ho và hít sâu; không đau khi đi tiêu, không nôn, đi tiêu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau kiểu màng phổi, tưởng đau bụng",
+     "dieu_kien_lo": "Hỏi Khang chỉ tay chỗ đau, đau lúc nào."
+    },
+    {
+     "id": "tho_an",
+     "noi_dung": "Leo cầu thang lên gác thì thở mệt; nằm được, ngủ được. Ăn ít, vẫn uống được nước, tiểu bình thường, tỉnh, không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "dom_mau",
+     "noi_dung": "Từ chiều hôm qua khạc đờm màu gỉ sắt, hai lần có sợi máu đỏ. Em khạc vào bồn cầu rồi xả, không cho mẹ biết vì sợ bác sĩ hỏi ra chuyện hút thuốc lá điện tử rồi mẹ biết, sợ bị la và sợ bị ung thư.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Đờm gỉ sắt lẫn sợi máu",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi riêng em (mẹ ra ngoài), hỏi thẳng màu đờm, có máu không, giọng không trách. Trước mặt mẹ em lắc đầu."
+    },
+    {
+     "id": "thuoc_la",
+     "noi_dung": "Khoảng 2 tháng nay hút thuốc lá điện tử của mấy anh lớp 9 sau giờ học, gần như ngày nào cũng vài hơi, dùng chung một cây; lần cuối chiều thứ Sáu. Không biết trong tinh dầu có gì. Không hút thuốc lá điếu.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Hút thuốc lá điện tử, dùng chung",
+     "dieu_kien_lo": "Hỏi riêng, cam đoan không mắng, hỏi 'nhiều bạn tuổi con có thử, con thì sao'. Hỏi trước mặt mẹ em nói 'không'."
+    },
+    {
+     "id": "tien_can",
+     "noi_dung": "Lúc nhỏ trào ngược bàng quang – niệu quản, nhiễm trùng tiểu nhiều lần, còn sẹo thận trái (đã hết trào ngược). Năm ngoái Nhi tỉnh chẩn đoán tăng huyết áp do sẹo thận, uống amlodipin 5 mg mỗi sáng, 3 tháng tái khám; lần cuối đo 112/70, creatinin bình thường. Không hen, không dị ứng thuốc. Tiêm đủ lịch mở rộng, chưa tiêm phế cầu, năm nay chưa tiêm cúm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sẹo thận, tăng huyết áp đang dùng amlodipin"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Đã uống: paracetamol 500 mg 3 lần/ngày; tối qua mẹ cho thêm 1 viên đau lưng của ba (vỉ ghi ibuprofen 400 mg). Amlodipin vẫn uống đều mỗi sáng. Không uống kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã dùng ibuprofen; chưa dùng kháng sinh",
+     "dieu_kien_lo": "Hỏi 'đã cho uống những gì, kể cả thuốc của người khác trong nhà'."
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Cậu Tư (em mẹ) điều trị lao phổi cách đây 8 năm, uống đủ, ở Đắk Lắk, Tết có về chơi vài ngày, khỏe, không ho. Trong nhà không ai ho kéo dài trừ bà ngoại (ho khan do thuốc). Khang không sụt cân, không ra mồ hôi đêm trước đợt này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không tiếp xúc nguồn lây trong 12 tháng"
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "Đau mỏi hai bắp chân sau đá banh chiều thứ Sáu, Chủ nhật hết; chân không sưng. Không nằm bất động, không phẫu thuật, không bó bột, chưa từng bị cục máu đông, gia đình không ai bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không yếu tố nguy cơ huyết khối"
+    },
+    {
+     "id": "nuot",
+     "noi_dung": "Hỏi có uống được thuốc viên không, Khang nói 'Dạ được', mẹ nói 'nó lớn rồi, viên gì cũng uống'.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ba_ngoai",
+     "noi_dung": "Bà ngoại uống enalapril bị ho khan mấy tháng nay; mẹ sợ thuốc huyết áp của Khang cũng gây ho (Khang uống amlodipin, không phải thuốc của bà).",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "linh_tinh",
+     "noi_dung": "Mẹ kể thêm: ăn kem ở đám cưới, thức khuya chơi điện thoại, tuần sau kiểm tra giữa kỳ, muốn bác sĩ cho thuốc 'mạnh' cho mau khỏi.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mệt, má đỏ, môi khô; mép trái có chùm mụn nước nhỏ đang đóng vảy (gợi ý phế cầu: QĐ 4235/2012 và QĐ 708/2015, bài Viêm phổi cộng đồng). Môi hồng, không tím, không phù. BMI 16,4.",
+     "k": 1,
+     "hien": "Tỉnh, mệt, má đỏ, môi khô, mép trái có vảy nhỏ; môi hồng."
+    },
+    "phoi": {
+     "a": "Nhịp thở 32 l/p, không rút lõm lồng ngực, không phập phồng cánh mũi. Đáy phổi phải (phía sau): rung thanh tăng, gõ hơi đục, tiếng thở phế quản và ran nổ nhỏ hạt (hội chứng đông đặc); không tiếng cọ màng phổi. Phổi trái bình thường.",
+     "k": 1,
+     "hien": "Nhịp thở 32 l/p, không rút lõm lồng ngực. Rung thanh đáy phải tăng, gõ hơi đục so với bên trái.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt ở đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi phải, cạnh cột sống",
+       "id": "AT-PHOI-PQ-01",
+       "chu": "Tiếng thở phế quản ở đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 118 l/p, T1 T2 rõ, không âm thổi, không cọ màng tim.",
+     "k": 0,
+     "hien": "Tim đều, tần số 118 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không đề kháng, không phản ứng dội, điểm McBurney không đau; ho thì tức hạ sườn phải nhưng ấn không đau tăng. Gan lách không to.",
+     "k": 1,
+     "hien": "Bụng mềm; không điểm đau rõ khi ấn."
+    },
+    "chi_duoi": {
+     "a": "Không phù, hai bắp chân mềm, không đau, không nóng đỏ, chu vi bằng nhau.",
+     "k": 1,
+     "hien": "Không phù, bắp chân mềm, không đau."
+    },
+    "hong_tai_mui": {
+     "a": "Họng hơi đỏ, amidan không to, không giả mạc; màng nhĩ hai bên bình thường.",
+     "k": 0,
+     "hien": "Họng hơi đỏ; màng nhĩ bình thường."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "BC 18,6 G/L · Neutrophil 84% · Hb 128 g/L · TC 305 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 18.6,
+      "neu_pct": 84.0,
+      "neu": 15.62,
+      "lym_pct": 9.0,
+      "lym": 1.67,
+      "mono_pct": 6.5,
+      "mono": 1.21,
+      "eos_pct": 0.3,
+      "eos": 0.06,
+      "baso_pct": 0.2,
+      "baso": 0.04,
+      "rbc": 4.6,
+      "hgb": 128,
+      "hct": 0.38,
+      "mcv": 82.6,
+      "mch": 27.8,
+      "mchc": 337,
+      "rdw": 13.0,
+      "plt": 305
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; khoảng cho trẻ 12 tuổi: không có trong tài liệu đã tải.",
+     "n": "Bạch cầu tăng, neutrophil ưu thế ủng hộ vi khuẩn (QĐ 101/2014 mục VI.2; QĐ 3312, Viêm phổi do vi khuẩn mục 2.2). QĐ 708/2015 khuyến cáo 5.5 thì cho rằng không dùng để phân biệt vi khuẩn – virus và không cần thường quy: không dựa riêng vào số này."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 128 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 128
+     },
+     "n": "Làm cũng được để có mốc so sánh. QĐ 708/2015 khuyến cáo 5.5: CRP không có ích trong viêm phổi không biến chứng. Ngưỡng CRP ở trẻ em: không có trong tài liệu đã tải."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,5 mmol/L · Creatinin 52 µmol/L",
+     "bang": {
+      "ure": 4.5,
+      "creat": 52
+     },
+     "ghi_chu_mau": "Trẻ em: khoảng tham chiếu creatinin theo tuổi không có trong tài liệu đã tải; so với lần tái khám Nhi tỉnh (bình thường).",
+     "n": "Trẻ có sẹo thận, tăng huyết áp: nên biết chức năng thận trước khi kê kháng sinh liều cao (liều trong WHO AWaRe 2022 Bảng 12.5 dành cho chức năng thận bình thường) và vì em vừa uống ibuprofen."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Protein âm tính · Hồng cầu âm tính · Bạch cầu âm tính · Nitrit âm tính",
+     "n": "Không cần cho viêm phổi; chấp nhận vì sẵn sẹo thận."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 136 · K 3,9 · Cl 100 mmol/L",
+     "n": "Không bắt buộc khi trẻ uống được."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Đám mờ đồng nhất thùy dưới phổi phải, có hình khí phế quản đồ; góc sườn hoành còn nhọn; hạch rốn phổi không to; bóng tim bình thường.",
+     "ab": 1,
+     "n": "Phòng khám không có X-quang (gửi Trung tâm Y tế huyện nếu cần). Trẻ viêm phổi không cần nhập viện thì không cần chụp thường quy (QĐ 708/2015 khuyến cáo 5.2; WHO AWaRe 2022 chương 12). Riêng người hút thuốc lá điện tử có đau ngực, CDC khuyên cân nhắc chụp (MMWR 2019;68:1081)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Đông đặc thùy dưới phải có hình khí phế quản đồ; không tràn dịch.",
+     "ab": 1,
+     "n": "Phòng khám không có siêu âm; chưa có dấu hiệu tràn dịch nên không cần gửi đi."
+    },
+    "mycoplasma": {
+     "v": "a",
+     "r": "Phòng khám không làm được xét nghiệm Mycoplasma.",
+     "n": "Chỉ làm khi nghi vi khuẩn không điển hình (QĐ 708/2015 khuyến cáo 5.4); bệnh cảnh này nghiêng về phế cầu."
+    },
+    "xpert": {
+     "v": "n",
+     "r": "Phòng khám không làm được Xpert.",
+     "n": "Bệnh 4 ngày, không tiếp xúc nguồn lây trong 12 tháng: chưa thuộc người nghi lao (QĐ 162/2024 mục 1, Bảng 1)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "Phòng khám không làm D-dimer.",
+     "n": "Không có cơ sở nghĩ thuyên tắc phổi; nhiễm trùng làm D-dimer khó diễn giải. Ngưỡng D-dimer cho trẻ em: không có trong tài liệu đã tải."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng thùy dưới phải, chưa nặng, nghĩ nhiều do phế cầu, ở trẻ 12 tuổi tăng huyết áp do sẹo thận đang dùng amlodipin, có hút thuốc lá điện tử",
+     "ok": 1,
+     "n": "Sốt, ho, thở 32 l/p (trẻ > 5 tuổi ≥ 30) và hội chứng đông đặc đáy phải đủ chẩn đoán lâm sàng (QĐ 101/2014 mục V.1; QĐ 3312/2015, Viêm phổi do vi khuẩn mục 1). Không nặng: uống được, tỉnh, không rút lõm, SpO₂ 96% (QĐ 101 mục V.2). Sốt đột ngột, rét run, đau ngực, đờm gỉ sắt, mụn mép gợi ý phế cầu (QĐ 708/2015, Viêm phổi cộng đồng; QĐ 4235/2012 mục 2.1.1 – hai bài này viết cho người lớn)."
+    },
+    {
+     "t": "Viêm phế quản cấp / cảm cúm",
+     "n": "Không giải thích được thở nhanh, rung thanh tăng, tiếng thở phế quản và ran nổ khu trú."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Bệnh cấp 4 ngày, cậu mắc lao 8 năm trước đã điều trị đủ, không tiếp xúc nguồn lây trong 12 tháng gần đây. Đờm máu trong bối cảnh cấp được giải thích bằng viêm phổi; nếu ho quá 2 tuần hoặc viêm phổi không đáp ứng kháng sinh 2 tuần thì phải tìm lao (QĐ 162/2024, Bảng 1 trẻ em)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Rất ít nghĩ: ở trẻ em thường kèm huyết khối tĩnh mạch sâu, hiếm khi vô cớ, hay gặp ở bệnh mạn nặng hoặc có catheter trung tâm (ESC 2019 mục 3.2); chân không sưng đau, không bất động, có bệnh cảnh nhiễm trùng giải thích đủ. PERC dành cho người lớn không loại được (mạch ≥ 100, ho ra máu) và chưa kiểm định ở trẻ."
+    },
+    {
+     "t": "Tổn thương phổi do thuốc lá điện tử (EVALI)",
+     "n": "Phải nghĩ tới vì hút trong 3 tháng gần đây, nhưng là chẩn đoán loại trừ, cần hình ảnh phổi và đã loại nhiễm trùng (CDC, MMWR 2019;68:1081). Lâm sàng hiện khớp viêm phổi vi khuẩn khu trú."
+    },
+    {
+     "t": "Viêm phổi có tràn dịch màng phổi",
+     "n": "Tràn dịch cho gõ đục kèm rung thanh và tiếng thở giảm (QĐ 101/2014 mục VII.3.1a); em rung thanh tăng, tiếng thở phế quản."
+    },
+    {
+     "t": "Viêm ruột thừa",
+     "n": "Đau hạ sườn phải theo nhịp ho, bụng mềm, không phản ứng: đau lan từ đáy phổi."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng sinh uống tại nhà, dùng ngay: amoxicillin (1,5 g × 2 lần/ngày theo cân, hoặc 500 mg × 3 lần/ngày theo NICE) HOẶC macrolid là azithromycin 10 mg/kg/ngày",
+     "v": "c",
+     "n": "Mọi trẻ chẩn đoán viêm phổi đều cần kháng sinh (QĐ 708/2015 khuyến cáo 5.6). Hai cách: trẻ > 5 tuổi đầu tay macrolid (QĐ 101/2014 mục VII.1.1b; QĐ 3312 mục 4.1.2); amoxicillin đầu tay (WHO AWaRe 2022 Bảng 12.5; NICE NG250 2025 Bảng 2; QĐ 708 khuyến cáo 5.7). Khác nhau do Bộ Y tế nhấn Mycoplasma ở tuổi đi học, còn WHO/NICE nhắm phế cầu. Liều amoxicillin khác nhau: 80–90 mg/kg/ngày (AWaRe) hoặc 500 mg × 3 (NICE, 12–17 tuổi, được dùng cao hơn); NICE thấp hơn."
+    },
+    {
+     "t": "Hỏi em uống được viên hay cần gói, hỗn dịch; giao một người lớn đưa từng liều, đủ liệu trình (5 ngày, hoặc 3 ngày theo WHO AWaRe)",
+     "v": "c",
+     "n": "Thuốc kê đúng mà không vào người thì vô ích. Thời gian ít nhất 5 ngày (QĐ 708/2015 khuyến cáo 5.10; NICE NG250 Bảng 2, 12–17 tuổi) hoặc 3 ngày cho trẻ không rút lõm, nơi ít HIV (WHO AWaRe 2022 Bảng 12.5): khác nhau vì WHO dựa trên thử nghiệm mới hơn."
+    },
+    {
+     "t": "Hạ sốt, giảm đau bằng paracetamol 10–15 mg/kg/lần (500 mg), cách ≥ 6 giờ; ngưng ibuprofen của ba, không dùng thuốc co mạch mũi",
+     "v": "c",
+     "n": "Paracetamol khi sốt từ 38,5 °C (QĐ 101/2014 mục VII.2.3a) hoặc từ 39 °C gây khó chịu (WHO Pocket book 2013 mục 4.2.1); tối đa 60 mg/kg/ngày (QĐ 3312, Co giật do sốt mục 4.1). NSAID và thuốc co mạch mũi làm tăng huyết áp, rõ hơn ở người đã tăng huyết áp (ESH 2023 Bảng 20)."
+    },
+    {
+     "t": "Giữ amlodipin 5 mg mỗi sáng, đo lại huyết áp khi tái khám",
+     "v": "c",
+     "n": "Huyết áp 116/74 lúc sốt không phải lý do đổi thuốc. Trẻ < 16 tuổi đánh giá theo bách phân vị (ESH 2023 mục 15.1.2); bảng bách phân vị không có trong tài liệu đã tải. Thuốc hạ áp cần hỏi khi ho là nhóm ức chế men chuyển như của bà ngoại (QĐ 4235/2012, Ho kéo dài mục 2.3); em dùng amlodipin, thuộc nhóm khác."
+    },
+    {
+     "t": "Nói riêng với Khang, khuyên ngừng hẳn thuốc lá điện tử, thỏa thuận cùng nói với mẹ",
+     "v": "c",
+     "n": "CDC: hỏi kín đáo, không phán xét; khuyên ngừng và tư vấn hành vi; dùng lại có thể làm chậm hồi phục, tái phát triệu chứng (MMWR 2019;68:1081). Thuốc lá điện tử bị cấm sử dụng ở Việt Nam từ 2025 (Nghị quyết 173/2024/QH15). Trẻ 12 tuổi: người giám hộ cần biết để giữ an toàn, nên chuẩn bị cho em trước."
+    },
+    {
+     "t": "Dặn chăm sóc và dấu hiệu quay lại ngay: không uống được, lơ mơ, co giật, thở rên, rút lõm, tím, khạc máu nhiều; cho uống đủ nước, ăn chia nhỏ, nghỉ học đến khi hết sốt",
+     "v": "c",
+     "n": "QĐ 101/2014 mục V.2, VII.1; QĐ 3312 mục 4.1. Số ngày nghỉ học cụ thể: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn khám lại sau 2–3 ngày, sớm hơn nếu nặng",
+     "v": "c",
+     "n": "2 ngày (QĐ 708/2015 khuyến cáo 5.3), 3 ngày (QĐ 101/2014 mục VII.1.2); người nghi tổn thương phổi do thuốc lá điện tử điều trị ngoại trú nên gặp lại sau 24–48 giờ (MMWR 2019;68:1081). Ghi cả hai mốc; hẹn sớm thì thận trọng hơn."
+    },
+    {
+     "t": "Gửi chụp X-quang ngực ở Trung tâm Y tế huyện rồi về",
+     "v": "a",
+     "n": "Không thường quy (QĐ 708 khuyến cáo 5.2); CDC khuyên cân nhắc ở người vape có đau ngực. Cả hai đều chấp nhận."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển khoa Nhi huyện theo dõi",
+     "v": "a",
+     "n": "QĐ 708 khuyến cáo 5.3 nêu nhập viện khi có bệnh mạn kèm, nhưng câu này nằm dưới mục trẻ nhiều biểu hiện nặng; NICE NG250 mục 1.2.6 chỉ 'cân nhắc'. Sẹo thận, huyết áp ổn, chức năng thận bình thường: điều trị tại nhà được."
+    },
+    {
+     "t": "Phối hợp amoxicillin và azithromycin ngay từ đầu",
+     "v": "a",
+     "n": "QĐ 708 khuyến cáo 5.7 cho thêm macrolid khi không đáp ứng, nghi không điển hình hoặc rất nặng; chưa cần ở ngày đầu."
+    },
+    {
+     "t": "Kê clarithromycin hoặc erythromycin mà không rà tương tác với amlodipin",
+     "v": "w",
+     "n": "Macrolid này làm tăng tác dụng hạ áp; với amlodipin phải thận trọng (QĐ 4815/2020 Phụ lục 3, mục 11). Nếu chọn macrolid nên dùng azithromycin (phụ lục này khuyên thay bằng azithromycin ở nhiều cặp tương tác khác)."
+    },
+    {
+     "t": "Kê cephalosporin uống (cefixim, cefuroxim) thay amoxicillin làm đầu tay",
+     "v": "w",
+     "n": "Không cho kết quả tốt hơn amoxicillin ở viêm phổi ngoại trú mà độc tính, chọn lọc kháng thuốc cao hơn (WHO AWaRe 2022 chương 12)."
+    },
+    {
+     "t": "Chích ceftriaxon tại phòng khám cho mau hết sốt",
+     "v": "w",
+     "n": "Kháng sinh tiêm dành cho biến chứng, nhiễm khuẩn huyết, không uống được (QĐ 708/2015 khuyến cáo 5.8); viêm phổi không nặng dùng thuốc uống (QĐ 101 mục VII.1.1)."
+    },
+    {
+     "t": "Cho tiếp tục ibuprofen xen kẽ paracetamol",
+     "v": "w",
+     "n": "Tăng huyết áp và sẹo thận (ESH 2023 Bảng 20)."
+    },
+    {
+     "t": "Coi là cảm cúm, viêm phế quản: cho thuốc ho, hạ sốt, không kháng sinh",
+     "v": "h",
+     "n": "Bỏ sót viêm phổi vi khuẩn đang có đông đặc; trái QĐ 101 mục VII.1.1 và QĐ 708 khuyến cáo 5.6."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng",
+     "Vị trí: thùy dưới phổi phải",
+     "Mức độ: chưa nặng",
+     "Căn nguyên nghĩ nhiều: phế cầu (chưa xác định vi sinh)",
+     "Bệnh nền: tăng huyết áp do sẹo thận trái, đang dùng amlodipin",
+     "Yếu tố đi kèm: hút thuốc lá điện tử"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: mẹ kể nhảy cóc, chen chuyện đá banh, kem, bà ngoại. Hãy dừng nhẹ nhàng, xếp theo ngày, tóm lại từng ý cho mẹ xác nhận, rồi mới hỏi tiếp.",
+     "Hỏi riêng trẻ tuổi này: đờm màu gỉ sắt lẫn máu và thuốc lá điện tử chỉ lộ khi mẹ ra ngoài và em được cam đoan không bị mắng (CDC, MMWR 2019;68:1081 nhấn mạnh hỏi kín đáo ở vị thành niên).",
+     "Khám: thở 32 l/p vượt ngưỡng ≥ 30 l/p ở trẻ > 5 tuổi (QĐ 101/2014 mục V.1); đáy phải rung thanh tăng, gõ hơi đục, tiếng thở phế quản, ran nổ là đông đặc. Khác tràn dịch (rung thanh và tiếng thở giảm, cần chuyển viện: QĐ 708/2015 khuyến cáo 5.3).",
+     "Đau 'bụng' bên phải của trẻ có thể là đau màng phổi đáy phổi: vẫn phải khám bụng để không sót ngoại khoa.",
+     "Cận lâm sàng: chẩn đoán chủ yếu bằng lâm sàng (QĐ 101 mục V). Công thức máu, CRP chỉ hỗ trợ; creatinin cần vì sẹo thận. X-quang không bắt buộc ở ngoại trú và phòng khám không có.",
+     "Vì sao nghĩ phế cầu hơn Mycoplasma: sốt đột ngột, rét run, đờm gỉ sắt, đông đặc thùy, neutrophil cao. Trẻ > 5 tuổi Mycoplasma vẫn chiếm khoảng một nửa (QĐ 101 mục IV), nên macrolid cũng là lựa chọn đúng.",
+     "Dừng lại kiểm tra: máu trong đờm – nghĩ lao (bệnh chưa đủ 2 tuần, không nguồn lây gần đây), thuyên tắc phổi (không nguy cơ), EVALI (loại trừ sau cùng). Cả ba được xét lại nếu diễn tiến không khớp."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: tại nhà vì không có dấu hiệu nặng (QĐ 101/2014 mục V.2, VII.1) và SpO₂ 96% (ngưỡng nhập viện < 92%: QĐ 708 khuyến cáo 5.3).",
+     "Liều amoxicillin: 80–90 mg/kg/ngày ≈ 2,9–3,2 g cho 36 kg (WHO AWaRe 2022 Bảng 12.5). Cùng bảng ghi dải cân ≥ 20 kg 500 mg mỗi 8 giờ hoặc 1 g mỗi 12 giờ; NICE NG250 cho 12–17 tuổi 500 mg × 3 lần/ngày, được dùng liều cao hơn. Con số thận trọng về liều tối đa là 1,5–2 g/ngày; ca chọn 3 g/ngày theo cân nặng.",
+     "Rà tương tác: amlodipin – macrolid. Azithromycin ít tương tác; clarithromycin, erythromycin phải thận trọng (QĐ 4815/2020 Phụ lục 3).",
+     "Sẹo thận và tăng huyết áp đổi ba việc: không NSAID, không co mạch mũi, biết creatinin.",
+     "Thuốc lá điện tử là một phần của điều trị; USPSTF 2020 khuyên tư vấn phòng trẻ bắt đầu dùng (mức B), còn bằng chứng cai ở trẻ chưa đủ (I) – vẫn nên tư vấn hành vi (CDC)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin (lựa chọn A)",
+      "ham_luong": "Gói bột hoặc hỗn dịch; viên 500 mg nếu nuốt được",
+      "lieu": "1,5 g/lần × 2 lần/ngày (≈ 83 mg/kg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, cách 12 giờ; liều đầu càng sớm càng tốt",
+      "so_ngay": "5 ngày (QĐ 708, NICE) hoặc 3 ngày (WHO AWaRe)",
+      "ghi_chu": "80–90 mg/kg/ngày (WHO AWaRe 2022 Bảng 12.5); thời gian QĐ 708 khuyến cáo 5.10, NICE NG250 Bảng 2, WHO AWaRe 2022 Bảng 12.5. Có thể chia 1 g × 3 lần."
+     },
+     {
+      "thuoc": "Azithromycin (lựa chọn B, thay A)",
+      "ham_luong": "Theo dạng trẻ uống được",
+      "lieu": "10 mg/kg = 360 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói",
+      "so_ngay": "3–5 ngày (QĐ 101) hoặc 5 ngày (QĐ 3312)",
+      "ghi_chu": "QĐ 101/2014 mục VII.1.1b; QĐ 3312 mục 4.1.2. QĐ 708 mục 5.3c: 10 mg/kg ngày đầu rồi 5 mg/kg × 4 ngày."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg (viên sủi hoặc gói)",
+      "lieu": "500 mg/lần (≈ 14 mg/kg), tối đa 4 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C hoặc đau, cách ≥ 6 giờ",
+      "so_ngay": "Khi cần, 2–3 ngày",
+      "ghi_chu": "QĐ 101 mục VII.2.3a; tối đa 60 mg/kg/ngày (QĐ 3312 mục 4.1 bài Co giật do sốt)."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng theo bác sĩ Nhi tỉnh."
+     }
+    ],
+    "dan_do": [
+     "Mẹ hoặc bà đưa từng liều, nhìn con uống xong, đánh dấu vào tờ lịch; không ngưng khi vừa hết sốt.",
+     "Không uống viên đau lưng của ba hay thuốc của bà.",
+     "Quay lại ngay nếu không uống được, ngủ li bì, co giật, thở rên, lõm ngực, môi tím, khạc ra máu nhiều.",
+     "Không hút thuốc lá điện tử, không để ai hút trong nhà.",
+     "Sau khỏi bệnh: bàn tiêm phế cầu và cúm (QĐ 101/2014 mục VIII.3).",
+     "Khám lại sau 2–3 ngày (QĐ 708/2015 khuyến cáo 5.3; QĐ 101/2014 mục VII.1.2), mang theo thuốc đang uống."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (sau 3 ngày)",
+   "tiep_don": "Em Phan Nhật Khang trở lại sau 3 ngày uống amoxicillin theo đơn; mẹ báo 'không đỡ gì'. Đơn lần trước kê viên 500 mg vì em nói uống được viên. Sinh hiệu: nhiệt độ 38,2 °C, mạch 104 l/p, huyết áp 112/72 mmHg, nhịp thở 28 l/p, SpO₂ 97% khí trời, cân nặng 35,5 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Em không nặng lên: thở 28 l/p, SpO₂ 97%, uống được (QĐ 101/2014 mục V.2, VII.1.2). Nhập viện khi chưa tìm hiểu vì sao không đỡ dễ dẫn tới đổi sang kháng sinh tiêm phổ rộng không cần thiết, mẹ phải nghỉ chợ, còn lý do thật của việc không đỡ vẫn chưa được sửa và có thể lặp lại sau khi ra viện.",
+    "chuyen_tuyen": "Chuyển hẳn đi ngay làm mẹ con nghĩ thuốc đúng cũng 'thua', và nơi nhận có thể đổi kháng sinh mạnh hơn mà không biết chuyện gì xảy ra ở nhà. Chụp X-quang tìm biến chứng là hợp lý khi còn sốt (QĐ 708/2015 khuyến cáo 5.11), nhưng gửi đi chụp rồi về tiếp tục điều trị là đủ.",
+    "cap_cuu": "Không có dấu hiệu nguy hiểm toàn thân, không suy hô hấp (QĐ 101/2014 mục V.2) nên chuyển cấp cứu là quá mức, tốn kém và làm em sợ, khó nói thật hơn ở những lần sau."
+   },
+   "loi_mo": "Bác sĩ ơi không đỡ gì hết, tối qua còn nóng. Thuốc thì để trên bàn, vỉ bóc đủ hết rồi nghen. Bà ngoại đòi cạo gió, mà tôi đi chợ từ bốn giờ sáng... Hay thuốc yếu quá, bác sĩ chích cho nó một mũi hay đổi thuốc mạnh đi, tuần sau nó kiểm tra.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "112/72",
+    "nhiet": "38,2",
+    "nhip_tho": 28,
+    "spo2": 97,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mẹ kể con vẫn sốt, còn ho, ăn ít, 'thuốc không ăn thua', xin chích hoặc đổi thuốc mạnh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tái khám vì không đỡ"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sốt chiều tối 38,2–38,6 °C (đợt đầu 39–39,5), không rét run nữa; ho đờm vàng ít hơn chút, đau ngực bớt ít, không đau thêm; hai ngày nay đờm không còn máu; không khó thở hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giảm ít, chưa hết sốt, không nặng lên"
+    },
+    {
+     "id": "toan",
+     "noi_dung": "Uống nước được, không nôn, không tiêu chảy, tiểu bình thường, tỉnh, ngồi xem điện thoại được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống được, không dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "nuot",
+     "noi_dung": "Viên 500 mg to quá, em chỉ nuốt được 1 viên, mắc ở cổ, buồn ói. Mỗi lần đơn ghi 3 viên, em uống 1 viên, 2 viên bỏ bồn cầu rồi xả. Lần trước nói uống được vì ngại; giờ sợ mẹ la 'lớn rồi mà không uống nổi thuốc', sợ bị chích nên không nói.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Chỉ uống khoảng 1/3 liều do không nuốt được, giấu vì ngại",
+     "dieu_kien_lo": "Hỏi riêng, không trách: 'nhiều người nuốt viên to khó lắm, con uống thế nào, có viên nào không xuống được?'. Hỏi trước mặt mẹ em nói 'uống hết rồi'."
+    },
+    {
+     "id": "kiem_thuoc",
+     "noi_dung": "Mẹ có nghe dặn đưa từng liều nhưng phải đi chợ từ 4 giờ nên để sẵn thuốc trên bàn, tối về thấy vỉ bóc đủ nên tin con uống đủ; không ai nhìn em uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có người giám sát liều",
+     "dieu_kien_lo": "Hỏi ai đưa thuốc, có thấy con nuốt không."
+    },
+    {
+     "id": "vape",
+     "noi_dung": "Ba ngày nay chưa hút lại vì mẹ đã biết và chiều nào cũng về sớm; bạn vẫn nhắn rủ. Em chưa dám hứa bỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ hút lại",
+     "dieu_kien_lo": "Hỏi riêng em."
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Paracetamol 2 lần/ngày, không uống ibuprofen nữa; amlodipin đều; không thuốc khác; bà ngoại cạo gió một lần.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Bà ngoại ở nhà cả ngày, đọc được đơn, có thể đưa thuốc; Trung tâm Y tế huyện cách 8 km, có BHYT.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người giám sát và đường chụp phim"
+    },
+    {
+     "id": "me_lo",
+     "noi_dung": "Mẹ muốn chích vì không ở nhà canh được và sợ con lỡ bài kiểm tra.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Lý do mẹ đòi chích",
+     "dieu_kien_lo": "Hỏi mẹ lo điều gì nhất."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, đỡ mệt hơn lần trước, môi bớt khô, mụn mép đóng vảy; môi hồng; uống được nước tại chỗ.",
+     "k": 1,
+     "hien": "Tỉnh, còn mệt nhẹ, môi hồng, mép có vảy."
+    },
+    "phoi": {
+     "a": "Nhịp thở 28 l/p, không rút lõm. Đáy phải: rung thanh còn tăng, gõ hơi đục như cũ, tiếng thở phế quản và ran nổ còn, không lan rộng; rung thanh và tiếng thở không giảm (không dấu tràn dịch). Phổi trái bình thường.",
+     "k": 1,
+     "hien": "Nhịp thở 28 l/p, không rút lõm. Đáy phải gõ hơi đục, vùng đục không lan cao hơn; rung thanh không giảm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt ở đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi phải, cạnh cột sống",
+       "id": "AT-PHOI-PQ-01",
+       "chu": "Tiếng thở phế quản ở đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0,
+     "hien": "Không phù, bắp chân mềm."
+    },
+    "hong_tai_mui": {
+     "a": "Họng bình thường, không có tổn thương gây nuốt đau.",
+     "k": 0,
+     "hien": "Họng không đỏ, amidan không to."
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 14,1 G/L · Neutrophil 76% · Hb 126 g/L · TC 360 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 14.1,
+      "neu_pct": 76.0,
+      "neu": 10.72,
+      "lym_pct": 16.0,
+      "lym": 2.26,
+      "mono_pct": 7.0,
+      "mono": 0.99,
+      "eos_pct": 0.7,
+      "eos": 0.1,
+      "baso_pct": 0.3,
+      "baso": 0.04,
+      "rbc": 4.55,
+      "hgb": 126,
+      "hct": 0.375,
+      "mcv": 82.4,
+      "mch": 27.7,
+      "mchc": 336,
+      "rdw": 13.0,
+      "plt": 360
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn.",
+     "n": "Giảm so với lần đầu (18,6): đáp ứng một phần. Không thay được việc hỏi cách uống thuốc."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 74 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 74
+     },
+     "n": "Giảm từ 128 mg/L; không dùng để quyết định một mình (QĐ 708/2015 khuyến cáo 5.5)."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Đám mờ thùy dưới phải còn, không lan rộng; không tràn dịch, không hang, không hạch rốn phổi.",
+     "ab": 1,
+     "n": "Còn sốt sau 48 giờ thì khám lại và chụp tìm biến chứng (QĐ 708/2015 khuyến cáo 5.11); cùng văn bản, khuyến cáo 5.2 nói chụp lại khi dai dẳng dù đã điều trị đúng – em chưa được điều trị đúng. Gửi Trung tâm Y tế huyện."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Đông đặc đáy phải thu nhỏ nhẹ, không tràn dịch.",
+     "n": "Phòng khám không có; khám không gợi ý tràn dịch."
+    },
+    "xpert": {
+     "v": "a",
+     "r": "Phòng khám không làm được Xpert.",
+     "n": "Chưa đủ tiêu chuẩn (viêm phổi chưa đáp ứng dưới 2 tuần, lại do uống thiếu thuốc: QĐ 162/2024, Bảng 1). Nếu uống đủ mà không đỡ thì gửi đi (WHO AWaRe 2022 chương 12)."
+    },
+    "mycoplasma": {
+     "v": "a",
+     "r": "Phòng khám không làm được xét nghiệm Mycoplasma.",
+     "n": "Chưa cần khi đã thấy lý do thất bại."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Phòng khám không làm vi sinh.",
+     "n": "Cấy đờm không làm thường quy ở điều trị tại cộng đồng (QĐ 708/2015 khuyến cáo 5.4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng thùy dưới phải chưa cải thiện do uống không đủ kháng sinh (không nuốt được viên, bỏ liều), chưa biến chứng; tăng huyết áp do sẹo thận, hút thuốc lá điện tử",
+     "ok": 1,
+     "n": "Em chỉ uống khoảng 1 g/ngày (≈ 28 mg/kg), bằng một phần ba liều kê và thấp hơn cả mức 1,5 g/ngày của NICE NG250. Sốt, CRP, bạch cầu giảm một phần, thở chậm lại, không dấu biến chứng: thất bại do thuốc không vào người, chưa phải do vi khuẩn kháng."
+    },
+    {
+     "t": "Viêm phổi do phế cầu kháng thuốc",
+     "n": "Chưa thể kết luận kháng thuốc khi chưa uống đủ liều; WHO AWaRe 2022 nêu phế cầu kháng vừa vẫn đáp ứng amoxicillin liều cao."
+    },
+    {
+     "t": "Viêm phổi không điển hình (Mycoplasma) thất bại với amoxicillin",
+     "n": "Mycoplasma kháng tự nhiên beta-lactam (QĐ 101/2014 mục IV) nên vẫn là khả năng; bệnh cảnh ban đầu ít gợi ý. Đó là lý do có thể thêm azithromycin."
+    },
+    {
+     "t": "Viêm phổi biến chứng tràn dịch / tràn mủ màng phổi",
+     "n": "Không gõ đục thêm, rung thanh và tiếng thở không giảm (QĐ 101 mục VII.3.1a); thở và SpO₂ khá hơn."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Bệnh 7 ngày, không nguồn lây gần đây, đang giảm một phần; xét lại nếu quá 2 tuần điều trị đúng không đỡ (QĐ 162/2024, Bảng 1)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Đờm máu đã hết, mạch và thở giảm, chân không sưng: không phù hợp."
+    },
+    {
+     "t": "Tổn thương phổi do thuốc lá điện tử (EVALI)",
+     "n": "Tổn thương khu trú giảm theo kháng sinh dù uống thiếu; vẫn cần phim và theo dõi vì là chẩn đoán loại trừ (MMWR 2019;68:1081)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho lại amoxicillin đủ liều ở dạng em uống được (gói, hỗn dịch), 1,5 g × 2 lần/ngày, đủ 5 ngày tính từ hôm nay; thêm azithromycin hoặc không",
+     "v": "c",
+     "n": "Không đỡ mà không nặng lên, trẻ > 5 tuổi: đổi hoặc kết hợp amoxicillin 80 mg/kg/ngày chia 2, 5 ngày (QĐ 101/2014 mục VII.1.2; nhánh này viết cho trẻ đã uống macrolid, với em đã dùng amoxicillin thì là cho đủ liều, có thể kết hợp). Có thể thêm macrolid ở mọi tuổi khi không đáp ứng (QĐ 708/2015 khuyến cáo 5.7). Ở đây việc chính là đưa đủ thuốc vào người."
+    },
+    {
+     "t": "Bà ngoại đưa từng liều, nhìn em nuốt xong, đánh dấu; nói với mẹ và bà chuyện không nuốt được mà không trách em",
+     "v": "c",
+     "n": "Mẹ đếm vỉ không phản ánh thuốc đã vào người. Cho em uống thử liều đầu tại phòng khám."
+    },
+    {
+     "t": "Kiểm tra biến chứng bằng X-quang: gửi huyện chụp trong 24 giờ rồi về HOẶC uống đủ 48 giờ, còn sốt thì chụp",
+     "v": "c",
+     "n": "QĐ 708/2015 khuyến cáo 5.11 (còn sốt sau 48 giờ: khám lại, chụp) và khuyến cáo 5.2 (chụp lại khi dai dẳng dù điều trị đúng). Người vape có đau ngực cũng nên cân nhắc chụp (MMWR 2019;68:1081)."
+    },
+    {
+     "t": "Hẹn khám lại sau 2 ngày; chuyển bệnh viện nếu còn sốt, thở ≥ 30 l/p, SpO₂ < 92%, không uống được hoặc có dấu tràn dịch",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.1.2 (không giảm sốt, còn thở nhanh: nhập viện); QĐ 708 khuyến cáo 5.3 (đánh giá lại sau 2 ngày; SpO₂ < 92%; gõ đục, tiếng thở giảm: chuyển viện)."
+    },
+    {
+     "t": "Cai thuốc lá điện tử: cùng em và mẹ lập cách từ chối khi bạn rủ, báo nhà trường giữ kín, hẹn theo dõi",
+     "v": "c",
+     "n": "Tư vấn hành vi để ngừng; dùng lại có thể làm triệu chứng tái phát (MMWR 2019;68:1081)."
+    },
+    {
+     "t": "Giữ amlodipin; paracetamol khi cần, không NSAID",
+     "v": "c",
+     "n": "ESH 2023 Bảng 20; QĐ 101 mục VII.2.3a."
+    },
+    {
+     "t": "Nhập viện hoặc chuyển Trung tâm Y tế huyện ngay hôm nay",
+     "v": "a",
+     "n": "QĐ 101 mục VII.1.2 cho nhập viện khi không giảm sốt, còn thở nhanh; em sốt giảm, thở 28 l/p nên chưa bắt buộc. Không sai nếu gia đình không giám sát được."
+    },
+    {
+     "t": "Thêm azithromycin 10 mg/kg/ngày cùng amoxicillin",
+     "v": "a",
+     "n": "QĐ 708 khuyến cáo 5.7; chấp nhận, không bắt buộc khi đã tìm ra lý do thất bại."
+    },
+    {
+     "t": "Chích ceftriaxon hoặc đổi kháng sinh tiêm theo yêu cầu của mẹ",
+     "v": "w",
+     "n": "Tiêm dành cho biến chứng, nhiễm khuẩn huyết, không dung nạp hay không hấp thu đường uống (QĐ 708/2015 khuyến cáo 5.8); em uống được dạng gói."
+    },
+    {
+     "t": "Đổi sang levofloxacin hoặc kháng sinh 'mạnh hơn' vì coi là kháng thuốc",
+     "v": "w",
+     "n": "Quinolon là nhóm tiếp theo cho vi khuẩn không điển hình (QĐ 3312, Viêm phổi không điển hình mục 6.3); chưa chứng minh thất bại khi thuốc đầu chưa uống đủ."
+    },
+    {
+     "t": "Giữ nguyên viên 500 mg, chỉ dặn 'ráng uống cho đủ'",
+     "v": "w",
+     "n": "Nguyên nhân còn nguyên, em sẽ lại bỏ thuốc và không đủ liệu trình (QĐ 708/2015 khuyến cáo 5.10)."
+    },
+    {
+     "t": "Ngưng kháng sinh vì 'thuốc không hợp', chỉ hạ sốt, thuốc ho và theo dõi",
+     "v": "h",
+     "n": "Viêm phổi vi khuẩn chưa được điều trị đủ (QĐ 708/2015 khuyến cáo 5.6, 5.10)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng thùy dưới phải",
+     "Chưa cải thiện do không tuân thủ: uống thiếu liều vì không nuốt được viên",
+     "Chưa biến chứng, chưa nặng",
+     "Bệnh nền: tăng huyết áp do sẹo thận",
+     "Hút thuốc lá điện tử, nguy cơ hút lại"
+    ],
+    "phan_tich_chan_doan": [
+     "Khi 'không đỡ', đi lần lượt: thuốc có vào người không, đúng liều không, đúng vi khuẩn không, có biến chứng không, có sai chẩn đoán không. Đổi thuốc là bước sau cùng.",
+     "Hỏi tuân thủ bằng câu dễ trả lời thật ('con uống thế nào, viên nào khó nuốt'), hỏi riêng. 'Vỉ bóc đủ' không chứng minh đã uống.",
+     "So số liệu chứ không chỉ nghe 'không đỡ': nhiệt độ 39,2 → 38,2 °C, thở 32 → 28 l/p, CRP 128 → 74 mg/L, đờm máu hết – đáp ứng một phần, hợp với việc dùng liều thấp. Ngưỡng thở nhanh ≥ 30 l/p (QĐ 101/2014 mục V.1).",
+     "Tìm biến chứng: rung thanh, gõ, tiếng thở đáy phải không đổi theo hướng tràn dịch (QĐ 101/2014 mục VII.3.1a). Phim giúp chắc hơn khi còn sốt (QĐ 708/2015 khuyến cáo 5.11)."
+    ],
+    "phan_tich_xu_tri": [
+     "QĐ 101/2014 mục VII.1.2 chia: cải thiện thì tiếp tục; không giảm sốt, còn thở nhanh, nặng lên thì nhập viện; không thuyên giảm nhưng không nặng lên thì trẻ > 5 tuổi đổi hoặc kết hợp amoxicillin. Em thuộc nhánh cuối (sốt đã hạ bớt, thở < 30 l/p).",
+     "Sửa đúng nguyên nhân: đổi dạng thuốc, có người nhìn uống, hẹn sớm, ngưỡng quay lại rõ ràng.",
+     "Mẹ xin chích: giải thích thuốc uống đủ liều hiệu quả, tiêm dành cho trường hợp không uống được hoặc biến chứng (QĐ 708/2015 khuyến cáo 5.8).",
+     "Đừng quên phần gốc: hút thuốc lá điện tử và chưa tiêm phế cầu, cúm – nguy cơ cho đợt sau."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin dạng gói hoặc hỗn dịch",
+      "ham_luong": "Theo dạng có tại nhà thuốc (vd gói 500 mg: 3 gói/lần)",
+      "lieu": "1,5 g/lần × 2 lần/ngày (≈ 85 mg/kg/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối; liều đầu tại phòng khám",
+      "so_ngay": "5 ngày tính từ hôm nay",
+      "ghi_chu": "80 mg/kg/ngày chia 2 × 5 ngày (QĐ 101/2014 mục VII.1.2); 80–90 mg/kg/ngày (WHO AWaRe 2022 Bảng 12.5)."
+     },
+     {
+      "thuoc": "Azithromycin (tùy chọn, thêm)",
+      "ham_luong": "Dạng uống được",
+      "lieu": "360 mg × 1 lần/ngày (10 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Lúc đói",
+      "so_ngay": "3–5 ngày",
+      "ghi_chu": "QĐ 708/2015 khuyến cáo 5.7; liều QĐ 101 mục VII.1.1b (QĐ 708 mục 5.3c: 10 mg/kg rồi 5 mg/kg × 4 ngày)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg dạng gói hoặc sủi",
+      "lieu": "500 mg/lần, tối đa 4 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt ≥ 38,5 °C, cách ≥ 6 giờ",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 101 mục VII.2.3a; không quá 60 mg/kg/ngày (QĐ 3312)."
+     },
+     {
+      "thuoc": "Amlodipin (đang dùng)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng."
+     }
+    ],
+    "dan_do": [
+     "Bà đưa thuốc đúng giờ, nhìn con uống hết, đánh dấu vào lịch; uống đủ 5 ngày dù đã hết sốt (QĐ 101/2014 mục VII.1.2).",
+     "Con không nuốt được thì nói ngay, có dạng khác, không ai la.",
+     "Gửi chụp phim ở Trung tâm Y tế huyện nếu được hẹn, mang phim về.",
+     "Khám lại sau 2 ngày; đi ngay bệnh viện nếu sốt cao lại, thở nhanh, lõm ngực, không uống được, lơ mơ (QĐ 708/2015 khuyến cáo 5.3; QĐ 101/2014 mục V.2).",
+     "Không hút thuốc lá điện tử; bạn rủ thì nói với mẹ hoặc bác sĩ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khang uống thử gói đầu ngay tại phòng khám, bà ngoại nhận việc đưa thuốc. Phim chụp ở huyện cho thấy đông đặc thùy dưới phải, không tràn dịch. Hai ngày sau em hết sốt, thở 22 l/p, ăn được, mẹ yên tâm đi bán từ sớm. Đến ngày thứ ba bà ngoại về quê đám giỗ, Khang thấy khỏe, ngại mùi gói thuốc nên bỏ các liều còn lại và chiều đó hút lại với nhóm bạn. Mười hai ngày sau em sốt, ho, đau ngực phải trở lại; phim vẫn mờ thùy dưới phải, em nằm khoa Nhi huyện, được chích kháng sinh ba ngày rồi chuyển uống, điều dưỡng cho uống từng liều. Lần này em tự kể với bác sĩ chuyện bỏ thuốc và hút lại. Mẹ đổi giờ bán, nhà trường gọi phụ huynh nhóm bạn, giữ kín tên em. Sáu tuần sau phim sạch, huyết áp 110/70, em được hẹn tiêm cúm và phế cầu.",
+ "nhieu": [
+  "Mẹ kể nhảy cóc: đá banh, ăn kem, đám cưới, lịch kiểm tra",
+  "Bà ngoại ho khan do enalapril – mẹ sợ thuốc huyết áp của con gây ho",
+  "Cậu Tư từng điều trị lao 8 năm trước",
+  "Đau bắp chân sau đá banh",
+  "Đau 'bụng' bên phải khi ho"
+ ],
+ "bai_hoc_bien": [
+  "Viêm phổi điển hình ở học sinh vẫn phải đủ quy trình: đếm nhịp thở, nghe – gõ – rung thanh, hỏi máu trong đờm, rà thuốc đang dùng.",
+  "Gặp người nhà kể lộn xộn: xếp theo ngày, tóm ý, xác nhận, rồi hỏi trẻ riêng.",
+  "Trẻ 12 tuổi giấu vì ngại: máu trong đờm, thuốc lá điện tử, không nuốt được viên.",
+  "Không đỡ sau kháng sinh: hỏi tuân thủ trước khi nghĩ kháng thuốc.",
+  "Hết sốt chưa phải khỏi: tái phát khi bỏ liều và nguyên nhân nền (vape) còn đó.",
+  "Tăng huyết áp ở trẻ đổi lựa chọn thuốc: tương tác macrolid – amlodipin, tránh NSAID và co mạch."
+ ],
+ "diem_nho": [
+  "Trẻ > 5 tuổi: thở nhanh khi ≥ 30 l/p (QĐ 101/2014 mục V.1).",
+  "Amoxicillin 80–90 mg/kg/ngày (AWaRe 2022) hoặc macrolid đầu tay (QĐ 101) – cả hai đúng.",
+  "Không đỡ mà không nặng, > 5 tuổi: đổi/kết hợp amoxicillin (QĐ 101 mục VII.1.2); còn sốt sau 48 giờ thì xét chụp phim (QĐ 708 khuyến cáo 5.11).",
+  "Đang dùng amlodipin: ưu tiên azithromycin nếu cần macrolid.",
+  "Hỏi thuốc lá điện tử riêng tư ở mọi vị thành niên có triệu chứng hô hấp."
+ ],
+ "nguon": [
+  "QĐ 101/QĐ-KCB 2014 – Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em (TL-0243)",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em: Viêm phổi do vi khuẩn, Viêm phổi không điển hình, Co giật do sốt (TL-0037)",
+  "QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh (TL-0015)",
+  "WHO AWaRe antibiotic book 2022, chương 12 (TL-0018)",
+  "WHO Pocket book of hospital care for children 2013, mục 4.2.1 (TL-0250)",
+  "NICE NG250 2025 – Pneumonia (kho tltk-10000-ca)",
+  "QĐ 4815/QĐ-BYT 2020 – Phụ lục 3 tương tác thuốc (TL-0128)",
+  "ESH 2023 – Bảng 20, mục 15.1.2 (TL-0312)",
+  "QĐ 162/QĐ-BYT 2024 – Bệnh lao (TL-0123)",
+  "ESC 2019 – Thuyên tắc phổi, mục 3.2 và PERC (TL-0089)",
+  "QĐ 4235/QĐ-BYT 2012 – Viêm phổi cộng đồng, Ho kéo dài (TL-0131)",
+  "Nguồn bổ sung tự tìm: Jatlaoui TC et al. CDC interim guidance EVALI. MMWR 2019;68(46):1081-1086. https://doi.org/10.15585/mmwr.mm6846e2",
+  "Nguồn bổ sung tự tìm: USPSTF 2020 – Tobacco use in children and adolescents. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-and-nicotine-use-prevention-in-children-and-adolescents-primary-care-interventions",
+  "Nguồn bổ sung tự tìm: Nghị quyết 173/2024/QH15 (cấm thuốc lá điện tử), Báo Đại biểu Nhân dân https://daibieunhandan.vn/cam-nhap-khau-su-dung-thuoc-la-dien-tu-thuoc-la-nung-nong-tu-nam-2025-10355796.html"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 22/12/2026. Đã đọc: TL-0243 toàn văn; TL-0037 Viêm phổi do vi khuẩn, không điển hình; TL-0015 mục 5.3, Phụ lục 1; TL-0018 chương 12; NG250 Bảng 2; TL-0128 Phụ lục 3; TL-0312 Bảng 20, mục 15.1.2; TL-0123 Bảng 1; TL-0089 mục 3.2.",
+  "Thiếu trong tài liệu đã tải: bảng bách phân vị huyết áp trẻ em; khoảng tham chiếu công thức máu, creatinin, CRP theo tuổi; thang xác suất thuyên tắc phổi cho trẻ."
+ ]
+}

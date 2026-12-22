@@ -1,0 +1,865 @@
+{
+ "ma_ca": "HH-0092",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn theo đặc tả sổ cái (2026-12-22)",
+ "benh": "HH_cam_lanh",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm hô hấp trên cấp do virus (cảm lạnh)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm họng liên cầu nhóm A",
+   "Cúm mùa"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "gioi": "Nữ",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Khởi phát âm thầm từ từ",
+  "thuoc_dang_dung": "Tự mua amoxicillin",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Dương Tuệ Nhi",
+  "tuoi": 0.67,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi (8 tháng), ban ngày bà nội giữ",
+  "can_nang": 8.1,
+  "chieu_cao": 69,
+  "xung_ho": "Bé 8 tháng chưa nói. Bác sĩ hỏi mẹ, gọi mẹ là 'chị'; mẹ xưng 'em'. Mọi câu trả lời do mẹ (nguoi_noi = nguoi_nha).",
+  "tinh_cach": "Mẹ 26 tuổi, công nhân may làm ca, thật thà, nói nhanh, nhớ mốc theo ca làm. Thương con nhưng sợ mất chuyên cần, tin là cảm thường và mọc răng.",
+  "kieu_nhieu": "Hợp tác tốt: hỏi gì trả lời thẳng, không giấu, chịu để bác sĩ khám. Cái khó là mẹ không biết điều gì quan trọng: không tự nhắc nước tiểu, tiếng khóc khi tè, đợt sốt cũ. Ban ngày bà nội giữ bé nên mẹ kể lại lời bà.",
+  "nguoi_nha": "Mẹ bé, chị Sen, 26 tuổi. Biết chuyện trong ngày qua lời bà nội. Bà nội (bà Năm) và bố bé (đi công trình xa) là người ép đi khám.",
+  "ten_nguoi_nha": "Mẹ bé (chị Sen)",
+  "ngoai_hinh": {
+   "da": "#f2c9a8",
+   "toc": "#2a1c14",
+   "kieuToc": "tre",
+   "ao": "#f4b6c2",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e6b48e",
+    "toc": "#1f1511",
+    "kieuToc": "bui",
+    "ao": "#6f8fb0",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé gái 8 tháng sổ mũi, ho, sốt; uống thuốc chưa khỏi, gia đình giục đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT. Siêu âm, xét nghiệm máu, nước tiểu, test nhanh làm được; cấy nước tiểu gửi đi, 48–72 giờ có kết quả. Bệnh viện Nhi cách khoảng 25 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái Dương Tuệ Nhi, 8 tháng, 8,1 kg, mẹ bế đến vì sổ mũi, ho gần một tuần và đang sốt; mẹ nói gia đình giục đi khám. Sinh hiệu: nhiệt 38,9 °C (nách), mạch 152 l/p, nhịp thở 38 l/p, SpO₂ 98% khí trời. Bé tỉnh, hơi quấy.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bé Nhi 8 tháng đang sốt 38,9 °C, bú giảm và có dấu hiệu gợi ý nhiễm trùng đường tiểu; cho về với thuốc cảm, hạ sốt hay đổi kháng sinh mà không thử nước tiểu thì ổ nhiễm ở thận bị bỏ qua. Điều trị chậm quá 48–72 giờ làm tăng nguy cơ sẹo thận (EAU Paediatric Urology 2026, mục 12), và thêm một liều kháng sinh mò còn làm mất cơ hội cấy ra vi khuẩn (AAP 2011, Action Statement 1). Mẹ làm ca, bà giữ bé, cả nhà đang nghĩ do cảm và mọc răng nên rất dễ quay lại muộn.",
+    "theo_doi": "Giữ bé Nhi nằm lại phòng khám vài giờ cho hạ sốt rồi tính tiếp dễ tạo cảm giác bé đỡ: paracetamol kéo nhiệt xuống nhưng ổ nhiễm vẫn còn. Phòng khám không có giường nhi, không theo dõi được qua đêm, trong khi trẻ dưới 1 tuổi bị nhiễm trùng đường tiểu trên cần nhập viện theo QĐ 3312/2015 (Nhiễm trùng đường tiểu, mục 8.1). Thời gian chờ chỉ làm kháng sinh đúng đến muộn hơn.",
+    "nhap_vien": "Nhận định bé cần điều trị nội trú là đúng, nhưng đây là phòng khám ngoại trú, không có khoa Nhi và không theo dõi được trẻ 8 tháng tiêm kháng sinh. Cần chuyển bệnh viện Nhi có giấy chuyển, mẫu nước tiểu và thông tin thuốc đã uống (QĐ 3312/2015 mục 8.1); nếu chỉ ghi 'nhập viện' mà không chuyển giao, gia đình có thể về nhà chuẩn bị rồi trì hoãn.",
+    "cap_cuu": "Bé Nhi tỉnh, hồng hào, SpO₂ 98%, thở 38 l/p, mạch 152 chưa vượt ngưỡng nhịp nhanh 160 l/p của trẻ dưới 12 tháng (NICE NG143, Bảng 1), mao mạch hồi nhanh. Gọi xe cấp cứu, truyền dịch hay tiêm kháng sinh vội tại phòng khám làm mẹ hoảng, tốn kém, chọc kim không cần và có thể khiến kháng sinh được dùng trước khi lấy mẫu cấy (NICE NG224 mục 1.1.11)."
+   },
+   "loi_mo": "Bé nhà em cảm cả tuần nay rồi bác sĩ. Em có mua thuốc cho uống mà chưa khỏi hẳn. Bà nội cứ giục, ba nó đi công trình cũng gọi về, nên em xin nghỉ ca đưa đi. Bác sĩ coi đổi thuốc giúp em.",
+   "sinh_hieu": {
+    "mach": 152,
+    "ha": "Không đo",
+    "nhiet": "38,9",
+    "nhip_tho": 38,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé sổ mũi, ho gần một tuần, đang sốt, uống thuốc chưa khỏi. Mẹ muốn đổi thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Bắt đầu từ từ cách đây 7 ngày: hắt hơi, chảy mũi trong, rồi nghẹt mũi, ho vài tiếng khi ngủ. Anh họ 3 tuổi ở chung nhà (đi nhà trẻ) sổ mũi trước đó vài hôm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát âm thầm, có nguồn lây trong nhà"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Ngày 2 hâm 37,8 °C. Ngày 3 và 4 mát hẳn. Chiều ngày 5 sốt lại 38,6 °C, tối qua 39,2 °C. Uống hạ sốt thì xuống, vài giờ lại nóng. Không lạnh run rõ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chung 'sốt mấy ngày' thì mẹ nói 'cả tuần nay'. Kể rõ khi hỏi diễn biến nhiệt độ từng ngày: có lúc nào hết sốt không, sốt cao nhất hôm nào.",
+     "k": 1,
+     "y": "Sốt đã hết rồi sốt lại cao hơn đúng lúc mũi đang đỡ"
+    },
+    {
+     "id": "mui_ho",
+     "noi_dung": "Từ ngày 4 mũi bớt nhiều, ho thưa dần. Không khò khè, không thở rít, không thở nhanh, không rút lõm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng cảm đang lui, không khó thở"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Hai ngày nay bú chỉ chừng hai phần ba, bỏ ăn dặm, nôn trớ 1 lần hôm qua. Tã ướt khoảng 5 cái/ngày. Phân hơi lỏng 2 lần/ngày từ khi uống thuốc, không máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bú kém, nôn, lượng tiểu"
+    },
+    {
+     "id": "nuoc_tieu",
+     "noi_dung": "Ba hôm nay bà nội thay tã thấy nước tiểu đục, khai nồng, bà bảo 'do uống thuốc'. Tối qua mẹ thay tã, bé đang tè thì khóc ré lên, mẹ tưởng bé gắt ngủ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ kể khi hỏi về đi tiểu, tã, mùi hoặc màu nước tiểu, bé có khóc khi tè không. Mẹ không tự nhắc vì nghĩ không liên quan tới cảm.",
+     "k": 1,
+     "y": "Nước tiểu đục, khai nồng, khóc khi tiểu: cảm lạnh không giải thích được"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Chiều ngày 5 mẹ ra tiệm mua 6 gói amoxicillin 250 mg, không đơn. Cho nửa gói (125 mg) sáng và tối, được 4 lần, có lần bé phun ra một ít; liều cuối sáng nay. Hạ sốt bằng paracetamol gói 80 mg khi nóng. Không siro ho, không thuốc nhỏ mũi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi đã cho uống thuốc gì; liều và số lần kể rõ khi hỏi 'mỗi lần bao nhiêu, cho mấy lần rồi' hoặc xem vỏ gói.",
+     "k": 1,
+     "y": "Tự mua amoxicillin, liều thấp, đã uống trước khi lấy nước tiểu"
+    },
+    {
+     "id": "sot_truoc",
+     "noi_dung": "Khoảng 2 tháng trước (lúc 6 tháng) bé sốt 39 °C ba ngày, không ho, không sổ mũi. Bà mua thuốc ở tiệm (có một gói kháng sinh), uống 3 ngày hết sốt thì ngưng; bà bảo 'mọc răng'. Không đi khám, không ai thử nước tiểu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi trước đây bé có lần nào sốt, ốm hay uống kháng sinh chưa.",
+     "k": 1,
+     "y": "Đợt sốt không rõ ổ trước đây, điều trị mò: nghi nhiễm trùng tiểu bị bỏ sót"
+    },
+    {
+     "id": "rang",
+     "noi_dung": "Hai răng cửa dưới đang nhú, chảy dãi, hay gặm tay. Cả nhà nghĩ sốt do mọc răng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Mọc răng: dữ kiện gây nhiễu",
+     "nhieu": 1
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không li bì, không co giật, không nôn hết mọi thứ. Lúc hạ sốt bé vẫn cười, chơi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "ve_sinh",
+     "noi_dung": "Bà nội lau rửa cho bé theo chiều từ sau ra trước; ban đêm một tã tới sáng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Vệ sinh chưa đúng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng, 3,1 kg, siêu âm thai không thấy bất thường thận. Tiêm chủng theo lịch trạm. Chưa nằm viện. Nhà không ai bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Chưa từng dị ứng thuốc; uống amoxicillin lần này không nổi ban.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ nghĩ 'cảm thường, uống thêm vài hôm là khỏi', sợ nghỉ ca mất chuyên cần ở xưởng may. Bà nội và chồng ép quá mới đi: 'cảm gì mà cả tuần còn nóng'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi vì sao hôm nay mới đưa đi, ai bảo đi, mẹ lo gì, đi làm thế nào.",
+     "k": 1,
+     "y": "Lý do thật: gia đình thúc ép đi khám; rào cản khi chuyển viện"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 8,1 kg, dài 69 cm. Tỉnh, hơi quấy, mẹ dỗ thì nín, còn nhìn theo đồ chơi. Môi hồng, niêm mạc miệng hơi khô nhẹ, khóc có nước mắt, mắt không trũng, nếp véo da mất nhanh, mao mạch hồi sắc 2 giây, chi ấm. Người nóng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng, mềm. Cổ mềm. Vài hạch cổ nhỏ, di động, không đau.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi còn ít dịch nhầy đục nhẹ, niêm mạc hơi phù. Họng đỏ nhẹ, không mủ, không giả mạc, không loét. Màng nhĩ hai bên xám, không phồng, không đỏ. Lợi dưới hơi sưng nơi hai răng đang nhú.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 38 l/p, đều, không rút lõm, không cánh mũi phập phồng. Rì rào phế nang rõ hai bên, không ran nổ, không ran rít.",
+     "k": 1,
+     "hien": "Nhịp thở 38 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 152 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn rõ hai bên.",
+     "k": 0,
+     "hien": "Tim đều, tần số 152 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không khối. Ấn vùng trên xương mu bé nhăn mặt, khóc to hơn. Gan lách không to.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Vỗ nhẹ vùng hông lưng bé quấy, không phân biệt được bên (nhũ nhi). Âm hộ hơi đỏ, không dính môi bé, không dịch mủ. Vùng cùng cụt không lúm, không túm lông; hậu môn bình thường.",
+     "k": 1
+    },
+    "nuoc_tieu_mau": {
+     "a": "Tã vừa thay: nước tiểu vàng sậm, hơi đục, mùi khai nặng, không đỏ. Nước tiểu trong tã không đủ điều kiện để cấy.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da hồng, không ban, không chấm xuất huyết. Đỏ nhẹ nếp bẹn vùng tã, không loét.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực và vận động tay chân bình thường, ngồi vững khi đỡ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ua": {
+     "v": "e",
+     "r": "Mẫu qua thông tiểu: bạch cầu ++, nitrit âm tính, protein vết, hồng cầu +. Soi cặn: bạch cầu khoảng 40/vi trường, có trực khuẩn.",
+     "ab": 1,
+     "bang": {
+      "u_sg": 1.02,
+      "u_ph": 6.0,
+      "u_leu": "++ (≈ 250 Leu/µL)",
+      "u_nit": "Âm tính",
+      "u_pro": "Vết (0,15 g/L)",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "+ (≈ 25 Ery/µL)"
+     },
+     "n": "Bé còn 'không khỏe' và cảm không giải thích đủ: cần thử nước tiểu (NICE NG224 mục 1.1.4; AAP 2011 Action Statement 2). Esterase bạch cầu dương là gửi cấy và cho kháng sinh (mục 1.1.19); nitrit âm không loại trừ. Lấy mẫu trước liều kháng sinh mới (mục 1.1.11); trẻ chưa biết tự tiểu: thông tiểu hoặc chọc trên xương mu (AAP 2011; EAU 2026), hoặc hứng sạch khi làm được (NICE mục 1.1.13); không dùng túi hứng để cấy (EAU 2026)."
+    },
+    "que_nt": {
+     "v": "u",
+     "r": "Que thử (mẫu qua thông tiểu): bạch cầu ++, nitrit âm tính, protein vết, hồng cầu +.",
+     "bang": {
+      "u_leu": "++ (≈ 250 Leu/µL)",
+      "u_nit": "Âm tính",
+      "u_pro": "Vết (0,15 g/L)",
+      "u_ery": "+ (≈ 25 Ery/µL)"
+     },
+     "n": "Nhanh, đủ để quyết định ngay tại phòng khám (NICE NG224 mục 1.1.19)."
+    },
+    "cay_nuoc_tieu": {
+     "v": "u",
+     "r": "Mẫu thông tiểu đã lấy trước liều kháng sinh mới, bảo quản lạnh, gửi kèm bé. Kết quả sau 48–72 giờ.",
+     "n": "Cấy khi que dương, nghi nhiễm trùng tiểu trên, hoặc tái phát (NICE NG224 mục 1.1.21). Bé đã uống amoxicillin nên phải ghi rõ trên phiếu."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 18,2 G/L · Neutrophil 59% · Lym 31% · Hb 108 g/L · TC 420 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 18.2,
+      "neu_pct": 59.0,
+      "neu": 10.74,
+      "lym_pct": 31.0,
+      "lym": 5.64,
+      "mono_pct": 8.0,
+      "mono": 1.46,
+      "eos_pct": 1.5,
+      "eos": 0.27,
+      "baso_pct": 0.5,
+      "baso": 0.09,
+      "rbc": 4.1,
+      "hgb": 108,
+      "hct": 0.33,
+      "mcv": 80.5,
+      "mch": 26.3,
+      "mchc": 327,
+      "rdw": 13.5,
+      "plt": 420
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; đọc theo tuổi.",
+     "n": "QĐ 3312 (Nhiễm trùng đường tiểu mục 7): bạch cầu > 15.000/mm³ ủng hộ nhiễm trùng tiểu trên."
+    },
+    "crp": {
+     "v": "a",
+     "r": "52 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 52
+     },
+     "n": "CRP > 40 mg/L ủng hộ nhiễm trùng tiểu trên (QĐ 3312 mục 7); không dùng CRP đơn độc để phân biệt trên – dưới (NICE NG224 mục 1.1.27)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 3,0 mmol/L · Creatinin 29 µmol/L",
+     "bang": {
+      "ure": 3.0,
+      "creat": 29
+     },
+     "ghi_chu_mau": "Khoảng tham chiếu in trên phiếu là của người lớn; đọc theo tuổi.",
+     "n": "Creatinin tăng là một đặc điểm không điển hình (NICE NG224 Hộp 1)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A/B âm tính · SARS-CoV-2 âm tính",
+     "n": "Trẻ dưới 5 tuổi, nhất là dưới 2 tuổi, là nhóm nguy cơ nên được test khi nghi cúm (QĐ 1840/2025 mục II.2.1, II.2.3). Âm tính không giải thích được sốt."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Hai thận kích thước bình thường, nhu mô đồng nhất, không giãn đài bể thận, không giãn niệu quản; bàng quang ít nước tiểu, thành không dày.",
+     "n": "QĐ 3312 mục 6: siêu âm cho mọi trẻ bị nhiễm trùng tiểu; EAU 2026: trong 24 giờ ở nhũ nhi sốt. Làm ở tuyến trên cũng được, không trì hoãn chuyển. Không cần CT."
+    },
+    "cxr": {
+     "r": "Không thấy đám mờ ở phổi, bóng tim bình thường.",
+     "n": "Thở 38 l/p (< 50 ở trẻ 2–12 tháng, QĐ 708 Viêm phổi trẻ em mục 3.1), không rút lõm, không ran, SpO₂ 98%: không có dấu gợi ý viêm phổi (NICE NG143 mục 1.2.22)."
+    },
+    "test_lien_cau": {
+     "r": "Âm tính",
+     "n": "Trẻ dưới 3 tuổi không xét nghiệm liên cầu thường quy (IDSA 2012 khuyến cáo 5); bé lại có sổ mũi, ho (khuyến cáo 4)."
+    },
+    "cho_dich_nao_tuy": {
+     "r": "Dịch trong, tế bào, protein, đường bình thường.",
+     "n": "Không cần: tỉnh, thóp phẳng, cổ mềm, đã tìm ra ổ nhiễm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm hô hấp trên cấp do virus (cảm lạnh) đang lui KÈM nhiễm trùng đường tiểu trên (viêm thận – bể thận cấp), ở bé gái 8 tháng đã tự uống amoxicillin liều thấp",
+     "ok": 1,
+     "n": "Hai bệnh: cảm (hắt hơi, sổ mũi, ho, có người lây, đang đỡ) và ổ thứ hai (sốt lại cao, bú kém, nôn, nước tiểu đục hôi, khóc khi tè, que bạch cầu ++). Khuẩn niệu/bạch cầu niệu kèm sốt ≥ 38 °C ở trẻ: xử trí như nhiễm trùng tiểu trên (NICE NG224 mục 1.1.25)."
+    },
+    {
+     "t": "Cảm lạnh đơn thuần, sốt do mọc răng",
+     "n": "Đóng hồ sơ sớm. Virus gây viêm mũi họng thường tự khỏi sau 3–5 ngày (QĐ 5643); ở đây mũi đã đỡ mà sốt quay lại, cao hơn. Mọc răng có thể làm nhiệt tăng nhẹ nhưng không tới mức sốt (Massignan, Pediatrics 2016)."
+    },
+    {
+     "t": "Cúm mùa",
+     "n": "Khởi phát từ từ (cúm thường đột ngột với sốt, ớn lạnh; QĐ 1840 mục II.1.1), test nhanh (nếu làm) âm; cúm không giải thích được nước tiểu bất thường."
+    },
+    {
+     "t": "Viêm họng liên cầu nhóm A",
+     "n": "Dưới 3 tuổi hiếm gặp, không xét nghiệm thường quy (IDSA 2012 khuyến cáo 5); có sổ mũi, ho gợi ý virus (khuyến cáo 4); họng không mủ."
+    },
+    {
+     "t": "Viêm tai giữa cấp",
+     "n": "Màng nhĩ không phồng, không đỏ."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không thở nhanh, không rút lõm, không ran, SpO₂ 98%."
+    },
+    {
+     "t": "Viêm màng não hoặc nhiễm khuẩn huyết",
+     "n": "Chưa có dấu: tỉnh, chơi khi hạ sốt, thóp phẳng, tưới máu tốt. Vẫn phải theo dõi vì nhũ nhi nhiễm trùng tiểu có thể nhiễm khuẩn huyết (EAU 2026 mục 12)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện Nhi trong ngày để nhập viện điều trị viêm thận – bể thận: kháng sinh tĩnh mạch sau khi có mẫu nước tiểu cấy",
+     "v": "c",
+     "n": "Cách A: QĐ 3312/2015 (Nhiễm trùng đường tiểu mục 8.1): dưới 1 tuổi nhập viện, tĩnh mạch trên 3 ngày rồi uống, tổng 14 ngày; WHO 2013 mục 6.8 cũng không điều trị ngoại trú cho nhũ nhi. Cách B: NICE NG224 (2022) mục 1.2.4 chỉ 'cân nhắc' chuyển trẻ trên 3 tháng; AAP 2011 Action Statement 4a: trẻ không nhiễm độc, giữ được thuốc thì uống hiệu quả như tiêm. Khác nhau do bối cảnh và khả năng theo dõi. Ca này chọn chuyển: dưới 1 tuổi, sốt cao, nôn, bú kém, người chăm đi làm ca (AWaRe 2022 tr. 481 chỉ coi là nhẹ khi không nôn, sốt nhẹ)."
+    },
+    {
+     "t": "Ngưng amoxicillin tự mua; dặn gia đình không tự mua thêm kháng sinh",
+     "v": "c",
+     "n": "Liều tự cho khoảng 31 mg/kg/ngày, không theo đơn. E. coli gây nhiễm trùng tiểu trẻ em kháng ampicillin, amoxicillin cao (EAU 2026 mục 12.6.2: kháng ampicillin 53% ở các nước OECD). Kháng sinh uống trước khi cấy làm mất cơ hội chẩn đoán chắc chắn (AAP 2011 Action Statement 1)."
+    },
+    {
+     "t": "Giải thích cho mẹ có hai bệnh: cảm do virus đang tự khỏi và nhiễm trùng đường tiểu cần điều trị ở bệnh viện; gọi điện cùng mẹ cho bà nội, bố bé để cả nhà đồng ý đi ngay",
+     "v": "c",
+     "n": "Nói cụ thể: sốt này không phải do cảm hay mọc răng; điều trị muộn dễ để lại sẹo thận (EAU 2026 mục 12). Người lớn trong nhà đang thúc ép đi khám chính là đồng minh để đi ngay."
+    },
+    {
+     "t": "Trên đường chuyển: tiếp tục bú mẹ nhiều lần; paracetamol khi bé quấy khó chịu; làm thông mũi trước bú",
+     "v": "c",
+     "n": "Paracetamol 10–15 mg/kg (AWaRe 2022 Bảng 34.4: 6 đến < 10 kg: 100 mg mỗi 6 giờ), không quá 60 mg/kg/ngày (QĐ 708, Viêm màng não mủ mục 4.2); chỉ dùng khi trẻ khó chịu (NICE NG143 mục 1.6.4–1.6.5). Hút, nhỏ mũi (QĐ 5643, Viêm V.A mục 4.2; WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Viết giấy chuyển: sinh hiệu, kết quả nước tiểu, giờ lấy mẫu, amoxicillin (liều, giờ liều cuối), paracetamol, đợt sốt lúc 6 tháng",
+     "v": "c",
+     "n": "Tuyến trên cần biết mẫu cấy có bị ảnh hưởng bởi kháng sinh và nguy cơ tái phát: tiền sử gợi ý nhiễm trùng tiểu trước đó phải được ghi (NICE NG224 mục 1.1.24)."
+    },
+    {
+     "t": "Kháng sinh uống (cefixim) tại phòng khám sau khi lấy mẫu cấy, khám lại trong 24–48 giờ, nếu không chuyển được",
+     "v": "a",
+     "n": "Chấp nhận theo NICE NG224 mục 1.2.4–1.2.5 và AAP 2011 Action Statement 4a (cefixim 8 mg/kg/ngày ≈ 65 mg, Bảng 3); không theo QĐ 3312 mục 8.1 và WHO 2013 mục 6.8 cho trẻ dưới 1 tuổi. Phải có người theo dõi và đường quay lại (EAU 2026 mục 12)."
+    },
+    {
+     "t": "Đổi sang kháng sinh uống 'mạnh hơn' cho đợt cảm rồi cho về, không thử nước tiểu",
+     "v": "w",
+     "n": "Cảm lạnh không cần kháng sinh (WHO 2013 mục 4.4); kháng sinh mò làm mất kết quả cấy (NICE NG224 mục 1.1.11; AAP 2011 Action Statement 1)."
+    },
+    {
+     "t": "Cho uống tiếp amoxicillin cho đủ liệu trình",
+     "v": "w",
+     "n": "Liều thấp, vi khuẩn đường tiểu thường kháng (EAU 2026 mục 12.6.2), bé vẫn đang sốt khi uống."
+    },
+    {
+     "t": "Kê thuốc ho, long đờm, siro cảm có kháng histamin hoặc thuốc co mạch mũi",
+     "v": "w",
+     "n": "WHO 2013 mục 4.4: không cho thuốc có atropin, codein, cồn, thuốc long đờm, thuốc nhỏ mũi có hoạt chất; QĐ 5643 (Viêm mũi xoang trẻ em mục 4.2.1): thận trọng co mạch, kháng histamin ở trẻ dưới 2 tuổi."
+    },
+    {
+     "t": "Kết luận cảm lạnh và mọc răng, cho về với hạ sốt, dặn nặng thì quay lại",
+     "v": "h",
+     "n": "Bỏ sót viêm thận – bể thận: chậm điều trị và nhiều đợt tái phát làm tăng sẹo thận (EAU 2026 mục 12); biến chứng áp xe quanh thận, nhiễm trùng huyết, tăng huyết áp, suy thận (QĐ 3312 mục 9)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nhiễm trùng đường tiểu trên (viêm thận – bể thận cấp): nguyên nhân của sốt hiện tại",
+     "Viêm hô hấp trên cấp do virus (cảm lạnh), ngày thứ 7, đang lui",
+     "Đã uống amoxicillin liều thấp 2 ngày trước khi lấy nước tiểu",
+     "Nghi một đợt nhiễm trùng tiểu bị bỏ sót lúc 6 tháng (sốt không ổ, uống thuốc mua ở tiệm)",
+     "Chưa có dấu hiệu nguy hiểm; chưa mất nước rõ nhưng đang bú giảm"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi nhiệt độ từng ngày, rồi hỏi nước tiểu, thuốc đã uống, đợt sốt cũ; khám toàn thân, thóp, tai họng, phổi, bụng, vùng sinh dục; thử nước tiểu lấy đúng cách trước kháng sinh.",
+     "Phần cảm lạnh giải thích được: khởi phát từ từ, hắt hơi, sổ mũi, ho, có người lây, sốt nhẹ ngày 2 rồi hết, mũi đang đỡ (QĐ 5643: viêm mũi họng do virus tự khỏi sau 3–5 ngày).",
+     "Dữ kiện cảm lạnh KHÔNG giải thích được: sốt quay lại và cao 39,2 °C từ ngày 5, bú kém và nôn, nước tiểu đục khai nồng, khóc khi tè, ấn hạ vị đau. Đây là các dấu làm tăng khả năng nhiễm trùng tiểu (NICE NG224 Bảng 1; QĐ 3312 mục 5: trẻ bú mẹ sốt cao hoặc sốt không rõ nguyên nhân, nôn, bú kém, tiểu đục).",
+     "Nguy cơ: bé gái, dưới 12 tháng, sốt ≥ 39 °C, sốt đợt này sang ngày thứ 3 (AAP 2011 Action Statement 2, Hình 2); lau từ sau ra trước (QĐ 3312 mục 3.2: vệ sinh không đúng cách).",
+     "Bẫy: cảm là 'nguyên nhân có sẵn' làm giảm khả năng nhiễm trùng tiểu (NICE NG224 Bảng 1; AAP 2011: giảm khoảng một nửa) nhưng không loại trừ. Trẻ từ 3 tháng có nhiễm trùng khác thì không thử nước tiểu thường quy, song còn không khỏe và chẩn đoán chưa chắc thì nên cân nhắc thử (NICE NG224 mục 1.1.4).",
+     "Amoxicillin đã uống có thể làm cấy âm tính giả; que thử nitrit âm không loại trừ (AAP 2011 Bảng 1: độ nhạy nitrit 53%)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển bệnh viện Nhi ngay trong ngày. Hai cách đều có nguồn: QĐ 3312 (nhập viện, tĩnh mạch) và NICE/AAP/EAU (có thể uống ngoại trú nếu trẻ không nhiễm độc, theo dõi được). Bé dưới 1 tuổi, nôn, bú kém, sốt cao nên nghiêng về nhập viện.",
+     "Lấy nước tiểu qua thông tiểu (hoặc chọc trên xương mu) trước liều kháng sinh mới; nếu không lấy được tại phòng khám thì chuyển ngay để tuyến trên lấy. Với trẻ nguy cơ cao, không trì hoãn điều trị vì chờ mẫu (NICE NG224 mục 1.1.12).",
+     "Phần cảm: không kháng sinh, không thuốc ho; thông mũi, bú nhiều lần (WHO 2013 mục 4.4).",
+     "Không có CT: không ảnh hưởng. Hình ảnh cần cho nhiễm trùng tiểu trẻ em là siêu âm, sau đó chụp bàng quang hoặc xạ hình thận theo chỉ định (QĐ 3312 mục 6; NICE NG224 mục 1.3).",
+     "Lý do đi khám là gia đình ép: mẹ ngại nghỉ ca nên dễ chần chừ. Nhờ chính bà nội, bố bé để đi ngay; giải thích tiêu chí bằng lời đơn giản."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (trước và trong khi chuyển)",
+      "ham_luong": "Gói 80 mg hoặc siro 120 mg/5 mL",
+      "lieu": "100 mg/lần (≈ 12 mg/kg; khoảng cho phép 81–122 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi bé quấy khó chịu do sốt; các lần cách ít nhất 6 giờ",
+      "so_ngay": "Đến khi nhập viện; tối đa 4 lần/ngày",
+      "ghi_chu": "AWaRe 2022 Bảng 34.4; không quá 60 mg/kg/ngày = 486 mg (QĐ 708). Ghi giờ uống vào giấy chuyển."
+     },
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ mỗi bên mũi rồi làm sạch dịch",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước bú và khi nghẹt",
+      "so_ngay": "Đến khi hết nghẹt",
+      "ghi_chu": "QĐ 5643 (Viêm V.A mục 4.2); WHO 2013 mục 4.4 (làm sạch mũi trước bú). Số giọt, số lần: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Ceftriaxon (tuyến trên chỉ định sau khi lấy mẫu cấy)",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "50 mg/kg/ngày ≈ 405 mg (QĐ 3312, kèm amikacin 15 mg/kg/ngày ≈ 120 mg) hoặc 75 mg/kg mỗi 24 giờ ≈ 608 mg (AAP 2011 Bảng 2)",
+      "duong": "Tĩnh mạch",
+      "thoi_diem": "Ngay sau khi lấy nước tiểu",
+      "so_ngay": "Tổng 14 ngày gồm thuốc uống (QĐ 3312); 7–14 ngày (AAP 2011); 4–7 ngày (EAU 2026); 7 ngày (AWaRe 2022)",
+      "ghi_chu": "Không tiêm tại phòng khám. Liều 405 mg thận trọng hơn. Aminoglycosid thường chỉ 3 ngày (QĐ 3312 mục 8.1). AWaRe 2022 (thể nặng): 80 mg/kg ≈ 650 mg."
+     },
+     {
+      "thuoc": "Cefixim (chỉ khi không chuyển được)",
+      "ham_luong": "Hỗn dịch 100 mg/5 mL",
+      "lieu": "8 mg/kg/ngày ≈ 65 mg một lần (AAP 2011) hoặc 8–10 mg/kg/ngày chia 2 ≈ 32–40 mg/lần (QĐ 3312, mục viêm bàng quang)",
+      "duong": "Uống",
+      "thoi_diem": "Sau khi lấy mẫu cấy",
+      "so_ngay": "7–14 ngày (AAP 2011), khám lại trong 24–48 giờ",
+      "ghi_chu": "Chỉnh theo kháng sinh đồ (AAP 2011 Action Statement 4a). QĐ 3312 ưu tiên nhập viện ở tuổi này."
+     }
+    ],
+    "dan_do": [
+     "Bé có hai bệnh: cảm đang đỡ, và nhiễm trùng đường tiểu làm bé sốt lại. Đi bệnh viện Nhi ngay hôm nay, mang giấy chuyển, mẫu nước tiểu và vỏ gói thuốc.",
+     "Không cho uống tiếp amoxicillin, không mua thêm kháng sinh.",
+     "Trên đường đi cho bú từng cữ nhỏ. Báo ngay nếu bé li bì khó đánh thức, không bú được, nôn mọi thứ, co giật, thở rít hoặc thở mệt, tím (WHO 2013, dấu hiệu nguy hiểm; QĐ 708, Viêm phổi trẻ em mục 4.4), da tái hay nổi vân tím (NICE NG143, bảng phân tầng nguy cơ).",
+     "Sốt của bé không phải do mọc răng: mọc răng không gây tới mức sốt (Massignan 2016)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 6 ngày (vừa ra viện)",
+   "tiep_don": "Mẹ bế bé trở lại sau 6 ngày: bé vừa ra viện hôm qua, đã hết sốt nhưng còn sụt sịt, ho, đi phân lỏng; mẹ hỏi có nên ngưng thuốc. Sinh hiệu: nhiệt 36,9 °C, mạch 124 l/p, nhịp thở 32 l/p, SpO₂ 99%, cân nặng 8,1 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Nhi đã hết sốt nhiều ngày, bú khá lại, không mất nước; phần còn lại là cảm đang lui, phân lỏng và hăm tã do kháng sinh. Cho nhập viện lại làm bé phải chịu kim truyền, dễ lây bệnh trong khoa, mẹ nghỉ thêm ca mà không đổi gì về điều trị; đường uống là đủ khi trẻ không nhiễm độc và giữ được thuốc (AAP 2011 Action Statement 4a).",
+    "chuyen_tuyen": "Chuyển cấp ngay hôm nay vì 'chưa khỏi hẳn' là quá tay: cảm lạnh có thể kéo dài tới 14 ngày (WHO 2013 mục 4.4), bé đã đáp ứng kháng sinh. Bé cần hẹn khám chuyên khoa thận theo lịch để đánh giá tái phát, không phải chuyển khẩn (NICE NG224 mục 1.5.5); đi lại lúc này chỉ tốn công và làm mẹ tưởng điều trị đã thất bại.",
+    "theo_doi": "Giữ bé ở phòng khám nhiều giờ chỉ vì còn ho và phân lỏng không thêm thông tin gì: sinh hiệu bình thường, bú được, tã ướt đủ. Điều quyết định an toàn là mẹ biết cho đủ thuốc, bù dịch và quay lại đúng lúc (NICE NG224 mục 1.6.1–1.6.2), không phải nằm theo dõi."
+   },
+   "loi_mo": "Bác sĩ ơi, bé nằm viện hết sốt rồi, mà còn sụt sịt, ho, giờ lại đi lỏng nữa. Em tính ngưng thuốc cho bụng bé đỡ, được không bác?",
+   "sinh_hieu": {
+    "mach": 124,
+    "ha": "Không đo",
+    "nhiet": "36,9",
+    "nhip_tho": 32,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ra_vien",
+     "noi_dung": "Nằm viện 5 ngày. Giấy ra viện: viêm thận – bể thận do E. coli (cấy mẫu thông tiểu 10⁵ CFU/mL), kháng ampicillin – amoxicillin, nhạy ceftriaxon, cefixim. Tiêm ceftriaxon, từ ngày 4 đổi sang cefixim uống, dặn uống cho đủ 14 ngày. Siêu âm thận – bàng quang không giãn đài bể thận. Giấy không hẹn khám chuyên khoa.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Đưa giấy ra viện khi bác sĩ hỏi bệnh viện kết luận gì, có giấy tờ, kết quả cấy không.",
+     "k": 1,
+     "y": "Giấy ra viện: vi khuẩn, kháng sinh đồ, liệu trình"
+    },
+    {
+     "id": "het_sot",
+     "noi_dung": "Hết sốt từ ngày thứ hai nằm viện. Tiểu không khóc, nước tiểu trong, hết khai. Bú lại khoảng ba phần tư, chịu chơi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễm trùng tiểu đang đáp ứng"
+    },
+    {
+     "id": "mui_ho",
+     "noi_dung": "Còn chảy mũi trong ít, ho vài tiếng về đêm, ít hơn tuần trước. Không thở nhanh, không khò khè.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Phần cảm lạnh còn lại đang lui"
+    },
+    {
+     "id": "phan",
+     "noi_dung": "Từ 2 hôm nay đi lỏng 3–4 lần/ngày, không máu, không nhầy, không nôn. Tã ướt đủ như thường. Vùng tã đỏ rát.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân lỏng khi đang dùng kháng sinh, không mất nước"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Cefixim hỗn dịch 100 mg/5 mL, mỗi lần 1,75 mL (35 mg), ngày 2 lần, hôm nay là ngày kháng sinh thứ 7. Ở nhà còn mấy gói amoxicillin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng, liều, còn dư amoxicillin"
+    },
+    {
+     "id": "y_dinh",
+     "noi_dung": "Mẹ định ngưng cefixim vì bé đi lỏng; bà bảo hết sốt rồi, hay đổi qua gói amoxicillin còn dư 'cho nhẹ bụng'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi mẹ định cho uống thuốc tiếp thế nào, ở nhà còn thuốc gì.",
+     "k": 1,
+     "y": "Nguy cơ bỏ dở hoặc đổi thuốc"
+    },
+    {
+     "id": "dot_truoc",
+     "noi_dung": "Mẹ có kể đợt sốt lúc 6 tháng với khoa Nhi, bác sĩ nói 'theo dõi thêm'; chưa được hẹn khám thận hay chụp gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đợt sốt cũ chưa được theo đuổi"
+    },
+    {
+     "id": "ve_sinh2",
+     "noi_dung": "Bà vẫn lau từ sau ra trước như cũ. Bé không táo bón.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cười, chơi. Niêm mạc ẩm, mắt không trũng, nếp véo da mất nhanh: không mất nước. Cân 8,1 kg.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi ít dịch trong. Họng không đỏ. Màng nhĩ hai bên bình thường.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 32 l/p. Không rút lõm. Rì rào phế nang rõ, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 32 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 124 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 124 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng; ấn hạ vị không đau. Nhu động hơi tăng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Vùng tã: đỏ rát quanh hậu môn và nếp bẹn, không loét, không mụn mủ, không tổn thương vệ tinh. Nơi khác không ban.",
+     "k": 1,
+     "hien": "Vùng tã đỏ quanh hậu môn và nếp bẹn, không loét, không mụn mủ."
+    },
+    "tiet_nieu": {
+     "a": "Hông lưng ấn không quấy. Âm hộ bình thường.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "que_nt": {
+     "v": "a",
+     "r": "Bạch cầu âm tính, nitrit âm tính, protein âm tính, hồng cầu âm tính.",
+     "bang": {
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_ery": "Âm tính"
+     },
+     "n": "Không bắt buộc: NICE NG224 mục 1.5.9 không thử lại thường quy khi hết triệu chứng; QĐ 3312 mục 8.1 dặn theo dõi để chắc trẻ hồi phục hoàn toàn."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Bạch cầu, nitrit, protein, hồng cầu âm tính.",
+     "n": "Như que thử."
+    },
+    "cay_nuoc_tieu": {
+     "r": "Không mọc vi khuẩn.",
+     "n": "Không cần khi đã đáp ứng, hết triệu chứng (NICE NG224 mục 1.5.9)."
+    },
+    "ctm": {
+     "r": "BC 10,4 G/L · Neutrophil 38% · Hb 108 g/L · TC 440 G/L",
+     "n": "Không cần: đáp ứng lâm sàng rõ."
+    },
+    "abdus": {
+     "r": "Hai thận không giãn đài bể thận, bàng quang bình thường.",
+     "n": "Vừa siêu âm ở viện; lịch siêu âm lại do chuyên khoa quyết định (NICE NG224 Bảng 5)."
+    },
+    "soi_phan": {
+     "r": "Không hồng cầu, không bạch cầu, không ký sinh trùng.",
+     "n": "Không cần: phân lỏng không máu, bắt đầu khi dùng kháng sinh, không sốt."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thận – bể thận do E. coli đang đáp ứng điều trị (ngày kháng sinh thứ 7), cảm lạnh đang hồi phục, phân lỏng và hăm tã do kháng sinh; nghi nhiễm trùng tiểu tái phát (đợt sốt lúc 6 tháng)",
+     "ok": 1,
+     "n": "Đỡ một phần nhưng đúng hướng: phần nhiễm trùng tiểu hết sốt, hết triệu chứng; phần còn lại là cảm đang lui (ngày 13, trong khung 14 ngày, WHO 2013 mục 4.4) và tác dụng phụ kháng sinh."
+    },
+    {
+     "t": "Nhiễm trùng đường tiểu thất bại điều trị hoặc biến chứng áp xe thận",
+     "n": "Hết sốt, hết đau, nước tiểu trong, bú khá: không phải thất bại. Không đáp ứng trong 48 giờ mới xếp không điển hình (NICE NG224 Hộp 1)."
+    },
+    {
+     "t": "Bội nhiễm sau cảm cần thêm kháng sinh (viêm tai giữa, viêm phổi)",
+     "n": "Màng nhĩ bình thường, phổi trong, không thở nhanh, không sốt."
+    },
+    {
+     "t": "Cúm mùa",
+     "n": "Đã hết sốt, triệu chứng mũi họng lui dần; cúm không giải thích được bệnh cảnh nước tiểu."
+    },
+    {
+     "t": "Viêm họng liên cầu nhóm A",
+     "n": "Dưới 3 tuổi, họng không đỏ, hết sốt (IDSA 2012 khuyến cáo 5)."
+    },
+    {
+     "t": "Tiêu chảy nhiễm khuẩn",
+     "n": "Không sốt, không máu, khởi phát khi dùng kháng sinh. Nghĩ lại nếu sốt, phân máu, mất nước."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục cefixim đúng liều cho đủ liệu trình bệnh viện ghi (14 ngày); không tự ngưng vì đi lỏng",
+     "v": "c",
+     "n": "35 mg × 2 = 8,6 mg/kg/ngày (QĐ 3312: 8–10 mg/kg/ngày chia 2). Thời gian: QĐ 3312 tổng 14 ngày cho dưới 1 tuổi; AAP 2011: 7–14 ngày; AWaRe 2022 (tr. 488): 7 ngày; EAU 2026: 4–7 ngày. Khác do bằng chứng mới hơn ủng hộ liệu trình ngắn; muốn rút ngắn là quyết định của bác sĩ, không phải của gia đình."
+    },
+    {
+     "t": "Không đổi sang amoxicillin còn dư; bỏ thuốc dư, không mua kháng sinh không đơn",
+     "v": "c",
+     "n": "Kháng sinh đồ: E. coli kháng amoxicillin; chỉnh thuốc phải theo độ nhạy (AAP 2011 Action Statement 4a)."
+    },
+    {
+     "t": "Cảm còn lại: thông mũi trước bú, không kháng sinh riêng, không thuốc ho",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4; đa số đợt cảm hết trong 14 ngày, ho từ 14 ngày phải tìm nguyên nhân khác."
+    },
+    {
+     "t": "Phân lỏng, hăm tã: bú mẹ nhiều hơn, oresol 50–100 mL sau mỗi lần đi lỏng; thay tã ngay, rửa nhẹ; báo lại nếu máu trong phân, nôn nhiều, khát, tiểu ít, sốt",
+     "v": "c",
+     "n": "QĐ 3312 (Tiêu chảy) và WHO 2013 Biểu đồ 15: trẻ dưới 2 tuổi 50–100 mL sau mỗi lần; thay tã ngay sau đi ngoài (QĐ 3312, Nhiễm trùng đường tiểu mục 10)."
+    },
+    {
+     "t": "Giới thiệu khám chuyên khoa thận – tiết niệu nhi, ghi rõ nghi nhiễm trùng tiểu tái phát: hẹn đánh giá hình ảnh (siêu âm, xạ hình thận DMSA, cân nhắc chụp bàng quang)",
+     "v": "c",
+     "n": "Hai đợt nghi ở thận: NICE NG224 Hộp 1 và Bảng 5 (tái phát: siêu âm trong 6 tuần, DMSA sau 4–6 tháng, không chụp bàng quang thường quy), mục 1.5.5 chuyển chuyên khoa; QĐ 3312 mục 6 (tái phát lần 2: chụp bàng quang, xạ hình); EAU 2026 (cân nhắc chụp bàng quang khi sốt trước 1 tuổi, DMSA sau ít nhất 6 tháng). Đợt cũ chưa chứng minh được nên để chuyên khoa quyết."
+    },
+    {
+     "t": "Dặn vệ sinh từ trước ra sau; sốt lại không rõ nguyên nhân thì khám trong 48 giờ và thử nước tiểu",
+     "v": "c",
+     "n": "AAP 2011 Action Statement 7; NICE NG224 mục 1.6.2; QĐ 3312 mục 3.2, 10."
+    },
+    {
+     "t": "Bổ sung kẽm 20 mg/ngày trong 10–14 ngày",
+     "v": "a",
+     "n": "WHO 2013 Biểu đồ 15: trẻ từ 6 tháng bị tiêu chảy 20 mg/ngày. Hiệu quả riêng cho phân lỏng do kháng sinh: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Men vi sinh (S. boulardii hoặc L. rhamnosus GG, ≥ 5 tỉ CFU/ngày) trong thời gian còn dùng kháng sinh",
+     "v": "a",
+     "n": "ESPGHAN 2023: khuyến cáo để PHÒNG tiêu chảy do kháng sinh khi bắt đầu cùng lúc; hiệu quả khi đã đi lỏng: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Bắt đầu kháng sinh dự phòng ngay tại phòng khám",
+     "v": "a",
+     "n": "Chưa chứng minh tái phát: NICE NG224 mục 1.2.13 không dự phòng thường quy sau đợt đầu; QĐ 3312 mục 8.3 dự phòng khi chờ chụp bàng quang; EAU 2026 dự phòng cho trẻ nguy cơ tái phát. Nên để chuyên khoa quyết."
+    },
+    {
+     "t": "Đổi sang amoxicillin còn dư cho 'nhẹ bụng'",
+     "v": "w",
+     "n": "Vi khuẩn đã kháng: điều trị thất bại, sốt lại, thêm tổn thương thận (EAU 2026 mục 12)."
+    },
+    {
+     "t": "Cho thuốc cầm tiêu chảy",
+     "v": "w",
+     "n": "WHO 2013 chương 5: không dùng thuốc cầm tiêu chảy, chống nôn cho trẻ nhỏ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thận – bể thận do E. coli kháng amoxicillin, đáp ứng cefixim",
+     "Cảm lạnh đang hồi phục (ngày 13)",
+     "Phân lỏng, hăm tã khi dùng kháng sinh, không mất nước",
+     "Nghi nhiễm trùng tiểu tái phát: cần chuyên khoa đánh giá"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ một phần cần tách từng bệnh: nhiễm trùng tiểu đã đỡ (hết sốt, hết khóc khi tè, nước tiểu trong); cảm đang lui đúng nhịp; vấn đề mới là phân lỏng và hăm do kháng sinh.",
+     "Không gọi là thất bại điều trị: thất bại là không đáp ứng kháng sinh phù hợp trong 48 giờ (NICE NG224 Hộp 1), còn ho và sổ mũi là của bệnh cảm.",
+     "Đợt sốt 39 °C lúc 6 tháng không ổ, uống thuốc mò: tiền sử gợi ý nhiễm trùng tiểu trước đó (NICE NG224 mục 1.1.24). Sẹo thận tăng từ 2,8% sau một đợt sốt lên 25,7% sau hai đợt (EAU 2026 mục 12).",
+     "Giấy ra viện không hẹn chuyên khoa: phòng khám là nơi nối việc này, đừng cho rằng tuyến trên đã lo."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về. Giữ cefixim đủ liệu trình bệnh viện đã kê; các nguồn khác nhau về số ngày (14 ngày theo QĐ 3312, ngắn hơn theo AAP, AWaRe, EAU) nhưng không nguồn nào cho đổi sang thuốc vi khuẩn đã kháng.",
+     "Không thử lại nước tiểu cũng được (NICE NG224 mục 1.5.9), thử que để yên tâm cũng được (QĐ 3312).",
+     "Giấy giới thiệu chuyên khoa thận nhi: hai đợt nghi ngờ, kết quả cấy, kháng sinh đồ, siêu âm, liệu trình. Theo dõi lâu dài cân nặng, huyết áp, protein niệu nếu có tổn thương nhu mô (NICE NG224 mục 1.5.6).",
+     "Giải thích cho mẹ và bà bằng ba việc: cho đủ thuốc, bù nước – thay tã, sốt lại là thử nước tiểu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Cefixim (đang dùng, giữ nguyên)",
+      "ham_luong": "Hỗn dịch 100 mg/5 mL",
+      "lieu": "35 mg (1,75 mL)/lần, 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, cách khoảng 12 giờ",
+      "so_ngay": "Còn 7 ngày để đủ 14 ngày (QĐ 3312); tổng 7–14 ngày theo AAP 2011",
+      "ghi_chu": "8,6 mg/kg/ngày, trong khoảng 8–10 mg/kg/ngày (QĐ 3312); theo kháng sinh đồ."
+     },
+     {
+      "thuoc": "Oresol (áp lực thẩm thấu thấp)",
+      "ham_luong": "Gói pha theo nhãn",
+      "lieu": "50–100 mL sau mỗi lần đi lỏng, uống từng thìa",
+      "duong": "Uống",
+      "thoi_diem": "Sau mỗi lần đi lỏng, xen kẽ bú mẹ",
+      "so_ngay": "Đến khi phân trở lại bình thường",
+      "ghi_chu": "QĐ 3312 (Tiêu chảy), WHO 2013 Biểu đồ 15."
+     },
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ mũi rồi làm sạch dịch",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt, trước bú",
+      "so_ngay": "Đến khi hết sổ mũi",
+      "ghi_chu": "QĐ 5643 (Viêm V.A mục 4.2); WHO 2013 mục 4.4."
+     }
+    ],
+    "dan_do": [
+     "Uống cefixim đủ ngày dù bé đã khỏe; không đổi sang gói amoxicillin còn dư, vi khuẩn đã kháng.",
+     "Đi lỏng: cho bú nhiều, uống oresol, thay tã ngay, rửa nhẹ rồi thấm khô. Lau từ trước ra sau.",
+     "Quay lại ngay nếu sốt lại, khóc khi tè, nước tiểu đục hôi, bỏ bú, nôn nhiều, phân máu, tiểu ít, li bì.",
+     "Sau này bé sốt không rõ nguyên nhân: đi khám trong 48 giờ và thử nước tiểu trước khi uống kháng sinh (AAP 2011 Action Statement 7).",
+     "Giữ lịch khám thận nhi; ho chưa hết sau 14 ngày thì quay lại (WHO 2013 mục 4.4)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Khoa thận nhi siêu âm lại bình thường; chụp bàng quang ngược dòng sau đợt này thấy trào ngược bàng quang – niệu quản bên phải độ II. Xạ hình DMSA 6 tháng sau (EAU 2026: ít nhất 6 tháng; NICE NG224: 4–6 tháng) cho thấy sẹo nhỏ cực trên thận phải. Huyết áp, cân nặng, protein niệu bình thường; bé được theo dõi dài hạn. Không thể biết chắc sẹo hình thành từ đợt nào, nhưng điểm gãy rõ nhất là đợt sốt lúc 6 tháng: sốt không ổ, mua kháng sinh ở tiệm, không ai thử nước tiểu, ngưng khi hết sốt. Nhiễm trùng thận bị bỏ sót và điều trị không đủ để lại biến chứng. Lần này suýt lặp lại vì có sẵn một đợt cảm và hai chiếc răng để đổ lỗi.",
+ "nhieu": [
+  "Hai răng cửa đang nhú, chảy dãi, gặm tay: cả nhà đổ sốt cho mọc răng. Mọc răng có thể làm nhiệt tăng nhẹ nhưng không tới mức sốt (Massignan, Pediatrics 2016).",
+  "Anh họ 3 tuổi sổ mũi và triệu chứng mũi họng thật của bé: đúng là cảm, nhưng chỉ giải thích một nửa bệnh cảnh.",
+  "Đã uống amoxicillin 2 ngày: tạo cảm giác 'đã dùng kháng sinh rồi', che kết quả nước tiểu và không diệt được vi khuẩn kháng thuốc."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: sau khi gọi được tên bệnh thứ nhất, hỏi 'dữ kiện nào bệnh này không giải thích được?'. Ở đây là sốt quay lại khi mũi đang đỡ, nôn, nước tiểu hôi, khóc khi tè.",
+  "Người nhà hợp tác tốt vẫn không kể điều họ cho là không liên quan: phải chủ động hỏi nước tiểu, tã, đợt sốt cũ, thuốc mua ở tiệm (số gói, số lần, mg).",
+  "Kháng sinh tự mua: tính mg/kg, ghi giờ liều cuối, ngưng, và lấy nước tiểu trước khi cho thuốc mới.",
+  "Gia đình ép đi khám: người đi cùng có thể chần chừ khi phải chuyển viện; kéo người thúc ép vào cuộc gọi để đi ngay.",
+  "Đỡ một phần: tách từng bệnh, từng triệu chứng theo đúng lịch hồi phục trước khi kết luận thất bại.",
+  "Không có CT không cản trở gì: nhiễm trùng tiểu trẻ em cần siêu âm và xạ hình theo lịch, không cần CT.",
+  "Biến chứng do bỏ sót: truy điểm gãy để sửa hệ thống (bán kháng sinh không đơn, sốt không ổ không thử nước tiểu), không để đổ lỗi cho bà nội hay mẹ."
+ ],
+ "diem_nho": [
+  "Trẻ sốt kèm cảm mà vẫn không khỏe, chẩn đoán chưa chắc: cân nhắc thử nước tiểu (NICE NG224 mục 1.1.4).",
+  "Lấy nước tiểu trước kháng sinh; nhũ nhi sắp dùng kháng sinh: thông tiểu hoặc chọc trên xương mu, không cấy túi hứng (AAP 2011; EAU 2026).",
+  "Trẻ dưới 1 tuổi nhiễm trùng tiểu trên: QĐ 3312 nhập viện, tĩnh mạch rồi uống, tổng 14 ngày; NICE, AAP cho phép uống nếu trẻ ổn và theo dõi được.",
+  "Trẻ 2–12 tháng thở nhanh khi ≥ 50 l/p (QĐ 708); nhịp nhanh dưới 12 tháng khi > 160 l/p (NICE NG143 Bảng 1).",
+  "Paracetamol 10–15 mg/kg/lần mỗi 6 giờ, không quá 60 mg/kg/ngày (AWaRe 2022; QĐ 708).",
+  "Trẻ nhỏ nhiễm trùng tiểu có sốt, đặc biệt tái phát, phải nghĩ tới trào ngược và sẹo thận."
+ ],
+ "nguon": [
+  "TL-0130 · Bộ Y tế, QĐ 5643/QĐ-BYT 2015, Tai Mũi Họng: Viêm mũi họng cấp tính mục 3.1, 5.1; Viêm V.A mục 4.2; Viêm mũi xoang trẻ em mục 3.2, 4.2.1",
+  "TL-0037 · Bộ Y tế, QĐ 3312/QĐ-BYT 2015, bệnh trẻ em: Nhiễm trùng đường tiểu mục 3, 5–10; Tiêu chảy (bù dịch)",
+  "TL-0015 · Bộ Y tế, QĐ 708/QĐ-BYT 2015, sử dụng kháng sinh: Viêm phổi cộng đồng trẻ em mục 3.1, 4.4; Viêm màng não mủ mục 4.2",
+  "TL-0122 · Bộ Y tế, QĐ 1840/QĐ-BYT 2025, Cúm mùa: mục II.1.1, II.2.1, II.2.3",
+  "TL-0259 · NICE NG224 2022, Urinary tract infection in under 16s: mục 1.1–1.6, Bảng 1, 3, 5, Hộp 1",
+  "TL-0262 · NICE NG143, Fever in under 5s: mục 1.2.15 (Bảng 1), 1.2.22, 1.6",
+  "TL-0273 · AAP 2011, UTI in febrile infants 2–24 months: Action Statement 1–7, Bảng 1–3",
+  "TL-0506 · EAU Paediatric Urology 2026: mục 12 (nhiễm trùng tiểu trẻ em)",
+  "TL-0018 · WHO AWaRe antibiotic book 2022: chương 34 (tr. 474–488)",
+  "TL-0250 · WHO Pocket book of hospital care for children 2013: mục 4.4, chương 5 (Biểu đồ 15), mục 6.8",
+  "TL-0158 · IDSA 2012, GAS pharyngitis: khuyến cáo 4–5",
+  "TL-0258 · ESPGHAN 2023, probiotics: tiêu chảy do kháng sinh",
+  "Nguồn bổ sung tự tìm (PubMed): Massignan C et al. Signs and Symptoms of Primary Tooth Eruption: A Meta-analysis. Pediatrics 2016;137(3):e20153501. https://doi.org/10.1542/peds.2015-3501"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-22. Đích sổ cái vẫn là cảm lạnh (đúng ở cả hai lượt); chẩn đoán thứ hai chọn nhiễm trùng đường tiểu trên vì cảm không giải thích được sốt lại, nước tiểu bất thường, và nguy cơ cao ở bé gái nhũ nhi.",
+  "Hướng xử trí lượt 1 chọn chuyển tuyến theo QĐ 3312 (dưới 1 tuổi) và theo sổ mâu thuẫn mục 'Từ ca NH-1146'; kháng sinh uống theo NICE/AAP chấm a.",
+  "'Biến chứng do bỏ sót' là sẹo thận, gắn với đợt sốt lúc 6 tháng bị điều trị mò ngoài phòng khám; lượt 2 viết theo đúng xử trí chuẩn lượt 1.",
+  "Không dùng ảnh da (hăm tã chỉ là chi tiết phụ). Âm thanh: AT-TIM-NHANH-01 (mạch 152 và 124), AT-PHOI-BT-NL-01.",
+  "Thiếu trong tài liệu đã tải: số giọt, số lần nhỏ mũi; hiệu quả kẽm, men vi sinh khi đã đi lỏng do kháng sinh.",
+  "Hàm lượng dạng bào chế (cefixim 100 mg/5 mL, ceftriaxon lọ 1 g, gói paracetamol 80 mg, amoxicillin 250 mg) là dạng thường gặp, chưa đối chiếu dược thư trong tài liệu đã tải."
+ ]
+}

@@ -1,0 +1,882 @@
+{
+ "ma_ca": "HH-1132",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Đợt cấp hen phế quản",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Đợt cấp hen phế quản",
+  "chan_doan_phai_loai_tru": [
+   "COPD đợt cấp",
+   "Suy tim",
+   "Thuyên tắc phổi"
+  ],
+  "nhom_tuoi": "Mẫu giáo (1–5 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Trẻ mẫu giáo",
+  "yeu_to_khoi_phat": "Sau uống nước không sạch",
+  "thuoc_dang_dung": "Tự truyền dịch tại nhà",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Ngọc Hân",
+  "tuoi": 4,
+  "gioi": "Nữ",
+  "nghe": "Trẻ mẫu giáo",
+  "can_nang": 15,
+  "chieu_cao": 101,
+  "xung_ho": "Bé 4 tuổi, xưng 'con'; lượt 1 đang khó thở nên chỉ nói từng tiếng ('Con… mệt'), lượt tái khám nói trọn câu ngắn. Mẹ kể bệnh chính, xưng 'em', gọi 'bác sĩ'. Bà ngoại xưng 'tôi', gọi 'bác sĩ'. Bác sĩ gọi mẹ là 'chị', gọi bà là 'bác'.",
+  "tinh_cach": "Mẹ (chị Thắm, 29 tuổi, bán tạp hóa tại nhà) lo lắng, nói nhỏ, sợ bị trách, sợ con bị chích. Bà ngoại (bà Sáu, 58 tuổi) nói to, quyết đoán, tin thuốc truyền, sợ corticoid; thương cháu và nghe lời khi được giải thích rõ. Ba đi công trình xa, hỏi qua điện thoại.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi chung thì mẹ đáp 'bé khỏe, đây là lần đầu'. Chỉ nói thật khi được hỏi cụ thể chuyện khí dung, nằm viện, bình xịt, xin xem giấy cũ, hoặc hỏi riêng mà không trách. Lượt tái khám: chuyện bỏ liều sáng chỉ lộ khi hỏi đếm từng lần xịt.",
+  "nguoi_nha": "Mẹ và bà ngoại đi cùng. Mẹ trả lời phần lớn (nguoi_noi = nguoi_nha). Bà chen vào khi nói về truyền dịch, corticoid, xét nghiệm. Bé chỉ trả lời khi được hỏi thẳng (nguoi_noi = benh_nhan).",
+  "ten_nguoi_nha": "Mẹ bé (chị Thắm)",
+  "ngoai_hinh": {
+   "da": "#e9b992",
+   "toc": "#1a1311",
+   "kieuToc": "bui",
+   "ao": "#f29db0",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dca57c",
+    "toc": "#2a1f1a",
+    "kieuToc": "dai",
+    "ao": "#6f9f8a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé khò khè, thở mệt từ đêm qua",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái 4 tuổi, 15 kg, mẹ và bà ngoại bế vào lúc sáng sớm vì khò khè, thở mệt từ đêm qua. Sinh hiệu: nhiệt 37,6 °C, mạch 148 l/p, nhịp thở 46 l/p, SpO₂ 91% khí trời, HA 92/58 mmHg. Bé tỉnh, bứt rứt, nói từng tiếng.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Bé Hân đang có SpO₂ 91%, thở 46 l/p, chỉ nói từng tiếng: mỗi dấu hiệu này đã đủ để chuyển viện ngay (GINA 2026 Box 12-3, tr. 219). Nếu khí dung rồi cho về, thuốc hết tác dụng là khò khè nặng lại, ở nhà chỉ còn bình xịt không buồng đệm và người hàng xóm truyền dịch. Bé có thể lịm dần, phổi im lặng và suy hô hấp trên đường quay lại viện (QĐ 4888/2016 Bảng 6).",
+    "theo_doi": "Giữ bé ở phòng khám theo dõi cả buổi làm chậm việc tới nơi có oxy kéo dài, khoa Nhi và hồi sức. Đợt cấp nặng ở tuyến ban đầu phải vừa xử trí ngay vừa thu xếp chuyển, không chờ xem đáp ứng (GINA 2026 tr. 220). Trẻ nhỏ thở 46 l/p kéo dài sẽ kiệt sức, chuyển muộn thì nguy hiểm hơn nhiều.",
+    "nhap_vien": "Viết giấy nhập viện rồi để gia đình tự chở đi thì suốt đường bé không có oxy, không salbutamol, không corticoid. Trong lúc chuyển phải tiếp tục các thuốc này và giữ SpO₂ ≥ 92% (GINA 2026 Box 12-3, tr. 219). Mẹ sợ bé bị lấy máu, nằm viện nên còn có thể ghé nhà hoặc chần chừ.",
+    "chuyen_tuyen": "Chuyển lên tuyến trên là đúng hướng, nhưng viết giấy chuyển thường cho đi xe máy là quá chậm và không an toàn. Bé cần được cấp cứu tại chỗ và chuyển bằng xe có oxy, tiếp tục khí dung trên đường (GINA 2026 tr. 219–220). Một cơn nặng ở trẻ 4 tuổi có thể xấu đi trong vài chục phút."
+   },
+   "loi_mo": "Bác sĩ ơi, bé khò khè từ đêm qua, giờ thở mệt quá! Mấy bữa trước nhà em bị ngập, chắc bé uống nước dơ nên trúng nước. Truyền hai chai rồi mà vầy, má em bắt đem đi liền.",
+   "sinh_hieu": {
+    "mach": 148,
+    "ha": "92/58",
+    "nhiet": "37,6",
+    "nhip_tho": 46,
+    "spo2": 91,
+    "canh_bao": [
+     "mach",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "kho_tho",
+     "noi_dung": "Khò khè, thở nhanh từ nửa đêm, không nằm được, phải ngồi dậy. Sáng nay rút lõm cổ, chỉ nói được từng tiếng, không chịu ăn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Khởi phát và diễn tiến cơn khó thở"
+    },
+    {
+     "id": "cam",
+     "noi_dung": "Hai ngày nay chảy mũi trong, hắt hơi, ho khan, sốt nhẹ 37,8 °C. Lớp mẫu giáo đang nhiều bạn sổ mũi, ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễm virus hô hấp trên trước cơn"
+    },
+    {
+     "id": "tieu_chay",
+     "noi_dung": "Năm ngày trước nhà ngập, cúp nước máy, bé uống nước trong lu chưa đun. Hôm sau đau bụng, đi phân lỏng vàng 3 lần, không máu, nôn 1 lần. Nay còn 1–2 lần/ngày.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Uống nước không sạch, tiêu chảy"
+    },
+    {
+     "id": "mat_nuoc",
+     "noi_dung": "Vẫn uống được từng ngụm, không khát dữ. Đi tiểu lúc 5 giờ sáng, lượng vừa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống được, đi tiểu, mức mất nước"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Đã truyền hai lần tại nhà, do cô Út hàng xóm (trước phụ việc ở phòng mạch). Ngày thứ hai của đợt tiêu chảy: glucose 5% 500 mL pha một ống vitamin. Tối qua: lactat Ringer 500 mL, bơm thêm một ống không rõ tên. Lúc truyền không nổi mẩn, không sưng môi mắt; bé đã ho từ trước chai thứ hai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự truyền dịch tại nhà: loại dịch, số lượng, phản ứng"
+    },
+    {
+     "id": "xit_nha",
+     "noi_dung": "Đêm qua mẹ lấy bình xịt màu xanh còn sót trong tủ, xịt thẳng vào miệng bé 3 nhát, không buồng đệm. Bé đỡ chừng nửa giờ rồi mệt lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi cụ thể đêm qua ở nhà đã cho bé xịt, uống hay khí dung gì; hỏi riêng mẹ, không trách.",
+     "k": 1,
+     "y": "Thuốc đã dùng cho cơn đêm qua"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khoảng 8 tháng trước bé nằm viện huyện 3 ngày vì khò khè, được khí dung và uống thuốc corticoid vài ngày; bác sĩ nói bé bị hen, cho bình xịt ngừa mỗi ngày. Mẹ xịt được chừng 6 tuần rồi ngưng vì bà ngoại nói corticoid làm bé lùn, lệ thuộc thuốc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể bé đã từng khò khè, khí dung, nằm viện vì khó thở chưa; xin xem giấy ra viện hoặc đơn cũ; hoặc hỏi riêng mẹ và nói rõ không trách. Hỏi chung 'bé có bệnh gì không' thì đáp: 'Bé khỏe, đây là lần đầu'.",
+     "k": 1,
+     "y": "Tiền sử hen, nhập viện, bỏ thuốc dự phòng"
+    },
+    {
+     "id": "khoang_giua",
+     "noi_dung": "Từ lúc ngưng thuốc: thêm 2 đợt khò khè khi bị cảm, một lần phải ra trạm khí dung. Chạy nhiều thì ho, ban đêm ho 1–2 lần mỗi tuần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ cùng lúc khi đã nói về lần nằm viện và bác sĩ hỏi tiếp từ đó đến nay, ban đêm, khi chạy chơi.",
+     "k": 1,
+     "y": "Số đợt khò khè 12 tháng, triệu chứng giữa các đợt"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Hồi dưới 1 tuổi bị chàm sữa. Ba bé bị viêm mũi dị ứng. Chưa dị ứng thuốc hay thức ăn.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cơ địa dị ứng, tiền sử gia đình"
+    },
+    {
+     "id": "di_vat",
+     "noi_dung": "Không có lúc nào đang ăn hay chơi mà ho sặc đột ngột. Không thấy ngậm hạt, đồ chơi nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hội chứng xâm nhập (dị vật)"
+    },
+    {
+     "id": "tim_ts",
+     "noi_dung": "Chưa ai nói bé bệnh tim. Trước giờ chạy chơi không tím, không phù, lên cân đều. Không đau ngực, không sưng chân.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử tim mạch, phù, đau ngực"
+    },
+    {
+     "id": "nha_o",
+     "noi_dung": "Sau ngập, vách phòng ngủ nổi mốc. Hai đêm nay gia đình đốt than trong phòng cho khô nền.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ẩm mốc, khói trong nhà"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ định chờ thêm vì sợ vô viện lại bị lấy máu, nằm lại. Bà ngoại và ba (gọi video từ công trường) ép đem đi khám ngay.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lý do thật sự đến khám"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Mẹ và bà không chịu cho lấy máu, chụp phim: bé mới bị chích truyền, tay chân còn bầm; bà sợ 'tia chụp hại'. Chỉ chịu cho thử đường đầu ngón tay. Vẫn đồng ý cho thở oxy, khí dung và đi viện nếu bác sĩ nói rõ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm và giới hạn chấp nhận"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Tiêm chủng mở rộng đủ theo lịch. Chưa tiêm cúm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiêm chủng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 15 kg, cao 101 cm. Tỉnh, bứt rứt, ngồi rướn người bám mẹ, nói từng tiếng. Môi không tím, hơi khô. Uống được ngụm nhỏ, không háo nước. Mắt không trũng. Véo da bụng mất nhanh. Không phù. SpO₂ 91%.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 46 l/p. Co kéo hõm ức và liên sườn, co cơ bậc thang. Rì rào phế nang giảm ở hai đáy. Ran rít, ran ngáy lan tỏa hai bên, cả hai thì. Không ran ẩm, ran nổ. Hai bên đối xứng. PRAM 9 điểm (SpO₂ 2, hõm ức 2, cơ bậc thang 2, thông khí giảm ở đáy 1, khò khè hai thì 2): mức nặng.",
+     "k": 1,
+     "hien": "Nhịp thở 46 l/p. Co kéo hõm ức và liên sườn, cơ cổ gồng theo nhịp thở. Lồng ngực hai bên di động đều.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít, rì rào phế nang giảm."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít, rì rào phế nang giảm."
+      },
+      {
+       "vi_tri": "Phế trường trên phải (phía trước)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Nhịp đều, 148 l/p, không âm thổi, không T3 ngựa phi. Mỏm tim không lệch.",
+     "k": 1,
+     "hien": "Mỏm tim ở vị trí bình thường. Nhịp đều, 148 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều, nhanh, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi khi ngồi. Không sưng môi, mắt, mặt. Không hạch to.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Mềm, không chướng, không đau khu trú. Gan không to, ấn hạ sườn phải không đau. Lách không sờ thấy.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù. Bắp chân hai bên mềm, đều, không đau. Đầu chi ấm, làm đầy mao mạch dưới 2 giây.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Mũi chảy dịch trong. Họng đỏ nhẹ, không giả mạc, amidan không sưng to. Màng nhĩ hai bên bình thường. Không thở rít thanh quản, không chảy dãi.",
+     "k": 0
+    },
+    "da": {
+     "a": "Vết kim kèm bầm nhỏ ở mu tay trái và cổ chân phải, không sưng nóng đỏ. Không mề đay, không phù mạch. Vài mảng da khô dày ở nếp khuỷu (chàm cũ).",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "a",
+     "r": "6,8 mmol/L",
+     "n": "Mẹ đồng ý thử đầu ngón tay. Hợp lý ở trẻ tiêu chảy, ăn kém, đang thở gắng sức; không được làm chậm chuyển."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu. Không có kết quả.",
+     "n": "Không cần để chẩn đoán đợt cấp hen (GINA 2026 tr. 198); không trì hoãn chuyển."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Mẹ từ chối lấy máu tĩnh mạch. Không có kết quả.",
+     "n": "Nên xét khi tới bệnh viện: bé tiêu chảy và sẽ dùng salbutamol lặp lại, có thể hạ kali (GINA 2026 tr. 224). Ở phòng khám không ép, ghi vào giấy chuyển."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu. Không có kết quả.",
+     "n": "Không đổi xử trí lúc này: không có dấu nhiễm khuẩn."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Mẹ từ chối chụp phim. Không có kết quả.",
+     "n": "Chỉ chụp khi không đáp ứng điều trị chuẩn, đau ngực, tràn khí (QĐ 4888/2016 mục 3.1.2) hoặc nghi viêm phổi, chẩn đoán khác (QĐ 3312 tr. 698). Không chụp trước khi cấp cứu."
+    },
+    "abg": {
+     "v": "n",
+     "r": "Không làm tại phòng khám.",
+     "n": "Khí máu khi có suy hô hấp (QĐ 3312 tr. 695), làm ở bệnh viện; không trì hoãn chuyển."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Mẹ từ chối ngoáy mũi. Không có kết quả.",
+     "n": "Không làm thay đổi cấp cứu lúc này."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp nhanh xoang (nếu làm).",
+     "n": "Không có dấu hiệu gợi ý bệnh tim; không làm chậm cấp cứu."
+    },
+    "echo": {
+     "v": "n",
+     "r": "Không có kết quả tại phòng khám.",
+     "n": "Không có gan to, phù, T3, âm thổi: chưa có lý do siêu âm tim cấp."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu. Không có kết quả.",
+     "n": "Không nghĩ thuyên tắc phổi ở bệnh cảnh này."
+    },
+    "soi_phan": {
+     "v": "n",
+     "r": "Chưa lấy được phân.",
+     "n": "Tiêu chảy cấp không máu không cần xét nghiệm thường quy (QĐ 3312 tr. 320)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp hen phế quản mức độ nặng ở trẻ 4 tuổi (đã chẩn đoán hen, đang bỏ thuốc dự phòng), khởi phát do nhiễm virus hô hấp trên; kèm tiêu chảy cấp không mất nước",
+     "ok": 1,
+     "n": "Khò khè tái diễn, có lần nhập viện, cơ địa dị ứng, ran rít ngáy lan tỏa sau cảm; SpO₂ 91%, thở 46 l/p, nói từng tiếng: nặng (GINA 2026 Box 12-1, 12-3)."
+    },
+    {
+     "t": "COPD đợt cấp",
+     "n": "Loại: COPD ở người trẻ được định nghĩa trong khoảng 20–50 tuổi và chẩn đoán cần hô hấp ký sau giãn phế quản (GOLD 2026 tr. 13, 21). Trẻ 4 tuổi khò khè từng đợt, cơ địa dị ứng là kiểu hình hen."
+    },
+    {
+     "t": "Suy tim (quá tải dịch sau truyền, viêm cơ tim)",
+     "n": "Phải nghĩ vì mới truyền dịch. Không có gan to, phù, tĩnh mạch cổ nổi, T3, âm thổi, ran ẩm (QĐ 3312, Suy tim tr. 293–294). Tiếp tục theo dõi gan, tim sau mỗi lần đánh giá."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Rất khó xảy ra: trẻ khỏe, không đau ngực, không sưng chi, không bất động hay catheter trung tâm, ran rít hai bên. Kim truyền ngoại vi chỉ là yếu tố nguy cơ trong bảng của người lớn (ESC 2019 Bảng 3). Tài liệu đã tải không có hướng dẫn thuyên tắc phổi trẻ em."
+    },
+    {
+     "t": "Dị vật đường thở",
+     "n": "Ít nghĩ: khởi phát sau cảm, ran hai bên, không có hội chứng xâm nhập (GINA 2026 Box 10-4, tr. 199)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Ít nghĩ: sốt nhẹ, không ran ẩm, ran nổ, không dấu khu trú. Xét lại nếu sốt cao hoặc không đáp ứng."
+    },
+    {
+     "t": "Phản vệ sau tiêm truyền",
+     "n": "Ít nghĩ: không mề đay, phù mạch, không tụt huyết áp; ho và chảy mũi có trước chai truyền tối qua (TT 51/2017 Phụ lục I)."
+    },
+    {
+     "t": "Khó thở do mất nước, toan chuyển hóa sau tiêu chảy",
+     "n": "Loại: không đủ 2 dấu hiệu mất nước (QĐ 3312 tr. 318); khó thở kiểu tắc nghẽn, không phải thở sâu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Thở oxy ngay (gọng mũi hoặc mặt nạ), theo dõi SpO₂ liên tục, giữ SpO₂ ≥ 92% hoặc 94–98%",
+     "v": "c",
+     "n": "GINA 2026 Box 12-4 tr. 220: ≥ 92%. QĐ 3312 tr. 697 (cơn nặng): 94–98%. Hai đích đều chấp nhận."
+    },
+    {
+     "t": "Salbutamol khí dung 2,5 mg với oxy, hoặc 4–6 nhát bình xịt 100 mcg qua buồng đệm có mặt nạ (từng nhát), mỗi 20 phút, đánh giá lại sau mỗi lần",
+     "v": "c",
+     "n": "GINA 2026 Box 12-4 và tr. 220; QĐ 3312 tr. 696–697 (khí dung với oxy cho cơn nặng; 6 nhát cho trẻ < 6 tuổi)."
+    },
+    {
+     "t": "Corticoid toàn thân sớm: prednisolon uống 1–2 mg/kg (15–30 mg, tối đa 30 mg) hoặc 1 mg/kg (15 mg); nôn thì dexamethason 0,3–0,6 mg/kg (4,5–9 mg)",
+     "v": "c",
+     "n": "GINA 2026 Box 12-4 tr. 220 (2–5 tuổi tối đa 30 mg); QĐ 3312 tr. 697 (1 mg/kg/ngày). GINA: bắt đầu corticoid ngay cả khi đang chuyển (Box 12-3)."
+    },
+    {
+     "t": "Phối hợp ipratropium cùng salbutamol: khí dung 0,25 mg hoặc 4 nhát 20 mcg, hoặc 2 nhát, mỗi 20 phút trong giờ đầu",
+     "v": "a",
+     "n": "GINA 2026 Box 12-4 tr. 220 (4 nhát 20 mcg hoặc 0,25 mg); QĐ 3312 bảng tr. 698 (2 nhát cho trẻ < 6 tuổi)."
+    },
+    {
+     "t": "Chuyển cấp cứu tới bệnh viện có khoa Nhi bằng xe có oxy, gọi báo trước; tiếp tục salbutamol, oxy trên đường",
+     "v": "c",
+     "n": "GINA 2026 Box 12-3 tr. 219: chuyển ngay khi có bất kỳ dấu nào (SpO₂ < 92%, thở > 40 l/p, không nói được). QĐ 3312 tr. 696–697: cơn trung bình phải nhập viện, cơn nặng vào đơn vị hồi sức."
+    },
+    {
+     "t": "Giấy chuyển ghi SpO₂, nhịp thở, PRAM; thuốc và giờ dùng; tiền sử nhập viện vì hen, bỏ thuốc dự phòng; hai chai truyền tại nhà; việc từ chối xét nghiệm",
+     "v": "c",
+     "n": "Tuyến sau cần biết nguy cơ đợt nặng (GINA 2026 Box 11-1 tr. 204) và lượng dịch đã truyền để theo dõi quá tải."
+    },
+    {
+     "t": "Hỏi riêng mẹ, không trách, làm rõ tiền sử khò khè, nhập viện, thuốc xịt đã dùng",
+     "v": "c",
+     "n": "Đợt nặng hoặc nhập viện trong năm qua, bỏ ICS là yếu tố nguy cơ (GINA 2026 Box 11-1 tr. 204; QĐ 3312 tr. 686)."
+    },
+    {
+     "t": "Không truyền thêm dịch; cho uống oresol từng ngụm khi bé còn tỉnh và uống được; theo dõi đi tiểu, gan, ran phổi",
+     "v": "c",
+     "n": "QĐ 4888/2016 mục 3.1.2: truyền tĩnh mạch chỉ khi mất nước, tránh quá tải. QĐ 3312 tr. 320–321 (Phác đồ A: 100–200 mL sau mỗi lần đi lỏng, trẻ 2–10 tuổi)."
+    },
+    {
+     "t": "Giải thích ngắn cho mẹ và bà: đây là cơn hen nặng, không phải trúng nước; vì sao phải đi bệnh viện ngay",
+     "v": "c",
+     "n": "Gia đình đang hiểu sai nguyên nhân; hiểu đúng thì mới chịu đi và không truyền tiếp."
+    },
+    {
+     "t": "Tôn trọng việc từ chối xét nghiệm: giải thích một lần, ghi hồ sơ, đánh giá bằng SpO₂, nhịp thở, PRAM; không để việc này làm chậm cấp cứu",
+     "v": "c",
+     "n": "Chẩn đoán đợt cấp ở trẻ ≤ 5 tuổi dựa trên lâm sàng, không cần xét nghiệm thường quy (GINA 2026 tr. 198); đánh giá độ nặng theo Box 12-1, 12-2."
+    },
+    {
+     "t": "Bổ sung kẽm 20 mg/ngày trong 10–14 ngày khi bé ổn (ghi vào giấy chuyển)",
+     "v": "a",
+     "n": "QĐ 3312, Tiêu chảy cấp tr. 323 (trẻ ≥ 6 tháng)."
+    },
+    {
+     "t": "Cho kháng sinh ngay tại phòng khám",
+     "v": "w",
+     "n": "Không có dấu nhiễm khuẩn; QĐ 4888/2016 mục 3.1.2: kháng sinh chỉ khi có bằng chứng nhiễm khuẩn."
+    },
+    {
+     "t": "Truyền dịch tại phòng khám theo đề nghị của gia đình ('cho lại sức')",
+     "v": "w",
+     "n": "Không có chỉ định khi không mất nước; nguy cơ quá tải, làm chậm chuyển (QĐ 4888/2016 mục 3.1.2)."
+    },
+    {
+     "t": "Ép lấy máu, chụp phim cho xong rồi mới chuyển",
+     "v": "w",
+     "n": "Không đổi xử trí, làm bé khóc, tăng gắng sức thở, mất lòng tin và chậm chuyển (GINA 2026 tr. 198: không cần thường quy)."
+    },
+    {
+     "t": "Aminophylin hoặc MgSO₄ tĩnh mạch ngay tại phòng khám",
+     "v": "w",
+     "n": "QĐ 3312 tr. 697: aminophylin chỉ dùng tại khoa hồi sức; GINA 2026 Box 12-4: MgSO₄ tĩnh mạch dùng ở khoa cấp cứu."
+    },
+    {
+     "t": "An thần cho bé bớt quấy (diazepam, thuốc ngủ)",
+     "v": "h",
+     "n": "Ức chế hô hấp trong cơn hen; QĐ 4888/2016 mục 3.1.2 không khuyến cáo; GINA 2026 tr. 189 (phần ≥ 6 tuổi): tuyệt đối tránh."
+    },
+    {
+     "t": "Thuốc ho có codein, dextromethorphan, acetylcystein hoặc kháng histamin để giảm ho",
+     "v": "h",
+     "n": "QĐ 4888/2016 mục 3.1.2 không khuyến cáo (acetylcystein có thể gây co thắt phế quản); WHO 2013 mục 4.4: không cho codein, thuốc long đờm."
+    },
+    {
+     "t": "Khí dung một lần thấy đỡ rồi cho về, dặn mai tái khám",
+     "v": "h",
+     "n": "Bé có nhiều dấu hiệu chuyển viện ngay (GINA 2026 Box 12-3 tr. 219); cho về có thể tử vong."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp hen phế quản mức độ nặng (PRAM 9)",
+     "Hen đã được chẩn đoán, chưa kiểm soát: bỏ ICS, từng nhập viện, thêm 2 đợt khò khè",
+     "Yếu tố khởi phát: nhiễm virus hô hấp trên; nền ẩm mốc, khói than",
+     "Tiêu chảy cấp không mất nước sau uống nước không sạch",
+     "Đã truyền 1000 mL dịch tại nhà, chưa có dấu quá tải hay phản vệ"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: nhìn bé trước khi hỏi dài. Sau khi cho oxy, khí dung mới hỏi: khởi phát, cảm virus, đã dùng gì, tiền sử khò khè và nhập viện, hội chứng xâm nhập, dịch đã truyền, tiêu chảy, khói mốc.",
+     "Mẹ nói 'lần đầu' không phải là loại được hen. Cơ địa chàm, ba viêm mũi dị ứng và bình xịt còn trong tủ là manh mối để hỏi lại cụ thể.",
+     "Ở trẻ ≤ 5 tuổi, hen dựa trên: khò khè cấp tái diễn (≥ 2 đợt trong 12 tháng, hoặc 1 đợt kèm triệu chứng giữa đợt), không có nguyên nhân khác hợp lý hơn, đáp ứng với điều trị (GINA 2026 Box 10-1, 10-2, tr. 194–195). Bé đủ hai tiêu chí đầu; đáp ứng sẽ đánh giá sau khí dung.",
+     "Độ nặng: GINA 2026 Box 12-1 xếp nặng khi có bất kỳ dấu nào: SpO₂ < 92%, nói từng tiếng, thở > 40 l/p. PRAM 8–12 là nặng (Box 12-2). QĐ 4888/2016 Bảng 6: SpO₂ < 92% là nặng. QĐ 3312 tr. 695 chia SaO₂ 94–90% là trung bình, < 90% là nặng, nhưng 'nói từng từ' thuộc cột nặng. Xử trí theo mức nặng.",
+     "Loại suy tim vì gan không to, không phù, tĩnh mạch cổ không nổi, không T3, không ran ẩm (QĐ 3312 tr. 293–294). Mới truyền dịch nên vẫn phải khám lại gan, phổi.",
+     "COPD không đặt ra ở trẻ 4 tuổi (GOLD 2026 tr. 13, 21). Thuyên tắc phổi rất hiếm và không có gì gợi ý. Mất nước: cần 2 trong 4 dấu (kích thích, mắt trũng, khát, nếp véo da mất chậm) (QĐ 3312 tr. 318); bé bứt rứt do khó thở, ba dấu còn lại không có."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự: oxy → salbutamol (kèm ipratropium) → corticoid → gọi xe và báo tuyến trên → hỏi bổ sung, viết giấy chuyển. Không chờ xét nghiệm.",
+     "Salbutamol lặp mỗi 20 phút, đánh giá lại sau mỗi lần; theo dõi mạch, run, hạ kali khi dùng liều lặp (GINA 2026 tr. 220, 224).",
+     "Bình xịt thẳng vào miệng đêm qua gần như không tới phổi đủ: trẻ nhỏ phải dùng buồng đệm (GINA 2026 tr. 211–212).",
+     "Từ chối xét nghiệm không phải từ chối điều trị. Đồng ý với mẹ những gì không cần làm, nhưng nói rõ đi bệnh viện thì không trì hoãn được.",
+     "Tiêu chảy: bù đường uống, kẽm, nước uống sạch (QĐ 3312 tr. 320–324). Không truyền thêm."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Salbutamol",
+      "ham_luong": "Dung dịch khí dung hoặc bình xịt 100 mcg/nhát",
+      "lieu": "2,5 mg/lần khí dung, hoặc 4–6 nhát qua buồng đệm – mặt nạ",
+      "duong": "Khí dung với oxy (hoặc hít)",
+      "thoi_diem": "Ngay; mỗi 20 phút, tối đa 3 lần trong giờ đầu rồi đánh giá lại; tiếp tục khi chuyển",
+      "so_ngay": "Đến khi bàn giao",
+      "ghi_chu": "GINA 2026 Box 12-4 tr. 220; QĐ 3312 tr. 696–697 (6 nhát cho trẻ < 6 tuổi)."
+     },
+     {
+      "thuoc": "Ipratropium bromid",
+      "ham_luong": "Dung dịch khí dung hoặc bình xịt 20 mcg/nhát",
+      "lieu": "0,25 mg khí dung, hoặc 4 nhát; hoặc 2 nhát",
+      "duong": "Cùng salbutamol",
+      "thoi_diem": "Mỗi 20 phút, 3 lần trong giờ đầu",
+      "so_ngay": "Chỉ giai đoạn đầu cấp cứu",
+      "ghi_chu": "GINA 2026 Box 12-4 tr. 220 (4 nhát 20 mcg hoặc 0,25 mg); QĐ 3312 tr. 698 (2 nhát, < 6 tuổi)."
+     },
+     {
+      "thuoc": "Prednisolon",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "15–30 mg (1–2 mg/kg, tối đa 30 mg) hoặc 15 mg (1 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Liều đầu ngay tại phòng khám, ghi giờ",
+      "so_ngay": "Cả đợt 3–5 ngày, tuyến sau quyết",
+      "ghi_chu": "GINA 2026 Box 12-4 tr. 220 và tr. 227; QĐ 3312 tr. 697–698. Nôn: dexamethason 0,3–0,6 mg/kg, tối đa 12 mg (GINA)."
+     }
+    ],
+    "dan_do": [
+     "Nói với mẹ và bà: 'Bé đang lên cơn hen nặng. Đi bệnh viện ngay, con thở oxy và khí dung trên đường.'",
+     "Mang theo bình xịt đang có, giấy ra viện lần trước nếu tìm được.",
+     "Báo bác sĩ bệnh viện hai chai truyền: loại dịch, giờ truyền.",
+     "Trên đường bé tím, lịm, thở yếu hoặc không nói được thì báo ngay nhân viên đi cùng.",
+     "Từ nay không nhờ người truyền dịch tại nhà; nước uống phải sạch, đun sôi (QĐ 3312 tr. 324: dùng nguồn nước sạch)."
+    ]
+   }
+  },
+  {
+   "ten": "Tái khám (2 ngày sau ra viện)",
+   "tiep_don": "Bé gái 4 tuổi, 14,8 kg, mẹ và bà ngoại đưa đến tái khám sau 2 ngày ra viện (nằm 4 ngày vì đợt cấp hen nặng). Sinh hiệu: nhiệt 36,8 °C, mạch 112 l/p, nhịp thở 28 l/p, SpO₂ 96%. Bé tỉnh, chơi được, nói trọn câu.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé SpO₂ 96%, thở 28 l/p, không co kéo, nhu cầu salbutamol đang giảm: không có tiêu chí nhập viện lại (GINA 2026 Box 12-3; QĐ 3312 mục 4.4 tr. 692). Nhập viện làm bé và gia đình thêm mệt, tốn kém, mà không sửa được hai nguyên nhân thật là bỏ liều sáng và xịt sai kỹ thuật. Gia đình vốn đã ngại viện có thể bỏ tái khám.",
+    "chuyen_tuyen": "Chuyển bé lên tuyến trên ngay hôm nay là không cần: đợt cấp đang lui. Chuyên khoa hô hấp nhi nên khám theo hẹn, không khẩn (GINA 2026 tr. 223; QĐ 3312 mục 4.5 tr. 692). Đi xa hôm nay làm mất dịp dạy lại kỹ thuật và thuyết phục bà ngay tại đây.",
+    "cap_cuu": "Gọi cấp cứu cho một bé đang chơi, nói trọn câu, chỉ còn ran rít cuối thì thở ra là quá mức (GINA 2026 Box 12-1: mức nhẹ). Gia đình hoảng sợ, tốn chi phí, và có thể lần sau gặp dấu hiệu nặng thật lại chần chừ."
+   },
+   "loi_mo": "Dạ, bé ra viện đỡ nhiều rồi, mà đêm còn ho, chạy giỡn chút là khò khè. Má em hỏi truyền thêm chai thuốc bổ cho mau lại sức được không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 28,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "giay_rv",
+     "noi_dung": "Giấy ra viện: đợt cấp hen nặng, nằm 4 ngày, thở oxy 2 ngày, khí dung salbutamol và ipratropium, prednisolon đủ 5 ngày, không dùng kháng sinh. Chụp phổi 1 lần: ứ khí, không đông đặc. Kali 3,3 mmol/L đã bù (ở viện mẹ chịu cho chụp và lấy máu một lần). Đơn về: fluticason 50 mcg xịt 1 nhát × 2 lần/ngày qua buồng đệm; salbutamol 100 mcg 2 nhát khi khò khè.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn biến nội viện và đơn ra viện"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Đêm ho dậy 1–2 lần, chạy nhiều thì khò khè. Không sốt, ăn lại được, đi cầu bình thường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng ban ngày, ban đêm, gắng sức"
+    },
+    {
+     "id": "salbutamol",
+     "noi_dung": "24 giờ qua xịt salbutamol 3 lần, mỗi lần đỡ rõ. Lúc mới ra viện phải xịt gần như mỗi 4 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhu cầu thuốc cắt cơn"
+    },
+    {
+     "id": "bo_lieu",
+     "noi_dung": "Fluticason chỉ được xịt buổi tối. Buổi sáng bà ngoại giữ bình, không cho xịt vì sợ corticoid làm bé lùn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi cụ thể hôm qua và sáng nay xịt thuốc ngừa mấy lần, ai xịt, không trách; hoặc hỏi thẳng bà lo gì về thuốc.",
+     "k": 1,
+     "y": "Tuân thủ thuốc dự phòng"
+    },
+    {
+     "id": "moi_truong",
+     "noi_dung": "Đã thôi đốt than, nước uống đun sôi. Vách phòng ngủ vẫn còn mảng mốc, chưa cạo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc, khói, nước uống"
+    },
+    {
+     "id": "truyen_nua",
+     "noi_dung": "Bà muốn gọi cô Út truyền chai thuốc bổ, chưa truyền.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định truyền dịch tại nhà"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Không thở mệt, không tím, không lừ đừ; ngủ được ngoài lúc ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nặng lại"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không run tay, không kêu hồi hộp, miệng không đóng trắng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tác dụng phụ thuốc"
+    },
+    {
+     "id": "ba_hoi",
+     "noi_dung": "Ba bé hỏi qua điện thoại có nên chụp CT, thử máu dị ứng 'cho chắc'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Mong muốn của gia đình"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Cân 14,8 kg. Tỉnh, chơi, nói trọn câu. Không tím, không mất nước, không phù. SpO₂ 96%.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 28 l/p, không co kéo. Thông khí đều hai bên. Còn ran rít rải rác cuối thì thở ra, không ran ẩm. PRAM 1 điểm.",
+     "k": 1,
+     "hien": "Nhịp thở 28 l/p. Không co kéo cơ hô hấp.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít nhẹ rải rác cuối thì thở ra."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Nhịp đều, 112 l/p, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Nhịp đều, 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim đều, không âm thổi."
+      }
+     ]
+    },
+    "ky_thuat_hit": {
+     "a": "Mẹ không lắc bình, bấm liền 2 nhát vào buồng đệm, ống ngậm kê hờ ngoài môi, bé thở 2 nhịp thì rút ra. Kỹ thuật sai ở cả ba bước.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Mềm, gan không to.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Mũi còn ít dịch trong. Họng không đỏ, niêm mạc miệng không có mảng trắng.",
+     "k": 0
+    },
+    "da": {
+     "a": "Vết kim đã mờ. Chàm cũ ở nếp khuỷu. Không mề đay.",
+     "k": 0
+    },
+    "nhan_tram_tre": {
+     "a": "Cao 101 cm, cân 14,8 kg. Ghi làm mốc theo dõi tăng trưởng khi dùng thuốc xịt corticoid.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "Mẹ từ chối chụp lại. Phim tại viện: ứ khí, không đông đặc.",
+     "n": "Không sốt, không ran ẩm, đang cải thiện: không cần chụp lại."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu. Không có kết quả.",
+     "n": "Không giúp đánh giá kiểm soát hen lúc này."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Mẹ từ chối lấy máu. Không có kết quả.",
+     "n": "Kali 3,3 đã bù tại viện, không tiêu chảy, không yếu cơ. Chấp nhận không xét lại; hỏi và khám đủ."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "Mẹ từ chối lấy máu. Không có kết quả.",
+     "n": "Không đổi điều trị hôm nay; chuyên khoa cân nhắc test dị ứng sau."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Không chỉ định, không có kết quả.",
+     "n": "Trẻ đáp ứng điều trị, không có dấu hiệu chẩn đoán khác (GINA 2026 tr. 198: không cần hình ảnh thường quy)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Hen phế quản sau đợt cấp nặng đang lui, đỡ một phần: chưa kiểm soát do bỏ liều dự phòng buổi sáng, kỹ thuật xịt sai, còn mốc trong phòng ngủ",
+     "ok": 1,
+     "n": "SpO₂ 96%, thở 28 l/p, không co kéo, salbutamol giảm còn 3 lần/24 giờ. Còn ho đêm, khò khè khi chạy (GINA 2026 Box 11-1 tr. 204). NICE NG245 mục 1.9.2: xem kỹ thuật, tuân thủ, môi trường trước."
+    },
+    {
+     "t": "Đợt cấp tái phát cần nhập viện lại",
+     "n": "Loại: không có dấu nặng, thuốc cắt cơn còn hiệu quả lâu hơn 4 giờ, nhu cầu đang giảm (GINA 2026 tr. 215)."
+    },
+    {
+     "t": "Viêm phổi bội nhiễm sau nằm viện",
+     "n": "Loại: không sốt, không ran ẩm, phim tại viện không đông đặc."
+    },
+    {
+     "t": "COPD đợt cấp",
+     "n": "Không đặt ra ở trẻ 4 tuổi (GOLD 2026 tr. 13)."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Loại: mạch 112 l/p, không gan to, phù, T3."
+    },
+    {
+     "t": "Thuyên tắc phổi (mới nằm viện, có đường truyền)",
+     "n": "Không nghĩ: không đau ngực, không khó thở đột ngột, không sưng chi, triệu chứng đang lui."
+    },
+    {
+     "t": "Tác dụng phụ salbutamol",
+     "n": "Không run, không hồi hộp; mạch phù hợp bệnh cảnh (GINA 2026 tr. 224)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về. Fluticason 50 mcg 1 nhát × 2 lần/ngày (100 mcg/ngày) trong tháng đầu sau viện rồi chỉnh, hoặc ICS liều thấp hằng ngày",
+     "v": "c",
+     "n": "GINA 2026 tr. 227 và Box 11-3 tr. 208: gấp đôi liều thấp 50 mcg/ngày trong 1 tháng đầu. QĐ 3312 tr. 690: ICS liều thấp hằng ngày (không ghi số riêng cho giai đoạn sau viện)."
+    },
+    {
+     "t": "Dạy lại kỹ thuật và cho mẹ làm lại: lắc bình, 1 nhát mỗi lần, ống ngậm kín môi (hoặc mặt nạ kín), thở 5–6 nhịp; súc miệng, lau mặt",
+     "v": "c",
+     "n": "GINA 2026 tr. 211–212 (buồng đệm có van, từng nhát, lau mặt nếu dùng mặt nạ), Box 11-4; súc miệng sau ICS: GINA 2026 tr. 60 (phần ≥ 6 tuổi)."
+    },
+    {
+     "t": "Giải thích cho bà và mẹ về nỗi sợ corticoid; thống nhất người xịt buổi sáng; đo chiều cao định kỳ",
+     "v": "c",
+     "n": "GINA 2026 tr. 209: ảnh hưởng chiều cao ở 1–2 năm đầu không cộng dồn, một nghiên cứu dài hạn chênh 0,7% chiều cao người lớn; hen không kiểm soát cũng làm giảm chiều cao. Đo chiều cao ít nhất mỗi năm (tr. 203)."
+    },
+    {
+     "t": "Duy trì thuốc dự phòng liên tục ít nhất 2–3 tháng (hoặc ≥ 3 tháng, hoặc đợt thử 8–12 tuần) rồi đánh giá; không tự ngưng khi hết ho",
+     "v": "c",
+     "n": "GINA 2026 tr. 209: ít nhất 2–3 tháng. QĐ 3312 tr. 690: ít nhất 3 tháng. NICE NG245 mục 1.9.1, 1.9.3: 8–12 tuần."
+    },
+    {
+     "t": "Salbutamol 2 nhát qua buồng đệm khi cần, không xịt theo giờ; ghi số lần mỗi ngày",
+     "v": "c",
+     "n": "GINA 2026 tr. 223, 227: dùng đều đặn có thể che lấp cơn đang nặng; số lần cần thuốc phải giảm dần."
+    },
+    {
+     "t": "Viết kế hoạch hành động: xử trí ở nhà và các dấu hiệu phải đi viện ngay, số cấp cứu",
+     "v": "c",
+     "n": "GINA 2026 tr. 213, 215–216. QĐ 4888/2016 mục 3.1.1: đi ngay khi rất khó thở, không đỡ sau 6 nhát trong 2 giờ, hoặc người chăm không xử trí được."
+    },
+    {
+     "t": "Không truyền dịch, không tiêm 'thuốc bổ' tại nhà",
+     "v": "c",
+     "n": "Bé ăn uống được, không mất nước: không có chỉ định truyền (QĐ 4888/2016 mục 3.1.2)."
+    },
+    {
+     "t": "Xử lý mốc trong phòng ngủ, không đốt than, không khói thuốc; nước đun sôi, rửa tay",
+     "v": "c",
+     "n": "GINA 2026 Box 11-1 tr. 204 (nấm mốc, ô nhiễm trong nhà là nguy cơ đợt cấp); QĐ 3312 tr. 324 (nước sạch, rửa tay)."
+    },
+    {
+     "t": "Hẹn tái khám trong 1 tuần hoặc sau 2 tuần, và sau 2–3 tháng; sớm hơn khi nặng lên",
+     "v": "c",
+     "n": "QĐ 4888/2016 mục 3.2.8: trong 1 tuần sau mỗi đợt cấp. QĐ 3312 tr. 698: sau 2 tuần. GINA 2026 tr. 227: 1–3 ngày (hôm nay) và 2–3 tháng."
+    },
+    {
+     "t": "Giới thiệu khám chuyên khoa hô hấp nhi theo hẹn (không khẩn)",
+     "v": "c",
+     "n": "Đã có đợt cấp trước đó trong 12 tháng và hơn 1 đợt corticoid toàn thân trong năm (GINA 2026 tr. 223); 2 đợt corticoid uống trong 1 năm (QĐ 3312 tr. 692)."
+    },
+    {
+     "t": "Tiêm vắc xin cúm theo lịch khi bé đã ổn",
+     "v": "a",
+     "n": "GINA 2026, mục tiêm chủng: khuyên trẻ hen tiêm cúm và các vắc xin theo lịch địa phương."
+    },
+    {
+     "t": "Nếu gia đình nhất quyết không chịu thuốc hít corticoid: montelukast hằng ngày, dặn theo dõi giấc ngủ, hành vi",
+     "v": "a",
+     "n": "QĐ 3312 tr. 690–691 (LTRA kém hiệu quả hơn ICS); GINA 2026 tr. 210 (hiệu quả khiêm tốn, cảnh báo tâm thần kinh). Chỉ sau khi đã giải thích ICS kỹ."
+    },
+    {
+     "t": "Ngưng hoặc giảm thuốc ngừa vì bé đã đỡ",
+     "v": "w",
+     "n": "Mới ra viện vì cơn nặng, nguy cơ tái phát cao (GINA 2026 tr. 227–228)."
+    },
+    {
+     "t": "Tăng liều ICS hơn nữa hoặc thêm thuốc ngừa ngay hôm nay",
+     "v": "w",
+     "n": "Chưa sửa tuân thủ và kỹ thuật thì chưa tăng bậc (GINA 2026 tr. 210; NICE NG245 mục 1.9.2)."
+    },
+    {
+     "t": "Cho salbutamol đều mỗi 4 giờ thêm một tuần",
+     "v": "w",
+     "n": "GINA 2026 tr. 223, 227: chỉ dùng khi cần."
+    },
+    {
+     "t": "Kê thêm kháng sinh hoặc kéo dài prednisolon",
+     "v": "w",
+     "n": "Không sốt, không dấu nhiễm khuẩn; đợt corticoid đã đủ 5 ngày (GINA 2026 tr. 227; QĐ 3312 tr. 698: 3–5 ngày)."
+    },
+    {
+     "t": "Đồng ý truyền thuốc bổ tại nhà cho gia đình yên tâm",
+     "v": "w",
+     "n": "Không có chỉ định; thủ thuật tại nhà có rủi ro và lặp lại thói quen nguy hiểm."
+    },
+    {
+     "t": "Chỉ định CT ngực, xét nghiệm rộng theo yêu cầu của ba",
+     "v": "w",
+     "n": "Không cần khi đang đáp ứng (GINA 2026 tr. 198); thêm tia xạ, chi phí."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Hen phế quản, sau đợt cấp nặng đang hồi phục",
+     "Đỡ một phần, chưa kiểm soát triệu chứng",
+     "Lý do: bỏ liều sáng, kỹ thuật xịt sai, còn mốc trong nhà",
+     "Tiêu chảy đã khỏi"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: đọc giấy ra viện → hỏi triệu chứng đêm, gắng sức, số lần salbutamol → đếm liều thuốc ngừa đã xịt → xem mẹ làm mẫu → hỏi môi trường → khám tìm dấu nặng.",
+     "Đỡ một phần không đồng nghĩa với thất bại thuốc. Hỏi 'xịt đều không' thường được đáp 'dạ đều'; hỏi 'sáng nay xịt chưa, ai xịt' mới lộ.",
+     "Hai ngày sau viện còn ho đêm, khò khè khi chạy có thể là hồi phục chưa xong. Điều đáng giữ là xu hướng: salbutamol giảm, SpO₂ ổn, không co kéo."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa trước khi tăng: tuân thủ, kỹ thuật, môi trường (NICE NG245 mục 1.9.2; GINA 2026 tr. 210).",
+     "Bà ngoại là người giữ bình xịt, nên phải giải thích cho bà. Cũng chính bà đã ép đưa bé đi khám kịp: hãy giao cho bà một việc cụ thể trong kế hoạch.",
+     "Hai mốc hẹn khác nhau giữa các tài liệu; hẹn khoảng 1 tuần là thỏa được cả QĐ 4888 và QĐ 3312 (tối đa 2 tuần)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Fluticason propionat (bình xịt định liều + buồng đệm)",
+      "ham_luong": "50 mcg/nhát",
+      "lieu": "1 nhát/lần, 2 lần/ngày (100 mcg/ngày), hoặc ICS liều thấp hằng ngày",
+      "duong": "Hít qua buồng đệm",
+      "thoi_diem": "Sáng và tối; súc miệng, lau mặt sau xịt",
+      "so_ngay": "Liều này 1 tháng đầu rồi chỉnh; thuốc ngừa kéo dài ít nhất 2–3 tháng",
+      "ghi_chu": "GINA 2026 tr. 227, Box 11-3 tr. 208, tr. 209; QĐ 3312 tr. 690 (≥ 3 tháng); NICE NG245 mục 1.9.1 (8–12 tuần)."
+     },
+     {
+      "thuoc": "Salbutamol (bình xịt định liều + buồng đệm)",
+      "ham_luong": "100 mcg/nhát",
+      "lieu": "2 nhát, từng nhát một; có thể lặp thêm tối đa 2 lần, cách 20 phút",
+      "duong": "Hít qua buồng đệm",
+      "thoi_diem": "Chỉ khi ho, khò khè, khó thở",
+      "so_ngay": "Mang theo người; ghi số lần dùng",
+      "ghi_chu": "GINA 2026 tr. 215–216. Cần ≥ 4 nhát trong 4 giờ hoặc quá 3 lần trong 12 giờ đầu thì đi khám trong ngày."
+     }
+    ],
+    "dan_do": [
+     "Đi cấp cứu ngay khi: thở mệt, rút lõm ngực, tím, lừ đừ; xịt không đỡ nhanh; đỡ chưa được 4 giờ đã mệt lại (GINA 2026 tr. 215).",
+     "Xịt salbutamol đã 6 nhát trong 2 giờ mà không đỡ: đi viện, tiếp tục xịt trên đường (QĐ 4888/2016 mục 3.1.1).",
+     "Đi khám trong ngày nếu cần ≥ 4 nhát trong 4 giờ (GINA 2026 tr. 216).",
+     "Thuốc ngừa xịt đủ sáng tối kể cả khi bé khỏe. Lắc bình, mỗi lần một nhát.",
+     "Cạo mốc, mở cửa thông gió, không đốt than, không hút thuốc trong nhà. Nước uống đun sôi.",
+     "Không truyền dịch tại nhà. Có giấy ra viện, đơn thuốc thì mang theo mỗi lần khám."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau tái khám, bà ngoại chịu xịt liều sáng, ho đêm hết sau khoảng một tuần, mẹ làm đúng kỹ thuật. Ba tuần sau, lớp mẫu giáo có đợt cảm virus đúng lúc mưa lũ trở lại, bé lại lên cơn nặng dù vẫn xịt đủ. Mẹ làm theo kế hoạch hành động, đưa bé đi ngay; bé được chuyển bệnh viện tỉnh, thở oxy nhiều ngày, nằm hồi sức 2 đêm rồi ổn. Gia đình trách 'xịt đủ mà vẫn bị'. Rà lại: quyết định ở cả hai lượt đúng với thông tin lúc đó. Thuốc ngừa giảm chứ không loại hết nguy cơ đợt cấp, nhất là khi nhiễm virus (GINA 2026 tr. 203). Sau đợt này chuyên khoa xem lại tuân thủ, kỹ thuật, môi trường và cân nhắc tăng bậc.",
+ "nhieu": [
+  "Nhà ngập, uống nước lu rồi tiêu chảy: gia đình cho là 'trúng nước' giải thích hết. Tiêu chảy nhẹ đang lui, không phải nguyên nhân khò khè.",
+  "Hai chai truyền tại nhà: gợi lo quá tải dịch, phản vệ; khám không có dấu ủng hộ nhưng vẫn phải theo dõi.",
+  "Câu 'đây là lần đầu' của mẹ.",
+  "Lượt tái khám: đề nghị chụp CT, thử dị ứng của ba và chai thuốc bổ của bà."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: hỏi cụ thể (đã khí dung, nằm viện, có bình xịt chưa), hỏi riêng, không trách. Một lần nhập viện cũ làm đổi mức nguy cơ.",
+  "Từ chối xét nghiệm: đợt cấp hen ở trẻ chẩn đoán bằng lâm sàng. Đừng đổi điều trị cấp cứu lấy xét nghiệm; ghi nhận từ chối, theo dõi bằng SpO₂, nhịp thở, PRAM.",
+  "Tự truyền dịch tại nhà: hỏi loại, số lượng, thuốc pha thêm; khám quá tải và phản vệ; giải thích vì sao không lặp lại.",
+  "Uống nước không sạch, tiêu chảy: đánh giá mất nước, bù đường uống, không để câu chuyện này che cơn khó thở.",
+  "Gia đình thúc ép đi khám: người ép đi khám có thể vừa cứu bé vừa là người cản thuốc ngừa; biến họ thành đồng minh.",
+  "Đỡ một phần: kiểm tuân thủ, kỹ thuật, môi trường trước khi tăng thuốc.",
+  "Xử trí đúng nhưng diễn tiến xấu: đánh giá quyết định theo thông tin lúc ra quyết định, không theo kết cục. Kế hoạch hành động là phần cứu bé khi phòng ngừa chưa đủ."
+ ],
+ "diem_nho": [
+  "Trẻ ≤ 5 tuổi, chuyển viện ngay khi có bất kỳ: tím, không nói hoặc uống được, thở > 40 l/p, SpO₂ < 92%, phổi im lặng, không đáp ứng sau 3 lần salbutamol (GINA 2026 Box 12-3).",
+  "4 tuổi, 15 kg: salbutamol 2,5 mg khí dung hoặc 4–6 nhát; prednisolon 15–30 mg hoặc 15 mg; dexamethason 4,5–9 mg (GINA 2026 Box 12-4; QĐ 3312 tr. 696–697).",
+  "Ran rít ở trẻ vừa truyền dịch: sờ gan, nghe T3 và ran ẩm trước khi kết luận.",
+  "Đã nằm viện vì hen: cần ICS hằng ngày; sau viện GINA khuyên gấp đôi liều thấp trong tháng đầu (tr. 227).",
+  "Bình xịt cho trẻ nhỏ: luôn qua buồng đệm, mỗi lần một nhát, lắc trước mỗi nhát, 5–6 nhịp thở (GINA 2026 tr. 211–212)."
+ ],
+ "nguon": [
+  "GINA 2026 – Global Strategy for Asthma Management and Prevention, cập nhật 2026 (TL-0137): chẩn đoán ≤ 5 tuổi Box 10-1, 10-2, 10-4 (tr. 194–199); kiểm soát và dự phòng Box 11-1, 11-3, 11-4 (tr. 203–213); đợt cấp Box 12-1 đến 12-8 (tr. 214–228); tiêm chủng.",
+  "QĐ 3312/QĐ-BYT 2015 – Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em (TL-0037): Hen trẻ em (tr. 685–693); Xử trí cơn hen cấp (tr. 694–699); Tiêu chảy cấp (tr. 318–324); Suy tim (tr. 293–296).",
+  "QĐ 4888/QĐ-BYT 2016 – Hướng dẫn chẩn đoán và điều trị hen trẻ em dưới 5 tuổi: mục 3.1.1, 3.1.2, Bảng 6, mục 3.2.8 (tái khám). Nguồn bổ sung tự tìm (bản sao, không phải PDF chính thức): https://luatvietnam.vn/y-te/quyet-dinh-4888-qd-byt-bo-y-te-108355-d1.html ; https://www.slideshare.net/mobilequanghuy/bythen-pq-tre-em",
+  "NICE NG245 (BTS, NICE, SIGN 2024) – Asthma: diagnosis, monitoring and chronic asthma management (TL-0254): mục 1.9.1–1.9.3.",
+  "GOLD 2026 (TL-0138): định nghĩa COPD ở người trẻ (tr. 13), tiêu chuẩn hô hấp ký (tr. 21).",
+  "ESC 2019 – Thuyên tắc phổi cấp (TL-0089): Bảng 3 yếu tố nguy cơ (người lớn).",
+  "TT 51/2017/TT-BYT – Phòng, chẩn đoán và xử trí phản vệ (TL-0014): Phụ lục I.",
+  "WHO 2013 – Pocket book of hospital care for children (TL-0250): mục 4.4 ho, cảm lạnh."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-22. Đã đọc các mục ghi ở 'nguon'.",
+  "QĐ 4888/2016 không có trong kho tài liệu đã tải; dùng bản sao trên web, lưu đồ dạng ảnh không đọc được. Cần tải bản PDF chính thức để đối chiếu.",
+  "Không có trong tài liệu đã tải: hướng dẫn thuyên tắc phổi trẻ em; liều montelukast theo tuổi trong các đoạn đã đọc (ca không ghi liều); tác hại cụ thể của truyền dịch tại nhà (chấm 'w', không chấm 'h').",
+  "Mâu thuẫn ghi cả hai theo sổ mâu thuẫn mục NH-0958: oxy đích, corticoid, ipratropium, thời gian ICS, bảng phân độ.",
+  "Âm thanh tim nhanh khoảng 115 l/p dùng cho mạch 148 và 112; tần số thể hiện bằng chữ."
+ ]
+}

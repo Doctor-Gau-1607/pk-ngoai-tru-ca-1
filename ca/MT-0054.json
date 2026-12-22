@@ -1,0 +1,873 @@
+{
+ "ma_ca": "MT-0054",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Sau sinh",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Vũ Thị Hiên",
+  "tuoi": 63,
+  "gioi": "Nữ",
+  "nghe": "Nội trợ",
+  "can_nang": 58,
+  "chieu_cao": 153,
+  "xung_ho": "Bác sĩ gọi là 'bác'. Bà tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Chịu khó, tằn tiện, hay nói 'thôi khỏi'. Ngại làm mất lòng nhà chồng, không quen than mệt. Nói thật thà, gọi nặng đầu là 'thiếu máu não'.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: hễ nghe xét nghiệm là hỏi giá rồi gạt đi, nhất là lấy máu. Được nói rõ cái nào cần nhất, giá bao nhiêu, có thể làm sau thì mềm ra.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#dcab85",
+   "toc": "#5d5955",
+   "kieuToc": "bui",
+   "ao": "#8a6f9e",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Nặng đầu, đau hai gối",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bác Vũ Thị Hiên, nữ 63 tuổi, nội trợ, đi một mình, đến vì nặng đầu hơn một tuần nay và đau hai gối; nhờ đo huyết áp. Sinh hiệu lúc tiếp đón: HA 166/96 mmHg, mạch 78 l/p.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Bác Hiên bị chuyển cấp cứu vì HA 166/96 trong khi không đạt ngưỡng cấp cứu của QĐ 5904/2019 (Phần 3 mục D.1) hay ESC 2024 (mục 10.1.1). Bác mất tiền xe, viện phí vượt xa hơn trăm nghìn mang theo, có nguy cơ bị hạ áp quá tay (AHA/ACC 2025 mục 6.2 khuyên không hạ mạnh ngay cả khi huyết áp cao hơn thế mà chưa tổn thương cơ quan đích), cháu 6 tuần ở nhà không người đỡ. Sau lần này bác càng ngại đi khám.",
+    "nhap_vien": "Bác Hiên được cho nhập viện để hạ huyết áp dù không có tổn thương cơ quan đích cấp; ngay cả người huyết áp cao hơn thế mà chưa tổn thương cơ quan đích cũng được khuyên chỉnh thuốc uống ngoại trú, không dùng thuốc tiêm (AHA/ACC 2025 mục 6.2). Người đang lo từng đồng và phải bế cháu đêm khó ở lại viện, dễ tự xin về giữa chừng, không có đơn thuốc và lịch theo dõi rõ ràng.",
+    "chuyen_tuyen": "Bác Hiên được gửi lên chuyên khoa tim mạch tuyến trên để 'tìm nguyên nhân' khi chưa có gợi ý tăng huyết áp thứ phát, chưa có biến chứng và xét nghiệm cơ bản làm được tại chỗ (QĐ 5904/2019 Phần 1 Bước 4A). Bác không đủ tiền đi và ngại bỏ cháu nên nhiều khả năng không đi; huyết áp độ 2 và viên thuốc khớp vẫn còn nguyên."
+   },
+   "loi_mo": "Chào bác sĩ. Hơn tuần nay đầu tôi cứ nặng nặng sau gáy, hai đầu gối lại đau. Bác sĩ đo giùm tôi huyết áp, hay là tôi thiếu máu não?",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "166/96",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng mười ngày nay nặng đầu vùng gáy, nhất là sáng dậy. Hai đầu gối đau khi lên xuống cầu thang và ngồi xổm. Muốn đo huyết áp xem sao.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "thieu_mau_nao",
+     "noi_dung": "Bác nghĩ mình 'thiếu máu não', muốn xin thuốc bổ não. Hai vai, cánh tay mỏi khi bế cháu lâu, đặt cháu xuống nghỉ là hết.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "ha_cu",
+     "noi_dung": "Khám sức khỏe người cao tuổi ở trạm y tế năm ngoái đo được 152/92, một tuần sau trạm đo lại 150/94. Được dặn ăn nhạt và hẹn quay lại nhưng bác không đi. Chưa uống thuốc huyết áp bao giờ, chưa xét nghiệm gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết áp đã cao ở các lần đo từ trước khi dùng thuốc khớp"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Đau âm ỉ, không dữ dội, không tới đột ngột; ngủ được một giấc dài thì đỡ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Không đau ngực, không khó thở, không nhìn mờ, không nôn, không yếu tê nửa người, không méo miệng, nói khó, không ngất, tiểu vẫn như thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc dấu hiệu cơn tăng huyết áp cấp cứu"
+    },
+    {
+     "id": "thuoc_khop",
+     "noi_dung": "Năm tuần nay mua ở quầy thuốc đầu chợ một loại 'thuốc khớp', trên vỉ ghi etoricoxib 90 mg, ngày uống 1 viên, gần như hôm nào cũng uống. Còn vỉ uống dở trong túi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' thì đáp 'tôi có bệnh gì đâu mà thuốc'. Chỉ kể khi bác sĩ hỏi cụ thể thuốc giảm đau, thuốc đau khớp, thuốc tự mua ở quầy, hoặc hỏi đau gối đã uống gì.",
+     "k": 1,
+     "y": "Thuốc giảm đau khớp tự mua (NSAID chọn lọc COX-2)"
+    },
+    {
+     "id": "khop",
+     "noi_dung": "Gối đau đã vài năm, nặng hơn từ khi ngồi xổm giặt đồ, bế cháu lên xuống gác. Sáng cứng gối vài phút, không sưng nóng đỏ, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "sau_sinh",
+     "noi_dung": "Con dâu sinh mổ được 6 tuần, ở cùng nhà. Con trai làm ca đêm ở khu công nghiệp nên bác bế cháu, pha sữa, giặt giũ, nấu cơm. Mỗi đêm ngủ chừng 4 giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: chăm cữ sau sinh, thiếu ngủ"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Cơm cữ kho mặn 'cho chắc dạ': thịt rang mặn, cá kho nghệ, canh rau ngót nêm đậm. Bác ăn chung, hay chan hết nước canh; đêm dậy với cháu thì pha thêm gói mì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn mặn"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Không có từng cơn đau đầu kèm vã mồ hôi, hồi hộp. Không yếu cơ, chuột rút, không khát nhiều, không phù mặt. Chồng không thấy bác ngáy to hay ngưng thở. Không bị bệnh thận bao giờ. Không dùng thuốc nam, cam thảo, thuốc cảm, thuốc nhỏ mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc gợi ý tăng huyết áp thứ phát"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Chưa biết có đái tháo đường, mỡ máu, bệnh tim hay bệnh thận. Mãn kinh năm 51 tuổi. Ba lần sinh đều không bị cao huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh đồng mắc, tiền sử thai sản"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ đẻ bị cao huyết áp, tai biến năm 70 tuổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Không hút thuốc, không rượu bia. Trước đi bộ chợ mỗi sáng, hai tháng nay chỉ quanh quẩn trong nhà.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "may_do",
+     "noi_dung": "Nhà không có máy đo huyết áp, nhưng bác hàng xóm có máy điện tử quấn bắp tay, mượn được.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Đi khám chỉ cầm theo khoảng một trăm hai chục nghìn; tiền trong nhà để mua bỉm sữa. Nghe 'xét nghiệm máu' là gạt đi: 'tốn lắm, mà tôi cũng sợ lấy máu rồi mệt, tối còn bế cháu'. Nếu được nói rõ cái nào cần nhất, giá bao nhiêu thì chịu làm phần không phải lấy máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thiếu tiền và từ chối lấy máu"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Mẹ chồng 90 tuổi nằm một chỗ, ba nhà con trai thay nhau mỗi nhà chăm 10 ngày. Thứ Hai này tới phiên nhà bác, chồng bảo 'dâu trưởng thì bà lo'. Bác kiệt sức, không dám từ chối vì sợ các cô chú bảo trốn việc; muốn xin tờ giấy bác sĩ ghi 'ốm, phải nghỉ' để gửi vào nhóm Zalo gia đình.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bác đến khám còn mong gì nữa, ở nhà đang lo việc gì, có cần giấy tờ gì không, hoặc khi bác sĩ khuyên nghỉ ngơi, ngủ đủ.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy nghỉ ốm"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Ngồi nghỉ 5 phút, máy bắp tay: tay phải 166/96, tay trái 162/94 mmHg (lấy trung bình 2 lần mỗi tay). Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 164/94; đứng 1 phút 158/94, đứng 3 phút 160/94 mmHg; không chóng mặt. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, vẻ mệt, mắt trũng vì thiếu ngủ. Cân 58 kg, cao 153 cm (BMI 24,8), vòng eo 84 cm. Không mặt tròn, không rạn da tím, không phù.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, mỏm tim khoang liên sườn V đường trung đòn trái, T1, T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 78 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không sờ thấy khối, không chạm thận, không âm thổi cạnh rốn.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch bẹn, mu chân đều rõ hai bên, không chậm ở chân. Không âm thổi động mạch cảnh.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không liệt, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc co nhỏ nhẹ. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gấp duỗi, ấn đau khe khớp trong, không sưng nóng, không tràn dịch, gấp duỗi gần hết tầm. Cơ thang hai bên căng, ấn đau nhẹ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 78 l/p, trục trung gian. Sokolow-Lyon 24 mm. Không ST chênh, không sóng Q, không rung nhĩ.",
+     "n": "Không cần lấy máu; nằm trong xét nghiệm cơ bản (QĐ 5904/2019 Phần 1 Bước 2; VSH/VNHA 2024 Bảng 10). Sokolow-Lyon không quá 35 mm: chưa dày thất trái trên điện tim (VSH/VNHA 2024 Bảng 11)."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Protein âm tính · Glucose âm tính · Hồng cầu âm tính · Bạch cầu âm tính · Nitrit âm tính",
+     "n": "Rẻ, không lấy máu: tìm protein niệu, máu niệu (QĐ 5904/2019 Phần 1 Bước 2, mục 9). Que thử không thay được UACR."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Protein âm tính · Glucose âm tính · Hồng cầu âm tính · Cặn lắng không bất thường",
+     "n": "Làm một trong hai (que thử tại chỗ hoặc tổng phân tích) là đủ hôm nay."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,0 mmol/L (khoảng 2 giờ sau bữa sáng)",
+     "n": "Phương án tạm khi chưa lấy máu tĩnh mạch; không dùng để chẩn đoán đái tháo đường (QĐ 5904/2019 Phần 2 Bước 2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Bác chưa đồng ý lấy máu hôm nay (trong túi còn hơn trăm nghìn, sợ tốn). Đã ghi vào hồ sơ; không có kết quả.",
+     "n": "Đáng làm nhất khi có tiền: ức chế men chuyển nên kiểm tra creatinin, kali trước khi dùng (QĐ 5904/2019 Phần 3 mục G). Vẫn phải đề nghị, giải thích giá và ghi nhận từ chối."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Bác chưa đồng ý lấy máu hôm nay (trong túi còn hơn trăm nghìn, sợ tốn). Đã ghi vào hồ sơ; không có kết quả.",
+     "n": "Kali: gợi ý cường aldosteron và cần kiểm tra trước khi dùng ức chế men chuyển (AHA/ACC 2025 mục 5.2.8; QĐ 5904/2019 Phần 3 mục G). QĐ 5904 cho hoàn thành xét nghiệm cơ bản trong 3 tháng đầu (Phần 1, sau Bước 2)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Bác chưa đồng ý lấy máu hôm nay (trong túi còn hơn trăm nghìn, sợ tốn). Đã ghi vào hồ sơ; không có kết quả.",
+     "n": "Thuộc xét nghiệm cơ bản (QĐ 5904/2019 Phần 1 Bước 2); gộp vào lần lấy máu sau."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Bác chưa đồng ý lấy máu hôm nay (trong túi còn hơn trăm nghìn, sợ tốn). Đã ghi vào hồ sơ; không có kết quả.",
+     "n": "Cần cho đánh giá nguy cơ, không đổi quyết định hạ áp hôm nay (QĐ 5904/2019 Phần 1 Bước 2)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Bác chưa đồng ý lấy máu hôm nay (trong túi còn hơn trăm nghìn, sợ tốn). Đã ghi vào hồ sơ; không có kết quả.",
+     "n": "Hemoglobin/hematocrit nằm trong xét nghiệm cơ bản (QĐ 5904/2019 Phần 1 Bước 2); làm cùng đợt lấy máu."
+    },
+    "uacr": {
+     "v": "a",
+     "r": "Chưa làm hôm nay: bác không đủ tiền. Hẹn làm cùng đợt sau.",
+     "n": "Xét nghiệm thường quy (VSH/VNHA 2024 Bảng 10; ESC 2024 Bảng 8), nhưng xếp sau creatinin, kali khi thiếu tiền."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Bác chưa đồng ý lấy máu hôm nay (trong túi còn hơn trăm nghìn, sợ tốn). Đã ghi vào hồ sơ; không có kết quả.",
+     "n": "ESC 2024 Bảng 8 và AHA/ACC 2025 Bảng 6 coi là thường quy; QĐ 5904 và VSH/VNHA 2024 không liệt kê. Làm hay không đều không trừ điểm."
+    },
+    "aldo": {
+     "n": "Đắt, lại phải lấy máu; chưa có gợi ý (AHA/ACC 2025 mục 3.2.3.1). ESC 2024 (Bảng khuyến cáo 13, IIa) cho cân nhắc ở mọi người tăng huyết áp: để sau cũng được."
+    },
+    "holter_ha": {
+     "n": "Tốn kém; thay bằng đo huyết áp tại nhà, hoặc đo lại tại phòng khám khi không đủ điều kiện (VSH/VNHA 2024 Bảng 8)."
+    },
+    "echo": {
+     "n": "Chưa cần: không triệu chứng suy tim; siêu âm tim là sàng lọc chi tiết (VSH/VNHA 2024 Bảng 10)."
+    },
+    "abdus": {
+     "n": "Không có gợi ý bệnh thận (que thử sạch, bụng bình thường)."
+    },
+    "doppler_than": {
+     "n": "Không âm thổi cạnh rốn, không gợi ý hẹp động mạch thận."
+    },
+    "ct_nao": {
+     "n": "Không dấu thần kinh khu trú, đau đầu nhẹ, không đột ngột."
+    },
+    "xq_khop": {
+     "n": "Không đổi quyết định hôm nay; để khi có tiền nếu gối không đỡ."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2, chưa điều trị, nặng thêm do thuốc khớp tự mua (etoricoxib), ăn mặn, thiếu ngủ",
+     "ok": 1,
+     "n": "166/96 mmHg là độ 2 (QĐ 5904/2019 Phần 1 Bước 3A); đã 152/92 và 150/94 từ năm ngoái, trước khi có thuốc khớp."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Khởi phát sau 40 tuổi, không cơn vã mồ hôi, không yếu cơ, không ngáy to, không âm thổi bụng, que thử nước tiểu sạch: chưa có gợi ý (VSH/VNHA 2024 Bảng 9, Đ2.4). Kali, creatinin còn thiếu, phải làm sau."
+    },
+    {
+     "t": "Tăng huyết áp chỉ do thuốc giảm đau (NSAID)",
+     "n": "NSAID làm tăng huyết áp (ESH 2023 Bảng 20), nhưng bác đã cao từ trước khi uống: thuốc là yếu tố làm nặng, không phải nguyên nhân duy nhất."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "Dưới 180/110, không tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; QĐ 5904/2019 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Tăng huyết áp áo choàng trắng",
+     "n": "Ít nghĩ: cao ở nhiều lần khám cách nhau. Vẫn nên đo tại nhà (VSH/VNHA 2024 Hình 7)."
+    },
+    {
+     "t": "Thiếu máu não / rối loạn tiền đình",
+     "n": "Nặng gáy buổi sáng, đỡ khi ngủ đủ, không chóng mặt xoay, không dấu thần kinh: không cần 'thuốc bổ não'."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi thuốc giảm đau tự mua, xem vỉ thuốc; ngưng etoricoxib và mọi NSAID uống, giải thích thuốc làm huyết áp tăng và giảm tác dụng thuốc hạ áp",
+     "v": "c",
+     "n": "ESH 2023 Bảng 20; AHA/ACC 2025 Bảng 11 (tránh NSAID toàn thân), Bảng 17; QĐ 361/2014 Phụ lục NSAID mục 3.3: người cao tuổi hoặc tăng huyết áp tránh NSAID nếu có thể."
+    },
+    {
+     "t": "Giảm đau gối không dùng NSAID uống: paracetamol khi đau (không quá 2 g/ngày), gel NSAID bôi tại gối, chườm nóng, hạn chế ngồi xổm",
+     "v": "c",
+     "n": "QĐ 361/2014, Thoái hóa khớp gối mục 4.2.1 (chườm nóng), 4.2.2 (paracetamol 1–2 g/ngày; gel bôi 2–3 lần/ngày). Trần cho người cao tuổi/tăng huyết áp: dưới 3 g/ngày (QĐ 361 Phụ lục NSAID mục 3.3) hoặc dưới 4 g/ngày (AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Khởi thuốc hạ áp ngay: amlodipin 5 mg trước, thêm ức chế men chuyển/chẹn thụ thể khi đã có creatinin, kali mà huyết áp chưa đạt; HOẶC phối hợp đôi liều thấp ngay từ đầu (amlodipin 5 mg + perindopril 5 mg hoặc losartan 25 mg)",
+     "v": "c",
+     "n": "Hai cách: (A) phối hợp đôi ngay cho đa số, nhất là độ 2 (QĐ 5904/2019 Phần 1 Bước 5 mục B.2, C.3; ESC 2024 Bảng khuyến cáo 16, I, B; VSH/VNHA 2024 Bảng 4, I, A). (B) Chưa có creatinin, kali thì một chẹn kênh canxi trước, vì ức chế men chuyển nên kiểm tra creatinin, kali trước khi dùng (QĐ 5904 Phần 3 mục G); trường hợp chỉ có một loại thuốc thì tăng dần liều tới khi đạt đích (QĐ 5904 Phần 1 Bước 5 mục C.4, viết cho nơi thiếu thuốc, ở đây suy rộng). Khác nhau vì thiếu xét nghiệm nền."
+    },
+    {
+     "t": "Làm ngay phần không cần lấy máu trong số tiền bác có (điện tim, que thử nước tiểu); nói rõ giá, vì sao cần creatinin và kali, hẹn làm trong thời gian tới",
+     "v": "c",
+     "n": "Luật Khám bệnh, chữa bệnh 2023 Điều 9 khoản 1: được giải thích về dịch vụ và giá. Xét nghiệm cơ bản được hoàn thành trong 3 tháng đầu (QĐ 5904/2019 Phần 1, sau Bước 2)."
+    },
+    {
+     "t": "Tôn trọng việc chưa lấy máu: tư vấn hậu quả, ghi vào hồ sơ, bác ký xác nhận; vẫn điều trị",
+     "v": "c",
+     "n": "Luật Khám bệnh, chữa bệnh 2023 Điều 13 khoản 1: được từ chối, sau khi đã được tư vấn, và cam kết tự chịu trách nhiệm bằng văn bản (điều luật viết cho từ chối khám, chữa bệnh; áp cho từ chối một xét nghiệm là suy rộng)."
+    },
+    {
+     "t": "Giảm muối dưới 5 g/ngày: nấu nhạt chung cho cả nhà, không chan nước kho, nước canh, bỏ mì gói đêm",
+     "v": "c",
+     "n": "QĐ 5904/2019 Phụ lục 3.2; VSH/VNHA 2024 Đ3.7."
+    },
+    {
+     "t": "Đo huyết áp tại nhà bằng máy bắp tay mượn hàng xóm (hoặc ghé phòng khám đo lại), ghi sổ; mục tiêu tâm thu 120–129, tâm trương 70–79 nếu dung nạp",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Đ1.2.2, Bảng 8 (không đo được ngoài phòng khám vì kinh tế thì đo lại tại phòng khám). Mục tiêu dưới 65 tuổi: 120 đến dưới 130 (QĐ 5904 Phần 1 Bước 5 mục A.2); 120–129 (ESC 2024 Bảng khuyến cáo 18); dưới 130/80 (VSH/VNHA 2024 Bảng 4)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2–4 tuần, mang sổ huyết áp và vỉ thuốc",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Đ4.1: 2–4 tuần/lần trong 2–3 tháng đầu; QĐ 5904/2019 Phần 1 (sau Bước 2): theo dõi sát trong 1 tháng đầu."
+    },
+    {
+     "t": "Hỏi còn mong gì ở buổi khám; trả lời thẳng về giấy: không cấp giấy nghỉ hưởng bảo hiểm và không ghi bệnh nặng hơn thật; đưa phiếu khám ghi đúng tình trạng, lời dặn ngủ đủ, và gợi ý nói chuyện với chồng con để đổi phiên",
+     "v": "c",
+     "n": "Bác là nội trợ, không phải người lao động nghỉ việc nên không thuộc diện giấy chứng nhận nghỉ việc hưởng BHXH (Luật BHXH 2024 Điều 42; TT 25/2025/TT-BYT Điều 10, Mẫu số 07 – nguồn bổ sung tự tìm). Cấm lập giấy tờ khống về kết quả khám (Luật Khám bệnh, chữa bệnh 2023 Điều 7 khoản 10)."
+    },
+    {
+     "t": "Dặn dấu hiệu đi cấp cứu ngay: đau ngực, khó thở, đau đầu dữ dội, nhìn mờ, nôn, lơ mơ, yếu tê nửa người, nói khó",
+     "v": "c",
+     "n": "QĐ 5904/2019 Phần 3 mục D.1."
+    },
+    {
+     "t": "Cấp giấy ghi 'tăng huyết áp nặng, phải nghỉ tuyệt đối' để bác khỏi đi chăm mẹ chồng",
+     "v": "w",
+     "n": "Sai sự thật: giấy tờ khống về kết quả khám bị cấm (Luật Khám bệnh, chữa bệnh 2023 Điều 7 khoản 10)."
+    },
+    {
+     "t": "Chỉ dặn ăn nhạt, nghỉ ngơi, 3 tháng sau đo lại, chưa dùng thuốc",
+     "v": "w",
+     "n": "Huyết áp đã cao nhiều lần, nay độ 2: cần thuốc (QĐ 5904/2019 Phần 1 Bước 5 mục A.5; ESC 2024 Bảng khuyến cáo 17, I, A). Ít nhất phải xác nhận trong 1 tháng (ESC 2024 Bảng khuyến cáo 6)."
+    },
+    {
+     "t": "Giữ etoricoxib vì gối đau, chỉ thêm thuốc huyết áp",
+     "v": "w",
+     "n": "NSAID làm tăng huyết áp, người tuổi cao và đã tăng huyết áp dễ bị hơn (ESH 2023 Bảng 20); 90 mg/ngày còn cao hơn liều 30–60 mg cho thoái hóa khớp gối (QĐ 361/2014 mục 4.2.2)."
+    },
+    {
+     "t": "Dùng chẹn beta làm thuốc đầu tay",
+     "v": "w",
+     "n": "Chỉ phối hợp chẹn beta khi có chỉ định bắt buộc (ESC 2024 Bảng khuyến cáo 16, I, A)."
+    },
+    {
+     "t": "Cho ngậm nifedipin tác dụng nhanh để hạ áp trước khi về",
+     "v": "h",
+     "n": "Tránh nifedipin tác dụng nhanh vì hạ áp mạnh, khó kiểm soát (QĐ 5904/2019 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Chuyển cấp cứu hoặc nhập viện để hạ huyết áp",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn cấp cứu (QĐ 5904/2019 Phần 3 mục D.1; ESC 2024 mục 10.1.1); không hạ áp mạnh, không tiêm thuốc (AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Từ chối kê thuốc cho đến khi bác chịu làm xét nghiệm máu",
+     "v": "w",
+     "n": "Bỏ người bệnh độ 2 không điều trị; khởi trị được khi chưa đủ thông tin (QĐ 5904/2019 Phần 1 Bước 5 mục B.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2 (166/96 mmHg), chưa điều trị",
+     "Yếu tố làm nặng: etoricoxib tự mua, ăn mặn, thiếu ngủ vì chăm cữ",
+     "Chưa thấy tổn thương cơ quan đích trên điện tim, que thử nước tiểu (còn thiếu creatinin, UACR)",
+     "Không phải cơn tăng huyết áp cấp cứu; chưa có gợi ý thứ phát",
+     "Kèm: thừa cân nhẹ, béo bụng; đau hai gối nghĩ thoái hóa khớp gối (chưa chụp phim)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: đau đầu và dấu nguy hiểm → số đo huyết áp cũ → thuốc đang dùng, kể cả mua ở quầy → dấu gợi ý thứ phát → ăn, ngủ, việc nhà → còn mong gì ở buổi khám.",
+     "Khám: đo hai tay, đo tư thế, tim phổi, âm thổi bụng và mạch, thần kinh, đáy mắt, gối.",
+     "Vì sao là tăng huyết áp: 152/92, 150/94 năm ngoái và 166/96 hôm nay, đo đúng quy trình; độ 2 là 160–179/100–109, lấy mức cao hơn của hai số (QĐ 5904/2019 Phần 1 Bước 3A; Phụ lục 1.1).",
+     "Vì sao vẫn là nguyên phát: cao từ trước khi uống thuốc khớp, khởi phát tuổi ngoài 60, có mẹ tăng huyết áp, không có cơn, yếu cơ, ngáy to, âm thổi bụng (VSH/VNHA 2024 Bảng 9). Thuốc khớp làm nặng thêm (ESH 2023 Bảng 20; ESC 2024 mục 9.14.6: thuốc không kê đơn có thể gây tăng huyết áp).",
+     "Vì sao không phải cấp cứu: dưới 180/110, không đau ngực, không nhìn mờ, không dấu thần kinh, không phù gai (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1).",
+     "Đau gối: cơ học, cứng sáng ngắn, lạo xạo; chẩn đoán xác định theo ACR 1991 cần thêm yếu tố như gai xương trên phim (QĐ 361/2014, Thoái hóa khớp gối mục 3.1).",
+     "Kiểm lại trước khi chốt: còn điều gì chưa giải thích? Kali, creatinin chưa có nên 'chưa có gợi ý thứ phát' chưa phải là loại trừ."
+    ],
+    "phan_tich_xu_tri": [
+     "Thứ tự: bỏ thứ đang làm huyết áp tăng → thuốc hạ áp → xét nghiệm theo tiền → lối sống → hẹn và dặn dấu nguy hiểm → trả lời chuyện giấy.",
+     "Thuốc: phối hợp đôi ngay (QĐ 5904/2019 Phần 1 Bước 5 mục B.2, C.3; ESC 2024 Bảng khuyến cáo 16; VSH/VNHA 2024 Bảng 4) hay amlodipin trước khi chưa có creatinin, kali (QĐ 5904 Phần 3 mục G và Phần 1 mục C.4) đều được. Đơn dưới đây ghi cách thứ hai vì bác chưa lấy máu và vừa ngưng NSAID (NSAID dùng cùng ức chế men chuyển có nguy cơ tổn thương thận cấp: AHA/ACC 2025 Bảng 17).",
+     "Thiếu tiền: điện tim và que thử nước tiểu làm được hôm nay; creatinin, kali là phần đáng làm nhất khi có tiền; mỡ máu, đường, TSH, UACR gộp sau.",
+     "Giấy: giúp được bằng phiếu khám trung thực và một kế hoạch nghỉ ngơi, không bằng giấy khống."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định, lúc bác dễ nhớ nhất",
+      "so_ngay": "30 ngày (đủ tới tái khám sau 2–4 tuần); dự kiến dùng lâu dài",
+      "ghi_chu": "Khởi đầu 5 mg, duy trì 5–10 mg; phù mắt cá, đỏ mặt, đánh trống ngực (QĐ 5904/2019 Phần 3 mục G). Uống giờ thuận tiện (ESC 2024 Bảng khuyến cáo 16). Cách phối hợp đôi ngay: thêm perindopril 5 mg hoặc losartan 25 mg, có creatinin, kali trước thì an toàn hơn."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg–1 g mỗi lần khi đau, không quá 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Khi cần, đánh giá lại lúc tái khám",
+      "ghi_chu": "QĐ 361/2014 mục 4.2.2: 1–2 g/ngày cho thoái hóa khớp gối. Uống gần như hằng ngày cũng tăng nguy cơ tăng huyết áp (ESH 2023 Bảng 20), nên chỉ dùng khi đau."
+     },
+     {
+      "thuoc": "Diclofenac gel",
+      "ham_luong": "Gel bôi ngoài da",
+      "lieu": "Bôi một lớp mỏng tại gối đau",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "2–3 lần/ngày",
+      "so_ngay": "Khi còn đau, đánh giá lại lúc tái khám",
+      "ghi_chu": "QĐ 361/2014 mục 4.2.2; AHA/ACC 2025 Bảng 11 (cân nhắc NSAID bôi). Rửa tay sau khi bôi là lời dặn thực hành."
+     }
+    ],
+    "dan_do": [
+     "Ngưng viên etoricoxib; mua thuốc giảm đau, thuốc cảm, 'thuốc khớp' phải hỏi bác sĩ trước (AHA/ACC 2025 Bảng 11).",
+     "Uống amlodipin mỗi ngày dù thấy khỏe, không tự bỏ (QĐ 5904/2019 Phần 1 mục D.2). Phù mắt cá, đỏ mặt, hồi hộp thì báo.",
+     "Đo tại nhà: ngồi nghỉ 5 phút, sáng (trước ăn, trước thuốc) và tối, mỗi lần 2 lượt cách 1–2 phút, 3–7 ngày trước hẹn (VSH/VNHA 2024 Đ1.2.2; ESC 2024 Hình 4).",
+     "Ăn nhạt: nêm ít khi nấu, không chan nước kho, không húp hết canh, bỏ mì gói đêm (QĐ 5904/2019 Phụ lục 3.2).",
+     "Chia việc đêm với con trai, con dâu để ngủ bù; tập cơ, đi bộ lại khi gối đỡ (QĐ 5904/2019 Phần 1 mục D.1e, D.1f).",
+     "Đi cấp cứu ngay nếu đau ngực, khó thở, đau đầu dữ dội, nhìn mờ, nôn, lơ mơ, yếu tê nửa người, nói khó (QĐ 5904/2019 Phần 3 mục D.1).",
+     "Tái khám sau 2–4 tuần, mang sổ huyết áp, vỉ thuốc (VSH/VNHA 2024 Đ4.1); nếu xoay được tiền thì lấy máu làm creatinin, kali trước."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Bác Hiên tái khám đúng hẹn sau 4 tuần, mang sổ đo huyết áp và vỉ thuốc. Sinh hiệu lúc tiếp đón: HA 128/78 mmHg, mạch 74 l/p.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bác Hiên được chuyển lên tuyến trên để 'kiểm tra cho hết' dù huyết áp đã đạt mục tiêu bằng một thuốc và không có biến chứng; xét nghiệm cơ bản làm được ngay tại phòng khám, không thuộc diện chuyển tuyến (QĐ 5904/2019 Phần 1 Bước 4A). Bác tốn tiền xe, tiền khám, mất cả ngày với cháu nhỏ ở nhà, rồi dễ bỏ luôn việc theo dõi.",
+    "nhap_vien": "Bác Hiên được khuyên nhập viện để làm trọn bộ xét nghiệm. Huyết áp 128/78, không triệu chứng thì xét nghiệm cơ bản làm ngoại trú được (QĐ 5904/2019 Phần 1 Bước 2). Viện phí vượt khả năng của bác, và một người vốn ngại tốn kém sẽ càng tránh quay lại lấy thuốc."
+   },
+   "loi_mo": "Bác sĩ ơi, hết nặng đầu rồi, gối cũng đỡ. Vậy là khỏi rồi, tôi uống nốt hai viên rồi thôi được chưa?",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "128/78",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "trieu_chung2",
+     "noi_dung": "Hết nặng đầu từ khoảng hai tuần nay, ngủ được hơn. Gối đỡ nhiều, lên gác không phải vịn lâu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Diễn tiến triệu chứng"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Uống amlodipin sau bữa sáng, không quên ngày nào. Vỉ 30 viên phát 4 tuần trước còn 2 viên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ (đếm viên)"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không sưng mắt cá, không đỏ mặt, không hồi hộp, không chóng mặt khi đứng dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ của thuốc"
+    },
+    {
+     "id": "so_ha",
+     "noi_dung": "Sổ đo tại nhà bằng máy bắp tay mượn hàng xóm, 7 ngày, sáng tối mỗi lần 2 lượt: trung bình 128/78.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết áp tại nhà"
+    },
+    {
+     "id": "thuoc_giam_dau2",
+     "noi_dung": "Bỏ hẳn viên thuốc khớp. Paracetamol chỉ uống 2–3 hôm mỗi tuần, chủ yếu bôi gel và chườm nóng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dùng lại NSAID uống"
+    },
+    {
+     "id": "an_ngu",
+     "noi_dung": "Nấu nhạt cho cả nhà, ai thích mặn tự chấm; bỏ mì đêm. Con trai đổi ca, phụ trông cháu nửa đêm nên ngủ được 6–7 giờ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "y_muon_ngung",
+     "noi_dung": "Nghe người ta bảo thuốc huyết áp uống vào là 'phụ thuộc'. Thấy khỏe rồi nên định uống hết 2 viên còn lại là thôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định tự ngưng thuốc"
+    },
+    {
+     "id": "xn2",
+     "noi_dung": "Vẫn ngần ngại lấy máu vì 'khỏe rồi thử làm gì cho tốn'. Nếu được giải thích rõ cần gì, bao nhiêu tiền thì chịu: hôm nay con trai đưa bác bốn trăm nghìn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khả năng làm xét nghiệm lúc này"
+    },
+    {
+     "id": "co_do2",
+     "noi_dung": "Không đau ngực, không khó thở, không yếu tê tay chân, không nhìn mờ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "gia_dinh2",
+     "noi_dung": "Đưa phiếu khám cho chồng xem, chồng chịu đứng ra nói với hai em trai; phiên chăm mẹ chồng được chia lại: chồng và cô út lo ban đêm, bác chỉ nấu cơm mang sang.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi chuyện chăm mẹ chồng, việc nhà, hoặc tờ phiếu hôm trước.",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Ngồi nghỉ 5 phút: tay phải 128/78, tay trái 126/78 mmHg (trung bình 2 lần).",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Đứng 1 phút 124/78, đứng 3 phút 126/80 mmHg, không chóng mặt.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn. Cân 57,5 kg, vòng eo 83 cm.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 74 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù mắt cá.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối còn lạo xạo, hết đau khi ấn, không sưng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Ure 4,8 mmol/L · Creatinin 70 µmol/L · eGFR 84 mL/ph/1,73m²",
+     "n": "Xét nghiệm cơ bản phải hoàn thành trong 3 tháng đầu, lặp mỗi 6–12 tháng (QĐ 5904/2019 Phần 1, sau Bước 2); eGFR dưới 60 mới là bất thường (VSH/VNHA 2024 Bảng 11)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 140 · K 4,2 · Cl 103 mmol/L",
+     "n": "Kali bình thường không loại được cường aldosteron: phần lớn người mắc không hạ kali (AHA/ACC 2025 mục 3.2.3.1)."
+    },
+    "glu": {
+     "v": "e",
+     "r": "5,4 mmol/L (đói)",
+     "n": "QĐ 5904/2019 Phần 1 Bước 2, mục 5."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,6 · LDL-C 3,5 · HDL-C 1,3 · TG 1,7 mmol/L",
+     "ab": 1,
+     "n": "QĐ 5904/2019 Phần 1 Bước 2, mục 6."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "14 mg/g",
+     "n": "Không quá 30 mg/g: chưa có albumin niệu (VSH/VNHA 2024 Bảng 11); thường quy (ESC 2024 Bảng 8)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 128 g/L · BC 6,4 G/L · TC 240 G/L"
+    },
+    "acid_uric": {
+     "v": "a",
+     "r": "310 µmol/L",
+     "n": "QĐ 5904/2019 Phần 1 Bước 2, mục 7."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,8 mIU/L",
+     "n": "ESC 2024 Bảng 8 có; QĐ 5904 không liệt kê."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Aldosteron 9 ng/dL · Hoạt tính renin 1,3 ng/mL/giờ · ARR 6,9 (không tăng)",
+     "n": "Không bắt buộc: chưa kháng trị, không hạ kali (AHA/ACC 2025 mục 3.2.3.1); ESC 2024 Bảng khuyến cáo 13 (IIa) cho cân nhắc ở mọi người tăng huyết áp. Thuốc chẹn kênh canxi có thể làm lệch kết quả (ESC 2024 Bảng 12)."
+    },
+    "ecg": {
+     "n": "Mới làm 4 tuần trước, bình thường, không triệu chứng mới."
+    },
+    "holter_ha": {
+     "n": "Huyết áp phòng khám và tại nhà đã khớp, cùng đạt mục tiêu."
+    },
+    "echo": {
+     "n": "Không triệu chứng, điện tim bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát đang điều trị, đã đạt mục tiêu, dung nạp tốt; chưa thấy tổn thương cơ quan đích",
+     "ok": 1,
+     "n": "128/78 tại phòng khám và tại nhà; hết triệu chứng; creatinin, UACR, điện tim bình thường (nếu đã làm xét nghiệm)."
+    },
+    {
+     "t": "Đã khỏi tăng huyết áp, không còn bệnh",
+     "n": "Số đẹp là nhờ thuốc, bỏ NSAID, giảm muối; điều trị phải duy trì lâu dài (VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 17)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Đáp ứng tốt với một thuốc, kali và creatinin bình thường, không gợi ý mới (VSH/VNHA 2024 Bảng 9)."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "Không: huyết áp ở mức đích, không triệu chứng (ESC 2024 mục 10.1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Tiếp tục amlodipin 5 mg lâu dài; giải thích huyết áp ổn là nhờ thuốc và nếp sống, hết triệu chứng không có nghĩa hết bệnh",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Bảng 4 (I, A) và ESC 2024 Bảng khuyến cáo 17 (I, A): duy trì suốt đời nếu dung nạp; QĐ 5904/2019 Phần 1 Bước 5 mục A.6."
+    },
+    {
+     "t": "Giải thích thứ tự ưu tiên và giá, lấy máu làm creatinin, kali, đường đói, mỡ máu và thử albumin niệu; nếu vẫn từ chối thì ghi nhận, hẹn lại trong vòng 3 tháng đầu",
+     "v": "c",
+     "n": "QĐ 5904/2019 Phần 1 Bước 2: đủ xét nghiệm cơ bản trong 3 tháng đầu, lặp mỗi 6–12 tháng. Luật Khám bệnh, chữa bệnh 2023 Điều 9 khoản 1, Điều 13 khoản 1."
+    },
+    {
+     "t": "Lập lịch theo dõi: đo tại nhà hoặc ghé đo định kỳ, tái khám mỗi 1–3 tháng, sớm hơn khi huyết áp cao hoặc có tác dụng phụ",
+     "v": "c",
+     "n": "QĐ 5904/2019 Phần 1 (sau Bước 2): huyết áp ổn thì theo dõi mỗi 1–3 tháng; VSH/VNHA 2024 Đ4.1: đạt đích rồi tái khám theo hẹn và khi bất thường."
+    },
+    {
+     "t": "Tiếp tục tránh NSAID uống; gối đau thì gel bôi, chườm, paracetamol khi cần",
+     "v": "c",
+     "n": "ESH 2023 Bảng 20; AHA/ACC 2025 Bảng 11; QĐ 361/2014 mục 4.2.2."
+    },
+    {
+     "t": "Giữ ăn nhạt, ngủ đủ, đi bộ lại ít nhất 150 phút mỗi tuần, giảm vòng eo dưới 80 cm",
+     "v": "c",
+     "n": "QĐ 5904/2019 Phần 1 mục D.1a, b, e, f."
+    },
+    {
+     "t": "Bàn về mỡ máu: bắt đầu statin cường độ vừa (ví dụ atorvastatin 10 mg) hoặc lối sống và đánh giá nguy cơ rồi quyết",
+     "v": "a",
+     "n": "ESH 2023 mục 11.10.11.1: người tăng huyết áp có nguy cơ tăng nên dùng statin liều vừa. ACC/AHA 2026 mục 4.2.3.7: quyết theo nguy cơ PREVENT 10 năm (công cụ tính không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Tầm soát aldosteron/renin khi đã có tiền",
+     "v": "a",
+     "n": "ESC 2024 Bảng khuyến cáo 13 (IIa); AHA/ACC 2025 mục 3.2.3.1 chỉ bắt buộc khi kháng trị, hạ kali, OSA…"
+    },
+    {
+     "t": "Ngưng amlodipin vì đã khỏi, khi nào nặng đầu thì uống lại",
+     "v": "w",
+     "n": "Trái khuyến cáo duy trì lâu dài (VSH/VNHA 2024 Bảng 4; QĐ 5904/2019 Phần 1 mục D.2). ESC 2024 (lời bàn mục 8.4) có nêu giảm hoặc ngưng thuốc khi lối sống hiệu quả, nhưng khuyến cáo chính thức là duy trì; không làm sau 4 tuần."
+    },
+    {
+     "t": "Thêm thuốc hoặc tăng liều để ép huyết áp tâm thu xuống dưới 120 mmHg",
+     "v": "w",
+     "n": "Đích đã đạt: 120 đến dưới 130 (QĐ 5904/2019 Phần 1 Bước 5 mục A.2), 120–129 (ESC 2024 Bảng khuyến cáo 18). Thêm thuốc lúc này tốn tiền và có thể gây tụt áp."
+    },
+    {
+     "t": "Mua lại viên thuốc khớp khi gối đau, miễn là vẫn uống thuốc huyết áp",
+     "v": "w",
+     "n": "NSAID làm giảm tác dụng thuốc hạ áp (AHA/ACC 2025 Bảng 17)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát đang điều trị, đạt mục tiêu (128/78 mmHg)",
+     "Triệu chứng đã hết, dung nạp thuốc, tuân thủ tốt",
+     "Chưa thấy tổn thương cơ quan đích (khi đủ creatinin, UACR); LDL-C 3,5 mmol/L cần bàn tiếp",
+     "Đang có ý định tự ngưng thuốc"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi triệu chứng, thuốc đã uống (đếm viên), tác dụng phụ, sổ đo tại nhà, thuốc giảm đau, ý định với thuốc; rồi đo huyết áp và khám chân.",
+     "'Đỡ hoàn toàn' xác nhận bằng ba thứ: triệu chứng hết, huyết áp phòng khám và tại nhà cùng ở mức đích, không tác dụng phụ (QĐ 5904/2019 Phần 1 sau Bước 2; VSH/VNHA 2024 Đ4.1, Đ4.2).",
+     "Tăng huyết áp không 'khỏi' như một đợt bệnh cấp: số đẹp là kết quả điều trị.",
+     "Xét nghiệm vẫn cần dù đã đỡ: để biết thận, kali, đường, mỡ máu mà triệu chứng không báo được; đây cũng là lúc tìm nốt gợi ý thứ phát từ thận và kali."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ thuốc đang có hiệu quả (VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 17). Nói bằng lời bác hiểu: thuốc giữ mạch máu ở mức an toàn, ngưng thì số lên lại mà không báo trước.",
+     "Người thiếu tiền: xét nghiệm theo mức ưu tiên, nói giá trước, gộp một lần lấy máu; từ chối thì ghi hồ sơ và hẹn mốc, không ép.",
+     "Khi nào xét lại thuốc: huyết áp thấp kèm chóng mặt, tác dụng phụ, hoặc không đạt mục tiêu dù uống đều; không tự giảm ở nhà."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau bữa sáng như đang quen",
+      "so_ngay": "Dùng lâu dài; cấp đủ tới lần hẹn (1–3 tháng)",
+      "ghi_chu": "QĐ 5904/2019 Phần 3 mục G. Phù mắt cá, đỏ mặt, hồi hộp thì báo. Số ngày được kê một đơn không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg–1 g mỗi lần khi đau, không quá 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014 mục 4.2.2; ESH 2023 Bảng 20: tránh uống hằng ngày kéo dài."
+     },
+     {
+      "thuoc": "Diclofenac gel",
+      "ham_luong": "Gel bôi ngoài da",
+      "lieu": "Bôi một lớp mỏng tại gối đau",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "2–3 lần/ngày khi đau",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 361/2014 mục 4.2.2."
+     }
+    ],
+    "dan_do": [
+     "Không tự ngưng, không tự giảm amlodipin dù thấy khỏe (QĐ 5904/2019 Phần 1 mục D.2).",
+     "Đo tại nhà hoặc ghé đo: ngồi nghỉ 5 phút, ghi sổ; mục tiêu tâm thu 120–129, tâm trương dưới 80 (ESC 2024 Bảng khuyến cáo 18; VSH/VNHA 2024 Bảng 4).",
+     "Không mua 'thuốc khớp'; đau nhiều hơn, sưng nóng gối thì đến khám.",
+     "Giữ ăn nhạt, ngủ đủ, đi bộ; nhờ cả nhà chia việc chăm cháu, chăm cụ.",
+     "Tái khám sau 1–3 tháng, sớm hơn nếu huyết áp nhiều lần cao, chóng mặt, phù mắt cá; xét nghiệm cơ bản lại sau 6–12 tháng (QĐ 5904/2019 Phần 1, sau Bước 2).",
+     "Đi cấp cứu ngay nếu đau ngực, khó thở, đau đầu dữ dội, nhìn mờ, yếu tê nửa người, nói khó (QĐ 5904/2019 Phần 3 mục D.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ba tháng sau, huyết áp tại phòng khám 126/76, tại nhà quanh 126/78. Bác uống amlodipin đều, không mua lại thuốc khớp; gối đỡ nhờ gel bôi, chườm và đi bộ. Phiên chăm mẹ chồng được chia lại trong nhà. Xét nghiệm đã làm dần trong 3 tháng, chưa thấy tổn thương thận, kali bình thường; hẹn làm lại sau 6–12 tháng. Hết triệu chứng, huyết áp ổn định, thuốc vẫn duy trì.",
+ "nhieu": [
+  "'Thiếu máu não' và xin thuốc bổ não: nặng gáy đỡ khi ngủ đủ, không dấu thần kinh. Việc cần làm là tìm vì sao huyết áp cao.",
+  "Mỏi vai, cánh tay khi bế cháu, đặt xuống là hết: kiểu mỏi cơ do tư thế, không phải yếu liệt.",
+  "Đau gối là chuyện thật nhưng cũng là cửa ngõ đưa viên thuốc làm tăng huyết áp vào nhà."
+ ],
+ "bai_hoc_bien": [
+  "Không đủ tiền và từ chối lấy máu: xếp hạng xét nghiệm theo quyết định nó đổi được (điện tim, que thử hôm nay; creatinin, kali sớm nhất khi có tiền), nói giá, ghi nhận từ chối, vẫn điều trị.",
+  "Sau sinh ở người 63 tuổi là việc của con dâu, nhưng hệ quả rơi lên bà: thiếu ngủ, ăn mặn theo cữ, đau gối vì bế cháu.",
+  "Thuốc giảm đau khớp mua ở quầy: phải hỏi đích danh và xem vỉ.",
+  "Xin giấy nghỉ ốm ở người nội trợ: hỏi giấy để làm gì, giúp bằng sự thật, không bằng giấy khống.",
+  "Đỡ hoàn toàn khi tái khám: xác nhận bằng triệu chứng, số đo tại nhà, tác dụng phụ; đỡ không có nghĩa là ngưng thuốc hay khỏi xét nghiệm."
+ ],
+ "diem_nho": [
+  "Phân độ: độ 1 là 140–159/90–99, độ 2 là 160–179/100–109 mmHg (QĐ 5904/2019 Phần 1 Bước 3A).",
+  "Trước khi gọi là nguyên phát: xem thuốc làm tăng huyết áp, trong đó NSAID (ESH 2023 Bảng 20; AHA/ACC 2025 Bảng 11).",
+  "Độ 2: phối hợp đôi từ đầu cho đa số (ESC 2024 Bảng khuyến cáo 16; VSH/VNHA 2024 Bảng 4); thiếu creatinin, kali thì chẹn kênh canxi trước cũng là cách làm được.",
+  "Không đo được ngoài phòng khám vì kinh tế: đo lại tại phòng khám (VSH/VNHA 2024 Bảng 8).",
+  "Đạt đích rồi vẫn duy trì thuốc; xét nghiệm cơ bản mỗi 6–12 tháng (QĐ 5904/2019 Phần 1)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, 3A, 4A, 5 mục A, B, C, D; Phụ lục 1.1); Phần 2 Bước 2; Phần 3 mục D.1, G; Phụ lục 3.2.",
+  "VSH/VNHA 2024 – Chiến lược thực hành lâm sàng quản lý tăng huyết áp tại Việt Nam – TL-0288 – Bảng 4, 8, 9, 10, 11; Hình 7; Đ1.2.2, Đ2.4, Đ3.7, Đ4.1, Đ4.2.",
+  "ESC 2024 Guidelines for elevated blood pressure and hypertension – TL-0305 – Hình 4; mục 8.4, 9.14.6, 10.1.1; Bảng 8, 12; Bảng khuyến cáo 6, 13, 16, 17, 18.",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – Bảng 20; mục 11.10.11.1.",
+  "2025 AHA/ACC Guideline for High Blood Pressure in Adults – TL-0297 – Bảng 6, 11, 17; mục 3.2.3.1, 5.2.8, 6.2.",
+  "2026 ACC/AHA Guideline on Dyslipidemia – TL-0292 – mục 4.2.3.7.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp – TL-0286 – Thoái hóa khớp gối mục 3.1, 4.2.1, 4.2.2; Phụ lục NSAID mục 3.3.",
+  "Luật Khám bệnh, chữa bệnh 2023 (15/2023/QH15) – TL-0007 – Điều 7 khoản 10; Điều 9 khoản 1; Điều 13 khoản 1.",
+  "Nguồn bổ sung tự tìm: Thông tư 25/2025/TT-BYT, Điều 10 và Mẫu số 07 – https://vbpl.vn/TW/Lists/vbpq/Attachments/179729/25_2025_TT-BYT_639240.doc",
+  "Nguồn bổ sung tự tìm: Luật Bảo hiểm xã hội 2024 (41/2024/QH15), Điều 42 – https://hethongphapluat.com/luat-bao-hiem-xa-hoi-2024/dieu-42"
+ ],
+ "phien_ban_ca": "1 – viết mới (2026-12-23)",
+ "ghi_chu_bien_tap": [
+  "Viết ngày 23/12/2026. Đã mở bản chữ: TL-0284, TL-0288, TL-0305, TL-0297, TL-0312, TL-0292, TL-0286, TL-0007 (mục ghi ở 'nguon').",
+  "Khác MT-0749, MT-0150, MT-0182 (cùng có 'sau sinh' và thuốc khớp): thuốc là etoricoxib, giấy xin để đổi phiên chăm mẹ chồng, một thuốc và đạt đích ở lượt 2.",
+  "Mâu thuẫn dùng theo sổ: khởi trị đơn hay phối hợp khi thiếu creatinin, kali (MT-0166; ở đây áp cho độ 2, ghi cả hai); trần paracetamol; TSH, aldosteron/renin, statin chấm a.",
+  "Thiếu trong tài liệu đã tải: quy định về giấy nghỉ ốm (lấy ngoài: TT 25/2025, Luật BHXH 2024, chỉ đọc qua bản trên web); công cụ PREVENT; số ngày được kê một đơn; liều gam gel bôi.",
+  "Tự chọn (không từ tài liệu): liều paracetamol mỗi lần (chia trong trần ngày), rửa tay sau bôi gel, giá xét nghiệm theo danh mục app, mốc tái khám 4 tuần trong khoảng 2–4 tuần, số tiền bác mang theo, các kết quả xét nghiệm."
+ ]
+}

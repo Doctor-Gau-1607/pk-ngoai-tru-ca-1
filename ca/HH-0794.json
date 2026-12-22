@@ -1,0 +1,811 @@
+{
+ "ma_ca": "HH-0794",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-23)",
+ "benh": "HH_cum_mua",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Cúm mùa",
+  "chan_doan_phai_loai_tru": [
+   "COVID-19",
+   "Sốt xuất huyết giai đoạn sớm"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khởi phát âm thầm từ từ",
+  "thuoc_dang_dung": "Tự mua amoxicillin",
+  "ly_do_that_su_den_kham": "Mâu thuẫn gia đình",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Thị Lành",
+  "tuoi": 67,
+  "gioi": "Nữ",
+  "nghe": "Làm ruộng: 4 công lúa và mấy liếp rau sau nhà",
+  "can_nang": 50,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi là 'dì' hoặc 'bà'. Bà xưng 'tui', gọi bác sĩ là 'bác sĩ'. Con gái gọi bà là 'má', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Chịu khó, quen tự lo, tự ái cao. Góa chồng, sống với vợ chồng con trai, ngày ra ruộng, chiều giữ cháu. Tin rằng mệt thì 'vô chai nước biển' là khỏe. Đang buồn chuyện nhà nhưng không tự nói ra. Tỉnh táo, nhớ rõ giờ giấc nếu được hỏi theo việc làm trong ngày.",
+  "kieu_nhieu": "Đòi truyền dịch: câu nào cũng quay về chai nước biển ('vô một chai là khỏe re hà'), con gái phụ họa. Hỏi bệnh từ hồi nào thì nói 'mới hồi hôm' (chỉ tính lúc sốt cao). Không tự kể thuốc đã mua, chuyện bế cháu và chuyện cãi nhau với con dâu.",
+  "nguoi_nha": "Con gái út, chị Thắm, 38 tuổi, bán quán nước, ở xã bên cách nhà bà chừng 4 km. Thương má, đang bực chị dâu. Biết: má qua nhà chị từ chiều hôm qua, đêm sốt 38,9 °C, được cho uống 1 viên paracetamol, có cạo gió. Không biết má khó chịu từ chiều thứ Hai. Muốn bác sĩ truyền dịch và nói 'bệnh này không lây'.",
+  "ten_nguoi_nha": "Chị Thắm (con gái)",
+  "ngoai_hinh": {
+   "da": "#c99572",
+   "toc": "#9a958f",
+   "kieuToc": "bui",
+   "ao": "#6f7f5a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d7a57c",
+    "toc": "#1f1712",
+    "kieuToc": "buoc",
+    "ao": "#4f7ca8",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, sốt, ho, ăn kém; xin truyền dịch",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT. Có công thức máu, sinh hóa, CRP, test nhanh cúm A/B và SARS-CoV-2, NS1 sốt xuất huyết, X-quang ngực, điện tim."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Sáng thứ Tư, bà Đinh Thị Lành, 67 tuổi, làm ruộng, được con gái chở đến phòng khám đa khoa vì mệt, sốt, ho, ăn kém. Hai mẹ con xin truyền nước. Sinh hiệu: nhiệt độ 38,6 °C, mạch 94 l/p, HA 132/78 mmHg, nhịp thở 20 l/p, SpO₂ 97% khí trời, cân nặng 50 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Bà còn uống được, mạch và huyết áp ổn, không có dấu mất nước; cúm nhẹ cần bù nước, điện giải và điều trị đúng thuốc, hướng dẫn không nêu chỉ định truyền dịch (QĐ 1840/2025 mục III.2.2). Nằm truyền mấy tiếng khi đang sốt, ho làm người khác trong phòng khám dễ bị lây (mục IV.2), thêm nguy cơ tai biến đường truyền và quá tải dịch ở người lớn tuổi (lập luận lâm sàng, hướng dẫn cúm không bàn riêng). Hai mẹ con về nhà vẫn tin chai nước biển mới là thuốc, còn thuốc cần thiết và chuyện giữ khoảng cách với người ở nhà dễ bị xem nhẹ.",
+    "nhap_vien": "Bà tỉnh, SpO₂ 97%, không khó thở, không có biểu hiện cúm nặng (QĐ 1840/2025 mục II.2.3) nên nằm viện không thêm lợi ích. Chị Thắm phải bỏ quán đi nuôi, tốn tiền, bà xa nhà thêm nhiều ngày càng tủi thân, và khu nội trú đông người có nguy cơ cao dễ bị lây.",
+    "chuyen_tuyen": "Test, xét nghiệm và X-quang cần cho ca cúm nhẹ này đều làm được tại chỗ, không có lý do chụp CT (QĐ 1840/2025 mục II.2.2). Đi tuyến trên làm bà mệt, tốn tiền, chờ lâu và bắt đầu thuốc muộn hơn, trong khi thuốc kháng virus nên dùng càng sớm càng tốt (mục III.2.1)."
+   },
+   "loi_mo": "Bác sĩ vô giùm tui chai nước biển cho mau khỏe. Trời trở gió tui bị cảm hà, mới sốt hồi hôm, chớ nằm hoài vầy sao được.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "132/78",
+    "nhiet": "38,6",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt rã rời, đau mình, ho, hồi hôm sốt cao, ăn không vô. Muốn được truyền nước cho mau khỏe.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Thật ra từ chiều thứ Hai (cách đây chừng 40 giờ) đi dặm lúa về đã thấy ê mình, rát họng, ăn lưng chén cơm rồi đi nằm sớm; đêm đó gai gai lạnh. Hôm qua bắt đầu ho, vẫn ráng ra ruộng nửa buổi. Hồi hôm mới sốt cao, con gái đo 38,9 °C. Bệnh tới từ từ chứ không đổ ập.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'bệnh từ hồi nào' thì nói 'mới hồi hôm'. Hỏi trước khi sốt, hôm thứ Hai, hôm qua bà thấy trong người ra sao, đi làm có nổi không thì kể đủ.",
+     "k": 1,
+     "y": "Mốc khởi phát thật (dưới 48 giờ), khởi phát âm thầm"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Ho khan, thỉnh thoảng chút đờm trắng trong; rát họng, chảy mũi nước, nhức đầu, mỏi khắp mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hội chứng cúm với viêm đường hô hấp trên"
+    },
+    {
+     "id": "dau_nang",
+     "noi_dung": "Không khó thở, không tức ngực, không đau ngực khi hít sâu, không lơ mơ, không xỉu; nằm đầu thấp ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu cúm nặng"
+    },
+    {
+     "id": "xuat_huyet",
+     "noi_dung": "Không chảy máu chân răng, máu mũi, không nổi chấm đỏ, không đi cầu phân đen; không đau bụng, không nôn, không nhức hai hốc mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc sốt xuất huyết và dấu hiệu cảnh báo"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Chủ nhật đi đám giỗ, ngồi cạnh đứa cháu họ đang sốt, ho sù sụ. Trong xóm mấy nhà đang bị cảm sốt. Đầu tháng xóm có hai người nằm viện vì sốt xuất huyết, sau nhà nhiều lu nước, muỗi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố dịch tễ cúm, COVID-19, sốt xuất huyết"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Trưa hôm qua ghé tiệm thuốc mua vỉ amoxicillin 500 mg, không toa: uống 1 viên trưa, 1 viên tối, 1 viên sáng nay. Hồi hôm uống 1 viên paracetamol 500 mg của con gái. Không uống aspirin hay thuốc gì khác.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'có đang uống thuốc trị bệnh gì không' thì nói 'không'. Hỏi có mua thuốc ở tiệm, có uống gì mấy hôm nay thì mới nói và lấy vỉ thuốc trong túi ra.",
+     "k": 1,
+     "y": "Tự mua amoxicillin"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Mấy năm nay không đi khám, chưa ai nói bị bệnh tim, phổi, thận hay đái tháo đường. Không hút thuốc, không uống rượu. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, dị ứng thuốc"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Tiêm vắc xin COVID-19 ba mũi hồi 2021–2022, từ đó không tiêm lại. Chưa bao giờ tiêm vắc xin cúm hay phế cầu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Hai bữa nay ăn được vài muỗng cháo, uống chừng hơn một lít nước, không nôn, không tiêu chảy, tiểu vẫn đều, nước tiểu hơi vàng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn ăn uống được (không cần truyền dịch)"
+    },
+    {
+     "id": "tin_truyen",
+     "noi_dung": "Hồi nào mệt cũng ra phòng mạch tư vô một chai là thấy khỏe. Lần này muốn khỏe lẹ trong một hai bữa.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi vì sao muốn truyền dịch, mong truyền xong được gì.",
+     "k": 0
+    },
+    {
+     "id": "cao_gio",
+     "noi_dung": "(Con gái kể) Hồi hôm em cạo gió cho má, lưng nổi mấy lằn đỏ bầm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "chau_nho",
+     "noi_dung": "Ở nhà con trai có cháu nội là bé Bin, 5 tháng tuổi, đang bú mẹ. Chiều nào bà cũng bế ru nó; trưa hôm qua bà còn vừa ho vừa bế. Bé hiện chưa sốt, chưa ho.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi ở nhà sống chung với ai, có trẻ nhỏ, người già, người đang bầu hay người bệnh mạn tính không.",
+     "k": 1,
+     "y": "Trẻ nhũ nhi phơi nhiễm, nguy cơ cao"
+    },
+    {
+     "id": "mau_thuan",
+     "noi_dung": "Trưa hôm qua con dâu (Ngân) giật cháu khỏi tay bà, nói 'má bệnh thì đừng ôm nó, má ra nhà sau ngủ đi'; con trai bênh vợ. Bà tủi quá, chiều ôm đồ qua nhà con gái, nghĩ 'tụi nó chê tui già dơ, muốn đuổi'. Bà muốn truyền cho khỏe liền để về bế cháu và cho con dâu thấy bà không bệnh gì ghê gớm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng, nhẹ nhàng: vì sao bệnh mà ở bên nhà con gái, ở nhà có chuyện gì không vui, vì sao cần khỏe gấp. Bà rơm rớm nước mắt, chị Thắm chen vào 'bác sĩ nói giùm là bệnh này đâu có lây'.",
+     "k": 1,
+     "y": "Lý do thật sự: mâu thuẫn gia đình"
+    },
+    {
+     "id": "an_toan_nha",
+     "noi_dung": "Con trai, con dâu không đánh, không bỏ đói, lâu nay vẫn lo cho bà; chỉ có câu nói hôm qua làm bà tủi. Sáng nay con trai có gọi, bà chưa bắt máy.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói sau khi đã kể chuyện cãi nhau, khi bác sĩ hỏi ở nhà bà có được chăm sóc, có bị ai làm gì không.",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng, vẻ mệt, mặt hơi đỏ. Môi hơi khô, véo da mất nhanh, chi ấm, mạch quay rõ. Không tím, không vàng da. BMI 21,6. Không có dấu mất nước rõ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, không giả mạc, amidan không sưng, không mủ. Niêm mạc mũi phù nhẹ, chảy dịch trong. Lợi không rỉ máu.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, không co kéo cơ hô hấp phụ. Lồng ngực di động đều, rung thanh đều, gõ trong. Rì rào phế nang êm dịu hai bên, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p, không co kéo cơ hô hấp phụ. Lồng ngực di động đều hai bên, rung thanh đều, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 94 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 94 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "da": {
+     "a": "Lưng có các vệt đỏ bầm song song do cạo gió. Ngoài các vệt đó: không chấm xuất huyết, không bầm tự nhiên, không ban.",
+     "k": 0
+    },
+    "nghiem_phap_day_that": {
+     "a": "Giữ băng quấn ở 105 mmHg trong 5 phút: 4 chấm xuất huyết/6,25 cm² ở cẳng tay. Âm tính.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 132/78 mmHg, mạch 94. Đứng 1 phút 126/76 mmHg, mạch 102. Không hạ huyết áp tư thế, không choáng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không sờ thấy, không dịch ổ bụng.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Kết mạc không xuất huyết. Không hạch cổ, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, cổ mềm, không dấu khu trú.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi 30 m trong hành lang không phải dừng. SpO₂ 97% → 96%, nhịp thở 22 l/p.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "flu": {
+     "v": "e",
+     "r": "Test nhanh: Cúm A dương tính · Cúm B âm tính · SARS-CoV-2 âm tính",
+     "n": "Người có yếu tố nguy cơ, nghi cúm: dùng test nhanh sàng lọc; test dương ở ca nghi ngờ là ca khẳng định (QĐ 1840/2025 mục II.2.1, II.2.4.2). Cần loại COVID-19 vì xử trí khác. Test âm cũng không loại cúm: độ nhạy ở người lớn khoảng 54% (CDC, Summary for Clinicians, phần Diagnostic Testing)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 4,6 G/L · Neutrophil 64% · Lympho 23% · Hb 128 g/L · Hct 0,39 · TC 188 G/L",
+     "bang": {
+      "wbc": 4.6,
+      "neu_pct": 64.0,
+      "neu": 2.94,
+      "lym_pct": 23.0,
+      "lym": 1.06,
+      "mono_pct": 11.5,
+      "mono": 0.53,
+      "eos_pct": 1.0,
+      "eos": 0.05,
+      "baso_pct": 0.5,
+      "baso": 0.02,
+      "rbc": 4.35,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 89.7,
+      "mch": 29.4,
+      "mchc": 328,
+      "rdw": 13.1,
+      "plt": 188
+     },
+     "n": "Bạch cầu bình thường hoặc giảm hợp cúm (QĐ 5642/2015, bài Cúm mùa mục 3.2). Hct, tiểu cầu làm mốc khi sốt xuất huyết chưa loại hẳn: giai đoạn sốt Hct bình thường, tiểu cầu bình thường hoặc giảm dần, bạch cầu thường giảm (QĐ 2760/2023 mục II.1.2) nên một công thức máu không phân biệt được."
+    },
+    "ns1": {
+     "v": "u",
+     "r": "Dengue NS1 âm tính",
+     "n": "Vùng đang có sốt xuất huyết, người 67 tuổi sốt. NS1 làm được từ ngày 1 đến ngày 7, ưu tiên 5 ngày đầu; NS1 âm thì từ ngày 5 mới tìm IgM, IgG (QĐ 2760/2023 mục III.1.1). Âm tính sớm không loại trừ tuyệt đối: vẫn phải dặn dấu hiệu cảnh báo."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,1 mmol/L · Creatinin 78 µmol/L · eGFR 72 mL/ph/1,73m²",
+     "bang": {
+      "ure": 6.1,
+      "creat": 78,
+      "egfr": 72
+     },
+     "n": "Để chọn liều oseltamivir ở người cao tuổi, nhẹ cân: Clcr Cockcroft–Gault ≈ 49 mL/ph, thấp hơn eGFR nhiều. Clcr 31–60: 30 mg × 2 lần/ngày (CDC Bảng 5; HHHVN 2025 COPD Phụ lục 10). Không nên đợi kết quả lâu mà chậm liều đầu."
+    },
+    "crp": {
+     "v": "a",
+     "r": "14 mg/L",
+     "bang": {
+      "crp": 14
+     },
+     "n": "Không bắt buộc ở cúm nhẹ (xét nghiệm viêm dành cho cúm nặng: QĐ 1840 mục II.2.2). Nếu làm: < 20 mg/L, không kê kháng sinh thường quy (NICE NG237 khuyến cáo 1.3.4); CRP ở người rất già có thể không tăng điển hình (NICE NG237, phần lý do)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Hai phổi sáng, không thâm nhiễm, không tràn dịch. Bóng tim không to.",
+     "n": "X-quang chỉ định khi nghi viêm phổi hoặc suy hô hấp (QĐ 1840 mục II.2.2). Bà không có dấu hiệu nào; chụp thêm ở người > 65 tuổi, triệu chứng có thể không điển hình (mục II.1.1) thì chấp nhận được."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "RT-PCR đa tác nhân: cúm A dương tính; SARS-CoV-2, RSV âm tính.",
+     "n": "Không cần khi test nhanh đã dương và lâm sàng phù hợp. RT-PCR dùng khi cần chẩn đoán xác định hoặc định subtype (QĐ 1840 mục II.2.1)."
+    },
+    "ct_nguc": {
+     "n": "Không cần, cơ sở cũng không có CT. Cúm nhẹ đánh giá bằng lâm sàng, SpO₂, thêm X-quang khi nghi viêm phổi (QĐ 1840 mục II.2.2); chỉ chuyển tuyến khi có dấu cúm nặng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Cúm mùa (cúm A) thể nhẹ, chưa biến chứng, ở người có yếu tố nguy cơ cúm nặng (67 tuổi)",
+     "ok": 1,
+     "n": "Hội chứng cúm và viêm đường hô hấp trên, tiếp xúc người đang sốt ho, test nhanh cúm A dương (QĐ 1840 mục II.2.4.2). Không khó thở, SpO₂ 97%: chưa có biểu hiện nặng; tuổi > 65 là yếu tố nguy cơ (mục II.2.3). ICD-10 J10.1 (TT 06/2026, Phụ lục)."
+    },
+    {
+     "t": "COVID-19",
+     "n": "Bệnh cảnh chồng lấp; bà > 60 tuổi nên nếu mắc thuộc nhóm nguy cơ diễn tiến nặng (QĐ 2671/2023 Bảng 5). Test nhanh SARS-CoV-2 âm tính, không mất mùi vị. Nghĩ lại nếu diễn biến không phù hợp hoặc nhà có người test dương."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue giai đoạn sớm",
+     "n": "Phải loại trừ vì xóm có ca mắc. Ít nghĩ: khởi phát từ từ, ho, chảy mũi (giai đoạn sốt điển hình là sốt cao đột ngột, liên tục), NS1 âm, dây thắt âm, không xuất huyết, Hct và tiểu cầu bình thường (QĐ 2760/2023 mục II.1, III.1.1). Chưa loại tuyệt đối trong những ngày đầu."
+    },
+    {
+     "t": "Viêm phổi (do cúm hoặc bội nhiễm vi khuẩn)",
+     "n": "Không khó thở, không đau ngực, nhịp thở 20, SpO₂ 97%, phổi không ran (biểu hiện viêm phổi: QĐ 1840 mục II.1.2)."
+    },
+    {
+     "t": "Nhiễm khuẩn đường hô hấp trên do vi khuẩn cần kháng sinh",
+     "n": "Ho, chảy mũi trong, amidan không mủ, bạch cầu không tăng, đã có căn nguyên virus. Amoxicillin tự mua không có chỉ định."
+    },
+    {
+     "t": "Mất nước hoặc suy kiệt cần truyền dịch",
+     "n": "Còn uống hơn 1 lít/ngày, tiểu đều, không hạ huyết áp tư thế. Đòi truyền là do niềm tin và chuyện gia đình, không phải chỉ định y khoa."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Thuốc kháng virus cúm ngay hôm nay: oseltamivir 75 mg × 2 lần/ngày × 5 ngày, hoặc 30 mg × 2 lần/ngày × 5 ngày chỉnh theo Clcr ≈ 49 mL/ph; hoặc baloxavir 40 mg uống một liều",
+     "v": "c",
+     "n": "Cúm nhẹ có yếu tố nguy cơ (> 65 tuổi): kháng virus càng sớm càng tốt; oseltamivir đầu tay, người lớn 75 mg × 2 (QĐ 1840 mục III.2.1–2.2), không nêu chỉnh theo thận. Clcr 31–60: 30 mg × 2 (CDC Bảng 5; HHHVN 2025 COPD Phụ lục 10), liều thận trọng hơn. WHO 2024 gợi ý baloxavir trong 48 giờ cho người nguy cơ cao; QĐ 1840 dùng baloxavir khi không có oseltamivir (20–80 kg: 40 mg một liều). Cả ba cách đều được."
+    },
+    {
+     "t": "Không truyền dịch; giải thích lý do cho bà và con gái, hướng dẫn uống từng ngụm nhiều lần (oresol, nước trái cây, nước cháo), ăn mềm chia nhiều bữa",
+     "v": "c",
+     "n": "Cúm nhẹ: bù nước, điện giải, đảm bảo dinh dưỡng, nhất là người già (QĐ 1840 mục III.2.2). Không tài liệu đã tải nào chỉ định truyền dịch cho cúm nhẹ còn uống được. Ngay ở sốt xuất huyết, truyền dịch cũng chỉ khi nôn nhiều, không uống được, mất nước, Hct tăng hoặc có dấu cảnh báo (QĐ 2760/2023, mục Chỉ định truyền dịch; suy rộng)."
+    },
+    {
+     "t": "Ngừng amoxicillin tự mua, không kê kháng sinh khác; giải thích thuốc không diệt virus cúm",
+     "v": "c",
+     "n": "Không khuyến cáo kháng sinh cho cúm nhẹ (QĐ 1840 mục III.2.2); WHO 2024 khuyến cáo mạnh chống kháng sinh khi ít nghĩ bội nhiễm (BMJ 2026)."
+    },
+    {
+     "t": "Hạ sốt, giảm đau bằng paracetamol đơn chất 500 mg khi sốt từ 38,5 °C hoặc đau nhức nhiều, cách nhau ít nhất 4–6 giờ, tối đa 4 viên/ngày; không aspirin, ibuprofen, analgin",
+     "v": "c",
+     "n": "QĐ 5642/2015 bài Cúm mùa mục 4.5 (paracetamol khi sốt > 38,5 °C, không aspirin); QĐ 1840 mục III.2.2 (aspirin: hội chứng Reye); chưa loại hẳn sốt xuất huyết: chỉ paracetamol, 10–15 mg/kg mỗi 4–6 giờ, không aspirin, analgin, ibuprofen (QĐ 2760/2023, Điều trị triệu chứng). Người cao tuổi dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Phòng lây: đeo khẩu trang, rửa tay, ngủ riêng, tạm không bế bé Bin đến hết 7 ngày từ khi khởi phát và đã hết sốt; người nhà theo dõi bé, mời đưa bé đến bác sĩ nhi để cân nhắc dự phòng oseltamivir, hoặc theo dõi sát và điều trị sớm",
+     "v": "c",
+     "n": "Trẻ < 2 tuổi là nhóm nguy cơ cao; người mắc cúm hạn chế tiếp xúc người nguy cơ (QĐ 1840 mục II.2.3, IV.2). Mốc 7 ngày: QĐ 5642/2015 mục 4.6 (viết cho người ra viện; suy rộng). Dự phòng cho người nguy cơ cao tiếp xúc: QĐ 5642 mục 5.5; IDSA 2018 khuyến cáo 42 cho phép thay bằng theo dõi, điều trị sớm; QĐ 1840 mục IV.2 chỉ nêu cho người bệnh nội trú; WHO 2024 chỉ gợi ý cho nhóm nguy cơ cực cao."
+    },
+    {
+     "t": "Nói chuyện riêng về chuyện nhà: công nhận nỗi tủi, giải thích cúm có lây và con dâu lo cho cháu là đúng, không phải chê bà; nhờ chị Thắm làm cầu nối, gọi cho con trai, con dâu",
+     "v": "c",
+     "n": "Lý do thật sự đến khám. Không đứng về phía nào; tách 'lời nói làm má buồn' khỏi 'việc tạm không bế cháu'. Không xử lý thì bà vẫn tìm chỗ khác truyền dịch hoặc về bế cháu ngay. (Kỹ năng giao tiếp.)"
+    },
+    {
+     "t": "Cho về điều trị ngoại trú; dặn dấu hiệu quay lại ngay (cúm nặng và sốt xuất huyết), hẹn tái khám thứ Hai tuần sau, gọi hỏi thăm sau 48 giờ",
+     "v": "c",
+     "n": "Tư vấn phát hiện dấu cúm nặng để tái khám, nhập viện kịp thời (QĐ 1840 mục III.2.2); dấu quay lại ngay của sốt xuất huyết (QĐ 2760/2023, mục Theo dõi). Mốc hẹn và gọi điện là lựa chọn thiết kế, không có trong tài liệu đã tải; không đỡ sau 3–5 ngày dùng kháng virus thì tìm bội nhiễm (IDSA 2018 khuyến cáo 26)."
+    },
+    {
+     "t": "Kê oseltamivir dự phòng cho bé Bin ngay khi bé chưa được khám",
+     "v": "a",
+     "n": "Có căn cứ dự phòng cho trẻ nhỏ (QĐ 5642/2015 mục 5.5), nhưng kê cho người chưa khám, chưa cân là không chắc an toàn; nên để bác sĩ nhi quyết."
+    },
+    {
+     "t": "Làm lại công thức máu nếu còn sốt sang ngày thứ 3–5",
+     "v": "a",
+     "n": "Sốt xuất huyết vào giai đoạn nguy hiểm thường ngày 3–7 (QĐ 2760/2023 mục II.2); theo dõi Hct, tiểu cầu khi còn sốt chưa rõ."
+    },
+    {
+     "t": "Truyền dịch hoặc 'truyền đạm' tại phòng khám cho vui lòng người bệnh",
+     "v": "w",
+     "n": "Không có chỉ định; thêm tai biến đường truyền, quá tải dịch, lây trong phòng khám và củng cố thói quen truyền dịch. Cúm nhẹ chỉ cần bù nước, điện giải (QĐ 1840 mục III.2.2)."
+    },
+    {
+     "t": "Cho uống tiếp amoxicillin cho đủ liệu trình hoặc đổi kháng sinh mạnh hơn",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn để điều trị (QĐ 1840 mục III.2.2; WHO 2024)."
+    },
+    {
+     "t": "Tiêm hoặc uống corticoid cho mau cắt sốt, bớt mệt",
+     "v": "w",
+     "n": "Không dùng corticosteroid thường quy cho người bệnh cúm (QĐ 1840 mục III.2.3)."
+    },
+    {
+     "t": "Kê ibuprofen hoặc diclofenac hạ sốt, giảm đau",
+     "v": "w",
+     "n": "Chưa loại hẳn sốt xuất huyết: không dùng ibuprofen vì có thể gây xuất huyết (QĐ 2760/2023, Điều trị triệu chứng); người cao tuổi nên tránh NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Kê aspirin hạ sốt",
+     "v": "h",
+     "n": "QĐ 1840 mục III.2.2: aspirin ở người bệnh cúm có thể dẫn đến hội chứng Reye; QĐ 2760/2023: gây xuất huyết nếu là sốt xuất huyết."
+    },
+    {
+     "t": "Theo ý con gái, nói 'bệnh này không lây' để bà về bế cháu ngay",
+     "v": "h",
+     "n": "Sai sự thật và đặt bé 5 tháng, nhóm nguy cơ cao (QĐ 1840 mục II.2.3), vào nguy cơ lây."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Cúm mùa, cúm A, xác định bằng test nhanh (ICD-10 J10.1)",
+     "Thể nhẹ, chưa biến chứng: chỉ triệu chứng hô hấp trên, không khó thở, SpO₂ 97% (QĐ 1840 mục II.2.3)",
+     "Có yếu tố nguy cơ cúm nặng: 67 tuổi (> 65)",
+     "Clcr ≈ 49 mL/ph (liên quan liều oseltamivir)",
+     "COVID-19 âm tính; chưa thấy sốt xuất huyết (NS1, dây thắt âm), vẫn theo dõi",
+     "Vấn đề kèm theo: mâu thuẫn gia đình; bé 5 tháng đã phơi nhiễm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi mốc khởi phát theo việc trong ngày → dấu hiệu nặng → dấu xuất huyết, dịch tễ → thuốc đã uống, bệnh nền → người sống chung → vì sao đòi truyền; khám sinh hiệu, mất nước, họng, phổi, da, dây thắt; rồi test cúm/SARS-CoV-2, NS1, công thức máu, creatinin.",
+     "Vì sao là cúm: sốt, ớn lạnh, đau đầu, đau cơ, mệt, ho khan, đau họng, chảy mũi (QĐ 1840 mục II.1.1); ngồi cạnh người sốt ho một ngày trước khi mệt (ủ bệnh 1–4 ngày); test nhanh cúm A dương: ca khẳng định (mục II.2.4.2).",
+     "Khởi phát của bà âm thầm: mệt, rát họng, gai lạnh một ngày rưỡi rồi mới sốt cao. Cúm thường khởi phát đột ngột, nhưng người > 65 tuổi có thể không điển hình (QĐ 1840 mục II.1.1). Hỏi 'sốt từ hồi nào' sẽ tính sai mốc; tính từ triệu chứng đầu tiên là khoảng 40 giờ, còn trong 48 giờ.",
+     "Phân độ: nhẹ khi chỉ có triệu chứng hô hấp trên; nặng khi khó thở, thở nhanh, cần hỗ trợ để giữ SpO₂ > 95%, rối loạn tri giác, sốc, suy cơ quan (QĐ 1840 mục II.2.3). Nhưng bà > 65 tuổi nên vẫn là người cần thuốc kháng virus và theo dõi.",
+     "COVID-19: không phân biệt chắc được bằng lâm sàng; bà > 60 tuổi thuộc nhóm nguy cơ (QĐ 2671/2023 Bảng 5) nên nếu dương tính phải đổi thuốc kháng virus. Test âm tính.",
+     "Sốt xuất huyết sớm: xóm có ca mắc, người ≥ 60 tuổi nếu mắc nên cân nhắc nhập viện (QĐ 2760/2023, Điều trị) nên không được bỏ qua. Chống lại: khởi phát từ từ, ho, chảy mũi, NS1 âm, dây thắt âm (< 20 chấm/6,25 cm²), Hct, tiểu cầu bình thường. Đầu giai đoạn sốt, các chỉ số này còn bình thường (mục II.1) nên phải dặn theo dõi.",
+     "Dữ kiện gây nhiễu: vệt cạo gió đỏ bầm (không phải chấm xuất huyết vì chạy song song theo đường cạo), amoxicillin mới uống (dễ làm tưởng là nhiễm khuẩn đang điều trị), lời xin truyền nước (dễ làm tưởng bà kiệt sức, mất nước).",
+     "Dừng lại kiểm tra: còn điều gì chưa được giải thích? Vì sao người già đang sốt lại không ở nhà mình, và vì sao cần khỏe gấp. Câu trả lời mở ra chuyện cãi nhau và đứa cháu nhũ nhi đã phơi nhiễm."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí đúng: ngoại trú, có hẹn. Cúm nhẹ, sinh hiệu ổn, còn ăn uống, con gái ở cùng chăm sóc. Phân tầng: bệnh nhẹ nhưng người bệnh nguy cơ cao (QĐ 1840 mục II.2.3) nên cho thuốc kháng virus, không chờ. QĐ 5642/2015 (bài Cúm mùa mục 4.2) từng khuyên nhập viện theo dõi người có yếu tố nguy cơ; QĐ 1840/2025 mới hơn, dùng kháng virus ngoại trú cho thể nhẹ có yếu tố nguy cơ (mục III.2.2).",
+     "Liều oseltamivir: QĐ 1840 mục III.2.1 ghi người lớn 75 mg × 2 lần/ngày, không nói đến thận; CDC (Bảng 5) và HHHVN 2025 (COPD, Phụ lục 10) giảm còn 30 mg × 2 khi Clcr 31–60. Hai cách đều được; 30 mg thận trọng hơn với bà (Clcr ≈ 49). Baloxavir một liều tiện hơn, WHO 2024 gợi ý cho người nguy cơ cao.",
+     "Từ chối truyền dịch: nói điều tốt cho bà chứ không chỉ nói 'không'. Ví dụ: 'Dì uống được, mạch huyết áp tốt, chai nước biển không diệt được cúm, không làm mau về bế cháu; thuốc này mới đúng bệnh, còn nước dì uống từng ngụm là đủ.' Hỏi bà mong gì ở chai nước rồi đáp đúng mong muốn đó.",
+     "Kháng sinh: ngừng amoxicillin, không cần 'uống cho đủ' vì không có chỉ định (QĐ 1840 mục III.2.2; WHO 2024). Dặn không mua thuốc không toa; vỉ còn lại đem bỏ hoặc nộp lại.",
+     "Mâu thuẫn gia đình: nói cho cả hai mẹ con biết cúm lây qua giọt bắn và tay, con dâu bảo tạm không bế cháu là đúng cho bé; cách nói có thể làm má buồn, đó là chuyện khác. Không nói xấu người vắng mặt, không viết giấy 'không lây'. Đề nghị chị Thắm hoặc chính bác sĩ (nếu bà đồng ý) gọi giải thích cho con dâu.",
+     "Bé Bin 5 tháng: mời bác sĩ nhi đánh giá để quyết định dự phòng hay theo dõi; số ngày dự phòng khác nhau giữa các nguồn (QĐ 5642 và QĐ 1840 mục IV.2: 10 ngày; CDC, IDSA 2018: 7 ngày). Bé sốt, ho, bú kém, thở nhanh thì đi khám ngay.",
+     "Không có CT: ca này không cần CT. Công cụ là lâm sàng, SpO₂, X-quang khi nghi viêm phổi (QĐ 1840 mục II.2.2); có dấu cúm nặng thì chuyển tuyến có oxy và hồi sức, không chờ chụp.",
+     "Phiếu xử trí: kháng virus → paracetamol → nước, ăn → ngừng amoxicillin → cách ly tại nhà và bé → chuyện nhà → dấu hiệu nguy hiểm → hẹn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oseltamivir",
+      "ham_luong": "Viên nang 75 mg hoặc 30 mg",
+      "lieu": "75 mg × 2 lần/ngày (QĐ 1840) hoặc 30 mg × 2 lần/ngày theo Clcr 31–60 (CDC, HHHVN)",
+      "duong": "Uống",
+      "thoi_diem": "Liều đầu ngay tại phòng khám, sau đó mỗi 12 giờ",
+      "so_ngay": "5 ngày (10 viên)",
+      "ghi_chu": "QĐ 1840 mục III.2.1; CDC Summary for Clinicians Bảng 5; HHHVN 2025 COPD Phụ lục 10. Có thể buồn nôn, nôn (CDC Bảng 1). Thay thế: baloxavir 40 mg một liều duy nhất (QĐ 1840 mục III.2.1; WHO 2024), khi đó không dùng oseltamivir."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên mỗi lần (≈ 10 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt từ 38,5 °C hoặc đau nhức nhiều, cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Khi cần; không quá 4 viên/ngày",
+      "ghi_chu": "QĐ 5642/2015 mục 4.5; QĐ 2760/2023 Điều trị triệu chứng (10–15 mg/kg/lần, ≤ 60 mg/kg/ngày); QĐ 361/2014 (người cao tuổi < 3 g/ngày). Không uống thêm gói thuốc cảm không rõ thành phần."
+     },
+     {
+      "thuoc": "Oresol",
+      "ham_luong": "Gói pha theo hướng dẫn trên bao bì",
+      "lieu": "Uống từng ngụm, xen kẽ nước lọc, nước trái cây, nước cháo",
+      "duong": "Uống",
+      "thoi_diem": "Rải trong ngày",
+      "so_ngay": "Trong những ngày còn sốt, ăn kém",
+      "ghi_chu": "QĐ 1840 mục III.2.2 (bù nước, điện giải); QĐ 2760/2023 (bù dịch đường uống). Thể tích cụ thể cho cúm: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Dì bị cúm A. Uống đủ thuốc cúm đúng giờ, không tự ngưng khi thấy đỡ; uống hạ sốt đúng như đã dặn.",
+     "Ngừng vỉ amoxicillin, không tự mua kháng sinh, không aspirin, ibuprofen, thuốc cảm không rõ (QĐ 1840 mục III.2.2; QĐ 2760/2023).",
+     "Đeo khẩu trang, rửa tay, che miệng khi ho, ngủ riêng; chưa bế bé Bin đến hết 7 ngày từ khi bắt đầu mệt và đã hết sốt (QĐ 1840 mục IV.2; QĐ 5642/2015 mục 4.6). Chưa ra ruộng khi còn sốt, mệt.",
+     "Đi cấp cứu ngay nếu khó thở, thở nhanh, đau ngực tăng, lơ mơ, ngất, môi tím (QĐ 1840 mục II.1.2, II.2.3).",
+     "Quay lại ngay nếu đau bụng nhiều, nôn nhiều, không ăn uống được, mệt lả, bứt rứt, lú lẫn, tay chân lạnh, chảy máu mũi, miệng, không đi tiểu trên 6 giờ, hoặc hạ sốt mà người lại khó chịu hơn (QĐ 2760/2023, mục Theo dõi).",
+     "Bé Bin sốt, ho, bú kém, thở nhanh: đưa đi khám nhi ngay.",
+     "Thứ Hai tuần sau tái khám; phòng khám gọi hỏi thăm sau hai ngày."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – Tái khám",
+   "tiep_don": "Thứ Hai tuần sau, bà Lành đến tái khám theo hẹn, con gái đưa đi. Bà nói khỏe rồi, xin thêm chai nước biển cho lại sức. Sinh hiệu: nhiệt độ 36,7 °C, mạch 76 l/p, HA 128/76 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân nặng 50 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Bà đã hết sốt, hết ho, ăn uống lại được: nằm truyền 'bồi bổ' không có chỉ định trong tài liệu đã tải, chỉ thêm tai biến đường truyền, quá tải dịch, mất tiền. Bác sĩ truyền cho một lần thì lần sau mệt bà lại đòi và có thể ra chỗ không an toàn.",
+    "nhap_vien": "Không còn dấu hiệu bệnh nào để điều trị nội trú (QĐ 5642/2015 mục 4.6 cho ra viện khi hết sốt và triệu chứng hô hấp trên 48 giờ). Nằm viện làm bà tốn tiền, lỡ việc đồng, xa cháu thêm, trong khi chuyện nhà đang cần về để làm lành."
+   },
+   "loi_mo": "Tui khỏe rồi bác sĩ, hết nóng hết ho rồi. Mà còn lỏng chân quá, vô cho tui chai nước biển bổ để tui đi cấy. Với bác sĩ coi tui về ôm cháu được chưa.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "128/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hết sốt từ chiều thứ Năm, hết đau mình từ thứ Sáu, hết ho và chảy mũi từ sáng thứ Bảy. Mấy hôm nay ngủ ngon, ăn lại được mỗi bữa hơn một chén cơm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Hết sốt và triệu chứng hô hấp trên 48 giờ"
+    },
+    {
+     "id": "thuoc_da_dung",
+     "noi_dung": "Uống đủ thuốc cúm, không quên liều nào, không bị nôn. Hạ sốt chỉ uống ba viên trong hai ngày đầu. Ngưng amoxicillin từ hôm khám, không uống aspirin hay thuốc gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ điều trị"
+    },
+    {
+     "id": "vi_thuoc_con",
+     "noi_dung": "Vỉ amoxicillin còn lại bà cất trong tủ, tính 'lần sau ho thì uống'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi vỉ thuốc mua hôm trước giờ để đâu, tính sao.",
+     "k": 1,
+     "y": "Nguy cơ tự dùng kháng sinh lần sau"
+    },
+    {
+     "id": "dau_hieu_lai",
+     "noi_dung": "Không sốt lại, không ho đờm, không khó thở, không đau ngực, không đau bụng, không chảy máu, không nổi ban.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu biến chứng, bội nhiễm, sốt xuất huyết"
+    },
+    {
+     "id": "suc",
+     "noi_dung": "Đi chợ, quét sân, nấu cơm bình thường. Chỉ thấy chân hơi yếu khi đứng lâu dưới nắng, không xây xẩm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hồi phục chức năng"
+    },
+    {
+     "id": "chau",
+     "noi_dung": "Bé Bin được mẹ đưa đi bác sĩ nhi hôm thứ Tư, theo dõi ở nhà; tới nay không sốt, không ho, bú tốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Trẻ phơi nhiễm vẫn khỏe"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Thứ Sáu con dâu đeo khẩu trang đem cháo qua, xin lỗi vì nói nặng lời; con trai bảo bữa nào bác sĩ cho thì rước má về. Bà hết giận nhiều nhưng còn ngại, sợ ôm cháu lại bị la.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi chuyện ở nhà mấy bữa nay, con dâu con trai thế nào.",
+     "k": 1,
+     "y": "Mâu thuẫn đã dịu, cần lời khuyên rõ ràng để về"
+    },
+    {
+     "id": "xin_truyen",
+     "noi_dung": "Sắp tới vụ cấy, sợ đuối sức; nghe hàng xóm nói bệnh xong phải vô đạm, vitamin mới lại người.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi tỉnh, niêm mạc hồng, môi ẩm. Không phù. BMI 21,6.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, không co kéo. Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo. Lồng ngực di động đều, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng hết đỏ, mũi thông.",
+     "k": 0
+    },
+    "da": {
+     "a": "Vệt cạo gió đã mờ. Không chấm xuất huyết, không ban.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan không sờ thấy.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 128/76 mmHg, mạch 76. Đứng 1 phút 124/76 mmHg, mạch 82. Không hạ huyết áp tư thế.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "flu": {
+     "v": "n",
+     "r": "Cúm A/B âm tính · SARS-CoV-2 âm tính",
+     "n": "Không cần thử lại để 'chứng nhận hết lây': đánh giá bằng hết sốt, hết triệu chứng và số ngày (QĐ 5642/2015 mục 4.6); test nhanh âm cũng không loại hẳn virus (CDC, phần Diagnostic Testing)."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Tim phổi bình thường.",
+     "n": "Đã khỏi lâm sàng, không viêm phổi trước đó: không chụp kiểm tra (X-quang chỉ khi nghi viêm phổi, suy hô hấp: QĐ 1840 mục II.2.2)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 6,2 G/L · Hb 129 g/L · Hct 0,39 · TC 236 G/L",
+     "n": "Hết sốt nhiều ngày, không dấu xuất huyết, qua giai đoạn nguy hiểm của sốt xuất huyết (ngày 3–7: QĐ 2760/2023 mục II.2): không cần."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Cúm mùa (cúm A) đã khỏi, không biến chứng",
+     "ok": 1,
+     "n": "Hết sốt từ thứ Năm, hết triệu chứng hô hấp trên 48 giờ, đã qua 7 ngày từ khi khởi phát (QĐ 5642/2015 mục 4.6); khám bình thường."
+    },
+    {
+     "t": "Bội nhiễm vi khuẩn sau cúm",
+     "n": "Không sốt lại, không xấu đi sau khi đỡ, phổi sạch (khi nào nghĩ: IDSA 2018 khuyến cáo 25)."
+    },
+    {
+     "t": "Sốt xuất huyết Dengue",
+     "n": "Sốt hết sớm, không dấu cảnh báo, qua ngày thứ 7 (QĐ 2760/2023 mục II)."
+    },
+    {
+     "t": "COVID-19",
+     "n": "Test lượt trước âm, diễn biến khớp cúm A đã điều trị."
+    },
+    {
+     "t": "Suy nhược cần truyền dịch, truyền đạm",
+     "n": "Ăn uống lại tốt, sinh hiệu ổn, sinh hoạt bình thường. Mỏi chân nhẹ sau cúm là bình thường, hồi phục bằng ăn ngủ và tăng dần vận động."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kết luận đã khỏi: ngừng thuốc cúm (đã đủ đợt), được về nhà và bế cháu lại, vẫn rửa tay, che miệng khi ho",
+     "v": "c",
+     "n": "Kháng virus uống 5 ngày hoặc một liều, không kéo dài ở cúm nhẹ đã khỏi (QĐ 1840 mục III.2.1). Hết sốt, hết triệu chứng hô hấp > 48 giờ, đã qua 7 ngày từ khởi phát (QĐ 5642/2015 mục 4.6; suy rộng cho người ngoại trú)."
+    },
+    {
+     "t": "Không chụp X-quang hay xét nghiệm kiểm tra thường quy",
+     "v": "c",
+     "n": "Khỏi lâm sàng, không có tổn thương phổi trước đó; cận lâm sàng chỉ khi nghi biến chứng (QĐ 1840 mục II.2.2)."
+    },
+    {
+     "t": "Không truyền dịch, truyền đạm; ăn đủ đạm, rau, uống đủ nước, làm việc đồng áng tăng dần trong vài ngày",
+     "v": "c",
+     "n": "Đảm bảo dinh dưỡng, nhất là người già (QĐ 1840 mục III.2.2). Không tài liệu đã tải nào chỉ định truyền dịch, truyền đạm để hồi phục sau cúm. Mốc tăng dần công việc: lời khuyên lâm sàng, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tư vấn tiêm vắc xin cúm hằng năm (ưu tiên loại liều cao, tái tổ hợp hoặc có chất bổ trợ nếu có) và tiêm phế cầu",
+     "v": "c",
+     "n": "QĐ 1840 mục IV.1; QĐ 5642/2015 mục 5.4 (người > 65 tuổi). HHHVN 2025 (VPMPCĐ) mục 6.2.1–6.2.2: ≥ 65 tuổi tiêm cúm hằng năm; phế cầu PCV20 một liều, hoặc PCV15 rồi PPSV23 sau ≥ 1 năm. ACIP 2025: ≥ 65 tuổi ưu tiên HD-IIV3, RIV3, aIIV3; bệnh cấp vừa–nặng thì hoãn, nay bà đã khỏi."
+    },
+    {
+     "t": "Khuyên bỏ hoặc nộp lại vỉ amoxicillin còn lại, lần sau sốt ho đến khám chứ không tự mua kháng sinh",
+     "v": "c",
+     "n": "Kháng sinh không dùng cho cúm nhẹ (QĐ 1840 mục III.2.2)."
+    },
+    {
+     "t": "Giúp bà về nhà êm thấm: ghi rõ lời dặn cho con đọc, đề nghị nói chuyện với con dâu về cách nói lần trước; chỉ rõ từ hôm nay bà được bế cháu",
+     "v": "c",
+     "n": "Gỡ nốt lý do thật sự: bà còn ngại vì sợ bị la. Mời con dâu hoặc con trai nghe qua điện thoại nếu bà đồng ý. (Kỹ năng giao tiếp.)"
+    },
+    {
+     "t": "Dặn khi nào quay lại: sốt lại, ho đờm đục, khó thở, đau ngực, mệt hẳn đi",
+     "v": "c",
+     "n": "Xấu đi sau khi đã đỡ phải tìm bội nhiễm vi khuẩn (IDSA 2018 khuyến cáo 25)."
+    },
+    {
+     "t": "Ghi vào sổ khám 'đã khỏi lâm sàng' để gia đình yên tâm",
+     "v": "a",
+     "n": "Chỉ ghi đúng tình trạng khám được hôm nay; không viết câu 'chắc chắn không còn virus'."
+    },
+    {
+     "t": "Truyền dịch, truyền đạm, vitamin 'bồi bổ' theo yêu cầu",
+     "v": "w",
+     "n": "Không có chỉ định; rủi ro và tốn kém không đổi lấy lợi ích nào được chứng minh trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê thêm một đợt oseltamivir hoặc kháng sinh 'phòng tái phát'",
+     "v": "w",
+     "n": "Đã khỏi; không có chỉ định kéo dài kháng virus ở cúm nhẹ (QĐ 1840 mục III.2.1 chỉ nêu đến 10 ngày khi cúm nặng kèm suy giảm miễn dịch), không kháng sinh (mục III.2.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Cúm mùa (cúm A) đã khỏi, không biến chứng",
+     "Người 67 tuổi có nguy cơ cúm nặng cho các mùa sau, chưa tiêm vắc xin cúm, phế cầu",
+     "Mâu thuẫn gia đình đang hòa giải"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi diễn tiến từng triệu chứng theo ngày → thuốc đã uống → dấu biến chứng → sức làm việc → bé và chuyện nhà; khám sinh hiệu, phổi. Không cần cận lâm sàng.",
+     "Tiêu chí xác nhận khỏi: hết sốt không cần hạ sốt và hết triệu chứng hô hấp trên 48 giờ (ho có thể còn), sinh hiệu bình thường, khám phổi sạch, ăn uống, sinh hoạt lại (QĐ 5642/2015 mục 4.6, suy rộng từ tiêu chuẩn ra viện). Phần lớn người bệnh cúm chỉ sốt 3–5 ngày, ho có thể kéo dài hơn (QĐ 1840 mục II.1.1).",
+     "Điều cần loại trước khi nói 'khỏi': sốt lại sau khi đỡ (bội nhiễm), khó thở, đau ngực; không có dấu nào.",
+     "Mỏi chân còn lại sau cúm không phải chỉ định truyền dịch; vẫn nên hỏi chóng mặt khi đứng và đo huyết áp tư thế nếu nghi thiếu nước."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng xử trí đúng: cho về, không thêm thuốc. Đợt kháng virus đã đủ (QĐ 1840 mục III.2.1); không kéo dài, không kháng sinh, không xét nghiệm kiểm tra.",
+     "Khi nào cần chụp hay xét nghiệm dù đã đỡ: sốt lại, triệu chứng hô hấp mới, khám phổi bất thường hoặc SpO₂ giảm (nghĩ viêm phổi: QĐ 1840 mục II.2.2).",
+     "Truyền dịch lần hai: cùng một câu trả lời nhưng đổi theo nỗi lo mới (sợ đuối vụ cấy): hẹn ăn đủ, tăng dần việc, nghỉ giữa trưa nắng; nếu vài tuần sau vẫn mệt, sụt cân thì khám lại tìm nguyên nhân.",
+     "Vắc xin: đây là lúc dễ thuyết phục nhất, khi cơn cúm còn mới. Tiêm cúm hằng năm cho người ≥ 65 tuổi (HHHVN 2025 mục 6.2.1; QĐ 5642/2015 mục 5.4), phế cầu theo mục 6.2.2. Nhắc cả con trai, con dâu tiêm cúm; bé từ 6 tháng (ACIP 2025).",
+     "Chuyện nhà: đóng lại điểm neo của lượt này. Lời của bác sĩ 'từ hôm nay dì bế cháu được' giúp cả con dâu lẫn mẹ chồng giữ thể diện."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê thuốc mới",
+      "ham_luong": "—",
+      "lieu": "Không dùng thuốc; ăn uống đủ, ngủ đủ",
+      "duong": "—",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "—",
+      "ghi_chu": "Đã đủ đợt kháng virus (QĐ 1840 mục III.2.1); không truyền dịch, không kháng sinh (mục III.2.2)."
+     }
+    ],
+    "dan_do": [
+     "Dì khỏi cúm rồi, từ hôm nay về nhà và bế cháu được; vẫn rửa tay, ho thì che miệng (QĐ 5642/2015 mục 4.6, 5.1).",
+     "Không cần nước biển; ăn đủ bữa có thịt cá, rau, uống đủ nước, làm ruộng tăng dần.",
+     "Bỏ vỉ amoxicillin còn lại, lần sau sốt ho đến khám, đừng tự mua kháng sinh.",
+     "Đi tiêm vắc xin cúm (hằng năm) và phế cầu; hỏi phòng tiêm về lịch PCV20 hoặc PCV15 rồi PPSV23 (HHHVN 2025 mục 6.2).",
+     "Quay lại ngay nếu sốt lại, ho đờm đục, khó thở, đau ngực (IDSA 2018 khuyến cáo 25)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Lành không truyền dịch, uống thuốc cúm đủ đợt, hết sốt sau khoảng một ngày rưỡi và hết ho trong tuần. Bé Bin được bác sĩ nhi khám, theo dõi ở nhà, không mắc bệnh. Con dâu qua xin lỗi; sau lần tái khám, con trai đón bà về. Hai tuần sau bà tiêm vắc xin cúm ở trạm y tế, rủ luôn vợ chồng con trai đi tiêm. Kết cục ổn định, khỏi bệnh; chai nước biển bà vẫn còn nhắc, nhưng lần này hỏi bác sĩ trước khi đòi.",
+ "nhieu": [
+  "Đòi truyền dịch: niềm tin 'vô chai nước biển là khỏe' cộng với mong về nhà sớm; dễ khiến bác sĩ nghĩ bà kiệt sức hoặc chiều ý cho xong.",
+  "Amoxicillin mua không toa: dễ làm tưởng đây là nhiễm khuẩn đang điều trị dở, cần 'uống cho đủ'.",
+  "Vệt cạo gió đỏ bầm ở lưng, xóm có sốt xuất huyết: dễ nhầm với xuất huyết dưới da.",
+  "'Mới sốt hồi hôm': chỉ là mốc sốt cao, triệu chứng đầu tiên đã từ chiều thứ Hai."
+ ],
+ "bai_hoc_bien": [
+  "Đòi truyền dịch: hỏi người bệnh mong chai nước làm được gì, rồi đáp đúng mong đó; nói lý do cụ thể trên cơ thể họ (uống được, mạch huyết áp tốt) và đưa phương án thay thế (QĐ 1840 mục III.2.2).",
+  "Người cao tuổi: cúm có thể tới từ từ, không điển hình; tính mốc khởi phát từ triệu chứng đầu tiên, không từ lúc sốt cao (QĐ 1840 mục II.1.1).",
+  "Nhóm 60–74: cúm nhẹ nhưng > 65 tuổi là nguy cơ cao, cần kháng virus sớm; chỉnh liều oseltamivir theo Clcr, không theo eGFR in trên phiếu.",
+  "Không có CT: cúm nhẹ không cần CT; dựa vào sinh hiệu, SpO₂, khám phổi, X-quang khi nghi viêm phổi.",
+  "Nghề làm ruộng: muỗi, lu nước, sốt xuất huyết quanh nhà, và áp lực vụ mùa làm người bệnh muốn khỏe gấp.",
+  "Thuốc tự mua: hỏi 'đã mua gì ở tiệm', xem tận vỉ; ngừng kháng sinh không có chỉ định và xử lý vỉ còn lại.",
+  "Lý do thật sự: mâu thuẫn gia đình thường nằm sau lời đòi một thủ thuật; hỏi vì sao đang ở nhà khác, ai ở cùng. Ở đó cũng lộ ra người phơi nhiễm nguy cơ cao (bé 5 tháng).",
+  "Kết cục tốt đến từ quy trình: loại COVID-19 và sốt xuất huyết, điều trị đúng, bảo vệ người xung quanh, hẹn lại để xác nhận khỏi và tiêm phòng."
+ ],
+ "diem_nho": [
+  "Cúm nhẹ + yếu tố nguy cơ (> 65 tuổi, bệnh nền, suy giảm miễn dịch, < 5 tuổi, thai, mới sinh 2 tuần): kháng virus càng sớm càng tốt (QĐ 1840 mục II.2.3, III.2.1).",
+  "Oseltamivir người lớn 75 mg × 2 × 5 ngày (QĐ 1840); Clcr 31–60: 30 mg × 2 (CDC, HHHVN). Baloxavir người 20–80 kg: 40 mg uống một liều (QĐ 1840 mục III.2.1).",
+  "Cúm nhẹ không kháng sinh, không corticoid thường quy, không aspirin; bù nước đường uống (QĐ 1840 mục III.2.2).",
+  "Sốt ở vùng lưu hành: NS1 (ngày 1–7), dây thắt, công thức máu, paracetamol đơn chất; dặn dấu cảnh báo (QĐ 2760/2023).",
+  "Trẻ < 2 tuổi trong nhà: cách ly, theo dõi, cân nhắc bác sĩ nhi đánh giá dự phòng (QĐ 1840 mục II.2.3, IV.2)."
+ ],
+ "nguon": [
+  "TL-0122 · Bộ Y tế 2025 – Hướng dẫn chẩn đoán và điều trị cúm mùa (QĐ 1840/QĐ-BYT) – mục II.1.1, II.1.2, II.2.1–2.4, III.2.1–2.3, IV.1–IV.2",
+  "TL-0038 · Bộ Y tế 2015 – Một số bệnh truyền nhiễm (QĐ 5642/QĐ-BYT) – bài Cúm mùa mục 3.2, 4.2, 4.5, 4.6, 5.1, 5.4, 5.5",
+  "TL-0029 · Bộ Y tế 2023 – Sốt xuất huyết Dengue (QĐ 2760/QĐ-BYT) – mục II, III.1.1, IV.A",
+  "TL-0124 · Bộ Y tế 2023 – COVID-19 (QĐ 2671/QĐ-BYT) – mục 5.2.1, Bảng 5",
+  "TL-0133 · WHO 2024 – Clinical practice guidelines for influenza (tóm tắt BMJ 2026;392:e087397) – Recommendations, nhóm nguy cơ cao, kháng sinh",
+  "TL-0139 · CDC – Influenza Antiviral Medications: Summary for Clinicians (bản trong kho ghi mùa 2016–2017) – Bảng 1, 5, phần Diagnostic Testing",
+  "Hội Hô hấp Việt Nam 2025 – COPD (kho cũ) – Phụ lục 10, mục II Kháng virus",
+  "Hội Hô hấp Việt Nam 2025 – Viêm phổi mắc phải cộng đồng người lớn (kho cũ) – mục 6.2.1–6.2.2",
+  "IDSA 2018 – Seasonal Influenza guideline (kho cũ) – khuyến cáo 25, 26, 40–45",
+  "CDC-ACIP 2025 – Seasonal influenza vaccines 2025–26 (kho cũ) – vắc xin cho người ≥ 65 tuổi, ≥ 6 tháng",
+  "TL-0146 · NICE NG237 – Suspected acute respiratory infection in over 16s – khuyến cáo 1.3.4",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014 – Bệnh cơ xương khớp – Phụ lục NSAID mục 3.3",
+  "TL-0001 · TT 06/2026/TT-BYT – ICD-10 – Phụ lục, mã J10.1",
+  "Không có trong tài liệu đã tải: chỉ định truyền dịch cho cúm nhẹ hoặc sau cúm; thể tích uống cụ thể; mốc ngày tái khám cúm ngoại trú; số ngày cách ly riêng cho người ngoại trú"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-23): viết theo đặc tả sổ cái. Tài liệu đã đọc: TL-0122 toàn văn; TL-0038 bài Cúm mùa; TL-0139, TL-0133 toàn văn; TL-0029 mục II–IV; TL-0124 mục 5.2, Bảng 5; HHHVN 2025 (COPD Phụ lục 10, VPMPCĐ mục 6.2); IDSA 2018 khuyến cáo 18–19, 24–27, 40–47.",
+  "Thiếu tài liệu: bản CDC trong kho ghi mùa 2016–2017, chưa có bản hiện hành; phần khuyến cáo oseltamivir của WHO 2024 nằm trong hình, bản chữ không đọc được; không có nguồn riêng về nguy cơ truyền dịch ở cúm (lập luận truyền dịch dựa trên QĐ 1840 và suy rộng từ QĐ 2760).",
+  "Mâu thuẫn áp dụng theo sổ: kháng virus người nguy cơ cao (HH-1287 mục 1, gộp oseltamivir hoặc baloxavir), liều theo thận (HH-1287 mục 2 và HH-0766), dự phòng người phơi nhiễm (HH-0770), trần paracetamol người cao tuổi (TH-0295).",
+  "Âm thanh: phổi AT-PHOI-BT-NL-01, tim AT-TIM-BT-NL-01 (mạch 94 và 76 l/p). Không cần ảnh da: dấu hiệu da không phải khám then chốt."
+ ]
+}

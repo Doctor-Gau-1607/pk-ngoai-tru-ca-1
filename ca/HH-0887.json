@@ -1,0 +1,938 @@
+{
+ "ma_ca": "HH-0887",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-23)",
+ "benh": "HH_viem_phoi_cong_dong",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phổi cộng đồng",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "Thuyên tắc phổi"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Cơ đỏ ngụy trang",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau sinh",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm",
+  "loai_ket_cuc": "Biến chứng do bỏ sót"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Thị Ngọc Thắm",
+  "tuoi": 10,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 5",
+  "can_nang": 28,
+  "chieu_cao": 136,
+  "xung_ho": "Bác sĩ gọi bé là 'con' hoặc 'Thắm', gọi người đi cùng là 'bà'. Bé xưng 'con'. Bà ngoại xưng 'tui', gọi cháu là 'nó', 'con Thắm'.",
+  "tinh_cach": "Thắm ít nói, ngoan, sợ làm phiền người lớn, hay nói 'con hổng sao', muốn đi học lại vì sắp thi. Bà Tư tất bật, nói nhanh, hay trả lời thay cháu, tính kỹ từng đồng vì vừa lo ca mổ đẻ cho con gái.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: bà gạt mọi xét nghiệm ('tiền đâu mà thử máu, chụp hình'), đổ cái đau cho chuyện bế em, xách nước; không tự nhắc đã cho cháu uống thuốc khớp của mình. Thắm chỉ nói rõ khi được hỏi cụ thể, hỏi theo việc làm hằng ngày.",
+  "nguoi_nha": "Bà ngoại Tư, 58 tuổi, lên chăm con gái sinh mổ; đau khớp gối, tự mua thuốc uống; hay trả lời thay cháu.",
+  "ten_nguoi_nha": "Bà ngoại Tư",
+  "ngoai_hinh": {
+   "da": "#d7a27d",
+   "toc": "#1c130f",
+   "kieuToc": "dai",
+   "ao": "#eef0f2",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#c9936e",
+    "toc": "#77706a",
+    "kieuToc": "bui",
+    "ao": "#6f5f8f",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Đau vai bên phải; gia đình xin giấy nghỉ học",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Lâm Thị Ngọc Thắm, 10 tuổi, học sinh lớp 5, bà ngoại đưa đến vì đau vai bên phải và xin giấy nghỉ học (đã nghỉ 3 ngày). Điều dưỡng Linh đo lúc bé vừa vào phòng: nhiệt độ 37,9 °C, mạch 112 l/p, HA 100/60 mmHg, nhịp thở 34 l/p, SpO₂ 96% khí trời, cân nặng 28 kg, cao 136 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "theo_doi": "Cho bé ngồi theo dõi rồi về không kháng sinh, chờ 'đau vai' tự hết: ổ viêm ở phổi không được điều trị, trong khi trẻ đã chẩn đoán viêm phổi thì đều cần kháng sinh vì không phân biệt được vi khuẩn hay virus (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.6). Chậm kháng sinh trong lúc thuốc đau khớp che sốt thì bệnh dễ nặng lên, có biến chứng mà nhà không hay (QĐ 101/2014 mục VII.3; nguồn bổ sung: Voiriot 2018).",
+    "nhap_vien": "Nhập viện một bé còn uống được, SpO₂ 96%, không rút lõm lồng ngực là quá mức: mẹ đang nằm ổ với em 3 tuần, bà phải bỏ nhà đi trực, tiền còn thiếu nên dễ xin về giữa chừng. Viêm phổi không nặng được điều trị tại nhà (QĐ 101/2014 mục VII.1); NICE NG250 khuyến cáo 1.2.6 chỉ nói 'cân nhắc' chuyển trẻ lên bệnh viện.",
+    "chuyen_tuyen": "Chuyển lên bệnh viện khi chưa có dấu hiệu nặng: bà đã nói không có tiền, khả năng cao đưa cháu về tay không, lỡ luôn liều kháng sinh đầu và lòng tin vào phòng khám. Phòng khám kê được thuốc, hẹn được ngày xem lại; việc này đúng với viêm phổi không nặng (QĐ 101/2014 mục VII.1).",
+    "cap_cuu": "Gọi cấp cứu làm cả nhà hoảng và tốn kém trong khi bé tỉnh, uống được, SpO₂ 96%, không rút lõm: chưa có dấu hiệu nào của viêm phổi nặng (QĐ 101/2014 mục V.2). Việc cần là kháng sinh uống đúng liều, ngưng thuốc đau khớp và một lịch xem lại có người chịu trách nhiệm."
+   },
+   "loi_mo": "Bác sĩ coi giùm cháu tui, nó kêu đau vai, chắc bế em với xách nước nhiều quá. Sẵn bác sĩ cho tui xin tờ giấy nghỉ học, cô giáo đòi hoài.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "100/60",
+    "nhiet": "37,9",
+    "nhip_tho": 34,
+    "spo2": 96,
+    "canh_bao": [
+     "nhiet",
+     "mach",
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "(Bà) Thắm nghỉ học 3 ngày nay, cô giáo nhắn phải có giấy khám. Nó kêu đau vai bên phải, chắc do phụ bế em với xách nước tắm em.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lý do bà đưa đến",
+     "nhieu": 1
+    },
+    {
+     "id": "sot",
+     "noi_dung": "(Bà) Nó bệnh 5 ngày nay. Bữa đầu sốt hầm hập, ớn lạnh, cặp 39 °C. Mấy hôm nay đỡ hơn, chiều tối vẫn nóng, đổ mồ hôi ướt lưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt cao 5 ngày, nay bị thuốc che bớt",
+     "dieu_kien_lo": "Hỏi cụ thể có sốt không, từ hôm nào, có cặp nhiệt không. Hỏi chung thì bà nói 'hâm hấp chút, đỡ rồi'."
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Từ 4 ngày nay bà cho Thắm uống thuốc đau khớp của chính bà (bà tự mua ở tiệm cho đầu gối): meloxicam 7,5 mg, sáng 1 viên, tối 1 viên. Liều gần nhất lúc 6 giờ sáng nay. Có bữa uống lúc bụng trống.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "NSAID của người lớn, gấp đôi liều tối đa cho trẻ, che sốt và đau",
+     "dieu_kien_lo": "Hỏi 'có cho uống gì chưa' lần đầu bà chỉ nói 'xức dầu, cạo gió'. Chỉ khai khi hỏi rõ có cho uống thuốc giảm đau, thuốc khớp hay thuốc của người lớn không, hoặc xin xem thuốc: bà lấy trong giỏ ra vỉ meloxicam 7,5 mg."
+    },
+    {
+     "id": "ho",
+     "noi_dung": "(Bé) Con ho từ bữa bị sốt, mới đầu ho khan, giờ ho có đờm mà con nuốt luôn. Không có máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho 5 ngày, có đờm",
+     "dieu_kien_lo": "Hỏi về ho, đờm, máu."
+    },
+    {
+     "id": "dau",
+     "noi_dung": "(Bé) Đau chóp vai phải với dưới sườn phải, nhói lên mỗi lần hít sâu, ho hay cười. Nằm nghiêng bên phải thì đỡ. Giơ tay, bế em không đau thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau theo nhịp thở, lan vai: không phải đau cơ",
+     "dieu_kien_lo": "Hỏi đau tăng khi nào (hít sâu, ho, cử động tay), đau còn chỗ nào, nằm kiểu nào dễ chịu. Chỉ hỏi 'đau vai hả con' thì bé gật, bà chen vào 'tại bế em'."
+    },
+    {
+     "id": "tho",
+     "noi_dung": "(Bé) Đi bộ tới đầu hẻm hay leo cầu thang là con phải đứng lại thở. (Bà) Hai đêm nay nó thở lẹ, trở mình hoài.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Khó thở khi gắng sức và ban đêm",
+     "dieu_kien_lo": "Hỏi 'có mệt, khó thở không' thì bé nói 'con hổng sao'. Chỉ nói khi hỏi theo việc làm (đi bộ, leo thang, chơi với bạn) hoặc hỏi bà đêm ngủ bé thở ra sao."
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "(Bà) Ăn ít hơn mọi bữa, vẫn uống nước, uống sữa được. Hôm kia ói một lần sau khi uống thuốc lúc đói. Đi tiểu bình thường, không tiêu chảy, không tiểu buốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Còn uống được (không có dấu hiệu nặng)",
+     "dieu_kien_lo": "Hỏi ăn uống, ói, đi tiểu."
+    },
+    {
+     "id": "nha",
+     "noi_dung": "(Bà) Mẹ nó sinh mổ thằng em được 3 tuần, đang nằm than trong buồng đóng kín cửa. Thắm ngủ chung buồng để phụ ru em, giặt tã, xách nước. Trong nhà không ai hút thuốc.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Sau sinh (của mẹ): bé ngủ buồng than kín, sát em sơ sinh, gánh việc nhà",
+     "dieu_kien_lo": "Hỏi nhà có ai mới sinh, có em nhỏ không, bé ngủ ở đâu, trong nhà có đốt than, củi không."
+    },
+    {
+     "id": "lao",
+     "noi_dung": "(Bà) Trong nhà không ai ho lâu ngày, không ai đang chữa lao. Ông ngoại nó mất vì lao phổi 14 năm trước, lúc nó chưa sinh. Trước đợt này bé không sụt cân, không đổ mồ hôi trộm, có chích ngừa lao hồi nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không tiếp xúc nguồn lây lao",
+     "dieu_kien_lo": "Hỏi có ai trong nhà ho kéo dài, bị lao; bé có sụt cân, mồ hôi đêm, đã tiêm BCG chưa."
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "(Bà) Không té, không mổ, không nằm liệt giường, chân không sưng đau; nhà không ai bị cục máu đông. Bé chưa có kinh.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không có yếu tố huyết khối",
+     "dieu_kien_lo": "Hỏi về chân, chấn thương, phẫu thuật, nằm lâu, tiền sử huyết khối."
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "(Bà) Hồi 4 tuổi viêm phế quản một lần. Không suyễn, không dị ứng thuốc (từng uống amoxicillin không sao). Tiêm chủng ở trạm đủ, chưa chích phế cầu, chưa chích cúm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử, dị ứng, tiêm chủng",
+     "dieu_kien_lo": "Hỏi bệnh cũ, hen, dị ứng thuốc, tiêm chủng."
+    },
+    {
+     "id": "giay",
+     "noi_dung": "(Bà) Ghi cho nó nghỉ nguyên tuần luôn nghen, ở nhà phụ tui coi em, mẹ nó còn đau vết mổ. (Bé, nói nhỏ) Con muốn đi học, sắp thi học kỳ rồi.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: xin giấy nghỉ ốm, bà còn muốn giữ cháu ở nhà phụ việc",
+     "dieu_kien_lo": "Hỏi giấy để làm gì, muốn nghỉ mấy ngày, ai coi em; hoặc hỏi riêng bé muốn gì."
+    },
+    {
+     "id": "tien",
+     "noi_dung": "(Bà) Tiền mổ đẻ còn thiếu người ta, trong túi tui còn hơn trăm ngàn. Thử máu, chụp hình chi cho tốn, con nít đau vai thôi mà.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không đủ tiền xét nghiệm, từ chối",
+     "dieu_kien_lo": "Nói ra khi bác sĩ đề nghị xét nghiệm hoặc hỏi về chi phí."
+    },
+    {
+     "id": "bhyt",
+     "noi_dung": "(Bé) Đầu năm mẹ có đóng bảo hiểm y tế ở trường cho con, thẻ mẹ cất.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Có BHYT học sinh",
+     "dieu_kien_lo": "Hỏi bé có thẻ bảo hiểm y tế không."
+    },
+    {
+     "id": "em_be",
+     "noi_dung": "(Bà) Thằng em hắt hơi mấy bữa nay, bú được, không nóng, thở bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Trong nhà có trẻ sơ sinh cần theo dõi",
+     "dieu_kien_lo": "Hỏi sức khỏe em bé, mẹ bé."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng. Mệt, nói câu dài thỉnh thoảng ngừng lấy hơi. Môi hơi khô, niêm hồng, không tím, uống được nước. Tóc và áo ám mùi khói than.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân nặng 28 kg, cao 136 cm (BMI 15,1 kg/m²). Không phù.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 34 l/p, đếm trọn 1 phút lúc ngồi yên. Không rút lõm lồng ngực, không phập phồng cánh mũi. Ngực phải di động ít hơn vì đau. Gõ trong đều hai bên, rung thanh tương đương. Đáy phổi phải: rì rào phế nang còn rõ, có ran nổ nhỏ hạt. Phổi trái bình thường. Chưa có hội chứng ba giảm.",
+     "k": 1,
+     "hien": "Nhịp thở 34 l/p (đếm trọn 1 phút lúc ngồi yên). Không rút lõm lồng ngực. Hít sâu bé nhăn mặt, ôm sườn phải. Gõ trong đều hai bên, rung thanh tương đương, tiếng thở hai đáy đều nghe rõ. Bấm nghe.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt cuối thì hít vào, đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Vai phải không sưng, nóng, đỏ. Ấn khớp vai, cơ thang, cơ delta, cột sống cổ – ngực không đau. Giơ tay, xoay vai đủ tầm, làm có kháng lực cũng không đau. Đau vai chỉ xuất hiện khi hít sâu và ho.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng. Hạ sườn phải tức nhẹ khi hít sâu, không phản ứng thành bụng, Murphy âm tính. Hố chậu phải không đau, không có phản ứng dội. Gan lách không to.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, nhanh 112 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ.",
+     "k": 0,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng hơi đỏ, amidan không to, không giả mạc. Màng nhĩ hai bên bình thường. Mũi ít dịch trong.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, hạch trên đòn. Cổ mềm, khí quản ở giữa.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Hai chân không phù, bắp chân mềm, không đau, hai bên bằng nhau.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không xuất huyết. Lưng và vai phải có vệt đỏ tím theo đường cạo gió.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "a",
+     "r": "(Bà không đồng ý: 'đau vai chứ có gì đâu mà chụp phổi, tiền đâu'. Chưa chụp; đã ghi nhận từ chối.)",
+     "n": "Trẻ viêm phổi không cần nhập viện thì không cần chụp (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.2); QĐ 101/2014 mục VI.1 coi X-quang là bằng chứng khách quan ở nơi có máy. Bị từ chối thì ghi hồ sơ, nói rõ mốc phải chụp (sau 48 giờ còn sốt, không đỡ: khuyến cáo 5.11)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "(Bà không đồng ý lấy máu.)",
+     "n": "Không đổi xử trí hôm nay: chẩn đoán dựa vào lâm sàng (QĐ 101 mục V). Công thức máu, CRP dành chủ yếu cho ca nặng nằm viện (QĐ 708 khuyến cáo 5.5)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "(Bà không đồng ý lấy máu.)",
+     "n": "CRP không dùng để phân biệt vi khuẩn – virus, không ích trong viêm phổi không biến chứng (QĐ 708 khuyến cáo 5.5); QĐ 101 mục VI.2 cho làm ở nơi có máy."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "(Bà không đồng ý trả thêm tiền.)",
+     "n": "Tìm được dịch màng phổi, nhưng hôm nay gõ trong, tiếng thở hai đáy còn rõ. Nếu gõ đục, tiếng thở giảm thì phải chuyển bệnh viện (QĐ 708 khuyến cáo 5.3)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "(Bà không đồng ý: tốn thêm tiền.)",
+     "n": "Không đổi quyết định dùng kháng sinh ở trẻ có ran nổ khu trú; khi ít tiền, bỏ xét nghiệm không đổi xử trí."
+    },
+    "xpert": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Bệnh mới 5 ngày, không tiếp xúc nguồn lây trong 12 tháng: chưa phải người nghi lao (QĐ 162/2024 Bảng 1; mục 3.4.1c, d)."
+    },
+    "igra": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Không tiếp xúc nguồn lây, không nghi lao (QĐ 162/2024 mục 3.4.1d)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Ở trẻ, thuyên tắc phổi thường đi kèm huyết khối tĩnh mạch sâu, hiếm khi vô căn, gắn với bệnh mạn nặng, catheter trung tâm (ESC 2019 mục 3.2). Bé không có, lại có chẩn đoán thay thế rõ."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Không có chỉ định; thêm tia và tiền."
+    },
+    "mycoplasma": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Chỉ làm khi nghi và có điều kiện (QĐ 708 khuyến cáo 5.4); không kịp cho quyết định hôm nay, gia đình lại thiếu tiền."
+    },
+    "cay": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Không tìm căn nguyên khi điều trị tại cộng đồng không có điều kiện (QĐ 708 khuyến cáo 5.4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng không nặng, nghi thùy dưới phải, kích thích màng phổi hoành",
+     "ok": 1,
+     "n": "Sốt, ho, thở 34 l/p (ngưỡng trẻ > 5 tuổi: ≥ 30 l/p, QĐ 3312/2015, Viêm phổi do vi khuẩn mục 1), ran nổ khu trú đáy phải; đau tăng khi hít sâu. Không có dấu hiệu nặng (QĐ 101/2014 mục V.2)."
+    },
+    {
+     "t": "Đau cơ, đau khớp vai do bế em, xách nước",
+     "n": "Cử động và ấn cơ không đau; đau đi theo nhịp thở, kèm sốt, ho, thở nhanh, ran nổ."
+    },
+    {
+     "t": "Nhiễm virus đường hô hấp trên (cảm, cúm)",
+     "n": "Thở nhanh và ran nổ khu trú đã vượt qua 'cảm ho': đây là viêm phổi (QĐ 101 mục V.1)."
+    },
+    {
+     "t": "Viêm phổi có tràn dịch màng phổi",
+     "n": "Gõ trong, tiếng thở hai đáy còn rõ, chưa có hội chứng ba giảm (QĐ 101 mục VII.3.1a). Phải theo dõi."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Trẻ em nghi lao khi bệnh diễn biến trên 02 tuần kèm triệu chứng (QĐ 162/2024 Bảng 1); bé mới 5 ngày, khởi phát cấp, không sụt cân. Ông ngoại mất trước khi bé sinh, không phải tiếp xúc trong 12 tháng (mục 3.4.1d)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Trẻ 10 tuổi, chưa dậy thì, không catheter, không bệnh mạn nặng, không dấu huyết khối chân (ESC 2019 mục 3.2); sốt, ho, ran nổ giải thích được bằng viêm phổi. 'Sau sinh' là của mẹ, không phải yếu tố nguy cơ của bé."
+    },
+    {
+     "t": "Bụng ngoại khoa (viêm ruột thừa, viêm túi mật)",
+     "n": "Hố chậu phải không đau, không phản ứng, Murphy âm; đau theo nhịp thở. Viêm phổi đáy có thể gây đau lan xuống bụng do kích thích cơ hoành (nguồn bổ sung: Virtual Pediatric Hospital)."
+    },
+    {
+     "t": "Đau thượng vị, ói do thuốc giảm đau (chẩn đoán duy nhất)",
+     "n": "Thuốc góp phần làm ói, nhưng không giải thích được sốt, ho, ran nổ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng sinh uống theo cân nặng: amoxicillin 1 g × 2 lần/ngày (hoặc 500 mg × 3 lần/ngày), HOẶC macrolid (azithromycin 10 mg/kg/ngày)",
+     "v": "c",
+     "n": "Mọi trẻ viêm phổi đều cần kháng sinh (QĐ 708 khuyến cáo 5.6). Amoxicillin là thuốc uống chọn đầu (QĐ 708 khuyến cáo 5.7; NICE NG250 Bảng 2; WHO AWaRe 2022 bảng liều ≥ 20 kg). Macrolid là đầu tay cho trẻ > 5 tuổi (QĐ 101 mục VII.1.1b; QĐ 3312, Viêm phổi do vi khuẩn mục 4). Hai cách đều tính đúng."
+    },
+    {
+     "t": "Ngưng ngay meloxicam và mọi thuốc đau khớp của người lớn, giữ lại vỉ thuốc, giải thích cho bà và gọi cho mẹ",
+     "v": "c",
+     "n": "15 mg/ngày (≈ 0,54 mg/kg) gấp đôi mức tối đa 7,5 mg/24 giờ (QĐ 361/2014, viêm khớp vảy nến thiếu niên: 0,25 mg/kg/24 giờ; QĐ 3312: 0,15–0,3 mg/kg/ngày). Nhiễm trùng đang tiến triển là chống chỉ định tương đối (QĐ 361 Phụ lục NSAID mục 3.2). NSAID làm đỡ tạm, chậm đến viện, liên quan mủ màng phổi (nguồn bổ sung: Dirou 2015, Voiriot 2018)."
+    },
+    {
+     "t": "Hạ sốt bằng paracetamol theo cân nặng khi sốt, dặn không uống quá liều",
+     "v": "c",
+     "n": "10–15 mg/kg/lần, cách 6 giờ khi nhiệt độ nách > 38,5 °C (QĐ 101 mục VII.2.3a; QĐ 3312: ≥ 38,5 °C) hoặc khi ≥ 39 °C làm trẻ khó chịu (WHO Pocket Book 2013 mục 4.2.1), không quá 60 mg/kg/ngày (QĐ 708, Viêm màng não mủ mục 4.2)."
+    },
+    {
+     "t": "Dặn bằng giấy dấu hiệu phải đến ngay, kèm số điện thoại",
+     "v": "c",
+     "n": "Thở nhanh hơn, rút lõm, li bì, không uống được, tím, còn sốt sau 2 ngày, đau ngực tăng (QĐ 101 mục VII.1, V.2; QĐ 708 khuyến cáo 5.3; NICE NG250 khuyến cáo 1.10.3, 1.10.4)."
+    },
+    {
+     "t": "Hẹn khám lại sau 2–3 ngày, ghi rõ ai đưa bé đi và phòng khám gọi nhắc",
+     "v": "c",
+     "n": "Đánh giá lại sau 2 ngày (QĐ 708 khuyến cáo 5.3) hoặc 3 ngày (QĐ 101 mục VII.1.2). Mẹ vừa sinh, bà bận: không giao cho một người cụ thể thì lịch hẹn dễ mất."
+    },
+    {
+     "t": "Ghi hồ sơ việc từ chối xét nghiệm, nói rõ khi nào bắt buộc phải làm, gọi cho mẹ hoặc ba quyết định",
+     "v": "c",
+     "n": "Người bệnh được giải thích giá, được từ chối sau khi tư vấn và cam kết bằng văn bản (Luật KCB 2023 Điều 9, 13); người chưa thành niên theo người đại diện (Điều 15 khoản 3), thường là cha mẹ, không mặc nhiên là bà."
+    },
+    {
+     "t": "Cấp giấy xác nhận cho nhà trường đúng tình trạng, ghi ngày khám; nghỉ đến khi hết sốt, khỏe, xem lại lúc tái khám",
+     "v": "c",
+     "n": "Đáp đúng nhu cầu thật mà không ghi khống: không lùi ngày, không kéo dài để bé ở nhà giữ em. Quy định riêng về giấy nghỉ học không có trong tài liệu đã tải; giấy nghỉ việc hưởng BHXH (TT 25/2025) là của người lao động."
+    },
+    {
+     "t": "Bảo vệ em bé 3 tuần và mẹ: bé tạm không bế, không ngủ chung với em; rửa tay, đeo khẩu trang; mở cửa, bỏ đốt than trong buồng kín",
+     "v": "c",
+     "n": "Trẻ dưới 2 tháng mắc viêm phổi đều là nặng (QĐ 101 mục V.2). Tránh khói bếp than trong nhà (QĐ 708, phòng bệnh viêm phổi trẻ em); đốt than trong phòng kín có thể gây ngộ độc khí CO (QĐ 3610/2015, Ngộ độc CO mục 2.2)."
+    },
+    {
+     "t": "Chuyển khoa Nhi hoặc nhập viện ngay hôm nay",
+     "v": "a",
+     "n": "NICE NG250 khuyến cáo 1.2.6 cho phép cân nhắc; QĐ 101 mục VII.1 và QĐ 3312 điều trị ngoại trú. Không sai nhưng chưa cần."
+    },
+    {
+     "t": "Phối hợp amoxicillin và macrolid ngay từ đầu",
+     "v": "a",
+     "n": "QĐ 708 khuyến cáo 5.7 cho thêm macrolid khi không đáp ứng hoặc nghi Mycoplasma; phối hợp ngay không gây hại rõ nhưng chưa cần."
+    },
+    {
+     "t": "Kê thuốc ức chế ho",
+     "v": "w",
+     "n": "Không nên giảm ho ở người đang nhiễm trùng hô hấp dưới vì cần ho để thải đờm (QĐ 4235/2012, Ho kéo dài mục 3.2)."
+    },
+    {
+     "t": "Tiêm kháng sinh hoặc truyền dịch tại phòng khám cho mau khỏi",
+     "v": "w",
+     "n": "Kháng sinh tiêm dành cho ca có biến chứng, nhiễm khuẩn huyết, không uống được (QĐ 708 khuyến cáo 5.8); truyền dịch khi mất nước mà không uống được (QĐ 101 mục VII.2.3b)."
+    },
+    {
+     "t": "Viết giấy nghỉ cả tuần hoặc ghi lùi ngày theo ý bà",
+     "v": "w",
+     "n": "Giấy phải đúng tình trạng và ngày khám; nghỉ thêm để giữ em là gánh đặt lên đứa trẻ đang bệnh, lại gần em sơ sinh."
+    },
+    {
+     "t": "Kết luận đau cơ do bế em: cho thuốc giảm đau, cao dán, giấy nghỉ rồi cho về",
+     "v": "h",
+     "n": "Bỏ sót viêm phổi ở trẻ thở nhanh, có ran nổ; thuốc giảm đau tiếp tục che diễn tiến."
+    },
+    {
+     "t": "Cho uống tiếp meloxicam hoặc kê NSAID khác để giảm đau vai",
+     "v": "h",
+     "n": "Đã quá liều tối đa (QĐ 361/2014); nhiễm trùng đang tiến triển (QĐ 361 Phụ lục NSAID mục 3.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi mắc phải ở cộng đồng, không nặng, nghi thùy dưới phổi phải (ICD-10 J18.9)",
+     "Kích thích màng phổi hoành: đau chóp vai phải, hạ sườn phải khi hít sâu (không phải đau cơ)",
+     "Đang uống meloxicam của bà quá liều (15 mg/ngày), sốt và đau bị che bớt",
+     "Chưa thấy tràn dịch màng phổi; chưa có dấu hiệu nặng",
+     "Loại trừ: lao phổi, thuyên tắc phổi, bụng ngoại khoa, đau cơ xương khớp",
+     "Bối cảnh: mẹ mới sinh mổ, bé ngủ trong buồng nằm than, phụ giữ em; từ chối xét nghiệm vì thiếu tiền; cần giấy nghỉ học"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: hỏi sốt, ho, thở trước khi nhìn vào cái vai → đếm nhịp thở trọn 1 phút, nghe hai đáy, khám vai → quyết định xét nghiệm nào đổi được xử trí → chẩn đoán và mức độ → thuốc, dặn dò, hẹn lại.",
+     "Cờ đỏ ngụy trang: 'đau vai do bế em' là câu chuyện nghe rất hợp lý. Điều phải khiến bạn dừng lại: đau nhói theo nhịp thở, nằm nghiêng bên đau mới dễ chịu, cử động vai không đau. Đau vai cùng bên có thể do cơ quan sát cơ hoành bị viêm kích thích, vì vai và cơ hoành chung rễ thần kinh C3–C5 (nguồn bổ sung: BMJ Case Reports 2013, PMC3604467); viêm phổi đáy cũng có thể gây đau bụng (Virtual Pediatric Hospital).",
+     "Viêm phổi ở trẻ chẩn đoán chủ yếu bằng lâm sàng: ho, sốt kèm thở nhanh hoặc rút lõm hoặc nghe phổi bất thường (QĐ 101/2014 mục V.1; QĐ 3312, Viêm phổi do vi khuẩn mục 1). Bé có thở 34 l/p và ran nổ khu trú.",
+     "Không nặng: tỉnh, uống được, SpO₂ 96%, không thở rên, không rút lõm rất nặng, không tím (QĐ 101 mục V.2).",
+     "Sốt chỉ 37,9 °C và 'đỡ rồi' là số liệu đã bị meloxicam liều sáng nay làm đẹp. Hỏi thuốc phải hỏi cả thuốc của người khác trong nhà, xin xem vỉ.",
+     "Loại lao: diễn biến cấp 5 ngày (QĐ 162/2024 Bảng 1 đòi trên 02 tuần ở trẻ), không nguồn lây trong 12 tháng. Loại thuyên tắc phổi: không yếu tố thúc đẩy của trẻ em (ESC 2019 mục 3.2), thang điểm người lớn không áp cho trẻ (AHA/ACC 2026 viết cho người ≥ 18 tuổi)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: điều trị tại nhà với kháng sinh uống, hẹn xem lại (QĐ 101 mục VII.1; QĐ 708 khuyến cáo 5.3). NICE NG250 khuyến cáo 1.2.6 cân nhắc chuyển trẻ viêm phổi lên bệnh viện; chấm chấp nhận.",
+     "Chọn thuốc, hai cách đều đúng: amoxicillin (QĐ 708 khuyến cáo 5.7, NICE NG250) vì phủ phế cầu – tác nhân vẫn phải tính đến ở trẻ > 5 tuổi (QĐ 708 mục 5.3) và kháng erythromycin 64,6% (Bảng II.5, số liệu 2003–2004); hoặc macrolid (QĐ 101, QĐ 3312: trẻ > 5 tuổi hay gặp Mycoplasma).",
+     "Thời gian: amoxicillin 5 ngày (QĐ 708 khuyến cáo 5.10: ít nhất 5 ngày) hoặc 3 ngày (NICE NG250 khuyến cáo 1.6.4, kéo dài nếu chưa ổn: 1.6.5; WHO AWaRe 2022 khi không rút lõm, vùng HIV thấp); azithromycin 3–5 ngày (QĐ 101) hoặc 5 ngày (QĐ 3312).",
+     "Xét nghiệm khi nhà thiếu tiền: X-quang không cần cho ca ngoại trú (QĐ 708 khuyến cáo 5.2), CRP không đổi quyết định (khuyến cáo 5.5). Tôn trọng từ chối nhưng phải ghi lại, nói trước mốc nào thì không bỏ qua được và mẹ/ba là người quyết định (Luật KCB 2023 Điều 13, 15).",
+     "Giấy nghỉ học là lý do thật của lượt này. Viết giấy đúng sự thật cũng là lúc nói cho bà biết: cháu đang viêm phổi, cần nghỉ ngơi thật, không xách nước, không giữ em.",
+     "An toàn cả nhà: em sơ sinh 3 tuần ở chung buồng với người đang viêm phổi và lò than. Dặn mẹ: em bỏ bú, thở nhanh trên 60 l/p, sốt hay li bì thì đưa đi viện ngay (QĐ 101 mục V).",
+     "Nguy cơ cần đóng lại trước khi bé ra cửa: ai cho uống thuốc, ai đưa đi khám lại, vỉ meloxicam đang ở đâu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Lựa chọn A – Amoxicillin",
+      "ham_luong": "Viên 500 mg (hoặc bột pha 250 mg/5 mL)",
+      "lieu": "1 g mỗi 12 giờ (2 viên × 2 lần, ≈ 71 mg/kg/ngày) hoặc 500 mg mỗi 8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Cách đều, liều đầu ngay hôm nay",
+      "so_ngay": "5 ngày (QĐ 708 khuyến cáo 5.10) hoặc 3 ngày (NICE NG250 khuyến cáo 1.6.4; WHO AWaRe 2022 khi không rút lõm)",
+      "ghi_chu": "WHO AWaRe 2022: trẻ ≥ 20 kg 500 mg mỗi 8 giờ hoặc 1 g mỗi 12 giờ; NICE NG250 Bảng 2: 5–11 tuổi 500 mg × 3 lần/ngày. QĐ 101 mục VII.1.2 dùng 80 mg/kg/ngày chia 2 khi trẻ > 5 tuổi không đỡ."
+     },
+     {
+      "thuoc": "Lựa chọn B – Azithromycin (thay lựa chọn A)",
+      "ham_luong": "Bột/siro 200 mg/5 mL hoặc viên 250 mg",
+      "lieu": "10 mg/kg/ngày ≈ 280 mg (7 mL siro)",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày, lúc đói",
+      "so_ngay": "3–5 ngày (QĐ 101) hoặc 5 ngày (QĐ 3312)",
+      "ghi_chu": "QĐ 101 mục VII.1.1b; QĐ 3312, Viêm phổi do vi khuẩn mục 4. QĐ 708 mục 5.3c: 10 mg/kg ngày đầu rồi 5 mg/kg × 4 ngày. Thay thế: clarithromycin 15 mg/kg/ngày chia 2 (≈ 210 mg × 2), 7 ngày (QĐ 101) hoặc 7–10 ngày (QĐ 3312)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 325 mg",
+      "lieu": "1 viên/lần (≈ 11,6 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi nhiệt độ nách > 38,5 °C hoặc đau nhiều, cách ít nhất 6 giờ",
+      "so_ngay": "Khi cần, tối đa 4 viên/ngày (1.300 mg ≈ 46 mg/kg)",
+      "ghi_chu": "10–15 mg/kg/lần (QĐ 101 mục VII.2.3a); không quá 60 mg/kg/ngày ≈ 1.680 mg (QĐ 708, Viêm màng não mủ mục 4.2). Ngưỡng khác, cũng đúng: chỉ khi sốt ≥ 39 °C làm trẻ khó chịu (WHO Pocket Book 2013 mục 4.2.1)."
+     }
+    ],
+    "dan_do": [
+     "Con bị viêm phổi, không phải đau do bế em. Uống kháng sinh đúng giờ, đủ ngày dù đã bớt (QĐ 708 khuyến cáo 5.10).",
+     "Bà ngưng hẳn thuốc khớp của bà, không cho cháu uống thuốc của người lớn (QĐ 361/2014 Phụ lục NSAID mục 3.2). Sốt thì dùng paracetamol đúng 1 viên.",
+     "Đến ngay, không đợi hẹn, nếu: thở nhanh hơn hay thở gắng sức, rút lõm ngực, tím, li bì, không uống được, đau ngực tăng, còn sốt sau 2 ngày (QĐ 101 mục VII.1; QĐ 708 khuyến cáo 5.3, 5.11; NICE NG250 khuyến cáo 1.10.4).",
+     "Hẹn khám lại sau 2–3 ngày (QĐ 708; QĐ 101 mục VII.1.2). Ghi tên ba hoặc bà đưa đi và số điện thoại của mẹ. Hết sốt, hết khó thở thường trong 3–4 ngày; ho có thể còn tới 4 tuần (NICE NG250 khuyến cáo 1.10.2).",
+     "Cho uống đủ nước, ăn chia nhỏ. Nghỉ học, nghỉ việc nhà; tạm ngủ riêng với em, rửa tay, đeo khẩu trang khi gần em.",
+     "Buồng mẹ và em phải thoáng, không đốt than khi đóng cửa (QĐ 3610/2015, Ngộ độc CO mục 2.2). Em bé bỏ bú, thở nhanh, sốt hay li bì thì đưa đi viện ngay.",
+     "Sau khi khỏi, hỏi tiêm vắc xin cúm, phế cầu (QĐ 101 mục VIII)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (sau 5 ngày)",
+   "tiep_don": "Thắm trở lại sau 5 ngày (đã hẹn 2–3 ngày nhưng không đến). Ba chở hai bà cháu; bà ngoại vào cùng và xin thêm giấy nghỉ học. Điều dưỡng Linh đo: nhiệt độ 38,9 °C, mạch 128 l/p, HA 100/60 mmHg, nhịp thở 42 l/p, SpO₂ 93% khí trời, cân nặng 27 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Đổi kháng sinh uống rồi cho về: dịch khu trú trong màng phổi không giải quyết được chỉ bằng thuốc uống, có thể thành mủ màng phổi, nhiễm khuẩn huyết (QĐ 101/2014 mục VII.3). Khi đó bé phải dẫn lưu, có thể mổ bóc màng phổi và dùng kháng sinh nhiều tuần (QĐ 3312/2015, Viêm mủ màng phổi mục 2), tốn gấp nhiều lần khoản bà đang sợ.",
+    "theo_doi": "Giữ bé lại phòng khám, hạ sốt rồi tính: nhiệt độ xuống nhờ thuốc làm bà yên tâm xin về, còn dịch vẫn nằm trong khoang màng phổi. Phòng khám không dẫn lưu được (QĐ 101 mục VII.3.1b); mỗi giờ chờ là chậm chọc hút và kháng sinh tĩnh mạch.",
+    "nhap_vien": "Phòng khám này không có giường nội trú và không dẫn lưu màng phổi được. Ghi 'nhập viện' mà không chuyển đúng nơi, không giấy chuyển, không lo người đi kèm thì gia đình dễ về nhà 'sắp xếp đã'. Bé cần đến bệnh viện có khoa Nhi và làm được dẫn lưu (QĐ 101 mục VII.3.1b).",
+    "cap_cuu": "Bé còn tỉnh, uống được từng ngụm, SpO₂ 93%, không rút lõm: chưa phải cấp cứu tại chỗ (QĐ 101 mục V.2). Làm ồn ào đặt đường truyền, chọc dịch vội ở phòng khám chỉ chậm đường đi và thêm nguy cơ; chuyển trong ngày, theo dõi SpO₂, nâng thành cấp cứu khi SpO₂ tụt hoặc li bì."
+   },
+   "loi_mo": "Bác sĩ ơi, bữa đó về nó đỡ, mà hai bữa nay mệt quá, ba nó bắt đi lại. Sẵn cho tui xin thêm mấy ngày giấy nghỉ nghen.",
+   "sinh_hieu": {
+    "mach": 128,
+    "ha": "100/60",
+    "nhiet": "38,9",
+    "nhip_tho": 42,
+    "spo2": 93,
+    "canh_bao": [
+     "nhiet",
+     "mach",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "(Bà) Bữa đó về đỡ, hai bữa nay mệt lại, ba nó đi phụ hồ về thấy nằm hoài nên bắt đi. Cô giáo hỏi, cần thêm giấy.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Lý do quay lại"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "(Bà) Thuốc bác sĩ kê uống đủ theo giấy, có một cữ uống trễ mấy tiếng. Vỏ thuốc tui còn đây.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã dùng kháng sinh đúng đơn mà không đỡ",
+     "dieu_kien_lo": "Hỏi kháng sinh uống thế nào, còn mấy viên, xin xem vỏ thuốc."
+    },
+    {
+     "id": "sot",
+     "noi_dung": "(Bà) Về hôm sau thấy đỡ nóng; từ hôm kia sốt cao lại, ớn lạnh, cặp 39 °C.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt dai dẳng rồi tăng lại",
+     "dieu_kien_lo": "Hỏi diễn tiến sốt từng ngày."
+    },
+    {
+     "id": "meloxicam",
+     "noi_dung": "(Bà) Vỉ bữa đó bác sĩ giữ rồi, mà ở nhà tui còn vỉ nữa. Thấy nó đau không ngủ được, tui lén cho 1 viên mỗi tối, tới tối qua. Nó đỡ nóng thì tui tưởng đỡ bệnh.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Vẫn uống meloxicam dù đã dặn ngưng: sốt, đau bị che",
+     "dieu_kien_lo": "Không trách; hỏi cụ thể 'tối nó đau, bà làm sao cho nó ngủ' hoặc hỏi vỉ thuốc khớp còn không."
+    },
+    {
+     "id": "hen",
+     "noi_dung": "(Bà) Mẹ nó đau vết mổ, không ai coi em; ba nó đi làm xa; thấy nó đỡ nóng nên thôi. Tờ dặn để trên đầu tủ, không ai coi lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Điểm gãy: bỏ hẹn khám lại, không ai được giao theo dõi",
+     "dieu_kien_lo": "Hỏi vì sao chưa đến theo hẹn, ở nhà ai theo dõi bé; hỏi không trách."
+    },
+    {
+     "id": "tho",
+     "noi_dung": "(Bé) Con nói một chút là mệt. Tối qua con phải ngồi dậy, chỉ nằm nghiêng bên phải mới được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khó thở tăng",
+     "dieu_kien_lo": "Hỏi về thở, tư thế nằm, giấc ngủ."
+    },
+    {
+     "id": "dau",
+     "noi_dung": "(Bé) Đau sườn phải với vai phải nhiều hơn hôm trước, uống thuốc vô còn đau bụng trên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau màng phổi tăng; đau thượng vị",
+     "dieu_kien_lo": "Hỏi đau ở đâu, thay đổi thế nào."
+    },
+    {
+     "id": "an",
+     "noi_dung": "(Bà) Gần như bỏ cơm, uống được từng ngụm, đi tiểu ít hơn, không ói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống kém đi nhưng còn uống được",
+     "dieu_kien_lo": "Hỏi ăn uống, đi tiểu."
+    },
+    {
+     "id": "khac",
+     "noi_dung": "(Bà) Chân không sưng, không đau; không ho ra máu; trong nhà không ai mới ho lâu ngày.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không thêm dấu hiệu lao, huyết khối",
+     "dieu_kien_lo": "Hỏi chân, ho máu, người ho trong nhà."
+    },
+    {
+     "id": "tien",
+     "noi_dung": "(Bà) Lên bệnh viện thì tiền đâu, rồi ai coi mẹ con nó? Bác sĩ đổi thuốc mạnh cho uống đỡ đi.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Rào cản tiền và người chăm khi chuyển viện",
+     "dieu_kien_lo": "Chỉ nói ra khi bác sĩ đề cập chuyển viện hoặc nằm viện."
+    },
+    {
+     "id": "bhyt",
+     "noi_dung": "(Bé) Thẻ bảo hiểm y tế của con mẹ cất trong tủ, ba về lấy được.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Có BHYT học sinh còn dùng được",
+     "dieu_kien_lo": "Hỏi thẻ bảo hiểm y tế."
+    },
+    {
+     "id": "em_be",
+     "noi_dung": "(Bà) Thằng em vẫn bú tốt, không nóng, không thở lạ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Em sơ sinh chưa có dấu hiệu bệnh",
+     "dieu_kien_lo": "Hỏi em bé ở nhà."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Mệt, nằm co nghiêng phải, tỉnh, trả lời chậm, nói câu ngắn. Môi khô, không tím. Chi ấm, thời gian đổ đầy mao mạch 2 giây.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 42 l/p. Không rút lõm lồng ngực. Ngực phải di động rất kém. Từ đáy phải lên giữa xương bả vai: gõ đục, rung thanh giảm, rì rào phế nang giảm nhiều (hội chứng ba giảm – tràn dịch màng phổi). Phía trên vùng đục có ran nổ. Phổi trái bình thường.",
+     "k": 1,
+     "hien": "Nhịp thở 42 l/p (đếm trọn 1 phút). Không rút lõm lồng ngực. Ngực phải di động rất kém. Từ đáy phải lên giữa xương bả vai: gõ đục, rung thanh giảm, đặt ống nghe gần như không nghe tiếng thở. Bấm nghe phía trên vùng đó và bên trái.",
+     "media": [
+      {
+       "vi_tri": "Phổi phải phía sau, phía trên vùng gõ đục",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, nhanh 128 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ.",
+     "k": 0,
+     "hien": "Tim đều, tần số 128 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1 T2 rõ."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, thượng vị tức nhẹ, không phản ứng, hố chậu phải không đau.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Vai phải vận động đủ, ấn không đau.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm, không đau, hai bên bằng nhau.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không hạch, cổ mềm, khí quản ở giữa.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không xuất huyết; vệt cạo gió cũ đã nhạt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "sa_phoi": {
+     "v": "u",
+     "r": "(Sau khi nghe giải thích và gọi cho mẹ, gia đình đồng ý làm riêng món này.) Màng phổi phải: lớp dịch dày khoảng 25 mm, có hồi âm lợn cợn và vài vách; thùy dưới phải đông đặc. Bên trái không có dịch.",
+     "ab": 1,
+     "n": "Xác nhận dịch và vách; hữu ích nếu làm được ngay, nhưng không hoãn chuyển để chờ: gõ đục, tiếng thở giảm đã đủ (QĐ 708 khuyến cáo 5.3)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "(Gia đình xin lên bệnh viện chụp cho khỏi tốn hai lần.)",
+     "n": "Còn sốt, không đỡ sau 48 giờ thì chụp tìm biến chứng (QĐ 708 khuyến cáo 5.11); đã chuyển nên bệnh viện chụp."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "(Để bệnh viện làm.)",
+     "n": "Cần cho theo dõi ca nặng nằm viện (QĐ 708 khuyến cáo 5.5), không đổi quyết định chuyển."
+    },
+    "crp": {
+     "v": "a",
+     "r": "(Để bệnh viện làm.)",
+     "n": "Cũng vậy: hữu ích để theo dõi khi nằm viện (QĐ 708 khuyến cáo 5.5)."
+    },
+    "choc_dich_mp": {
+     "v": "n",
+     "r": "(Phòng khám không làm tại chỗ; gia đình xin để bệnh viện.)",
+     "n": "Chọc hút, xét nghiệm dịch, dẫn lưu làm ở bệnh viện (QĐ 101 mục VII.3.1; WHO 2013 mục 4.3.1)."
+    },
+    "xpert": {
+     "v": "n",
+     "r": "(Phòng khám không làm tại chỗ; gia đình xin để bệnh viện.)",
+     "n": "Bệnh 10 ngày, không nguồn lây; bệnh viện tìm lao trong dịch màng phổi nếu nghi (QĐ 101 mục VII.3.1b)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Có nguyên nhân rõ cho khó thở; bé không có yếu tố huyết khối (ESC 2019 mục 3.2)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "(Bà không đồng ý làm thêm; chưa làm.)",
+     "n": "Không làm ở phòng khám, không được làm chậm chuyển viện."
+    },
+    "cay": {
+     "v": "a",
+     "r": "(Để bệnh viện cấy máu, cấy dịch.)",
+     "n": "Tìm căn nguyên khi làm được (QĐ 708 khuyến cáo 5.4), ở tuyến có điều kiện."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng biến chứng tràn dịch màng phổi phải, nghi viêm mủ màng phổi; không đáp ứng điều trị ngoại trú",
+     "ok": 1,
+     "n": "Sốt dai dẳng dù đã uống kháng sinh, hội chứng ba giảm đáy phải (QĐ 101 mục VII.3.1a; WHO 2013 mục 4.3.1). Mủ hay chưa phải chọc dò mới biết."
+    },
+    {
+     "t": "Viêm phổi chưa biến chứng, chỉ cần đổi hoặc thêm kháng sinh uống",
+     "n": "Nhánh đổi thuốc của QĐ 101 mục VII.1.2 chỉ dành cho bệnh 'không thuyên giảm nhưng không nặng lên'; bé đang nặng lên và có ba giảm."
+    },
+    {
+     "t": "Lao phổi – màng phổi",
+     "n": "Khởi phát cấp, mới 10 ngày (chưa quá 02 tuần, QĐ 162/2024 Bảng 1), không nguồn lây trong 12 tháng; nếu dẫn lưu và kháng sinh đúng mà không đỡ thì kiểm tra lao (QĐ 101 mục VII.3.1b)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Không yếu tố thúc đẩy của trẻ em, không dấu huyết khối chân (ESC 2019 mục 3.2); gõ đục, sốt và đông đặc giải thích đủ."
+    },
+    {
+     "t": "Tràn khí màng phổi",
+     "n": "Gõ đục, không gõ vang (QĐ 101 mục VII.3.3)."
+    },
+    {
+     "t": "Đau thần kinh liên sườn, đau cơ do bế em",
+     "n": "Không giải thích được sốt, thở nhanh, ba giảm."
+    },
+    {
+     "t": "Viêm dạ dày do meloxicam (chẩn đoán duy nhất)",
+     "n": "Có thể là phần đau thượng vị, không giải thích được hội chứng hô hấp."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển bệnh viện có khoa Nhi ngay hôm nay, có người lớn đi kèm",
+     "v": "c",
+     "n": "Gõ đục, tiếng thở giảm là biến chứng tràn dịch, phải chuyển (QĐ 708 khuyến cáo 5.3); còn sốt, thở nhanh sau điều trị thì nhập viện (QĐ 101 mục VII.1.2); tràn dịch cần chọc hút, dẫn lưu (mục VII.3.1b)."
+    },
+    {
+     "t": "Gỡ rào cản: mời ba vào, gọi mẹ để cha mẹ quyết định, lấy thẻ BHYT, tính người chăm em, nói rõ nguy cơ nếu không đi",
+     "v": "c",
+     "n": "Cha mẹ là người đại diện của trẻ (Luật KCB 2023 Điều 15 khoản 3); nếu vẫn từ chối phải tư vấn và cam kết bằng văn bản (Điều 13). Mức BHYT chi trả không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Viết giấy chuyển đủ: diễn tiến, sinh hiệu, khám phổi, kháng sinh đã uống, meloxicam đã uống, cân nặng; gọi báo trước",
+     "v": "c",
+     "n": "Bệnh viện cần biết thuốc đã dùng để chọn kháng sinh và hiểu vì sao sốt từng 'đỡ'."
+    },
+    {
+     "t": "Theo dõi SpO₂, nhịp thở, tri giác khi chờ và trên đường; thở oxy khi SpO₂ tụt",
+     "v": "c",
+     "n": "Cho oxy khi SpO₂ < 92% (QĐ 708 khuyến cáo 5.12) hoặc < 90% (QĐ 101 Phụ lục 2); lúc này 93%, chưa cần."
+    },
+    {
+     "t": "Ngưng hẳn meloxicam; hạ sốt bằng paracetamol 325 mg",
+     "v": "c",
+     "n": "NSAID phải thận trọng (chống chỉ định tương đối) khi nhiễm trùng đang tiến triển (QĐ 361 Phụ lục NSAID mục 3.2); paracetamol 10–15 mg/kg khi > 38,5 °C (QĐ 101 mục VII.2.3a)."
+    },
+    {
+     "t": "Tiêm liều đầu ceftriaxon 2 g trước khi chuyển",
+     "v": "a",
+     "n": "50–100 mg/kg/ngày (QĐ 708 mục 5.3c), 80 mg/kg (QĐ 101 mục VII.2.2), 2 g ≈ 74 mg/kg. Hợp lý nếu đường đi lâu; chuyển ngay không tiêm cũng đúng."
+    },
+    {
+     "t": "Ghi giấy xác nhận đang chuyển viện để nhà trường biết",
+     "v": "a",
+     "n": "Đáp nhu cầu giấy nghỉ sau khi đã lo phần cấp bách; giấy ra viện sẽ do bệnh viện cấp."
+    },
+    {
+     "t": "Truyền dịch tại phòng khám trước khi đi",
+     "v": "w",
+     "n": "Bé còn uống được; truyền tĩnh mạch dành cho trẻ mất nước mà không uống được (QĐ 101 mục VII.2.3b), ở đây chỉ làm chậm chuyển."
+    },
+    {
+     "t": "Kê thêm thuốc ho, long đờm",
+     "v": "w",
+     "n": "Không giải quyết dịch màng phổi; thuốc giảm ho không nên dùng khi nhiễm trùng hô hấp dưới (QĐ 4235, Ho kéo dài mục 3.2)."
+    },
+    {
+     "t": "Đổi hoặc thêm kháng sinh uống, cho về hẹn 2 ngày",
+     "v": "h",
+     "n": "Bỏ qua chỉ định chuyển viện khi đã có tràn dịch (QĐ 708 khuyến cáo 5.3)."
+    },
+    {
+     "t": "Chọc hút dịch màng phổi tại phòng khám",
+     "v": "h",
+     "n": "Cần siêu âm dẫn đường, theo dõi và dẫn lưu ở bệnh viện; nguy cơ tràn khí, chảy máu."
+    },
+    {
+     "t": "Cho tiếp meloxicam hoặc NSAID khác để giảm đau, hạ sốt",
+     "v": "h",
+     "n": "Đã che diễn tiến một lần; chống chỉ định tương đối khi nhiễm trùng tiến triển (QĐ 361 Phụ lục NSAID mục 3.2)."
+    },
+    {
+     "t": "Cấp giấy nghỉ và cho về vì gia đình không đủ tiền",
+     "v": "h",
+     "n": "Tiền là việc phải giải quyết, không phải lý do đổi chỉ định."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi mắc phải ở cộng đồng thùy dưới phải biến chứng tràn dịch màng phổi, nghi viêm mủ màng phổi (ICD-10 J18.9; nếu chọc ra mủ: J86.9)",
+     "Không đáp ứng điều trị ngoại trú sau 5 ngày; bỏ lịch khám lại",
+     "Vẫn uống meloxicam dù đã dặn ngưng, sốt và đau bị che; đau thượng vị",
+     "SpO₂ 93%, thở 42 l/p: cần chuyển bệnh viện trong ngày, chưa cần oxy lúc này",
+     "Rào cản: tiền, người chăm mẹ và em sơ sinh, bà không phải người đại diện đương nhiên"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: nhìn bé và sinh hiệu trước → hỏi thuốc đã uống (cả thuốc đã dặn ngưng) → khám lại phổi đủ nhìn, sờ, gõ, nghe → xác định biến chứng → chuyển. Đừng bắt đầu bằng chuyện đổi kháng sinh.",
+     "So với lượt trước: nhịp thở 34 → 42, SpO₂ 96% → 93%, mạch 112 → 128, gõ trong → gõ đục, tiếng thở rõ → gần mất. Đây là nặng lên, mở lại toàn bộ đánh giá (QĐ 708 khuyến cáo 5.11: không đỡ sau 48 giờ phải khám lại, chụp phim tìm biến chứng).",
+     "Trẻ vẫn sốt dai dẳng dù đã dùng kháng sinh phù hợp, có hội chứng ba giảm: nghĩ tràn dịch, mủ màng phổi (QĐ 101 mục VII.3.1a). Theo NICE NG250 khuyến cáo 1.10.2, sốt (không nhờ thuốc hạ sốt) và khó thở thường hết trong 3–4 ngày.",
+     "Cờ đỏ lần này lại núp sau lời 'bữa đó đỡ rồi': đỡ nhờ meloxicam mỗi tối. NSAID ngoài viện liên quan biến chứng mủ màng phổi ở trẻ (ibuprofen: OR hiệu chỉnh 2,57, François 2010; tổng quan Voiriot 2018, nguồn bổ sung); là liên quan quan sát, chưa chứng minh nhân quả.",
+     "Loại lao, thuyên tắc phổi: diễn biến cấp, có nguyên nhân rõ (QĐ 162/2024 Bảng 1; ESC 2019 mục 3.2). Bệnh viện vẫn phải xét nghiệm dịch và nghĩ lại lao nếu không đáp ứng (QĐ 101 mục VII.3.1b)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển là quyết định chính: QĐ 708 khuyến cáo 5.3 (gõ đục, tiếng thở giảm), QĐ 101 mục VII.1.2. Mọi việc khác không được làm chậm việc này.",
+     "Dẫn lưu: QĐ 101 mục VII.3.1b dẫn lưu hết dịch trừ khi lượng ít (WHO 2013 mục 4.3.1: trừ khi rất ít); QĐ 708 khuyến cáo 5.11 nói tràn dịch ít không cần ngoại khoa, nhiều kèm suy hô hấp thì dẫn lưu. Ghi cả hai; bệnh viện quyết.",
+     "Kháng sinh ở bệnh viện: ampicillin hoặc cloxacillin kèm gentamicin, cải thiện sau ít nhất 7 ngày tiêm thì chuyển uống, tổng 3 tuần (QĐ 101 mục VII.3.1b); viêm mủ màng phổi ≥ 4 tuần (QĐ 3312). Hai văn bản khác nhau, ghi cả hai.",
+     "Tiền và người chăm: nói con số bà sợ thành việc làm được – thẻ BHYT học sinh, ba đi cùng, hàng xóm hoặc bà nội đỡ mẹ vài ngày. Gọi mẹ, vì cha mẹ mới là người đại diện (Luật KCB 2023 Điều 15).",
+     "Giấy nghỉ: hẹn bệnh viện cấp giấy theo đợt nằm; phòng khám chỉ cần giấy chuyển và lời xác nhận cho trường.",
+     "Nhìn lại không đổ lỗi: hỏi 'điều gì khiến lịch hẹn mất' – không ai được giao, không có cuộc gọi nhắc, ở nhà còn vỉ thuốc khác. Phòng khám sửa phần của mình: gọi vào ngày hẹn, hỏi và thu cả thuốc còn ở nhà."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 325 mg",
+      "lieu": "1 viên (≈ 12 mg/kg với 27 kg)",
+      "duong": "Uống",
+      "thoi_diem": "Ngay, vì đang sốt 38,9 °C và đau",
+      "so_ngay": "1 liều trước khi chuyển",
+      "ghi_chu": "10–15 mg/kg/lần (QĐ 101 mục VII.2.3a), không quá 60 mg/kg/ngày (QĐ 708, Viêm màng não mủ mục 4.2). Ghi giờ uống vào giấy chuyển."
+     },
+     {
+      "thuoc": "Ceftriaxon (tùy chọn, khi đường đi lâu)",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "2 g (≈ 74 mg/kg)",
+      "duong": "Tiêm tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "Trước khi rời phòng khám, không vì tiêm mà hoãn đi",
+      "so_ngay": "1 liều",
+      "ghi_chu": "QĐ 708 mục 5.3c: 50–100 mg/kg/ngày; QĐ 101 mục VII.2.2: 80 mg/kg/24 giờ. Phác đồ tiếp theo do bệnh viện quyết. Ghi liều, giờ vào giấy chuyển."
+     },
+     {
+      "thuoc": "Oxy (dự phòng)",
+      "ham_luong": "",
+      "lieu": "Vừa đủ giữ SpO₂ ≥ 92%",
+      "duong": "Gọng mũi",
+      "thoi_diem": "Khi SpO₂ < 92%",
+      "so_ngay": "Theo SpO₂ trên đường",
+      "ghi_chu": "QĐ 708 khuyến cáo 5.12 (< 92%); QĐ 101 Phụ lục 2 (chỉ định khi < 90%, đích > 92%), gọng mũi trẻ lớn tối đa 3–4 L/phút."
+     }
+    ],
+    "dan_do": [
+     "Cháu viêm phổi đã có nước trong màng phổi, thuốc uống ở nhà không đủ; phải đi bệnh viện hôm nay (QĐ 708 khuyến cáo 5.3).",
+     "Gọi mẹ, lấy thẻ bảo hiểm y tế, đem theo vỏ kháng sinh và vỉ thuốc khớp.",
+     "Trên đường: cho ngồi hoặc nằm đầu cao, nghiêng bên nào dễ thở; khó thở hơn, tím, li bì thì ghé cơ sở y tế gần nhất, gọi 115.",
+     "Không cho uống thêm thuốc khớp hay thuốc giảm đau người lớn (QĐ 361/2014 Phụ lục NSAID mục 3.2).",
+     "Ở nhà theo dõi em bé: bỏ bú, thở nhanh, sốt, li bì thì đưa đi ngay (QĐ 101 mục V).",
+     "Ra viện quay lại phòng khám để theo dõi; chụp lại phim theo bệnh viện hẹn (QĐ 708 khuyến cáo 5.2: tổn thương rộng hoặc triệu chứng kéo dài thì chụp lại)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau lượt 2, ba nghỉ làm đưa Thắm lên bệnh viện tỉnh ngay trong ngày, thẻ BHYT học sinh giúp nhà đỡ phần lớn viện phí. Phim và siêu âm thấy tràn dịch đáy phải có vách; chọc dò ra dịch đục, nhuộm Gram có song cầu Gram dương: viêm mủ màng phổi. Bé được đặt dẫn lưu, kháng sinh tĩnh mạch rồi chuyển uống, nằm viện hơn hai tuần, lỡ đợt thi học kỳ, phải thi bù. Ra viện phổi còn dày dính nhẹ đáy phải, hẹn chụp lại. Biến chứng do bỏ sót, truy nguyên chuỗi: (1) 4 ngày đầu cả nhà coi là đau do bế em và cho uống thuốc khớp của bà, che sốt, che đau; (2) lần khám đầu đã nhận ra viêm phổi và xử trí đúng với dữ kiện lúc đó; (3) lịch khám lại 2–3 ngày bị bỏ vì mẹ đau vết mổ, ba đi xa, không ai được giao; (4) bà còn vỉ meloxicam khác ở nhà, lén cho tiếp, 'đỡ nóng' bị hiểu là đỡ bệnh; (5) không ai đọc lại tờ dặn. Mỗi mắt xích đều chặn được: một cuộc gọi ngày thứ hai, thu cả thuốc còn ở nhà, ghi tên người đưa đi.",
+ "nhieu": [
+  "Đau vai sau khi xách nước tắm em, bế em: cái neo 'đau cơ' của cả nhà.",
+  "Ông ngoại mất vì lao: gợi nghĩ lao, nhưng ông mất trước khi bé sinh, không phải tiếp xúc nguồn lây.",
+  "Mẹ 'sau sinh' đang nằm than: chi tiết của mẹ, không phải yếu tố nguy cơ huyết khối của bé, nhưng là khói than trong buồng bé ngủ và một em sơ sinh cần bảo vệ.",
+  "Vệt cạo gió ở lưng, vai: dễ đẩy suy nghĩ về 'trúng gió, đau mình'."
+ ],
+ "bai_hoc_bien": [
+  "Cờ đỏ ngụy trang: đau vai, đau sườn ở trẻ đang sốt ho phải hỏi 'đau theo nhịp thở hay theo cử động?'. Đau theo nhịp thở, khám vai bình thường → nghe phổi.",
+  "Trẻ học sinh tự khai được nhưng hay nói 'con hổng sao': hỏi theo việc làm (leo cầu thang, đi bộ, ngủ) và hỏi riêng.",
+  "'Sau sinh' trong nhà có thể là của mẹ: kéo theo khói than, em sơ sinh, người lớn bận rộn, trẻ lớn gánh việc và ít được để ý.",
+  "Thuốc đang dùng ở trẻ có thể là thuốc của người khác: hỏi 'ai cho uống gì', xin xem vỉ, tính mg/kg.",
+  "Không đủ tiền: xếp ưu tiên – đếm nhịp thở, SpO₂, gõ và nghe là miễn phí; X-quang, CRP bỏ được ở ca ngoại trú không nặng.",
+  "Từ chối xét nghiệm: tôn trọng, ghi hồ sơ, nói trước mốc phải làm, và xác định đúng người có quyền quyết cho trẻ.",
+  "Xin giấy nghỉ ốm: đó là cánh cửa bệnh nhân bước qua; viết đúng sự thật, đừng để tờ giấy thay cho cuộc khám.",
+  "Biến chứng do bỏ sót và nặng hơn: đơn đúng chưa đủ – phải thiết kế cả việc theo dõi (ai, khi nào, gọi số nào) cho một gia đình đang quá tải."
+ ],
+ "diem_nho": [
+  "Thở nhanh ở trẻ > 5 tuổi: ≥ 30 l/p (QĐ 3312/2015). Đếm trọn 1 phút lúc yên.",
+  "Viêm phổi nặng ở trẻ: không uống được, li bì, co giật, thở rên, rút lõm rất nặng, tím hoặc SpO₂ < 90%, hoặc dưới 2 tháng (QĐ 101/2014 mục V.2). QĐ 708 khuyến cáo 5.3 nhập viện khi SpO₂ < 92%; gõ đục + tiếng thở giảm thì chuyển.",
+  "Kháng sinh trẻ > 5 tuổi ngoại trú: macrolid (QĐ 101, QĐ 3312) hoặc amoxicillin (QĐ 708, NICE NG250); azithromycin 10 mg/kg/ngày; amoxicillin ≥ 20 kg 500 mg × 3 hoặc 1 g × 2 (AWaRe).",
+  "Khám lại sau 2 ngày (QĐ 708) hoặc 3 ngày (QĐ 101); còn sốt, còn thở nhanh hoặc nặng lên → nhập viện.",
+  "Không cho trẻ uống thuốc khớp của người lớn: meloxicam tối đa 7,5 mg/24 giờ ở trẻ (QĐ 361/2014); NSAID thận trọng khi nhiễm trùng đang tiến triển và có thể che dấu nặng."
+ ],
+ "nguon": [
+  "TL-0243 · QĐ 101/QĐ-KCB 2014 – Xử trí viêm phổi cộng đồng ở trẻ em – mục V.1, V.2, VI, VII.1, VII.2, VII.3, VIII; Phụ lục 1, 2",
+  "TL-0037 · QĐ 3312/2015 – Bệnh thường gặp ở trẻ em – Viêm phổi do vi khuẩn mục 1, 4; Viêm mủ màng phổi mục 2; Viêm khớp tự phát thiếu niên (liều meloxicam)",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Sử dụng kháng sinh – viêm phổi trẻ em mục 5.3, phòng bệnh, Phụ lục 1 khuyến cáo 5.2–5.12, Bảng II.5; Viêm màng não mủ mục 4.2",
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – viêm phổi cộng đồng nhẹ (bảng liều trẻ ≥ 20 kg)",
+  "NICE NG250 2025 – Pneumonia – khuyến cáo 1.2.6, 1.6.4–1.6.6, Bảng 2, 1.10.2–1.10.4 (kho cũ tltk-10000-ca)",
+  "TL-0250 · WHO Pocket book of hospital care for children 2013 – mục 4.3.1",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Lao – Bảng 1, mục 3.4.1c, d",
+  "TL-0089 · ESC 2019 – Acute pulmonary embolism – mục 3.2; TL-0045 · AHA/ACC 2026 (phạm vi người ≥ 18 tuổi)",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014 – Cơ xương khớp – Viêm khớp vảy nến thiếu niên; Phụ lục NSAID mục 3.2",
+  "TL-0035 · QĐ 3610/QĐ-BYT 2015 – Chống độc – Ngộ độc khí CO mục 2.2",
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012 – Bệnh hô hấp – Ho kéo dài mục 3.2",
+  "TL-0007 · Luật Khám bệnh, chữa bệnh 2023 – Điều 8, 9, 13, 15",
+  "TT 25/2025/TT-BYT (nguồn bổ sung tự tìm: https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/07/01/tt-25-BYT.pdf) – Điều 2, 10",
+  "Nguồn bổ sung tự tìm (PubMed): Voiriot 2018, https://doi.org/10.1016/j.rmr.2017.12.003; François 2010, https://doi.org/10.1111/j.1651-2227.2010.01734.x; Dirou 2015, https://doi.org/10.1016/j.rmr.2015.06.001",
+  "Nguồn bổ sung tự tìm: BMJ Case Reports 2013, https://pmc.ncbi.nlm.nih.gov/articles/PMC3604467 (đau vai do kích thích cơ hoành); Virtual Pediatric Hospital, https://virtualpediatrichospital.org/providers/PAP/GIDiseases/PneumRLL.shtml"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-23. Đã đọc: TL-0243 (toàn bộ), TL-0037 (viêm phổi vi khuẩn, không điển hình, mủ màng phổi), TL-0015 (viêm phổi trẻ em, Phụ lục 1), TL-0018, TL-0250 mục 4.3.1, NICE NG250, TL-0123, TL-0089, TL-0286, TL-0035, TL-0007, sổ mâu thuẫn (NH-0619, HH-0735, HH-0876, NH-0199).",
+  "Thiết kế: 'biến chứng do bỏ sót' đến từ gia đình, không từ xử trí lượt 1; 'sau sinh' là của mẹ bé; thuốc đau khớp là của bà. Ca A của cặp P-0036 (đối HH-0830).",
+  "Thiếu trong tài liệu đã tải: cơ chế đau vai lan và liên quan NSAID – mủ màng phổi (dùng nguồn bổ sung); quy định giấy nghỉ học cho học sinh; mức chi trả BHYT học sinh; thang đánh giá thuyên tắc phổi cho trẻ; liều tối đa ceftriaxon trẻ em; số ngày nghỉ học. Kết quả siêu âm và diễn biến ở bệnh viện là dữ liệu hư cấu khớp bệnh cảnh."
+ ]
+}

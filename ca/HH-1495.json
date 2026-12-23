@@ -1,0 +1,1022 @@
+{
+ "ma_ca": "HH-1495",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn theo đặc tả sổ cái (2026-12-24)",
+ "benh": "HH_thuyen_tac_phoi",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Thuyên tắc phổi",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Nhồi máu cơ tim",
+   "Bóc tách ĐMC"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Đáp án là chuyển tuyến",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Từng khám 3 nơi không khỏi",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Bảo vệ",
+  "yeu_to_khoi_phat": "Sau ăn thức ăn đường phố",
+  "thuoc_dang_dung": "Corticoid tự mua",
+  "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Phan Văn Lành",
+  "tuoi": 68,
+  "gioi": "Nam",
+  "nghe": "Bảo vệ ca đêm bãi giữ xe chợ đầu mối (18 giờ đến 6 giờ, dắt xe, đẩy xe)",
+  "can_nang": 58,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'chú' hoặc 'bác'. Ông xưng 'tôi', gọi 'bác sĩ'. Chị Phượng gọi ông là 'ba', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Nóng tính, nói cộc, mất lòng tin sau ba nơi khám; sợ mất việc, ghét nằm viện. Chịu nghe khi được tóm lại đúng những gì ông đã trải qua và được giải thích bằng việc cụ thể.",
+  "kieu_nhieu": "Từng khám 3 nơi không khỏi: trả lời gắt 'hỏi rồi, chỗ kia đo rồi', gạt triệu chứng ở chân, giấu chuyện suýt xỉu và gói thuốc khớp; chỉ mở lời khi bác sĩ hỏi cụ thể, không chê, không trách.",
+  "nguoi_nha": "Con gái út, chị Phượng, 36 tuổi, bán trái cây ở chợ. Biết ba nằm bẹp 4 ngày, ba khám ba nơi, biết túi thuốc ở đâu; không biết chuyện suýt xỉu.",
+  "ten_nguoi_nha": "Chị Phượng (con gái)",
+  "ngoai_hinh": {
+   "da": "#d8977a",
+   "toc": "#8f8a86",
+   "kieuToc": "ngan",
+   "ao": "#2f4a6d",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e0ab87",
+    "toc": "#2a1c14",
+    "kieuToc": "bui",
+    "ao": "#8a9a5b",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt, tức ngực từ sau bữa ăn ngoài cổng chợ, khám ba nơi chưa đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: phòng khám không làm được xét nghiệm máu, X-quang, siêu âm; sớm nhất sáng mai mới có kết quả. Còn dùng được: máy điện tim (điều dưỡng Linh làm), máy đo SpO₂, đường huyết mao mạch, que thử nước tiểu."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Phan Văn Lành, 68 tuổi, bảo vệ đêm bãi giữ xe chợ đầu mối, con gái chở đến phòng khám lúc 17 giờ 40 Chủ nhật, trước ca trực; mang theo một túi giấy khám và thuốc. Sinh hiệu: nhiệt độ 37,6 °C, mạch 112 l/p, HA 136/84 mmHg, nhịp thở 24 l/p, SpO₂ 89% khí trời, cân nặng 58 kg, cao 162 cm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Ông Lành về ra bãi xe trực đêm một mình với vài viên thuốc mới. Người nghi thuyên tắc phổi xác suất cao mà chưa được chống đông có thể tắc thêm, tụt huyết áp, ngất hoặc ngừng tim; chỉ riêng mạch ≥ 110 và SpO₂ < 90% đã cho sPESI 2, nhóm có tử vong 30 ngày khoảng 10,9% ở người đã được chẩn đoán và theo dõi (ESC 2019 Bảng 7). Nếu cho thêm thuốc ngủ, lúc khó thở tăng ông có thể không tỉnh đủ để gọi ai (suy luận).",
+    "nhap_vien": "Nằm nội trú tại đây qua đêm: không có kỹ thuật viên nên đến sáng mới có công thức máu, còn CT động mạch phổi và siêu âm tim thì không làm được; không có theo dõi liên tục và không có biện pháp cứu vãn khi huyết động xấu đi (ESC 2019 mục 6.7, I B). Nhiều giờ quý bị mất, đến khi phải chuyển thì ông có thể đã không còn đủ ổn định để đi xe.",
+    "theo_doi": "Cho thở oxy, nằm lại vài giờ để 'xem sao'. SpO₂ có thể lên và ông thấy dễ chịu, nhưng oxy không xử lý cục máu; phòng khám không có gì để xác chẩn hay loại trừ. Đến tối muộn, nếu ông đòi ra trực hoặc xấu đi, việc chuyển viện khó và nguy hiểm hơn lúc còn ổn.",
+    "cap_cuu": "Gọi 115 đưa đi ngay không sai về tốc độ. Điều phải giữ là nơi đến có CT động mạch phổi và hồi sức, được gọi báo trước, kèm giấy chuyển tóm tắt corticoid đang dùng; nếu xe chỉ đưa đến nơi gần nhất không có CT thì ông phải chuyển lần hai và trễ chẩn đoán."
+   },
+   "loi_mo": "Bác sĩ, tôi đi ba chỗ rồi đó, chỗ nào cũng đưa một bọc thuốc mà có hết đâu. Từ bữa ăn tô bún mắm với ốc ngoài cổng chợ tới giờ người cứ rã ra, tức ngực, thở không đã. Bác sĩ coi cho cái gì mạnh mạnh, tối nay tôi còn ra trực.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "136/84",
+    "nhiet": "37,6",
+    "nhip_tho": 24,
+    "spo2": 89,
+    "canh_bao": [
+     "spo2",
+     "mach",
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt rã người, tức ngực, hụt hơi. Đã khám ba nơi không đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "bun_mam",
+     "noi_dung": "Khoảng 15 ngày trước ăn bún mắm và ốc xào ở gánh trước cổng chợ, đêm đó nôn và đi cầu lỏng 2 ngày, không máu. Nay hết hẳn chuyện bụng.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "nam_bep",
+     "noi_dung": "Sau bữa đó nằm bẹp ở phòng trọ 4 ngày liền, xin nghỉ trực, chỉ dậy đi vệ sinh, uống rất ít vì sợ uống vào lại đi cầu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi mấy ngày bị đau bụng sinh hoạt ra sao, có nằm nhiều không, hoặc hỏi về bất động, nằm lâu, đi xa.",
+     "k": 1,
+     "y": "Bất động hơn 3 ngày kèm mất nước"
+    },
+    {
+     "id": "bap_chan",
+     "noi_dung": "Khoảng 9 ngày nay bắp chân trái căng tức, tưởng vọp bẻ do thiếu nước, xoa dầu, bóp chân hoài. Hôm qua chân to hơn, đi cà nhắc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi thẳng về chân, bắp chân, sưng chân, chuột rút. Ông gạt đi 'vọp bẻ chút xíu'.",
+     "k": 1,
+     "y": "Đau, sưng một bắp chân (huyết khối tĩnh mạch sâu)"
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Khoảng 7 ngày nay dắt xe trong bãi vài chiếc là phải đứng thở; trước đó đẩy xe cả đêm không sao. Đi từ cổng vào phòng khám đã mệt.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi khó thở từ khi nào, làm việc gì thì mệt.",
+     "k": 1,
+     "y": "Khó thở gắng sức mới xuất hiện"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Đau nhói bên ngực phải khi hít sâu và ho, từ khoảng 7 ngày nay. Không đau kiểu đè ép, không lan tay hàm, không đau xé ra lưng, không khởi phát đột ngột dữ dội.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau ngực ở đâu, đau thế nào, tăng khi nào.",
+     "k": 1,
+     "y": "Đau kiểu màng phổi"
+    },
+    {
+     "id": "ho_mau",
+     "noi_dung": "Khoảng 6 ngày trước ho khạc một lần đàm lẫn tia máu đỏ. Sau đó chỉ ho khan.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ kể khi hỏi có máu trong đàm, ho ra máu.",
+     "k": 1,
+     "y": "Ho ra máu"
+    },
+    {
+     "id": "suyt_xiu",
+     "noi_dung": "3 đêm trước dậy đi tiểu thì xây xẩm, tối mắt, phải ngồi bệt xuống nền, tim đập thình thịch; không té đập đầu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi có ngất, xỉu, xây xẩm, tim đập nhanh không. Ông giấu vì sợ chủ bãi biết.",
+     "k": 1,
+     "y": "Gần ngất"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Người hâm hấp từ hôm khó thở, không rét run, không đàm vàng xanh.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "noi_kham",
+     "noi_dung": "Nơi 1 (tiệm thuốc, hôm đau bụng): 'trúng thực', cho men tiêu hóa, gói bù nước, thuốc đầy hơi. Nơi 2 (phòng mạch tư, 6 ngày trước): chụp phim phổi, nói viêm phổi, cho amoxicillin–clavulanat 875/125 mg ngày 2 viên trong 5 ngày, thuốc ho và prednisolon 5 mg ngày 4 viên trong 3 ngày. Nơi 3 (phòng khám đa khoa, 3 ngày trước): đo điện tim, nói tim không sao, rối loạn lo âu, mất ngủ; cho rotundin và magie B6.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đã khám ở đâu, được nói bệnh gì, uống thuốc gì. Ông bực, kể cộc lốc; chị Phượng bổ sung.",
+     "k": 1,
+     "y": "Ba lần khám, điều trị thất bại"
+    },
+    {
+     "id": "phim_cu",
+     "noi_dung": "Trong túi có tờ kết quả X-quang 6 ngày trước: 'đám mờ sát màng phổi đáy phổi phải, góc sườn hoành phải hơi tù, bóng tim không to – theo dõi viêm phổi'. Tờ điện tim 3 ngày trước: nhịp xoang 104 lần/phút, không ghi bất thường khác.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có mang phim, giấy khám, điện tim cũ không.",
+     "k": 1,
+     "y": "Phim và điện tim cũ: đám mờ ngoại vi, mạch đã nhanh"
+    },
+    {
+     "id": "thuoc_khop",
+     "noi_dung": "Đau gối, đau lưng nên gần 2 năm nay ngày nào cũng mua gói 'thuốc khớp' ở quầy gần chợ: sáng tối mỗi lần 2 viên nhỏ và 1 viên vàng. Chị Phượng moi trong túi ra mảnh vỉ: dexamethason 0,5 mg (4 viên mỗi ngày) và meloxicam 7,5 mg (2 viên mỗi ngày). Ông không coi đó là thuốc trị bệnh.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có bệnh gì, uống thuốc gì' thì nói 'không bệnh gì'. Chỉ khai khi hỏi thuốc đau nhức, thuốc khớp, thuốc tự mua ngoài tiệm, thuốc gói, hoặc hỏi người nhà về túi thuốc.",
+     "k": 1,
+     "y": "Corticoid tự mua kéo dài kèm NSAID"
+    },
+    {
+     "id": "bo_thuoc",
+     "noi_dung": "Có lần hết thuốc khớp 2 ngày thì người rã rời, đau khắp mình, buồn nôn, không dậy nổi, uống lại là hết.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có khi nào ngưng thuốc khớp không, ngưng thì sao.",
+     "k": 1,
+     "y": "Triệu chứng khi ngưng corticoid (nghi suy thượng thận)"
+    },
+    {
+     "id": "hom_nay_thuoc",
+     "noi_dung": "Hôm nay mới uống cữ sáng thuốc khớp, cữ tối chưa uống. Không uống thuốc loãng máu hay aspirin.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi hôm nay đã uống những gì, có dùng thuốc loãng máu không.",
+     "k": 1,
+     "y": "Liều gần nhất; chưa dùng kháng đông"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Chưa từng loét dạ dày được chẩn đoán, chưa ói ra máu hay đi cầu phân đen, sáng nay phân vàng bình thường. Thỉnh thoảng nóng rát trên rốn. Chưa tai biến, không mổ, không chấn thương đầu, không bệnh gan thận đã biết.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi về chảy máu, loét dạ dày, phân đen, tai biến, phẫu thuật, bệnh gan thận.",
+     "k": 1,
+     "y": "Sàng lọc chống chỉ định kháng đông"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng bị huyết khối, không ung thư, không bệnh tim phổi đã biết; trong nhà không ai bị tắc mạch. Hút thuốc 20 gói-năm, bỏ 10 năm. Uống rượu ít. Không dị ứng thuốc. Không sụt cân, không ho kéo dài trước đợt này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, yếu tố nguy cơ, dị ứng"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Ba đêm nay cứ nằm xuống là bồn chồn, hụt hơi, tim đập, sợ ngủ rồi đi luôn. Ban ngày cũng không ngủ được; thật ra mất ngủ lai rai từ lâu, từ hồi uống thuốc khớp.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ngủ thế nào, vì sao không ngủ được.",
+     "k": 1,
+     "y": "Mất ngủ thứ phát: khó thở, lo sợ, corticoid"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "(Nói nhỏ) Cái ông muốn là thuốc ngủ loại mạnh: ban ngày phải ngủ được để tối còn gác, chủ bãi bắt gặp gật gù hai lần rồi, lần nữa là mất việc. Tiệm thuốc không chịu bán.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi bác mong điều gì nhất hôm nay, cần gì thêm, hoặc lo gì về công việc.",
+     "k": 1,
+     "y": "Lý do thật: muốn được cho thuốc ngủ để giữ việc"
+    },
+    {
+     "id": "viec",
+     "noi_dung": "(Con gái kể) Ba ở trọ một mình gần chợ, đi xe máy đi làm; ba mà nghỉ là chủ kiếm người khác. Em ở cách 3 cây số, bán trái cây. Ba có thẻ BHYT.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ở với ai, ai chăm, đi lại bằng gì, công việc, bảo hiểm.",
+     "k": 1,
+     "y": "Sống một mình, rào cản chuyển viện"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, lo lắng, thở nhanh, nói câu ngắn. Mặt tròn đỏ, ụ mỡ sau gáy, bụng to mà tay chân gầy, da mỏng, nhiều mảng bầm ở cẳng tay, rạn tím hai bên bụng (dạng Cushing). Môi hơi tái. Không phù mặt, không hạch.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p, SpO₂ 89%. Hai phổi di động đều, gõ trong, rung thanh đều; nghe tiếng cọ màng phổi vùng đáy bên phải, nơi khác rì rào phế nang bình thường, không ran, không hội chứng đông đặc.",
+     "k": 1,
+     "hien": "Nhịp thở 24 l/p. Hai phổi di động đều, gõ trong, rung thanh đều; hít sâu thì ông nhăn mặt, ôm bên ngực phải.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (bên)",
+       "id": "AT-PHOI-CO-MP-01",
+       "chu": "Tiếng cọ màng phổi đáy phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 112 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Bắp chân trái to hơn phải 3 cm (36 và 33 cm, đo dưới lồi củ chày 10 cm), ấm hơn, ấn đau dọc tĩnh mạch sâu, phù ấn lõm nhẹ cổ chân trái. Chân phải bình thường.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, bẹn, mu chân hai bên đều và rõ.",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 136/84, tay trái 134/82 mmHg: không chênh đáng kể.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ nổi nhẹ khi nằm đầu cao 45°. Tuyến giáp không to.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng to do mỡ, mềm, ấn tức nhẹ thượng vị, không phản ứng, gan lách không sờ thấy.",
+     "k": 0
+    },
+    "truc_trang": {
+     "a": "Phân vàng nâu dính găng, không đen, không máu.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo, gấp duỗi đau nhẹ, không sưng nóng đỏ.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo lắng, cáu vì đi nhiều nơi, mất ngủ; không hoang tưởng, không ý nghĩ tự sát.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Điều dưỡng Linh chưa cho đi: SpO₂ lúc nghỉ đã 89%, nghi bệnh tim phổi cấp, vừa gần ngất. Nên để người bệnh nằm nghỉ, không làm nghiệm pháp gắng sức (suy luận lâm sàng).",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp nhanh xoang 112 l/p, block nhánh phải không hoàn toàn, sóng T đảo ở V1–V4. Không ST chênh lên.",
+     "ab": 1,
+     "n": "Dấu hiệu quá tải thất phải: T đảo V1–V4, block nhánh phải (ESC 2019 mục 4.1). Mới so với tờ điện tim 3 ngày trước. Dễ đọc nhầm thành thiếu máu vùng trước vách."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "11,8 mmol/L",
+     "bang": {
+      "glu": 11.8
+     },
+     "ghi_chu_mau": "Mao mạch, ăn cách 3 giờ.",
+     "n": "Tăng đường huyết ở người dùng dexamethason; báo tuyến trên theo dõi. Chưa đủ chẩn đoán đái tháo đường."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose 2+, protein vết, hồng cầu, bạch cầu, nitrit âm tính.",
+     "n": "Không đổi xử trí tối nay."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Đám mờ hình chêm sát màng phổi đáy phải, góc sườn hoành phải tù nhẹ, bóng tim không to.",
+     "ab": 1,
+     "n": "Phim cũ đã có đám mờ này. Đám mờ ngoại vi có thể là viêm phổi hoặc nhồi máu phổi; X-quang không loại trừ được thuyên tắc phổi, không chờ chụp lại."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "D-dimer 4.800 µg/L FEU",
+     "n": "Không nên: xác suất lâm sàng cao thì D-dimer bình thường cũng không loại trừ được (ESC 2019 mục 4.11, III); đi thẳng tới hình ảnh."
+    },
+    "trop": {
+     "v": "u",
+     "r": "Troponin T hs 58 ng/L",
+     "n": "Dùng để phân tầng thuyên tắc phổi và xét hội chứng vành cấp ở tuyến trên; không chờ kết quả mới chuyển."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 13,1 G/L · Hb 138 g/L · TC 232 G/L",
+     "bang": {
+      "wbc": 13.1,
+      "hgb": 138,
+      "plt": 232
+     },
+     "n": "Cần trước hoặc ngay sau liều kháng đông (nền Hb, tiểu cầu) – làm ở bệnh viện; bạch cầu tăng có thể do dexamethason."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 6,8 mmol/L · Creatinin 92 µmol/L",
+     "bang": {
+      "ure": 6.8,
+      "creat": 92
+     },
+     "n": "CrCl Cockcroft–Gault khoảng 56 mL/ph (68 tuổi, 58 kg): dùng để chọn liều kháng đông ở tuyến trên (suy luận từ công thức)."
+    },
+    "ct_nguc": {
+     "v": "e",
+     "r": "CT động mạch phổi: huyết khối động mạch thùy dưới phải và phân thùy dưới trái, nhồi máu nhỏ đáy phải, RV/LV 1,1.",
+     "ab": 1,
+     "n": "Xét nghiệm quyết định (AHA/ACC 2026 mục 3.1.2; ESC 2019 mục 4.11) – chỉ có ở tuyến trên, lý do chuyển."
+    },
+    "echo": {
+     "v": "u",
+     "r": "Thất phải giãn nhẹ, không thấy huyết khối trong buồng tim.",
+     "n": "Không dùng để xác định hay loại trừ thuyên tắc phổi (AHA/ACC 2026 mục 3.1.2); giúp phân tầng.",
+     "thay_the": "ecg"
+    },
+    "doppler_tm_chi": {
+     "v": "u",
+     "r": "Huyết khối tĩnh mạch khoeo trái, ấn không xẹp.",
+     "ab": 1,
+     "n": "Huyết khối đoạn gần ở người nghi thuyên tắc phổi đủ để chấp nhận chẩn đoán (ESC 2019 mục 4.11); ở đây không có siêu âm, khám chân thay một phần."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Không làm được lúc này.",
+     "n": "Đang dùng dexamethason nên không xét nghiệm trục thượng thận lúc này (ESE/ES 2024, khuyến cáo 2.4); không trì hoãn liều stress."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thuyên tắc phổi cấp, xác suất lâm sàng cao (Wells 10, Geneva 15), giảm oxy máu, huyết động còn ổn; nghi huyết khối tĩnh mạch sâu chân trái; trên nền dùng corticoid tự mua kéo dài (Cushing do thuốc, nghi suy thượng thận do glucocorticoid) kèm NSAID",
+     "ok": 1,
+     "n": "Wells: dấu huyết khối tĩnh mạch sâu 3 + thuyên tắc phổi khả dĩ nhất 3 + mạch > 100 1,5 + bất động ≥ 3 ngày 1,5 + ho máu 1 (AHA/ACC 2026 Bảng 3). Geneva: > 65 tuổi 1, đau chân một bên 3, ho máu 2, mạch ≥ 95 5, ấn đau và phù một bên 4 (ESC 2019 Bảng 5)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng (chẩn đoán của nơi 2)",
+     "n": "Đã uống đủ kháng sinh 5 ngày không đỡ, không đàm mủ, không rét run, không đông đặc khi khám; không giải thích được bắp chân và gần ngất. Thuyên tắc phổi nằm trong chẩn đoán phân biệt của viêm phổi (QĐ 2147/2026 mục 3.4.2)."
+    },
+    {
+     "t": "Nhồi máu cơ tim / hội chứng vành cấp",
+     "n": "Đau tăng khi hít, không đè ép; T đảo V1–V4 đi cùng block nhánh phải và giảm oxy máu hợp với quá tải thất phải hơn. Chưa loại trừ hẳn khi chưa có troponin; tuyến trên làm (ESC 2023 ACS: điện tim trong 10 phút và đặt vào bối cảnh lâm sàng)."
+    },
+    {
+     "t": "Bóc tách động mạch chủ",
+     "n": "Không khởi phát đột ngột, không đau xé, không mất mạch, huyết áp hai tay không chênh, không dấu thần kinh, không bệnh mô liên kết: ADD-RS 0 (Rogers 2011)."
+    },
+    {
+     "t": "Rối loạn tiêu hóa / ngộ độc thức ăn sau bún mắm",
+     "n": "Đã hết từ hơn 10 ngày; bữa ăn chỉ là mốc khiến ông nằm bẹp và mất nước."
+    },
+    {
+     "t": "Rối loạn lo âu, mất ngủ (chẩn đoán của nơi 3)",
+     "n": "Lo âu không giải thích được SpO₂ 89%, sưng một chân, ho máu. Chỉ nghĩ tới sau khi loại trừ bệnh thực thể."
+    },
+    {
+     "t": "Suy tim cấp",
+     "n": "Không ran ẩm, không T3, không phù hai chân."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến ngay bằng xe cứu thương có nhân viên y tế đến bệnh viện có CT động mạch phổi và hồi sức, gọi báo trước",
+     "v": "c",
+     "n": "Xác suất cao phải chụp hình (AHA/ACC 2026 mục 3.1.2 khuyến cáo 1); phòng khám không có CT, siêu âm, xét nghiệm, không cứu vãn được (ESC 2019 mục 6.7). Người bệnh không ổn định phải được ổn định trước khi chuyển (AHA/ACC 2026 mục 4.1.3 khuyến cáo 2); ông lúc này còn ổn để đi."
+    },
+    {
+     "t": "Nằm nghỉ đầu cao, không đi lại; thở oxy gọng mũi; theo dõi mạch, huyết áp, SpO₂ liên tục lúc chờ và trên xe",
+     "v": "c",
+     "n": "Oxy khi SaO₂ < 90% (ESC 2019 mục 6.1.1). HA tâm thu < 90 mmHg kéo dài là huyết động không ổn định (ESC 2019 Bảng 4): hồi sức, báo tuyến trên."
+    },
+    {
+     "t": "Rà chống chỉ định và nguy cơ chảy máu trước khi dùng bất kỳ thuốc chống đông nào, ghi vào giấy chuyển",
+     "v": "c",
+     "n": "Không dùng khi đang xuất huyết, xuất huyết não, suy gan nặng, rối loạn đông máu, giảm tiểu cầu do heparin; thận trọng khi CrCl ≤ 30, tiểu cầu < 100.000, HA > 180/110 (QĐ 3908/2023 Bảng 3). Ông: cao tuổi, đang dùng NSAID – yếu tố nguy cơ chảy máu (ESC 2019 mục 8.2)."
+    },
+    {
+     "t": "Cho liều chống đông đầu trước khi chuyển: enoxaparin 1 mg/kg tiêm dưới da (khoảng 60 mg), hoặc rivaroxaban 15 mg uống cùng bữa ăn",
+     "v": "a",
+     "n": "ESC 2019 mục 6.7 (I C): khởi trị ngay khi xác suất trung bình hoặc cao; AHA/ACC 2026 mục 4.2.1 khuyến cáo 4 (2a): có thể có lợi khi chờ hình ảnh và nguy cơ chảy máu thấp – ông không hẳn thấp. Chỉ cho khi cơ sở có thuốc và đã rà chảy máu."
+    },
+    {
+     "t": "Chuyển ngay không cho thuốc chống đông tại chỗ, để bệnh viện quyết định sau khi có công thức máu, creatinin và CT; ghi rõ 'chưa dùng kháng đông'",
+     "v": "a",
+     "n": "Chấp nhận được khi thời gian chuyển ngắn: chưa có Hb, tiểu cầu, creatinin, người bệnh đang dùng NSAID và corticoid. ESC 2019 vẫn khuyên cho sớm; hai cách đều được tính."
+    },
+    {
+     "t": "Coi là người có suy thượng thận do corticoid: không ngưng dexamethason đột ngột, tiêm hydrocortison 100 mg bắp hoặc tĩnh mạch trước chuyển và báo tuyến trên",
+     "v": "c",
+     "n": "Có dạng Cushing thì coi như có suy thượng thận do glucocorticoid (ESE/ES 2024, khuyến cáo 2.10); gặp stress phải có liều bù, đường tiêm khi stress vừa–nặng (3.1, 3.1B). Cơ sở không có hydrocortison thì cho uống cữ dexamethason tối nay và ghi vào giấy (suy luận)."
+    },
+    {
+     "t": "Ngừng meloxicam trong gói thuốc khớp; giảm đau khớp bằng paracetamol không quá 3 g/ngày",
+     "v": "c",
+     "n": "NSAID làm tăng chảy máu khi dùng kháng đông (ESC 2019 mục 8.2). Nhóm nguy cơ tiêu hóa cao: tránh NSAID, paracetamol < 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Không kê thuốc ngủ, thuốc an thần tối nay; giải thích mất ngủ là do đang thiếu oxy, lo sợ và corticoid, phải trị gốc",
+     "v": "c",
+     "n": "Thuốc an thần che dấu hiệu xấu đi trên người đang giảm oxy (suy luận). Benzodiazepin, thuốc nhóm Z nên tránh ở người ≥ 65 tuổi (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Nói rõ với ông và chị Phượng mối nguy, vì sao phải đi ngay; thu xếp người báo chủ bãi và viết giấy xác nhận đi cấp cứu",
+     "v": "c",
+     "n": "Gỡ đúng rào cản: sợ mất việc, mất lòng tin sau ba nơi. Không chê đồng nghiệp: mỗi nơi chỉ thấy một mảnh."
+    },
+    {
+     "t": "Bàn giao đầy đủ bằng lời và giấy chuyển: diễn tiến, Wells, sinh hiệu, điện tim, phim cũ, thuốc khớp (dexamethason, meloxicam), prednisolon, kháng sinh, thuốc đã cho kèm giờ",
+     "v": "c",
+     "n": "Tuyến trên không tự biết gói thuốc chợ; thiếu thông tin này dễ ngưng corticoid đột ngột và bỏ sót nguy cơ chảy máu."
+    },
+    {
+     "t": "Uống omeprazol 20 mg bảo vệ dạ dày",
+     "v": "a",
+     "n": "Nguy cơ tiêu hóa cao (> 60 tuổi, NSAID, corticoid, sắp dùng kháng đông); PPI dự phòng biến chứng do NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3). Có thể để tuyến trên cho."
+    },
+    {
+     "t": "Chẩn đoán viêm phổi chưa đáp ứng, đổi kháng sinh mạnh hơn và hẹn tái khám",
+     "v": "w",
+     "n": "Bỏ qua giảm oxy máu, sưng một chân, ho máu; thuyên tắc phổi tiếp tục không được điều trị."
+    },
+    {
+     "t": "Đọc T đảo V1–V4 là thiếu máu cơ tim, cho aspirin và clopidogrel rồi chuyển",
+     "v": "w",
+     "n": "Không điều trị thuyên tắc phổi, lại thêm chảy máu trên nền NSAID, corticoid và kháng đông sắp dùng (ESC 2019 mục 8.2: thuốc kháng tiểu cầu là yếu tố nguy cơ)."
+    },
+    {
+     "t": "Kê thuốc ngủ hoặc thuốc lo âu, cho về theo dõi, hẹn khám tâm thần",
+     "v": "w",
+     "n": "Chiều theo yêu cầu, bỏ sót bệnh đe dọa tính mạng."
+    },
+    {
+     "t": "Để ông tự đi xe máy hoặc sáng mai mới lên bệnh viện",
+     "v": "h",
+     "n": "Nguy cơ ngất, mất bù trên đường hoặc trong đêm."
+    },
+    {
+     "t": "Dặn ngưng ngay gói thuốc khớp mà không thay bằng glucocorticoid",
+     "v": "h",
+     "n": "Nguy cơ suy thượng thận cấp: ngưng đột ngột sau đợt corticoid kéo dài (QĐ 3879/2014, Suy thượng thận cấp mục III)."
+    },
+    {
+     "t": "Tiêm thuốc tiêu sợi huyết tại phòng khám",
+     "v": "h",
+     "n": "Huyết áp ổn: không tiêu sợi huyết thường quy (ESC 2019 mục 6.7, III B), lại chưa có chẩn đoán hình ảnh."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi thuyên tắc phổi cấp, xác suất lâm sàng cao (Wells 10, Geneva 15)",
+     "Giảm oxy máu (SpO₂ 89%), huyết động còn ổn, có gần ngất; sPESI 2",
+     "Nghi huyết khối tĩnh mạch sâu chân trái",
+     "Yếu tố thuận lợi: nằm bẹp 4 ngày và mất nước sau viêm dạ dày ruột, corticoid, tuổi",
+     "Dùng dexamethason tự mua kéo dài: Cushing do thuốc, nghi suy thượng thận do glucocorticoid",
+     "Đang dùng meloxicam: tăng nguy cơ chảy máu"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: khó thở, đau ngực (tính chất), ho máu, ngất → chân → nằm lâu, huyết khối cũ, ung thư, mổ → đã khám đâu, phim và điện tim cũ → thuốc, kể cả 'thuốc gói' → chảy máu (chuẩn bị kháng đông) → ngủ và điều ông muốn. Khám: tri giác, phổi, tim, hai bắp chân (đo chu vi), huyết áp hai tay, mạch, dấu Cushing. Cận lâm sàng có tại chỗ: điện tim, đường mao mạch.",
+     "Người đã qua ba nơi thì câu hỏi là 'chẩn đoán cũ có giải thích hết không'. Viêm phổi và lo âu không giải thích được SpO₂ 89%, bắp chân to, ho máu, gần ngất; đám mờ sát màng phổi trên phim cũ hợp với nhồi máu phổi (suy luận).",
+     "Bẫy: bữa bún mắm kéo suy nghĩ về tiêu hóa; thật ra đó là mốc bắt đầu 4 ngày nằm bẹp. Yếu tố yếu: nằm > 3 ngày, tuổi; nhiễm khuẩn là tác nhân khởi phát thường gặp (ESC 2019 mục 3.2, Bảng 3). Người đang dùng glucocorticoid toàn thân có nguy cơ huyết khối tĩnh mạch cao hơn (IRR 2,31; Johannesdottir 2013).",
+     "PERC không dùng được (≥ 50 tuổi, mạch ≥ 100, SpO₂ < 95%). YEARS có tiêu chuẩn, nhưng xác suất cao thì không làm D-dimer để loại trừ. PESI = 68 + nam 10 + mạch ≥ 110 20 + SpO₂ < 90% 20 = 118, lớp IV; sPESI 2 (ESC 2019 Bảng 7). Thang nặng chỉ dùng khi đã nghĩ tới bệnh, không thay việc chụp.",
+     "T đảo V1–V4 kèm block nhánh phải là dấu quá tải thất phải (ESC 2019 mục 4.1); điện tim bình thường cũng không loại được thuyên tắc phổi.",
+     "Corticoid là chẩn đoán thứ hai phải nói ra: liều 2 mg dexamethason/ngày cao hơn nhiều mức sinh lý (0,25–0,5 mg) và đã hơn 3–4 tuần (ESE/ES 2024, định nghĩa và Bảng 1). Bỏ sót thì tuyến trên có thể làm ông mất nguồn corticoid ngay lúc đang stress nặng."
+    ],
+    "phan_tich_xu_tri": [
+     "Tiêu chí chuyển: xác suất cao cần CT động mạch phổi (AHA/ACC 2026 mục 3.1.2); SpO₂ 89%, mạch 112, gần ngất, sPESI 2; cơ sở không kỹ thuật viên, không theo dõi liên tục. Không chờ kết quả gì tại phòng khám mới chuyển.",
+     "Trước chuyển: nằm, oxy, theo dõi; đường truyền, không truyền dịch nhanh vì thất phải dễ quá tải (ESC 2019 Bảng 9, viết cho nguy cơ cao: nếu cần bù chỉ ≤ 500 mL/15–30 phút); hydrocortison; rà chảy máu; kháng đông.",
+     "Kháng đông trước chuyển: ESC 2019 khuyên khởi trị ngay (I C), ưu tiên heparin trọng lượng phân tử thấp nếu dùng đường tiêm (I A); AHA/ACC 2026 (2a) gắn thêm điều kiện nguy cơ chảy máu thấp. Ông 68 tuổi đang dùng NSAID và corticoid, chưa có Hb, creatinin: cho một liều sau khi rà, hoặc để bệnh viện cho ngay khi tới, đều chấp nhận; điều không được là quên ghi đã cho hay chưa. Không dùng rivaroxaban, apixaban nếu nghi huyết động xấu hoặc sắp cần tiêu sợi huyết (suy luận).",
+     "An toàn vận chuyển: xe cứu thương, người đi cùng biết hồi sức, nằm suốt đường, không tự đi vệ sinh; giấy chuyển tuyến kèm thẻ BHYT; gọi trước cho khoa cấp cứu (SBAR).",
+     "Thuốc ngủ: trả lời thật 'chưa được, vì bác đang thiếu oxy; ngủ li bì lúc này thì xấu đi không ai biết'. Hứa việc làm được: tìm ra bệnh, rồi trị giấc ngủ đàng hoàng, đầu tiên bằng liệu pháp hành vi (European Insomnia Guideline 2023). QĐ 361/2014 có nêu benzodiazepin cho mất ngủ khi dùng glucocorticoid, nhưng đó là chế độ bổ sung chung; ở người ≥ 65 tuổi AGS Beers 2023 khuyên tránh, và đêm nay còn giảm oxy máu."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "Gọng mũi",
+      "lieu": "Chỉnh theo SpO₂ (lưu lượng: không có trong tài liệu đã tải)",
+      "duong": "Hít",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Đến khi bàn giao",
+      "ghi_chu": "ESC 2019 mục 6.1.1: oxy khi SaO₂ < 90%."
+     },
+     {
+      "thuoc": "Hydrocortison (liều bù stress)",
+      "ham_luong": "Lọ 100 mg",
+      "lieu": "100 mg",
+      "duong": "Tiêm bắp hoặc tĩnh mạch",
+      "thoi_diem": "Một liều trước chuyển",
+      "so_ngay": "Tuyến trên chỉnh tiếp",
+      "ghi_chu": "ESE/ES 2024, khuyến cáo 3.1, 3.1B, Bảng 8; liều 100 mg cũng ghi trong QĐ 3879/2014 (Suy thượng thận cấp mục IV)."
+     },
+     {
+      "thuoc": "Enoxaparin (tùy chọn, mục a)",
+      "ham_luong": "Bơm tiêm 60 mg",
+      "lieu": "1 mg/kg (58 kg → khoảng 60 mg)",
+      "duong": "Tiêm dưới da",
+      "thoi_diem": "Một liều trước chuyển sau khi rà chảy máu; ghi giờ",
+      "so_ngay": "Bệnh viện tiếp tục",
+      "ghi_chu": "1 mg/kg × 2 lần/ngày: AHA/ACC 2026 mục 4.2.1 (đoạn bàn béo phì); QĐ 3908/2023 (bối cảnh COVID-19); bảng liều riêng cho thuyên tắc phổi không có trong bản chữ. CrCl < 30 phải chỉnh. Chống chỉ định: QĐ 3908/2023 Bảng 3."
+     },
+     {
+      "thuoc": "Rivaroxaban (thay enoxaparin nếu không có)",
+      "ham_luong": "Viên 15 mg",
+      "lieu": "15 mg",
+      "duong": "Uống, cùng bữa ăn",
+      "thoi_diem": "Một liều trước chuyển; không dùng cả hai thuốc",
+      "so_ngay": "Bệnh viện tiếp tục 15 mg × 2 lần/ngày × 21 ngày",
+      "ghi_chu": "AHA/ACC 2026 mục 5.2, 5.2.1 (phải uống cùng bữa ăn). Dexamethason cảm ứng CYP3A4 yếu, có thể giảm nồng độ rivaroxaban: Smythe 2022 khuyên tránh phối hợp ở người COVID tăng đông; Terrier 2025 (mô hình, 6 mg) thấy giảm khoảng 20% và cho là vẫn dùng được khi nguy cơ huyết khối thấp. Ông đang có huyết khối: tuyến trên đổi sang hydrocortison."
+     },
+     {
+      "thuoc": "Omeprazol (mục a)",
+      "ham_luong": "Viên 20 mg",
+      "lieu": "20 mg",
+      "duong": "Uống",
+      "thoi_diem": "Một liều tối nay hoặc để tuyến trên",
+      "so_ngay": "Suốt thời gian còn corticoid và kháng đông (suy luận)",
+      "ghi_chu": "QĐ 361/2014, Phụ lục NSAID mục 3.3."
+     },
+     {
+      "thuoc": "Paracetamol (thay meloxicam)",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg khi đau, tổng < 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau khớp",
+      "so_ngay": "Theo triệu chứng",
+      "ghi_chu": "QĐ 361/2014, Phụ lục NSAID mục 3.3 (nhóm nguy cơ cao)."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay bằng xe cứu thương, nằm yên, không tự ngồi dậy đi lại.",
+     "Đang đi mà đau ngực tăng, khó thở tăng, xỉu: báo nhân viên đi cùng ngay.",
+     "Mang theo gói thuốc khớp, mảnh vỉ, phim và điện tim cũ; nói với bác sĩ nào cũng phải biết bác dùng corticoid gần 2 năm.",
+     "Không tự ngưng đột ngột thuốc có corticoid.",
+     "Chị Phượng báo chủ bãi, giữ giấy xác nhận đi cấp cứu; chuyện mất ngủ sẽ giải quyết sau khi phổi ổn."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · tái khám ngày 17",
+   "tiep_don": "Ông Lành tái khám vì 'không đỡ', ngày 17 kể từ lần đầu, con gái chở đến lúc 18 giờ thứ Tư. Lượt trước ông được chuyển bệnh viện tỉnh: CT động mạch phổi xác nhận thuyên tắc phổi hai bên, huyết khối tĩnh mạch khoeo trái. Ra viện ngày thứ 5 với rivaroxaban 15 mg × 2 lần/ngày đến hết ngày 21, omeprazol, hydrocortison 10 mg sáng và 5 mg chiều thay thuốc khớp, hẹn khoa Nội tiết, dặn không dùng NSAID. Sinh hiệu: nhiệt độ 36,8 °C, mạch 114 l/p, HA 102/64 mmHg, nhịp thở 20 l/p, SpO₂ 96% khí trời, cân nặng 57 kg.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Cho về với lời 'cục máu cần thời gian tan' và thuốc ngủ: mạch 114 và huyết áp 102/64 ở người vốn 136/84 không phải diễn tiến bình thường. Đang dùng kháng đông liều cao, nếu có mất máu chưa được tìm ra thì ông tiếp tục mất máu trong đêm, có thể tụt huyết áp, ngất, tổn thương tim; thuốc ngủ làm con gái và chính ông nhận ra muộn (suy luận).",
+    "theo_doi": "Nằm theo dõi ở phòng khám, đợi sáng mai lấy máu: phòng khám không có Hb, không truyền máu, không nội soi. Huyết động không ổn cần hồi sức ngay và nội soi trong 24 giờ sau hồi sức (ESGE 2026); chờ đợi làm mất khoảng thời gian đó.",
+    "nhap_vien": "Nhập nội trú tại đây cũng không có khối hồng cầu, thuốc hóa giải hay nội soi. Đến khi Hb sáng mai thấp thì phải chuyển trong tình trạng xấu hơn, trên người vừa bị thuyên tắc phổi và phụ thuộc corticoid.",
+    "chuyen_tuyen": "Nếu chỉ viết giấy chuyển khám chuyên khoa để ông tự đi ngày mai, ông có thể ngất trên xe máy hoặc trong đêm. Chuyển lúc này phải là cấp cứu: gọi xe, nằm, truyền dịch, bù hydrocortison, bác sĩ nhận được báo trước."
+   },
+   "loi_mo": "Bác sĩ ơi, không đỡ gì hết. Về được mấy bữa đầu còn đỡ, ba bữa nay lại mệt, đi vài bước là hụt hơi y như cũ. Chắc cục máu chưa chịu tan. Thuốc bên đó tôi uống đủ. Cho tôi ít thuốc ngủ, đêm nằm tim cứ đập.",
+   "sinh_hieu": {
+    "mach": 114,
+    "ha": "102/64",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": [
+     "mach",
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, hụt hơi trở lại 3 ngày nay, không ngủ được, tim đập.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Rivaroxaban uống đủ sáng tối cùng bữa cơm, không quên cữ nào; sáng nay uống lúc 7 giờ, cữ tối chưa uống. Không uống thêm thuốc loãng máu nào.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi uống thuốc loãng máu thế nào, cữ gần nhất lúc nào.",
+     "k": 1,
+     "y": "Tuân thủ đủ; giờ liều cuối"
+    },
+    {
+     "id": "chong_mat",
+     "noi_dung": "Đứng dậy là tối mắt, chóng mặt; sáng nay đứng lên từ giường suýt té, chưa ngất.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chóng mặt, choáng khi đứng, xỉu.",
+     "k": 1,
+     "y": "Triệu chứng giảm thể tích"
+    },
+    {
+     "id": "phan_den",
+     "noi_dung": "Ba ngày nay đi cầu phân đen như hắc ín, dính, tanh khắm, ngày 2 lần. Ông nghĩ do tô bún bò có nhiều tiết luộc ngoài cổng chợ nên không kể.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi thẳng màu phân, đi cầu phân đen, ói ra máu, hoặc hỏi có chảy máu đâu không. Hỏi 'có chảy máu không' lần đầu thì đáp 'không thấy máu'.",
+     "k": 1,
+     "y": "Phân đen (xuất huyết tiêu hóa trên)"
+    },
+    {
+     "id": "tiet",
+     "noi_dung": "Gần đây hay ăn bún bò, tiết luộc ở gánh trước chợ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "thuoc_cho",
+     "noi_dung": "Đổi thuốc khớp xong thì gối đau lại, 8 ngày nay mua 'thuốc khớp gia truyền' ở sạp chợ, ngày 2 gói, đỡ đau lắm. Chị Phượng mở gói: có viên cắt vỉ còn chữ 'Diclofenac 50 mg' và mấy viên trắng không tên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi đau khớp dạo này uống gì, có mua thêm thuốc ngoài không; ông chối lần đầu vì sợ bị la, hỏi người nhà hoặc hỏi nhẹ nhàng thì nhận.",
+     "k": 1,
+     "y": "Lại dùng NSAID (và thuốc không rõ) khi đang kháng đông"
+    },
+    {
+     "id": "ppi",
+     "noi_dung": "Thuốc dạ dày được phát hết từ 5 ngày trước, thấy không đau bụng nên không mua thêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngưng PPI"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Mấy hôm nay nóng rát âm ỉ trên rốn, buồn nôn, ăn kém; không ói ra máu hay ói nước nâu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng tiêu hóa trên"
+    },
+    {
+     "id": "hydro",
+     "noi_dung": "Hydrocortison uống theo đơn, riêng cữ chiều nay chưa uống vì buồn nôn.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi thuốc nội tiết, hydrocortison, cữ gần nhất.",
+     "k": 1,
+     "y": "Sót liều corticoid thay thế"
+    },
+    {
+     "id": "phoi_on",
+     "noi_dung": "Không đau nhói ngực mới, không ho máu, bắp chân trái đã xẹp nhiều, hết đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý thuyên tắc tái phát"
+    },
+    {
+     "id": "ngu_2",
+     "noi_dung": "(Chị Phượng) Đêm ba cứ ngồi dậy than tim đập. Ba xin thuốc ngủ vì tuần sau muốn đi trực lại, sợ chủ kiếm người khác.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi về giấc ngủ, công việc, điều ông mong hôm nay.",
+     "k": 1,
+     "y": "Lý do thật lặp lại: muốn thuốc ngủ để đi làm lại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt lả, da và kết mạc nhợt rõ, vã mồ hôi nhẹ, bàn tay mát, mao mạch đầy lại 3 giây. Dạng Cushing như cũ.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm: 104/66 mmHg, mạch 110. Đứng 1 phút: 84/54 mmHg, mạch 134, choáng phải đỡ ngồi xuống.",
+     "k": 1
+    },
+    "truc_trang": {
+     "a": "Phân đen sệt, dính găng, mùi khắm. Không sờ thấy u, không máu đỏ.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Mềm, ấn đau nhẹ thượng vị, không phản ứng thành bụng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p. Hai phổi trong, không ran, không còn tiếng cọ.",
+     "k": 0,
+     "hien": "Nhịp thở 20 l/p. Hai phổi di động đều, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường."
+      },
+      {
+       "vi_tri": "Đáy phổi trái",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 114 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 114 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Bắp chân trái còn to hơn phải 1 cm, mềm, không đau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không dấu khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp nhanh xoang 114 l/p. T đảo V1–V3 đã nông hơn lần trước, hết block nhánh phải. Không ST chênh.",
+     "n": "Thất phải đang đỡ: tim nhanh lần này khó giải thích bằng tắc mạch nặng thêm (suy luận)."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "7,4 mmol/L",
+     "bang": {
+      "glu": 7.4
+     },
+     "n": "Loại hạ đường huyết – dấu có thể gặp trong suy thượng thận (QĐ 3879/2014)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 82 g/L (ra viện 134) · BC 11,8 G/L · TC 268 G/L",
+     "bang": {
+      "hgb": 82,
+      "plt": 268,
+      "wbc": 11.8
+     },
+     "ab": 1,
+     "n": "Ở tuyến trên. Không chờ Hb mới chuyển; Hb đầu giờ còn đánh giá thấp lượng máu mất."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 16,4 mmol/L · Creatinin 108 µmol/L",
+     "bang": {
+      "ure": 16.4,
+      "creat": 108
+     },
+     "ab": 1,
+     "n": "Ure tăng là một thành phần của thang Glasgow–Blatchford (ACG 2021 Bảng 2)."
+    },
+    "noi_soi": {
+     "v": "e",
+     "r": "Loét hang vị 12 mm, đáy có mạch máu lộ (Forrest IIa); đã kẹp clip cầm máu.",
+     "ab": 1,
+     "n": "Nội soi trong 24 giờ sau hồi sức (ESGE 2026); không trì hoãn vì đang dùng thuốc chống đông (ICG 2019 A6). Chỉ có ở tuyến trên."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Xuất huyết tiêu hóa trên có rối loạn huyết động (nghi loét do diclofenac và corticoid) ở người đang dùng rivaroxaban liều khởi đầu; thuyên tắc phổi đang đáp ứng điều trị; suy thượng thận do glucocorticoid đang thay thế, cần liều stress",
+     "ok": 1,
+     "n": "Phân đen, mạch 114, tụt HA tư thế, da nhợt. Điểm Glasgow–Blatchford chỉ phần lâm sàng đã ≥ 3 (HA tâm thu 100–109: 1, mạch ≥ 100: 1, phân đen: 1), vượt ngưỡng 0–1 được theo dõi ngoại trú (ACG 2021)."
+    },
+    {
+     "t": "Thuyên tắc phổi tái phát hoặc thất bại điều trị",
+     "n": "Uống đủ, SpO₂ từ 89% lên 96%, không đau ngực mới, điện tim đỡ, chân xẹp. Mệt và hụt hơi lần này do thiếu máu."
+    },
+    {
+     "t": "Suy thượng thận cấp đơn thuần",
+     "n": "Có thể góp phần (sót liều, buồn nôn, HA thấp) nên bù hydrocortison ngay, nhưng phân đen và da nhợt chỉ ra mất máu."
+    },
+    {
+     "t": "Nhồi máu cơ tim (do thiếu máu)",
+     "n": "Không đau ngực, không ST chênh; tuyến trên kiểm troponin."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt, phổi trong."
+    },
+    {
+     "t": "Bóc tách động mạch chủ",
+     "n": "Không đau đột ngột, mạch đều hai bên; giảm huyết áp có lời giải thích khác."
+    },
+    {
+     "t": "Phân đen giả do ăn tiết hoặc thuốc",
+     "n": "Không giải thích được mạch nhanh, tụt huyết áp tư thế, da nhợt."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Gọi 115 chuyển cấp cứu ngay đến bệnh viện có nội soi cấp cứu, truyền máu và hồi sức; gọi báo trước",
+     "v": "c",
+     "n": "Huyết động không ổn định là xuất huyết nặng (QĐ 3908/2023 Bảng 34). Nội soi trong 24 giờ sau hồi sức (ESGE 2026)."
+    },
+    {
+     "t": "Ngưng rivaroxaban: không uống cữ tối, ghi giờ uống cữ cuối vào giấy chuyển",
+     "v": "c",
+     "n": "Xuất huyết nặng: ngưng kháng đông, xác định giờ liều cuối (QĐ 3908/2023 Bảng 34); tạm ngưng DOAC và không trì hoãn nội soi (ESGE 2026)."
+    },
+    {
+     "t": "Nằm đầu bằng, lập đường truyền tĩnh mạch kim lớn, NaCl 0,9% từng đợt đến 500 mL trong 15–30 phút, đánh giá lại mạch, HA, phổi, tĩnh mạch cổ sau mỗi đợt",
+     "v": "c",
+     "n": "Bù dịch tinh thể ngay khi huyết động không ổn (ESGE 2026). Thất phải vừa tổn thương nên chia đợt ≤ 500 mL (ESC 2019 Bảng 9 viết cho giai đoạn cấp – áp dụng ở đây là suy luận)."
+    },
+    {
+     "t": "Tiêm ngay hydrocortison 100 mg tĩnh mạch",
+     "v": "c",
+     "n": "Đang dùng glucocorticoid, huyết động không ổn: nghĩ tới cơn suy thượng thận, dùng đường tiêm và bù dịch (ESE/ES 2024, khuyến cáo 3.1B, 3.2); không chờ xét nghiệm."
+    },
+    {
+     "t": "Bỏ ngay gói thuốc khớp mua ở chợ, gửi kèm cho bệnh viện; không dùng bất cứ NSAID nào",
+     "v": "c",
+     "n": "Diclofenac cộng corticoid và kháng đông (ESC 2019 mục 8.2; QĐ 361/2014 Phụ lục NSAID)."
+    },
+    {
+     "t": "Không cho thuốc ngủ, thuốc an thần; giải thích lần này mệt là do mất máu",
+     "v": "c",
+     "n": "Người đang giảm thể tích, nghi cơn suy thượng thận: tri giác là dấu theo dõi; an thần còn làm hạ huyết áp, che dấu hiệu (suy luận; AGS Beers 2023 khuyên tránh benzodiazepin ở người cao tuổi)."
+    },
+    {
+     "t": "Bàn giao: ngày thuyên tắc phổi, liều và giờ rivaroxaban cuối, diclofenac 8 ngày, hydrocortison liều nền và cữ sót, giờ tiêm 100 mg, phân đen từ ngày nào, HA nằm–đứng, dịch đã truyền",
+     "v": "c",
+     "n": "Quyết định thuốc hóa giải, dùng lại kháng đông (QĐ 3908/2023 Bảng 34) và liều corticoid (ESE/ES 2024) phụ thuộc các mục này."
+    },
+    {
+     "t": "Tiêm tĩnh mạch thuốc ức chế bơm proton liều cao (omeprazol hoặc pantoprazol 80 mg) trong lúc chờ xe",
+     "v": "a",
+     "n": "ESGE 2026 (mục 1.5) và ICG 2019 (A9) cho phép cân nhắc, ACG 2021 không đưa ra khuyến cáo: tiêm hay không đều được, không làm chậm chuyển. Liều riêng trước nội soi không có trong tài liệu đã tải; 80 mg là liều nạp của phác đồ liều cao."
+    },
+    {
+     "t": "Cho nhịn ăn uống, giữ ấm, người nhà đi cùng",
+     "v": "a",
+     "n": "Chuẩn bị cho nội soi cấp cứu (thực hành; không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Uống than hoạt để khử rivaroxaban",
+     "v": "w",
+     "n": "Tránh trong xuất huyết tiêu hóa trên vì cản nội soi cầm máu (QĐ 3908/2023 Bảng 34)."
+    },
+    {
+     "t": "Truyền nhanh 2 lít dịch liên tục không đánh giá lại",
+     "v": "w",
+     "n": "Thất phải mới hồi phục có thể quá tải (suy luận từ ESC 2019 mục 6.1.2)."
+    },
+    {
+     "t": "Ngưng hẳn kháng đông vĩnh viễn vì đã chảy máu",
+     "v": "w",
+     "n": "Huyết khối mới hơn hai tuần: phải dùng lại khi cầm máu xong, theo nguy cơ (QĐ 3908/2023 mục 3.4; ESGE 2026)."
+    },
+    {
+     "t": "Cho về uống thuốc dạ dày, hẹn nội soi ngoại trú",
+     "v": "w",
+     "n": "Glasgow–Blatchford vượt ngưỡng ngoại trú, huyết động không ổn."
+    },
+    {
+     "t": "Nghĩ thuyên tắc phổi tái phát, tiêm thêm heparin hoặc tăng liều kháng đông",
+     "v": "h",
+     "n": "Làm chảy máu nặng hơn, có thể tử vong."
+    },
+    {
+     "t": "Ngưng hydrocortison vì cho rằng corticoid gây loét",
+     "v": "h",
+     "n": "Nguy cơ trụy mạch do suy thượng thận trên nền mất máu."
+    },
+    {
+     "t": "Kê thuốc ngủ và hẹn tái khám",
+     "v": "h",
+     "n": "Bỏ sót xuất huyết đang diễn ra."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Xuất huyết tiêu hóa trên (phân đen), huyết động không ổn định",
+     "Nghi loét do diclofenac tự mua và corticoid, trên nền rivaroxaban, đã bỏ PPI",
+     "Thiếu máu cấp",
+     "Thuyên tắc phổi ngày 17, đang đáp ứng (không phải tái phát)",
+     "Suy thượng thận do glucocorticoid đang thay thế, cần liều stress"
+    ],
+    "phan_tich_chan_doan": [
+     "'Không đỡ' phải chạy đủ: chẩn đoán đúng chưa (CT đã xác nhận) → thuốc đúng, uống đủ chưa (đủ, cùng bữa ăn) → tái phát (không có dấu hiệu) → biến chứng của bệnh và của thuốc → bệnh đi kèm (thượng thận) → thuốc dùng thêm.",
+     "Hai manh mối ngược hướng 'cục máu chưa tan': SpO₂ tốt hơn hẳn mà mạch lại nhanh, huyết áp lại thấp. Người đang dùng kháng đông mà mệt, choáng thì phải hỏi màu phân, đo huyết áp đứng, thăm trực tràng.",
+     "Chảy máu nặng do kháng đông cao nhất trong tháng đầu; yếu tố nguy cơ có tuổi cao, NSAID, bệnh cấp nặng kèm theo (ESC 2019 mục 8.2).",
+     "Lời ông tự giải thích (ăn tiết) và nỗi sợ bị la (mua thuốc chợ) khiến hai dữ kiện quan trọng nhất không tự lộ. Hỏi không trách: 'đau gối lại thì bác xoay xở bằng gì?'.",
+     "Không có Hb tại chỗ vẫn đủ quyết định: phân đen cộng huyết động."
+    ],
+    "phan_tich_xu_tri": [
+     "Đây là chuyển cấp cứu, không phải chuyển khám: vừa gọi xe vừa hồi sức.",
+     "Kháng đông: ngưng ngay, ghi giờ cữ cuối. Ở bệnh viện: đe dọa tính mạng thì cân nhắc thuốc hóa giải hoặc PCC (QĐ 3908/2023 Bảng 34; ESGE 2026). Khi đã cầm máu, dùng lại sớm – QĐ 3908/2023 mục 3.3.1 nêu tối ưu trong 1 tuần, ESGE 2026 nêu ngay khi lâm sàng cho phép; không dùng được kháng đông thì cân nhắc lưới lọc tĩnh mạch chủ lấy lại được (AHA/ACC 2026 mục 4.3).",
+     "Corticoid: hydrocortison 100 mg ngay, bệnh viện duy trì 200 mg/24 giờ đến khi ổn (ESE/ES 2024), rồi giảm về liều thay thế với khoa Nội tiết. Không fludrocortison (khuyến cáo 2.12).",
+     "Truyền máu ở tuyến trên: ngưỡng Hb 7 g/dL (ACG 2021; ESGE 2026) hoặc 8 g/dL (ICG 2019 A4) ở người không bệnh tim mạch; có bệnh tim mạch thì 8 g/dL (ACG 2021; ESGE 2026). Đang tụt huyết áp có thể truyền trước khi Hb xuống 7 (ACG 2021).",
+     "Sau cấp cứu: paracetamol < 3 g/ngày cho gối, PPI theo nội soi, một người giữ túi thuốc; thời gian chống đông tối thiểu 3 tháng (ESC 2019 mục 8.4) rồi bác sĩ chuyên khoa đánh giá lại. Giấc ngủ: khi đã ổn, liệu pháp nhận thức–hành vi trước; người làm ca đêm có thể thêm thuốc ngủ ngắn hạn ≤ 4 tuần kèm theo (European Insomnia Guideline 2023)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai 500 mL",
+      "lieu": "Đợt đến 500 mL/15–30 phút, lặp lại theo đáp ứng",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Ngay, tiếp tục trên xe",
+      "so_ngay": "Đến khi bàn giao",
+      "ghi_chu": "ESGE 2026 (bù dịch ngay); ESC 2019 Bảng 9 (thận trọng thất phải)."
+     },
+     {
+      "thuoc": "Hydrocortison",
+      "ham_luong": "Lọ 100 mg",
+      "lieu": "100 mg",
+      "duong": "Tiêm tĩnh mạch (hoặc bắp)",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Bệnh viện tiếp 200 mg/24 giờ đến khi ổn",
+      "ghi_chu": "ESE/ES 2024, khuyến cáo 3.2 và phần lý giải về cơn suy thượng thận."
+     },
+     {
+      "thuoc": "Omeprazol hoặc pantoprazol (mục a)",
+      "ham_luong": "Lọ 40 mg",
+      "lieu": "80 mg",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Một lần trước chuyển",
+      "so_ngay": "Liều sau do bệnh viện",
+      "ghi_chu": "ESGE 2026 mục 1.5; liều 80 mg lấy từ phác đồ liều cao sau nội soi (suy rộng)."
+     }
+    ],
+    "dan_do": [
+     "Nằm yên, không tự đứng dậy; nói ngay nếu ói ra máu, choáng tăng, đau ngực hay khó thở.",
+     "Không uống cữ thuốc loãng máu tối nay; bác sĩ bệnh viện sẽ quyết định khi nào dùng lại – không tự bỏ luôn.",
+     "Mang theo gói thuốc chợ, đơn ra viện, thuốc hydrocortison.",
+     "Từ nay đau khớp chỉ dùng thuốc bác sĩ kê; thuốc 'gia truyền' không nhãn có thể chứa đúng những thứ đã làm bác chảy máu.",
+     "Luôn mang giấy ghi: đang thiếu hormone thượng thận, bị bệnh hay ói phải tiêm hydrocortison."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Tối đầu tiên ông Lành được xe cứu thương đưa đến bệnh viện tỉnh; CT xác nhận thuyên tắc phổi hai bên, ông được chống đông và đổi sang hydrocortison. Ngày 17 ông quay lại, được chuyển cấp cứu kịp: nội soi thấy loét hang vị còn lộ mạch máu, kẹp clip, truyền 2 đơn vị hồng cầu. Rivaroxaban được dùng lại sau 3 ngày, corticoid được khoa Nội tiết giảm dần. Ba tuần sau ông ngủ lại được không cần thuốc và xin chủ bãi đổi sang ca ngày.",
+ "nhieu": [
+  "Bữa bún mắm và 2 ngày tiêu chảy: kéo suy nghĩ về tiêu hóa, thực chất chỉ là mốc bắt đầu nằm bẹp, mất nước.",
+  "Ba chẩn đoán cũ (trúng thực, viêm phổi có phim hẳn hoi, rối loạn lo âu) và điện tim 'không sao' 3 ngày trước.",
+  "Yêu cầu thuốc ngủ và thái độ bực bội dễ khiến bác sĩ chiều theo hoặc gắn nhãn tâm lý.",
+  "Lượt 2: 'cục máu chưa tan' và 'ăn tiết nên phân đen' che xuất huyết tiêu hóa."
+ ],
+ "bai_hoc_bien": [
+  "Khám nhiều nơi không khỏi: tìm dữ kiện mà chẩn đoán cũ không giải thích được, đừng cộng thêm thuốc.",
+  "Ngoài giờ không kỹ thuật viên: Wells, khám chân, SpO₂, điện tim đủ để quyết định chuyển.",
+  "Corticoid ẩn trong 'thuốc khớp' vừa tăng nguy cơ huyết khối vừa gây phụ thuộc: không ngưng đột ngột, bù khi stress.",
+  "Không đỡ sau chống đông mà SpO₂ tốt lên: nghĩ tới chảy máu trước khi nghĩ huyết khối chưa tan."
+ ],
+ "diem_nho": [
+  "Wells > 6 là xác suất cao (AHA/ACC 2026 Bảng 3); xác suất cao không làm D-dimer để loại trừ (ESC 2019 mục 4.11).",
+  "sPESI ≥ 1 là không thuộc nguy cơ thấp (ESC 2019 Bảng 7).",
+  "Đang dùng glucocorticoid dài ngày mà huyết động không ổn: hydrocortison 100 mg tiêm ngay (ESE/ES 2024).",
+  "Glasgow–Blatchford 0–1 mới theo dõi ngoại trú được (ACG 2021)."
+ ],
+ "nguon": [
+  "TL-0089 · ESC 2019 Acute PE – Bảng 3, 4, 5, 7, 9; mục 4.1, 4.11, 6.1, 6.7, 8.2, 8.4",
+  "TL-0045 · AHA/ACC 2026 Acute PE – Bảng 3; mục 3.1, 4.1.3, 4.2.1, 4.3, 5.2",
+  "TL-0126 · QĐ 3908/QĐ-BYT 2023 Thuyên tắc huyết khối tĩnh mạch – Bảng 3, 34; mục 3.3.1, 3.4",
+  "TL-0063 · ESE/Endocrine Society 2024 Glucocorticoid-induced adrenal insufficiency",
+  "TL-0039 · QĐ 3879/QĐ-BYT 2014 Nội tiết chuyển hóa – Suy thượng thận cấp",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014 Cơ xương khớp – Phụ lục NSAID, glucocorticoid",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 Viêm phổi cộng đồng người lớn – mục 3.4.2",
+  "TL-0107 · Rogers 2011 ADD Risk Score; TL-0069 · ESC 2023 Acute Coronary Syndromes",
+  "TL-0189 · ESGE 2026 Peptic ulcer bleeding; TL-0226 · International Consensus 2019 UGIB; TL-0076 · ACG 2021 UGIB",
+  "TL-0022 · AGS Beers 2023; TL-0464 · European Insomnia Guideline 2023",
+  "Nguồn bổ sung tự tìm: Johannesdottir SA et al., JAMA Intern Med 2013 – https://doi.org/10.1001/jamainternmed.2013.122",
+  "Nguồn bổ sung tự tìm: Smythe MA et al., Ann Pharmacother 2022 – https://doi.org/10.1177/10600280211025042",
+  "Nguồn bổ sung tự tìm: Terrier J et al., Clin Pharmacol Ther 2025 – https://doi.org/10.1002/cpt.3491"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-24: soạn mới HH-1495, 2 lượt (chuyển tuyến vì nghi thuyên tắc phổi; ngày 17 xuất huyết tiêu hóa khi đang kháng đông, chuyển cấp cứu). Ràng buộc: khoa_cls xn, xquang, sieu_am. Kháng đông trước chuyển chấm theo sổ mâu thuẫn HH-1494 mục A.",
+  "Thiếu tài liệu: lưu lượng oxy; nhịn ăn trước nội soi; liều PPI trước nội soi (suy rộng từ liều nạp ESGE); thể tích dịch ở người vừa thuyên tắc phổi đang mất máu (suy luận)."
+ ]
+}

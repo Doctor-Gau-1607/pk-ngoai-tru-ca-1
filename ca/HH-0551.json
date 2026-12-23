@@ -1,0 +1,680 @@
+{
+ "ma_ca": "HH-0551",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo đặc tả sổ cái (2026-12-23)",
+ "benh": "HH_viem_amidan_cap_mu",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm amidan cấp mủ",
+  "chan_doan_phai_loai_tru": [
+   "Áp xe quanh amidan",
+   "Bạch hầu"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Cơ đỏ ngụy trang",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Biến chứng do bỏ sót",
+  "gioi": "Nam",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Phùng Đức Huy",
+  "tuoi": 9,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 4",
+  "can_nang": 27,
+  "chieu_cao": 131,
+  "xung_ho": "Bác sĩ gọi bé là 'Huy' hoặc 'con', bé xưng 'con'. Mẹ gọi con là 'Bin', xưng 'em' với bác sĩ; bác sĩ gọi mẹ là 'chị'.",
+  "tinh_cach": "Huy bình thường lanh lẹ, mê đá bóng; hôm nay ít nói, cầm cái khăn nhỏ che miệng, nhìn mẹ trước khi trả lời. Mẹ là chị Thùy Dung, 34 tuổi, bán hàng qua mạng, đọc nhiều hội nhóm phụ huynh, nói nhanh, chắc chắn, hay trả lời thay con.",
+  "kieu_nhieu": "Thân nhân trả lời thay: hỏi gì mẹ cũng đáp trước, giải thích mọi thứ theo hướng dị ứng tôm cua ('nó khạc là do ngứa cổ', 'giọng vậy là do sưng', 'nó không chịu ăn từ hôm dị ứng'). Câu hỏi chung ('cháu ăn uống được không') được đáp 'cũng được, ít hơn chút'. Chỉ lộ thật khi bác sĩ xin chị để Huy tự trả lời (gật, lắc, giơ ngón tay, viết giấy) hoặc hỏi bằng con số: mấy ly nước, đi tiểu mấy lần, lần cuối lúc nào, nước miếng có nuốt được không.",
+  "nguoi_nha": "Mẹ, chị Thùy Dung, ngồi sát con, trả lời hầu hết (nguoi_noi = nguoi_nha). Huy chỉ trả lời khi được hỏi thẳng, câu rất ngắn, giọng nghèn nghẹt (nguoi_noi = benh_nhan). Chị biết: bữa cưới, sốt, con than rát họng, ít ăn. Chị KHÔNG để ý số lần đi tiểu và tưởng con khạc vì ngứa cổ.",
+  "ten_nguoi_nha": "Mẹ bé (chị Thùy Dung)",
+  "ngoai_hinh": {
+   "da": "#e6b891",
+   "toc": "#1c1512",
+   "kieuToc": "tre",
+   "ao": "#e0e6ef",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e3b48d",
+    "toc": "#3a261b",
+    "kieuToc": "bui",
+    "ao": "#c96f7e",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Rát, sưng trong cổ sau ăn hải sản; mẹ xin tiêm thuốc chống dị ứng",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · sáng thứ Hai",
+   "tiep_don": "Phùng Đức Huy, 9 tuổi, học sinh lớp 4, mẹ đưa đến vì rát, sưng trong cổ từ tối thứ Sáu sau ăn hải sản. Sinh hiệu: nhiệt độ 39,1 °C, mạch 128 l/p, HA 96/62 mmHg, nhịp thở 24 l/p, SpO₂ 98% khí trời, cân nặng 27 kg.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Nếu tin chuyện dị ứng và cho Huy về với thuốc chống dị ứng rồi hẹn tái khám, thuốc uống khó vào vì bé không nuốt nổi cả nước bọt, phần dịch đang thiếu (đã sụt khoảng 5% cân) sẽ tăng thêm (mốc sụt cân theo QĐ 3312/2015, Tiêu chảy cấp mục 3.1). Liên cầu không được điều trị đúng có thể gây viêm tấy quanh amidan, viêm thận, viêm khớp (QĐ 5643/2015, Viêm amiđan mục 5). Mẹ sẽ tiếp tục canh 'phù thanh quản do tôm' trong khi việc cần canh là uống được không, có đi tiểu không, há miệng có khó dần không.",
+    "theo_doi": "Giữ vài giờ ở phòng khám, cho hạ sốt, tập uống, thấy 'đỡ' thì cho về là chưa an toàn: vài ngụm uống được sau liều giảm đau không chứng minh bé uống đủ qua đêm. Riêng nhu cầu duy trì đã khoảng 1,6 lít/ngày (QĐ 3312/2015, Bảng 3), chưa kể phần thiếu. Đêm đau trở lại, mẹ con dễ phải vào cấp cứu trong tình trạng khô hơn, kháng sinh và dịch đều trễ.",
+    "chuyen_tuyen": "Ở đây đủ khoa Nhi, Tai Mũi Họng, xét nghiệm, và bé chưa suy hô hấp, chưa thấy ổ mủ, nên chuyển lên tuyến trên không thêm được gì. Một đứa trẻ đang khô, sốt phải ngồi xe, chờ làm lại từ đầu, dịch và kháng sinh bị chậm, gia đình tốn thêm. Chỉ chuyển khi xuất hiện khó thở hoặc ổ mủ cần can thiệp vượt khả năng tại đây (dấu hiệu biến chứng mủ: NICE NG84 2018, khuyến cáo 1.1.13).",
+    "cap_cuu": "Xử trí như phản vệ và tiêm adrenalin trong khi không mề đay, không thở rít, không tụt huyết áp là sai tiêu chuẩn (TT 51/2017, Phụ lục I), bé chịu mũi tiêm không cần khi tim đã nhanh. Hồ sơ ghi 'phản vệ do tôm' sẽ theo bé nhiều năm (TT 51, Điều 4), mẹ càng tin bài trên mạng, còn ổ nhiễm ở họng vẫn chưa được chữa."
+   },
+   "loi_mo": "Bác sĩ ơi, cháu ăn đám cưới tối thứ Sáu, ghẹ với tôm, về là kêu ngứa rát trong cổ, giờ sưng luôn. Em sợ dị ứng tôm cua sưng họng muộn, nguy hiểm lắm. Bác sĩ tiêm cho cháu một mũi chống sưng được không, chứ em không dám cho uống thuốc bậy.",
+   "sinh_hieu": {
+    "mach": 128,
+    "ha": "96/62",
+    "nhiet": "39,1",
+    "nhip_tho": 24,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do mẹ đưa đến",
+     "noi_dung": "(Mẹ) Tối thứ Sáu đi đám cưới ăn ghẹ, tôm, ốc. Khoảng 10 giờ đêm con than rát, vướng trong cổ. Ba hôm nay cổ càng sưng, chắc dị ứng hải sản."
+    },
+    {
+     "id": "sot",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt cao, rét run, khởi phát đột ngột",
+     "noi_dung": "(Mẹ) Đêm thứ Sáu nó run lập cập, đắp hai cái mền. Người nóng hầm hập tới giờ, chị chỉ lau nước mát, chưa cặp nhiệt độ lần nào.",
+     "dieu_kien_lo": "Hỏi có sốt, ớn lạnh, rét run không."
+    },
+    {
+     "id": "dau",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau họng hai bên, tăng khi nuốt",
+     "noi_dung": "(Huy) Đau cả hai bên, nuốt là đau, đau thốn lên tai. Không bên nào đau hơn hẳn.",
+     "dieu_kien_lo": "Hỏi thẳng Huy đau ở đâu, bên nào, lúc nào đau."
+    },
+    {
+     "id": "nuot",
+     "che_do": "giau",
+     "k": 1,
+     "y": "CỜ ĐỎ: không nuốt được nước bọt",
+     "noi_dung": "(Huy) Từ chiều Chủ nhật con không nuốt nước miếng được, đau quá nên nhổ vô khăn. Tối ngủ chảy ướt gối.",
+     "dieu_kien_lo": "Mẹ đáp trước: 'Tại tôm làm ngứa cổ nên nó khạc hoài'. Chỉ lộ khi hỏi thẳng Huy có nuốt được nước miếng không, vì sao cầm khăn, gối đêm qua có ướt không."
+    },
+    {
+     "id": "uong",
+     "che_do": "giau",
+     "k": 1,
+     "y": "CỜ ĐỎ: gần như không uống được",
+     "noi_dung": "(Huy) Từ sáng Chủ nhật tới giờ con uống chừng một ly, uống vô đau nên bỏ. Khát mà không uống được. Cháo chỉ vài muỗng hôm thứ Bảy.",
+     "dieu_kien_lo": "Hỏi chung thì mẹ đáp 'ăn ít hơn, nó sợ đồ ăn từ bữa dị ứng'. Lộ khi hỏi đếm số ly, số muỗng, hỏi Huy có khát không, uống có đau không."
+    },
+    {
+     "id": "tieu",
+     "che_do": "giau",
+     "k": 1,
+     "y": "CỜ ĐỎ: tiểu ít, sậm",
+     "noi_dung": "(Huy) Hôm qua con đi tiểu hai lần, sáng nay một lần lúc 5 giờ, có chút xíu, vàng đậm như trà.",
+     "dieu_kien_lo": "Mẹ nói 'chắc trời mát nên nó ít đi'. Chỉ rõ khi hỏi số lần tiểu hôm qua và hôm nay, lần cuối lúc mấy giờ, màu gì."
+    },
+    {
+     "id": "xay_xam",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xây xẩm khi đứng dậy (giảm thể tích)",
+     "noi_dung": "(Huy) Sáng nay đứng dậy con tối mắt, phải ngồi xuống lại. (Mẹ: 'Tại nó bật dậy nhanh quá.')",
+     "dieu_kien_lo": "Hỏi có chóng mặt, xây xẩm, té, mệt lả không."
+    },
+    {
+     "id": "tho_giong",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường thở: không khó thở, không thở rít",
+     "noi_dung": "(Mẹ) Giọng nghèn nghẹt từ hôm qua, ngủ ngáy nhẹ. Không thở rít, không khò khè, không ngộp, nằm ngủ được.",
+     "dieu_kien_lo": "Hỏi khó thở, thở rít, giọng thay đổi, nằm có được không."
+    },
+    {
+     "id": "co_ham",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc áp xe quanh amidan, khoang cổ",
+     "noi_dung": "(Huy) Há miệng được, chỉ đau. Quay cổ, cúi ngửa được. Mẹ thấy hai bên dưới hàm nổi cục, không bên nào sưng to hẳn.",
+     "dieu_kien_lo": "Hỏi há miệng, quay cổ, sưng một bên."
+    },
+    {
+     "id": "virus",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu gợi ý virus",
+     "noi_dung": "(Mẹ) Không ho, không sổ mũi, không khàn mất tiếng, không đỏ mắt, không loét miệng.",
+     "dieu_kien_lo": "Hỏi ho, sổ mũi, khàn tiếng, đỏ mắt, loét miệng."
+    },
+    {
+     "id": "di_ung_hs",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử hải sản và dị ứng",
+     "noi_dung": "(Mẹ) Nó ăn tôm, cua từ 2 tuổi tới giờ, chưa lần nào bị gì. Không hen, không chàm. Trong nhà không ai dị ứng hải sản.",
+     "dieu_kien_lo": "Hỏi đã từng ăn tôm cua chưa, tiền sử dị ứng, hen, chàm của bé và gia đình."
+    },
+    {
+     "id": "da_phu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng phản vệ",
+     "noi_dung": "(Mẹ) Không nổi mề đay, không ngứa da, không sưng môi, sưng mắt. Không nôn, không đau bụng, không tiêu chảy, không ngất.",
+     "dieu_kien_lo": "Hỏi mề đay, sưng môi mí, nôn, đau bụng, ngất."
+    },
+    {
+     "id": "thuoc",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa dùng thuốc nào",
+     "noi_dung": "(Mẹ) Chưa cho uống thuốc gì, cả thuốc hạ sốt, kháng sinh, thuốc dị ứng. Chỉ súc nước muối và uống nước chanh sáng thứ Bảy. Bé không dùng thuốc gì thường ngày.",
+     "dieu_kien_lo": "Hỏi đã cho uống, ngậm, xịt gì chưa."
+    },
+    {
+     "id": "di_ung_thuoc",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng thuốc (trước khi tiêm kháng sinh)",
+     "noi_dung": "(Mẹ) Chưa từng dị ứng thuốc. Hồi 5 tuổi uống amoxicillin trị viêm tai, không sao.",
+     "dieu_kien_lo": "Hỏi dị ứng thuốc, từng uống kháng sinh nào."
+    },
+    {
+     "id": "tiem_chung",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêm chủng và dịch tễ bạch hầu",
+     "noi_dung": "(Mẹ, mở ảnh sổ tiêm) Đủ 3 mũi 5 trong 1 lúc nhỏ, có mũi nhắc bạch hầu – ho gà – uốn ván lúc 18 tháng. Xóm và trường không nghe ai bị bạch hầu, gần đây không đi đâu xa.",
+     "dieu_kien_lo": "Hỏi tiêm chủng, đi đâu, tiếp xúc người bệnh."
+    },
+    {
+     "id": "ban_lop",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nguồn lây ở lớp",
+     "noi_dung": "(Huy) Bạn ngồi cùng bàn nghỉ học mấy hôm tuần trước, nói bị sốt đau họng.",
+     "dieu_kien_lo": "Hỏi ở lớp, ở nhà có ai đau họng, sốt không."
+    },
+    {
+     "id": "can_cu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cân nặng nền để tính mức thiếu dịch",
+     "noi_dung": "(Mẹ) Tháng trước trường khám sức khỏe nó 28,5 ký.",
+     "dieu_kien_lo": "Hỏi trước bệnh bé nặng bao nhiêu."
+    },
+    {
+     "id": "tien_su",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử bệnh",
+     "noi_dung": "(Mẹ) Năm ngoái viêm họng một lần. Không bệnh tim, thận, không thấp khớp, chưa nằm viện.",
+     "dieu_kien_lo": "Hỏi tiền sử bệnh."
+    },
+    {
+     "id": "doc_mang",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: đọc trên mạng, sợ phù thanh quản về đêm",
+     "noi_dung": "(Mẹ) Trưa thứ Bảy chị đọc bài trong hội phụ huynh: bé ăn tôm, chỉ ngứa cổ, nửa đêm phù thanh quản phải đi cấp cứu; lại có người viết 'dị ứng có pha hai tới 72 giờ, đang dị ứng đừng uống thuốc gì'. Hai đêm nay chị thức canh con thở, không dám cho uống thuốc, giờ muốn xin tiêm một mũi chống sưng.",
+     "dieu_kien_lo": "Hỏi chị lo nhất điều gì, đã đọc hay nghe gì, vì sao chưa cho uống thuốc hạ sốt."
+    },
+    {
+     "id": "nhieu_cuoi",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "noi_dung": "(Mẹ) Bữa cưới đó có hai người lớn bàn bên bị đau bụng đi ngoài, nên chị càng chắc đồ biển không tươi."
+    },
+    {
+     "id": "nhieu_vo_tom",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "noi_dung": "(Mẹ) Nó ăn tôm không chịu bóc kỹ, hay là vỏ tôm làm xước cổ."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh nhưng mệt, cáu gắt khi bị hỏi. Môi khô, lưỡi khô. Đưa ly nước thì với lấy vì khát, nhấp một ngụm rồi nhăn mặt đặt xuống. Mắt không trũng. Véo da bụng mất chậm (dưới 2 giây). Chi ấm, hồi lưu mao mạch 2 giây. Cân 27,0 kg. Dấu hiệu thiếu dịch mức vừa: kích thích, khát, véo da chậm, uống kém (phân loại WHO 2013 Bảng 12, viết cho trẻ tiêu chảy, dùng tham khảo).",
+     "hien": "Tỉnh, mệt, cáu gắt khi bị hỏi. Môi khô, lưỡi khô. Với lấy ly nước, nhấp một ngụm rồi nhăn mặt đặt xuống. Mắt không trũng. Véo da bụng mất chậm, dưới 2 giây. Chi ấm, hồi lưu mao mạch 2 giây. Cân 27,0 kg."
+    },
+    "hong_tai_mui": {
+     "k": 1,
+     "a": "Không thở rít nên khám họng được, đè lưỡi nhẹ nhàng. Há miệng được gần hết cỡ (đau, không khít hàm). Nước bọt đọng nhiều, hơi thở hôi. Họng đỏ rực; hai amidan sưng to, khá cân xứng, nhiều chấm và mảng trắng vàng ở miệng hốc, không lan ra trụ, gạt tăm bông dễ bong, niêm mạc dưới đỏ, không chảy máu. Lưỡi gà ở giữa; trụ trước và màn hầu hai bên không phồng; thành sau họng không phồng. Mũi không chảy, không giả mạc; màng nhĩ bình thường.",
+     "hien": "Thở êm, không nghe tiếng rít. Há miệng được gần hết cỡ, kêu đau. Nước bọt đọng nhiều, hơi thở hôi. Họng đỏ rực. Hai amidan sưng to gần bằng nhau, nhiều chấm và mảng trắng vàng trên bề mặt, không lan ra trụ; gạt tăm bông dễ bong, không chảy máu. Lưỡi gà ở giữa, màn hầu hai bên không phồng, thành sau họng không phồng. Mũi không chảy, màng nhĩ bình thường."
+    },
+    "dau_mat_co": {
+     "k": 1,
+     "a": "Hạch góc hàm và cổ trước hai bên 1,5–2 cm, di động, ấn đau. Cổ không sưng bạnh, không sưng một bên, không nghiêng đầu; quay, cúi, ngửa cổ được (hơi đau). Cổ mềm, không dấu màng não."
+    },
+    "quan_sat_nuot": {
+     "k": 1,
+     "a": "Cho thử một ngụm nước nhỏ, ngồi thẳng: Huy ngậm lâu, nhăn mặt, cố nuốt một nửa, phần còn lại trào ra khăn. Không ho sặc, không trào lên mũi. Sau đó không chịu uống thêm; nước bọt vẫn phải nhổ ra."
+    },
+    "da": {
+     "k": 1,
+     "a": "Không mề đay, không ban, không ban đỏ kiểu tinh hồng nhiệt, không chấm xuất huyết. Môi, mí mắt, lưỡi không phù. Không vết gãi."
+    },
+    "phoi": {
+     "k": 1,
+     "a": "Nhịp thở 24 l/p, không thở rít, không khò khè, không rút lõm lồng ngực, nằm ngửa không khó thở hơn. Rì rào phế nang rõ hai bên, không ran.",
+     "hien": "Nhịp thở 24 l/p. Không rút lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "k": 0,
+     "a": "Tim nhanh đều 128 l/p, T1 T2 rõ, không âm thổi.",
+     "hien": "Tim đều, tần số 128 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "k": 0,
+     "a": "Bụng mềm, không điểm đau, gan lách không sờ thấy. Không có cầu bàng quang."
+    },
+    "ha_tu_the": {
+     "k": 0,
+     "a": "Nằm: HA 98/62 mmHg, mạch 122 l/p. Đứng 1 phút: HA 90/58 mmHg, mạch 144 l/p, kêu tối mắt phải ngồi xuống."
+    }
+   },
+   "cls": {
+    "test_lien_cau": {
+     "v": "u",
+     "ab": 1,
+     "r": "Test nhanh kháng nguyên liên cầu nhóm A: DƯƠNG TÍNH",
+     "n": "Centor 4, McIsaac 5: nguy cơ cao, nên xét nghiệm (IDSA 2025, Bảng 3; IDSA 2012 khuyến cáo 1). Dương tính thì không cần cấy kiểm (khuyến cáo 1). Test không loại trừ được áp xe."
+    },
+    "que_nt": {
+     "v": "u",
+     "ab": 1,
+     "r": "Tỷ trọng 1,030 · pH 5,5 · ceton +++ · protein vết · hồng cầu, bạch cầu, nitrit, glucose âm tính",
+     "bang": {
+      "u_sg": 1.03,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Vết",
+      "u_glu": "Âm tính",
+      "u_ket": "+++",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Nước tiểu cô đặc, ceton nhiều: thiếu dịch và gần như nhịn ăn. Làm tại giường, có ngay; hồng cầu âm tính cũng là mốc để theo dõi sau nhiễm liên cầu."
+    },
+    "ua": {
+     "v": "a",
+     "ab": 1,
+     "r": "Tỷ trọng 1,030 · pH 5,5 · ceton +++ · protein vết · hồng cầu, bạch cầu, nitrit, glucose âm tính",
+     "bang": {
+      "u_sg": 1.03,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Vết",
+      "u_glu": "Âm tính",
+      "u_ket": "+++",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "n": "Đã có que thử tại giường thì không cần gửi thêm."
+    },
+    "ctm": {
+     "v": "u",
+     "ab": 1,
+     "r": "BC 17,8 G/L · Neutrophil 82% · Hb 138 g/L · TC 298 G/L",
+     "bang": {
+      "wbc": 17.8,
+      "neu_pct": 82.0,
+      "neu": 14.6,
+      "lym_pct": 11.0,
+      "lym": 1.96,
+      "mono_pct": 6.0,
+      "mono": 1.07,
+      "eos_pct": 0.5,
+      "eos": 0.09,
+      "baso_pct": 0.5,
+      "baso": 0.09,
+      "rbc": 4.9,
+      "hgb": 138,
+      "hct": 0.41,
+      "mcv": 83.7,
+      "mch": 28.2,
+      "mchc": 337,
+      "rdw": 13.0,
+      "plt": 298
+     },
+     "n": "Bạch cầu > 10 G/L, ưu thế đa nhân trung tính hợp viêm amidan do vi khuẩn (QĐ 5643/2015, Viêm amiđan mục 3.1.2.1). Không phân biệt được với áp xe."
+    },
+    "crp": {
+     "v": "a",
+     "ab": 1,
+     "r": "96 mg/L",
+     "bang": {
+      "crp": 96
+     },
+     "n": "Làm mốc nếu nằm viện; không đổi quyết định hôm nay."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 136 · K 4,1 · Cl 102 mmol/L",
+     "bang": {
+      "na": 136,
+      "k": 4.1,
+      "cl": 102
+     },
+     "n": "Cần trước khi truyền dịch cho trẻ uống kém hơn một ngày; dùng để chọn dịch."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 7,4 mmol/L · Creatinin 66 µmol/L",
+     "bang": {
+      "ure": 7.4,
+      "creat": 66
+     },
+     "n": "Mốc trước bù dịch. Khoảng tham chiếu trên phiếu là của người lớn, không dùng để kết luận 'thận bình thường' ở trẻ 9 tuổi (tài liệu đã tải không có khoảng tham chiếu nhi). Làm lại sau bù dịch để so (KDIGO 2012 AKI, mục 2.1.1)."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Đường huyết mao mạch 3,9 mmol/L",
+     "bang": {
+      "glu": 3.9
+     },
+     "n": "Gần như nhịn từ hôm qua: phải thử, thêm glucose vào dịch khi chưa ăn được."
+    },
+    "sa_co": {
+     "v": "a",
+     "r": "Hai amidan to, không đồng nhất, không thấy ổ tụ dịch quanh amidan hay khoang cổ; hạch cổ hai bên dạng viêm.",
+     "n": "Hỗ trợ khi chưa yên tâm về ổ mủ; siêu âm không thay được khám lại nhiều lần (QĐ 5643/2015, Nhiễm trùng khoang cổ sâu mục 4.2)."
+    },
+    "ct_co": {
+     "v": "n",
+     "r": "Hai amidan phù nề, không có ổ áp xe quanh amidan hay khoang cổ sâu.",
+     "n": "Chưa cần: không khít hàm, không lệch lưỡi gà, không sưng một bên. Dành cho khi nghi áp xe hoặc không cải thiện sau 24–48 giờ (QĐ 5643/2015, Nhiễm trùng khoang cổ sâu mục 4.2, 5.2). Trẻ chịu tia xạ và thuốc cản quang khi đang thiếu dịch."
+    },
+    "phet_hong": {
+     "v": "a",
+     "r": "Soi nhuộm: cầu khuẩn Gram dương xếp chuỗi, bạch cầu đa nhân; không thấy trực khuẩn hình chùy dạng bạch hầu.",
+     "n": "Không nghĩ bạch hầu nên không bắt buộc; nếu giả mạc dính hoặc có dịch tễ thì phải lấy (QĐ 2957/2020, mục 4.1, 5.1)."
+    },
+    "cay_hong_gas": {
+     "v": "n",
+     "r": "Đã gửi cấy, chờ kết quả.",
+     "n": "Test nhanh đã dương tính thì không cần cấy kiểm (IDSA 2012 khuyến cáo 1)."
+    },
+    "aslo": {
+     "v": "a",
+     "r": "ASLO 120 UI/mL",
+     "n": "QĐ 5643/2015 (Viêm mũi họng cấp tính mục 3.1.2) có nêu ASLO; IDSA 2012 khuyến cáo 3 không làm vì chỉ phản ánh nhiễm trùng đã qua. Không giúp quyết định hôm nay."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Không thấy tổn thương phổi.",
+     "n": "Không ho, phổi trong."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "IgE toàn phần 64 IU/mL",
+     "n": "Không trả lời được câu hỏi 'có phải dị ứng tôm không'; bệnh cảnh không phải phản vệ."
+    },
+    "test_lay_da": {
+     "v": "n",
+     "r": "Không làm trong đợt bệnh cấp.",
+     "n": "Ăn tôm cua nhiều năm không sao, không có triệu chứng dị ứng: không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm amidan cấp mủ nghĩ do liên cầu tan huyết β nhóm A, kèm không nuốt được nước bọt, không uống được, mất nước mức vừa; chưa thấy áp xe quanh amidan",
+     "ok": 1,
+     "n": "Khởi phát đột ngột, rét run, sốt 39,1 °C, amidan sưng đỏ phủ mủ trắng không lan quá amidan, dễ chùi, không chảy máu (QĐ 5643/2015, Viêm amiđan mục 3.1.1.1); test nhanh dương tính. Sụt 28,5 → 27 kg (5,3%): mức 5–10% là mất nước vừa và nhẹ (QĐ 3312/2015, Tiêu chảy cấp mục 3.1, viết cho trẻ tiêu chảy). ICD-10 J03.0 (TT 06/2026)."
+    },
+    {
+     "t": "Áp xe (viêm tấy) quanh amidan",
+     "n": "Phải nghĩ vì không nuốt được, chảy dãi (ACP/CDC 2016, tr. 428, viết cho người lớn). Chưa ủng hộ: đau hai bên, không khít hàm, lưỡi gà ở giữa, màn hầu không phồng, amidan cân xứng, không sưng một bên cổ. Chưa đóng hồ sơ: khám lại trong viện; có biến chứng mủ thì chuyển tuyến trên hoặc chuyên khoa (NICE NG84 2018, khuyến cáo 1.1.13; QĐ 5643/2015, Viêm amiđan mục 5.1)."
+    },
+    {
+     "t": "Bạch hầu họng",
+     "n": "Không hợp: sốt cao đột ngột, mạch nhanh mạnh, mủ mềm khu trú ở amidan, gạt không chảy máu; đã tiêm, không có dịch tễ. Bạch hầu khởi phát từ từ, giả mạc dai dính, lan khỏi amidan, bóc chảy máu, hạch cổ to (QĐ 5643/2015 mục 3.2; QĐ 2957/2020 mục 3.1.3, 5.1; WHO 2013 mục 4.6.2)."
+    },
+    {
+     "t": "Dị ứng hải sản / phản vệ, phù nề thanh quản",
+     "n": "Giả thuyết của mẹ. Phản vệ xuất hiện trong vài giây đến vài giờ, có da niêm mạc kèm hô hấp, tụt huyết áp hoặc tiêu hóa (TT 51/2017, Phụ lục I). Huy không mề đay, không phù mạch, không thở rít, không tụt huyết áp; có sốt, mủ amidan, bệnh nặng dần qua ba ngày; ăn tôm cua nhiều năm không sao."
+    },
+    {
+     "t": "Viêm amidan do virus (kể cả bạch cầu đơn nhân nhiễm khuẩn)",
+     "n": "Không ho, sổ mũi, khàn, loét miệng là ngược với virus (IDSA 2012 khuyến cáo 4); gan lách không to, công thức máu ưu thế trung tính, test liên cầu dương tính. EBV vẫn là chẩn đoán phân biệt của amidan có giả mạc (QĐ 2957/2020 mục 5.3.1): nghĩ lại nếu không đáp ứng."
+    },
+    {
+     "t": "Viêm nắp thanh môn hoặc áp xe khoang sau họng",
+     "n": "Chảy dãi và không uống được có ở cả hai (WHO 2013 mục 4.6.3, Bảng 17) nên phải nghe tiếng rít, nhìn kiểu thở trước khi đè lưỡi. Huy không thở rít, không ngộp, nằm được, SpO₂ 98%, cổ vận động được, thành sau họng không phồng, tổn thương thấy rõ ở amidan."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện (Nhi hoặc Tai Mũi Họng) ngay sáng nay, không cho về uống thuốc",
+     "v": "c",
+     "n": "Không nuốt được nước bọt, không uống được, mất nước vừa: không dùng được thuốc và dịch đường uống. Dấu hiệu nuốt khó, chảy dãi cần được đánh giá nhiễm trùng sâu (ACP/CDC 2016, tr. 428); 'Không uống được' là dấu hiệu nguy hiểm toàn thân phải chuyển vào viện (QĐ 2341/2024 IMCI mục 2.3.2, viết cho trẻ 2 tháng đến 5 tuổi, dùng tham khảo); người toàn thân rất mệt được kháng sinh ngay (NICE NG84 khuyến cáo 1.1.12)."
+    },
+    {
+     "t": "Đặt đường truyền, bù phần dịch thiếu và dịch duy trì khoảng 1.640 ml/24 giờ bằng dịch đẳng trương, thêm glucose khi chưa ăn; theo dõi nước tiểu, mạch, cân, điện giải; thử uống lại khi đỡ đau",
+     "v": "c",
+     "n": "Duy trì ở trẻ > 20 kg: 1.500 ml + 20 ml cho mỗi kg trên 20 = 1.640 ml (QĐ 3312/2015, Rối loạn nước điện giải, Bảng 3). Phần thiếu ước theo cân sụt, khoảng 1,5 L; tốc độ bù cho trẻ không tiêu chảy: không có trong tài liệu đã tải, khoa Nhi tính theo đánh giá lại."
+    },
+    {
+     "t": "Giảm đau, hạ sốt bằng paracetamol: đặt hậu môn (hoặc truyền) khi chưa nuốt được, 300–400 mg mỗi lần, không quá 1.600 mg/24 giờ",
+     "v": "c",
+     "n": "15 mg/kg ≈ 400 mg, mỗi 4–6 giờ, không quá 60 mg/kg/24 giờ (QĐ 3312/2015, Co giật do sốt mục 4.1) hoặc 300 mg mỗi 6 giờ cho trẻ 20 đến dưới 30 kg (WHO AWaRe 2022, tr. 50). Giảm đau tốt thì mới uống lại được."
+    },
+    {
+     "t": "Kháng sinh β-lactam đường tiêm ngay sau khi phết test: benzathin penicilin G tiêm bắp một liều, HOẶC β-lactam tĩnh mạch theo khoa rồi chuyển amoxicilin uống đủ 10 ngày",
+     "v": "c",
+     "n": "β-lactam là thuốc chọn (QĐ 5643/2015, Viêm amiđan mục 4.2.1; IDSA 2012 khuyến cáo 8). Ưu tiên tiêm bắp benzathin khi khó uống đủ 10 ngày (IDSA 2012, phần bằng chứng điều trị). Chỉ tiêm khi không dùng được đường khác (TT 51/2017, Điều 4). Liều benzathin ở 27 kg: 600.000 đơn vị (QĐ 5643/2015, Viêm mũi họng mục 4.3.1; QĐ 708/2015, Thấp tim, Bảng II.13) hoặc 1.200.000 đơn vị (IDSA 2012, Bảng 2)."
+    },
+    {
+     "t": "Khám lại họng, cổ, đường thở nhiều lần trong ngày và mời Tai Mũi Họng; khít hàm, lệch lưỡi gà, sưng một bên, thở rít hoặc không đỡ sau 24–48 giờ thì làm hình ảnh, tính dẫn lưu",
+     "v": "c",
+     "n": "QĐ 5643/2015, Nhiễm trùng khoang cổ sâu mục 4.2, 5.1–5.3 (không cải thiện sau 24–48 giờ: làm lại hình ảnh). Viêm tấy quanh amidan là biến chứng tại chỗ (Viêm amiđan mục 5.1)."
+    },
+    {
+     "t": "Hỏi mẹ đã đọc gì; giải thích vì sao đây không phải phản vệ, vì sao thức canh tiếng thở chưa đủ; khai thác tiền sử dị ứng và ghi rõ hồ sơ",
+     "v": "c",
+     "n": "Đối chiếu từng tiêu chuẩn TT 51/2017 Phụ lục I ngay trên người con; 'pha hai' chỉ đặt ra sau một phản vệ đã xảy ra (Phụ lục III, mục VI.3). Phải hỏi tiền sử dị ứng trước khi kê thuốc (TT 51, Điều 4, Phụ lục VI)."
+    },
+    {
+     "t": "Dặn mẹ con dấu hiệu phải báo ngay trong viện và khám lại sau khi về (đau lệch một bên, khó há miệng, không uống được, tiểu ít, sốt lại; phù, tiểu đỏ sậm, đau khớp trong vài tuần)",
+     "v": "c",
+     "n": "Biến chứng gần và xa: viêm tấy quanh amidan, viêm khớp, viêm thận, viêm nội tâm mạc (QĐ 5643/2015, Viêm amiđan mục 5). Viêm cầu thận: phù, tăng huyết áp, tiểu ít (QĐ 3312/2015, Tiếp cận đái máu mục 4). Thấp tim thường xuất hiện sau 2–3 tuần (WHO AWaRe 2022, tr. 51)."
+    },
+    {
+     "t": "Súc họng nước muối hoặc bicarbonat ấm, cho uống từng thìa nước mát, oresol khi đã đỡ đau",
+     "v": "a",
+     "n": "QĐ 5643/2015, Viêm amiđan mục 4.2.1. Hỗ trợ, không thay được dịch truyền lúc này."
+    },
+    {
+     "t": "Một liều corticoid giảm đau, giảm phù nề",
+     "v": "a",
+     "n": "QĐ 5643/2015, Viêm họng cấp tính mục 4.2.1 có prednisolon 5 mg; IDSA 2012 khuyến cáo 10 không khuyến cáo. Cả hai được chấp nhận; không dùng để thay kháng sinh hay để 'chống dị ứng'."
+    },
+    {
+     "t": "Ceftriaxon phối hợp metronidazol tĩnh mạch nếu khoa còn nghi nhiễm trùng khoang cổ sâu",
+     "v": "a",
+     "n": "QĐ 5643/2015, Nhiễm trùng khoang cổ sâu mục 5.2 (ceftriaxon 100 mg/kg/ngày, tối đa 4 g). Phổ rộng hơn mức cần khi chưa có bằng chứng ổ sâu."
+    },
+    {
+     "t": "Cho về uống amoxicilin và paracetamol, hẹn 48 giờ",
+     "v": "w",
+     "n": "Đúng thuốc nhưng sai đường và sai nơi: bé không nuốt được nước bọt, không uống được, đang thiếu dịch; nuốt khó, chảy dãi phải được đánh giá tiếp (ACP/CDC 2016, tr. 428)."
+    },
+    {
+     "t": "Azithromycin uống cho nhanh, ít lần",
+     "v": "w",
+     "n": "Macrolid chỉ dành cho người dị ứng penicilin (QĐ 5643/2015 mục 4.2.1; IDSA 2012 Bảng 2); bé không dị ứng, và vẫn không uống được."
+    },
+    {
+     "t": "Kết luận dị ứng hải sản: kháng histamin, tiêm corticoid 'chống sưng' rồi cho về, dặn kiêng tôm cua",
+     "v": "h",
+     "n": "Bỏ sót nhiễm trùng và mất nước, gắn nhãn dị ứng không có căn cứ (TT 51/2017, Phụ lục I)."
+    },
+    {
+     "t": "Tiêm bắp adrenalin vì sợ phản vệ muộn",
+     "v": "h",
+     "n": "Không đủ tiêu chuẩn phản vệ; adrenalin tiêm bắp dành cho phản vệ từ độ II (TT 51/2017, Điều 6, Phụ lục I–III)."
+    },
+    {
+     "t": "Aspirin hạ sốt, giảm đau",
+     "v": "h",
+     "n": "Tránh aspirin ở trẻ em vì hội chứng Reye (IDSA 2012, khuyến cáo 10 và phần bằng chứng). QĐ 5643/2015 (Viêm mũi họng cấp tính mục 4.3.2) có liệt kê aspirin, kể cả cho trẻ em; đây là khác biệt về an toàn nên không coi là hai cách đều đúng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm amidan cấp mủ hai bên, nghĩ do liên cầu nhóm A (test nhanh dương tính); ICD-10 J03.0",
+     "Biến chứng đang có: không nuốt được, không uống được, mất nước mức vừa (sụt khoảng 5% cân)",
+     "Mức nặng: cần điều trị nội trú bằng đường tiêm; chưa thấy áp xe quanh amidan, chưa đe dọa đường thở",
+     "Đã xét và chưa nghĩ: bạch hầu, phản vệ do hải sản, viêm nắp thanh môn"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự hỏi: khởi phát và sốt → đau một hay hai bên → nuốt nước bọt, số ly nước, số lần tiểu, giờ tiểu cuối, xây xẩm → thở rít, giọng, há miệng, quay cổ → ho, sổ mũi → tiêm chủng, dịch tễ → ăn tôm cua trước đây, mề đay, nôn → thuốc, dị ứng thuốc → mẹ lo gì, đã đọc gì. Xin phép để Huy tự trả lời.",
+     "Trình tự khám: nhìn kiểu thở, nghe tiếng rít TRƯỚC khi đè lưỡi (nghi viêm nắp thanh môn thì không cố khám họng, WHO 2013 mục 4.6.3) → toàn trạng và dấu thiếu dịch → há miệng, amidan, lưỡi gà, màn hầu → hạch, cổ → thử một ngụm nước → da, phổi.",
+     "Trình tự cận lâm sàng: phết test liên cầu trước kháng sinh; đường mao mạch, que thử nước tiểu tại giường; lấy đường truyền thì gửi công thức máu, điện giải, ure, creatinin. Chưa cần CT cổ, chưa cần xét nghiệm dị ứng.",
+     "Vì sao là viêm amidan mủ do liên cầu: rét run, sốt cao, nuốt đau lan tai, mủ trắng trên amidan dễ chùi (QĐ 5643/2015 mục 3.1.1.1); không ho, hạch cổ trước đau. Centor 4, McIsaac 5 (IDSA 2025, Bảng 3); test dương tính. Bạn cùng bàn đau họng là gợi ý nguồn lây.",
+     "Cờ đỏ bị che ở đâu: nhổ nước bọt được gọi là 'ngứa cổ do tôm'; không uống được thành 'sợ ăn'; tiểu ít thành 'trời mát'; xây xẩm thành 'bật dậy nhanh'. Viêm amidan vốn hay làm nước tiểu ít, sẫm (QĐ 5643/2015 mục 3.1.1.1) nên càng dễ cho qua: phải đếm và cân.",
+     "Cái lẽ ra khiến bác sĩ dừng lại: một đứa trẻ 9 tuổi cầm khăn hứng nước bọt trong phòng khám. Đó không phải triệu chứng của viêm họng thông thường (ACP/CDC 2016, tr. 428).",
+     "Phân biệt áp xe quanh amidan: đau hai bên, không khít hàm, lưỡi gà giữa, màn hầu không phồng, amidan cân xứng. Đây là đánh giá tại một thời điểm, phải khám lại.",
+     "Phân biệt bạch hầu: khởi phát đột ngột, mạch nhanh, mủ mềm không vượt amidan, gạt không chảy máu, đã tiêm, không dịch tễ (QĐ 5643/2015 mục 3.2; QĐ 2957/2020 mục 5.1).",
+     "Phân biệt phản vệ: phản vệ tính bằng giây đến giờ, không gây sốt ba ngày hay mủ amidan; không da niêm, hô hấp, tụt huyết áp, tiêu hóa (TT 51/2017, Phụ lục I). Bàn bên đau bụng không liên quan: Huy không nôn, không tiêu chảy."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là nhập viện: không phải vì amidan có mủ, mà vì không còn đường uống và đã thiếu dịch. Cơ sở đủ Nhi, Tai Mũi Họng, xét nghiệm nên không cần chuyển tuyến; không có thở rít, sốc nên chưa phải cấp cứu.",
+     "Thứ tự làm: ngồi tư thế dễ chịu → đường truyền, máu, đường huyết → paracetamol → phết test → kháng sinh tiêm → khám lại đường thở, họng, cổ, nước tiểu trong ngày.",
+     "Chọn kháng sinh: β-lactam (QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 8). Benzathin một liều tránh được việc nuốt 10 ngày thuốc; hai liều khác nhau cho trẻ 27 kg, 600.000 đơn vị là mức thấp hơn. Nếu đã tiêm tĩnh mạch rồi chuyển amoxicilin: 10 ngày (IDSA 2012 Bảng 2; QĐ 5643/2015), hoặc 5 ngày nơi nguy cơ thấp tim thấp, 10 ngày nơi cao (WHO AWaRe 2022, tr. 50). Kỳ vọng đỡ trong 24–48 giờ (IDSA 2012, phần bằng chứng).",
+     "Xử lý động cơ thật: chị Dung thức hai đêm vì một bài đăng. Đừng chê chị 'tin mạng'. Ghi nhận chị canh con thở là đúng việc, rồi chỉ trên người con: không mề đay, không sưng môi, không thở rít; đưa đúng ba dấu hiệu cần canh thật: chảy dãi, không uống được, không đi tiểu.",
+     "Truy nguyên bỏ sót: (1) gán khởi phát cho bữa hải sản và neo ở đó; (2) đọc mạng rồi không dám cho thuốc hạ sốt, giảm đau nên bé càng không uống; (3) canh đúng một nguy cơ (phù thanh quản) mà không nhìn nước uống, nước tiểu; (4) không ai hỏi thẳng Huy. Ở phòng khám, điểm gãy sẽ là nếu chỉ nghe mẹ và viết 'dị ứng'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Benzathin penicilin G",
+      "ham_luong": "Lọ 600.000 hoặc 1.200.000 đơn vị",
+      "lieu": "600.000 đơn vị (trẻ < 30 kg: QĐ 5643/2015; QĐ 708/2015) hoặc 1.200.000 đơn vị (trẻ ≥ 27 kg: IDSA 2012)",
+      "duong": "Tiêm bắp sâu",
+      "thoi_diem": "Sau khi phết test, hỏi tiền sử dị ứng; tại nơi có hộp thuốc chống phản vệ",
+      "so_ngay": "1 liều",
+      "ghi_chu": "Không tiêm tĩnh mạch. Không bắt buộc thử phản ứng khi không có tiền sử dị ứng thuốc (TT 51/2017, Điều 4). Nếu khoa chọn β-lactam tĩnh mạch: liều riêng cho viêm amidan không có trong tài liệu đã tải, theo phác đồ khoa."
+     },
+     {
+      "thuoc": "Amoxicilin (chỉ khi KHÔNG tiêm benzathin)",
+      "ham_luong": "Hỗn dịch hoặc viên 500 mg",
+      "lieu": "25 mg/kg (tối đa 500 mg) × 2 lần/ngày, hoặc 50 mg/kg (tối đa 1.000 mg) × 1 lần/ngày; ở 27 kg cả hai đều chạm trần (IDSA 2012 Bảng 2); hoặc 500 mg mỗi 8 giờ, hay 1 g mỗi 12 giờ (WHO AWaRe 2022, ≥ 20 kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi nuốt được, nối tiếp β-lactam tĩnh mạch",
+      "so_ngay": "Đủ 10 ngày (IDSA, QĐ 5643) hoặc 5–10 ngày theo nguy cơ thấp tim (AWaRe)",
+      "ghi_chu": "Liều IDSA 2012 (Bảng 2) thấp hơn, thận trọng hơn; liều WHO AWaRe 2022 (tr. 50) cao hơn. Phát ban, sưng, khó thở thì ngưng, báo ngay."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên đặt 150 mg, 300 mg; gói hoặc siro khi uống được",
+      "lieu": "300–400 mg/lần",
+      "duong": "Đặt hậu môn hoặc truyền; chuyển uống khi nuốt được",
+      "thoi_diem": "Khi sốt, đau; cách nhau ít nhất 4–6 giờ",
+      "so_ngay": "Khi cần, không quá 1.600 mg/24 giờ",
+      "ghi_chu": "QĐ 3312/2015, Co giật do sốt mục 4.1; WHO AWaRe 2022 tr. 50. Cộng cả các đường dùng khi tính tổng."
+     },
+     {
+      "thuoc": "Dịch truyền đẳng trương (NaCl 0,9% hoặc Ringer lactat), thêm glucose",
+      "ham_luong": "Chai 500 ml",
+      "lieu": "Duy trì ≈ 1.640 ml/24 giờ cộng phần thiếu (≈ 1,5 L)",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Ngay khi nhập viện",
+      "so_ngay": "Đến khi uống đủ và tiểu tốt",
+      "ghi_chu": "Duy trì theo QĐ 3312/2015 Bảng 3; tốc độ bù do khoa Nhi tính, đánh giá lại để tránh quá tải."
+     }
+    ],
+    "dan_do": [
+     "Con bị viêm amidan mủ do vi khuẩn liên cầu, không phải dị ứng tôm cua. Cần nằm viện vài ngày vì con chưa uống được và đang thiếu nước.",
+     "Chị báo điều dưỡng ngay nếu con thở rít, ngộp, há miệng khó hơn, đau lệch một bên, chảy dãi nhiều hơn hoặc không đi tiểu.",
+     "Giúp con đếm: uống được mấy ly, đi tiểu mấy lần, màu gì. Đỡ đau thì cho uống từng ngụm.",
+     "Con không cần kiêng tôm cua vì đợt này. Lần sau nếu ăn xong nổi mề đay, sưng môi, khó thở trong vài giờ thì gọi cấp cứu ngay.",
+     "Cho con nghỉ ngơi, ăn nhẹ, uống nhiều nước khi đã nuốt được (QĐ 5643/2015, Viêm amiđan mục 4.2.1). Ngày đi học lại: tài liệu đã tải không quy định, bác sĩ hẹn theo tình trạng con lúc ra viện. Người trong nhà không đau họng thì không cần xét nghiệm hay uống thuốc (IDSA 2012 khuyến cáo 7).",
+     "Nếu dùng thuốc uống thì uống đủ số ngày dù đã hết đau. Khỏi rồi không cần xét nghiệm lại (IDSA 2012 khuyến cáo 6).",
+     "Trong 2–3 tuần tới, khám lại ngay nếu phù mặt, tiểu đỏ sậm hoặc ít, đau sưng khớp, mệt, sốt lại (QĐ 5643/2015, Viêm amiđan mục 5; WHO AWaRe 2022, tr. 51).",
+     "Đọc được tin gì làm chị sợ, chị cứ mang đến hỏi; đừng vì sợ mà bỏ thuốc hạ sốt, giảm đau cho con."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Huy được nhập khoa Nhi: truyền dịch, paracetamol đặt hậu môn, benzathin penicilin tiêm bắp; Tai Mũi Họng khám không thấy áp xe. Tối đó bé đi tiểu lại, uống được từng ngụm sữa. Sáng hôm sau creatinin còn 41 µmol/L. So lại, lúc vào viện 66 µmol/L là gấp 1,6 lần nền: tổn thương thận cấp giai đoạn 1 (KDIGO 2012 AKI, mục 2.1.1–2.1.2, lấy trị số sau bù dịch làm nền ước đoán), do hơn một ngày gần như không uống. Đó là biến chứng do bỏ sót: lúc nó hình thành, mẹ đang thức canh tiếng thở vì sợ phù thanh quản, còn khăn nước bọt và số lần đi tiểu không ai để ý. Phiếu xét nghiệm người lớn vẫn in 66 là 'bình thường'. Ngày thứ ba hết sốt, ăn cháo, ra viện ngày thứ tư; hai tuần sau nước tiểu bình thường. Nếu trưa thứ Bảy, thay vì đọc tiếp, chị đưa con đi khám khi còn uống được, có lẽ chỉ cần thuốc uống ở nhà. (Diễn tiến dựng để học.)",
+ "nhieu": [
+  "Ăn ghẹ, tôm, ốc rồi rát họng: trùng thời điểm, không phải nhân quả. Sốt rét run, mủ amidan và ba ngày nặng dần không giải thích được bằng dị ứng.",
+  "Hai người ở bàn bên đau bụng đi ngoài: Huy không nôn, không tiêu chảy, không liên quan.",
+  "Vỏ tôm làm xước cổ: không giải thích được tổn thương hai bên, sốt cao, hạch."
+ ],
+ "bai_hoc_bien": [
+  "Cờ đỏ ngụy trang: dấu hiệu nặng được người nhà dịch sẵn sang ngôn ngữ của giả thuyết họ tin. Ghi lại hiện tượng (nhổ nước bọt, không tiểu), không ghi lời giải thích ('ngứa cổ do dị ứng').",
+  "Neo theo thân nhân: đã nghe 'dị ứng hải sản' ngay câu đầu, ta dễ chỉ đi tìm mề đay, thở rít, thấy không có thì yên tâm. Loại được phản vệ chưa phải là xong: còn phải trả lời vì sao bé nhổ nước bọt.",
+  "Thân nhân trả lời thay: tách bằng cách mời bé tự trả lời, hỏi bằng con số, cho bé gật hay giơ ngón tay khi nói đau.",
+  "Đọc trên mạng có thể làm người nhà canh sai chỗ và bỏ thuốc cần dùng. Hỏi đã đọc gì, rồi thay bằng đúng ba việc cần canh.",
+  "Biến chứng do bỏ sót thường không ồn ào: không ngộp thở, chỉ là một đứa trẻ khô dần. Ở trẻ đau họng, hỏi uống và tiểu cũng quan trọng như nhìn amidan."
+ ],
+ "diem_nho": [
+  "Viêm amidan mủ: chấm, mảng mủ khu trú ở amidan, dễ chùi, không chảy máu; bạch hầu: giả mạc dai dính, lan ra ngoài, bóc chảy máu (QĐ 5643/2015 mục 3.2).",
+  "Chảy dãi, nuốt khó, sưng hoặc đau cổ: tìm áp xe, viêm nắp thanh môn; nghe tiếng rít trước khi đè lưỡi.",
+  "Centor: sốt, không ho, hạch cổ trước đau, amidan sưng hoặc xuất tiết; McIsaac cộng 1 điểm cho 3–14 tuổi (IDSA 2025, Bảng 3).",
+  "Phản vệ tính bằng giây đến giờ, không gây sốt nhiều ngày (TT 51/2017, Phụ lục I).",
+  "Không uống được thì đổi đường dùng thuốc và nơi điều trị, không chỉ đổi thuốc."
+ ],
+ "nguon": [
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng: Viêm amidan cấp và mạn tính (mục 3.1.1.1, 3.1.2.1, 3.2, 4.2.1, 5; tr. 141–145); Viêm mũi họng cấp tính (mục 3.1.2, 4.3.1); Viêm họng cấp tính (mục 4.2.1, tr. 157); Nhiễm trùng khoang cổ sâu (mục 4.1, 4.2, 5.1–5.3)",
+  "TL-0158 · IDSA 2012 – Group A Streptococcal Pharyngitis: khuyến cáo 1, 3, 4, 6, 7, 8, 10; Bảng 2; phần bằng chứng điều trị",
+  "TL-0140 · IDSA 2025 – cập nhật GAS pharyngitis: khuyến cáo dùng thang điểm, nhận xét 2, Bảng 3",
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – Pharyngitis (trẻ em, tr. 49–51), Bảng 6.2",
+  "NICE NG84 2018 – Sore throat (acute): antimicrobial prescribing, khuyến cáo 1.1.12, 1.1.13",
+  "TL-0156 · ACP/CDC 2016 – Antibiotic use for acute respiratory tract infection in adults, mục Pharyngitis (tr. 428)",
+  "TL-0129 · QĐ 2957/QĐ-BYT 2020 – Bạch hầu: mục 3.1.2, 3.1.3, 4.1, 5.1, 5.3.1",
+  "TL-0250 · WHO Pocket book of hospital care for children 2013: mục 4.6.2, 4.6.3, Bảng 9, 12, 17",
+  "TL-0014 · TT 51/2017/TT-BYT – Phản vệ: Điều 4, 6; Phụ lục I, III, VI",
+  "TL-0037 · QĐ 3312/QĐ-BYT 2015 – Bệnh trẻ em: Tiêu chảy cấp mục 3.1; Rối loạn nước điện giải Bảng 3; Co giật do sốt mục 4.1; Tiếp cận chẩn đoán đái máu mục 4",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Sử dụng kháng sinh: Thấp tim, Bảng II.13",
+  "QĐ 2341/QĐ-BYT 2024 – IMCI (kho cũ, 03 Nhi ngoại trú/BYT): mục 2.3.2",
+  "TL-0329 · KDIGO 2012 Acute Kidney Injury: mục 2.1.1–2.1.2, Bảng 2",
+  "TL-0001 · TT 06/2026/TT-BYT – ICD-10: J03.0"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 23/12/2026. Đã tra tai-lieu/mau_thuan.md (viêm họng – amidan, liên cầu, amoxicillin, benzathin, corticoid, ASLO, paracetamol) và ghi cả hai cách theo mục sẵn có; không có mâu thuẫn mới.",
+  "Bẫy: cờ đỏ (không nuốt được nước bọt, không uống được, tiểu ít) bị gán cho dị ứng hải sản. Cặp tương phản P-0024 vai A.",
+  "Chỗ thiếu tài liệu: bài riêng về áp xe quanh amidan (dùng QĐ 5643 khoang cổ sâu, NICE NG84); phác đồ bù dịch cho trẻ mất nước do đau họng (phân độ mượn từ bài tiêu chảy); liều β-lactam tĩnh mạch cho viêm amidan; khoảng tham chiếu creatinin nhi; mốc '72 giờ' của bài trên mạng.",
+  "Số liệu bệnh nhân, kết quả xét nghiệm và diễn tiến là hư cấu cho khớp bệnh cảnh. MCV, MCH, MCHC tính từ Hb, Hct, RBC; công thức bạch cầu cộng 100%. Âm thanh tim nhanh khoảng 115 l/p, mạch ghi bằng chữ 128."
+ ]
+}

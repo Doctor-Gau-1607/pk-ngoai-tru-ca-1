@@ -1,0 +1,930 @@
+{
+ "ma_ca": "MT-0227",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_dtd_tip2_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Đái tháo đường type 2 (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "ĐTĐ type 1/LADA",
+   "ĐTĐ thứ phát"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "thuoc_dang_dung": "Kháng sinh theo toa cũ",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Tạ Đình Khuông",
+  "tuoi": 68,
+  "gioi": "Nam",
+  "nghe": "Hưu trí (nguyên thủ kho công ty lương thực), sáng chở cháu đi học bằng xe máy",
+  "can_nang": 68,
+  "chieu_cao": 164,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Cẩn thận, ít than, nể bác sĩ, quen ghi chép và tính toán như hồi giữ kho. Thích họp mặt bạn cũ, vui thì uống bia. Sống bằng lương hưu, vợ (bà Sen) đang chữa khớp nên đắn đo từng khoản. Gọi đường huyết là 'đường', gọi thuốc theo màu vỉ, hay nói 'cái gì cần thì làm'.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: nghe nói đến xét nghiệm là hỏi giá, xin bớt, hẹn 'để tháng sau lãnh lương'. Chỉ nói mang theo bao nhiêu tiền khi bác sĩ hỏi chuyện chi phí. Khi bác sĩ giải thích xét nghiệm nào làm thay đổi cách chữa hôm nay thì đồng ý làm đúng những cái đó.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c89470",
+   "toc": "#a7a7a4",
+   "kieuToc": "hoi",
+   "ao": "#70805c",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 3,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Ho, rát họng, người mệt; nhờ xem lại toa tiểu đường",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (CT, nội soi cũng không)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "ket_luan": "ve_hen",
+   "tiep_don": "Bác Tạ Đình Khuông, 68 tuổi, hưu trí, đái tháo đường típ 2 khoảng 9 năm, tăng huyết áp. Đến một mình vì ho, rát họng và mệt, xin xem lại toa. Cân 68 kg, cao 1,64 m (BMI 25,3). Sáng nay chưa ăn.",
+   "neu_sai": {
+    "chuyen_tuyen": "Bác Khuông bị chuyển lên tuyến trên để chụp phim và 'làm cho đủ'. Ho vài ngày, sinh hiệu và phổi bình thường thì chưa cần chụp (WHO AWaRe 2022, mục Viêm phế quản), còn việc cấp bách là rút hai thuốc đang tương tác, làm được ngay tại chỗ (ADA 2026 mục 6, tr. S143). Đi về mất cả ngày, tốn khoản ông đang đắn đo, và nếu ông chờ tới tuyến trên mới chỉnh thuốc thì tối nay vẫn uống tiếp co-trimoxazol, sáng mai lại uống glimepiride, cơn hạ đường có thể lặp lại, nặng hơn."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi ho, rát họng mấy bữa nay, người cứ mệt mệt. Sẵn bác sĩ coi giùm toa tiểu đường cho tôi.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "138/84",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho khan, rát họng 4 ngày nay, người mệt. Đêm hôm kia tự nhiên run tay, vã mồ hôi, nghĩ là do ho mất ngủ. Sẵn nhờ xem toa tiểu đường.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "hop_mat",
+     "noi_dung": "Thứ Bảy họp mặt cựu cán bộ công ty, uống chừng 5–6 lon bia 330 ml và vài chén rượu, hát karaoke. Sáng Chủ nhật khản tiếng, rát họng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát sau uống rượu bia"
+    },
+    {
+     "id": "con_ha",
+     "noi_dung": "Rạng sáng thứ Tư (hôm qua), khoảng 3 giờ, thức dậy vã mồ hôi ướt áo, run tay, đói cồn cào, tim đập thình thịch. Vợ chạy sang mượn máy thử đường nhà ông Phúc, đo được 3,1. Ông vẫn tỉnh, tự uống ly sữa đặc pha và ăn hai cái bánh, chừng 15 phút thì hết. Từ đó đến giờ chưa bị lại; trước đây chưa từng bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn hạ đường huyết mức 1, tự xử trí"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Mấy hôm đau họng ăn ít. Tối thứ Ba bạn sang chơi, ông uống 2 lon bia, chỉ ăn vài thìa cháo rồi đi ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu bia và ăn kém trước cơn hạ đường"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ho thì lục tủ lấy thuốc còn dư theo toa phòng mạch hồi bị viêm phế quản tám tháng trước: viên co-trimoxazol 960 mg, ngày 2 viên. Uống từ sáng Chủ nhật đến tối qua, trong vỉ còn 2 viên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh theo toa cũ, tương tác với sulfonylurea"
+    },
+    {
+     "id": "thuoc_nen",
+     "noi_dung": "Metformin 500 mg ngày 2 viên sau ăn; glimepiride 4 mg buổi sáng (tăng từ 2 mg sáu tháng trước); losartan 50 mg buổi sáng; atorvastatin 20 mg buổi tối. Uống đều. Sáng qua vẫn uống đủ; sáng nay nhịn ăn để thử máu nên chưa uống gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sulfonylurea tác dụng dài vừa tăng liều; thời điểm liều cuối"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Phát hiện đái tháo đường năm 59 tuổi khi khám sức khỏe, lúc đó nặng 72 kg, không sụt cân. Uống thuốc viên từ đầu, chưa bao giờ phải tiêm insulin, chưa từng bị nhiễm ceton. Mẹ bị tiểu đường, uống thuốc. Tăng huyết áp 6 năm. Sổ khám 6 tháng trước ghi HbA1c 8,1%.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân loại típ 2, không gợi ý típ 1/LADA"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Không dùng thuốc khớp, thuốc bắc, corticoid hay thuốc lợi tiểu. Chưa từng viêm tụy, không đau bụng kéo dài, phân không nổi váng mỡ. Cân nặng ổn định cả năm nay, không hồi hộp, không run tay trước hôm bị cơn kia.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý đái tháo đường thứ phát"
+    },
+    {
+     "id": "ho_chi_tiet",
+     "noi_dung": "Ho khan, thỉnh thoảng ít đờm trắng, sổ mũi nhẹ, hai ngày đầu khản tiếng. Không sốt, không khó thở, không đau ngực, không ho ra máu, không sụt cân. Đang đỡ dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nhiễm virus đường hô hấp, không dấu viêm phổi hay lao"
+    },
+    {
+     "id": "bien_chung",
+     "noi_dung": "Chân không tê, không loét. Nhìn xa hơi mờ, hai năm nay chưa khám đáy mắt. Đi bộ, leo cầu thang không đau ngực, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tầm soát biến chứng"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Bỏ thuốc lá 10 năm. Bình thường tuần 2–3 lần, mỗi lần 2–3 lon bia, giỗ tiệc thì hơn. Sáng đi bộ 30 phút, rồi chở cháu đi học bằng xe máy.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Hôm nay mang theo 400 nghìn, lương hưu mà bà xã đang chữa khớp. 'Xét nghiệm nhiều quá tôi kham không nổi, bác sĩ lựa cái nào cần thôi.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rào cản chi phí: phải xếp ưu tiên xét nghiệm"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật: ông Phúc, bạn thân cùng tổ hưu trí, cũng tiểu đường, tháng trước phải chạy thận tuần ba lần. Nhà ông ấy bảo 'uống thuốc tiểu đường lâu là hư thận'. Ông sợ tới lượt mình, đang tính tự bớt metformin, muốn thử thận mà ngại tốn tiền nên không dám đòi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi còn lo lắng gì, có người quen nào bị bệnh giống không, hôm nay đi khám còn vì điều gì, hoặc nghe gì về thuốc đang uống.",
+     "k": 1,
+     "y": "Động cơ thật: bạn thân bị bệnh tương tự và phải chạy thận"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, da niêm hồng, không vàng. BMI 25,3, vòng eo 92 cm. Không mặt tròn, không rạn da tím, không teo cơ gốc chi.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, không giả mạc, amiđan không sưng, không mủ; niêm mạc mũi phù nhẹ. Hạch cổ không sưng đau.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran, không co kéo.",
+     "k": 1,
+     "hien": "Nhịp thở 16 l/p, lồng ngực hai bên di động đều.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không to.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Bàn chân không loét, không chai; monofilament 10 g cảm nhận đủ hai bên; mạch mu chân, chày sau rõ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Định hướng đúng, không yếu liệt, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Soi trực tiếp không giãn đồng tử: chưa thấy xuất huyết, xuất tiết. Không thay được khám đáy mắt giãn đồng tử.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 138/84, đứng 130/80 mmHg, không chóng mặt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "6,2 mmol/L (lúc đói, chưa uống thuốc)",
+     "n": "Rẻ, có ngay: biết hiện không còn hạ đường (ngưỡng < 3,9 mmol/L, QĐ 5481 Phần 6 mục 1c)."
+    },
+    "hba1c": {
+     "v": "e",
+     "r": "8,4%",
+     "ab": 1,
+     "n": "Đổi được quyết định: còn trên mục tiêu dù đang dùng sulfonylurea, và không nói lên được cơn hạ. Theo dõi ít nhất 2 lần/năm, mau hơn khi đổi thuốc (QĐ 5481 Phần 3; ADA 2026 KC 6.2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,8 mmol/L · Creatinin 92 µmol/L · eGFR 78",
+     "bang": {
+      "ure": 5.8,
+      "creat": 92,
+      "egfr": 78
+     },
+     "n": "Quyết định liều metformin, sitagliptin; trả lời đúng nỗi lo thận. Đánh giá eGFR và UACR ít nhất hằng năm (ADA 2026 KC 11.1a)."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "18 mg/g (bình thường, A1)",
+     "n": "Phát hiện bệnh thận sớm khi creatinin còn bình thường (ADA 2026 KC 11.1a); ảnh hưởng chọn thuốc (ADA 2026 KC 9.10)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 4,8 · Cl 102 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.8,
+      "cl": 102
+     },
+     "n": "Đang dùng losartan cùng co-trimoxazol: nguy cơ tăng kali khi độ thanh thải creatinin giảm (AGS Beers 2023)."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Glucose 1+ · Protein âm tính · Ceton âm tính · Bạch cầu, nitrit âm tính"
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 4,4 · LDL-C 2,3 · HDL-C 1,0 · TG 2,2 mmol/L",
+     "n": "Đang dùng statin; hoãn sang lần sau khi có tiền không đổi quyết định hôm nay."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 142 g/L · BC 7,1 G/L · TC 236 G/L",
+     "n": "Hoãn được: không sốt, không dấu nhiễm khuẩn."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 27 · ALT 33 U/L",
+     "n": "Nên có trong đợt đánh giá hằng năm (QĐ 5481 Bảng 2), chưa gấp."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 80 l/p, không bất thường.",
+     "n": "Đánh giá định kỳ (QĐ 5481 Bảng 2); không đau ngực."
+    },
+    "b12": {
+     "v": "a",
+     "r": "310 pg/mL (trong giới hạn bình thường)",
+     "n": "Dùng metformin khoảng 9 năm nên cần định lượng hằng năm (ADA 2026 Bảng 4.1: trên 5 năm; mục 13: trên 4 năm); hôm nay hoãn vì chi phí, chưa có thiếu máu hay tê, ghi vào đợt sau."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan nhiễm mỡ nhẹ; tụy, thận không thấy bất thường.",
+     "n": "QĐ 5481 Bảng 2 có trong đánh giá định kỳ; không có dấu gợi ý bệnh tụy nên hoãn được."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Ho 4 ngày, SpO₂, nhịp thở, phổi bình thường: không cần (WHO AWaRe 2022, mục Viêm phế quản). Phòng khám cũng không có X-quang."
+    },
+    "xpert": {
+     "n": "Ho chưa quá 2 tuần, không sụt cân, không ho máu (hướng dẫn lao Bộ Y tế 2024, Bảng 1)."
+    },
+    "crp": {
+     "n": "Triệu chứng virus rõ, không đổi quyết định."
+    },
+    "test_lien_cau": {
+     "n": "Có ho, sổ mũi, khản tiếng là đặc điểm virus, không làm (IDSA 2012)."
+    },
+    "gad_cpep": {
+     "n": "Khởi phát 59 tuổi, 9 năm dùng thuốc uống, không ceton, không sụt cân: không gợi ý LADA; xét nghiệm đắt."
+    },
+    "lipase": {
+     "n": "Không đau bụng."
+    },
+    "ct_bung": {
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "ĐTĐ típ 2 chưa đạt mục tiêu (HbA1c 8,4%), vừa hạ đường huyết mức 1 do glimepiride tương tác với co-trimoxazol tự uống lại, cộng rượu bia và ăn kém; kèm nhiễm virus đường hô hấp trên",
+     "ok": 1,
+     "n": "Cơn vã mồ hôi, run, đói, đường 3,1 mmol/L đỡ sau ăn ngọt, xảy ra đêm thứ ba uống co-trimoxazol ở người dùng glimepiride 4 mg (ADA 2026 mục 6, tr. S143)."
+    },
+    {
+     "t": "ĐTĐ típ 1 / LADA",
+     "n": "Khởi phát 59 tuổi, thừa cân, 9 năm không cần insulin, không ceton: bệnh cảnh típ 2 (QĐ 5481 Bảng 1; ADA 2026 mục 2)."
+    },
+    {
+     "t": "ĐTĐ thứ phát (bệnh tụy, thuốc, bệnh nội tiết)",
+     "n": "Không viêm tụy, không phân mỡ, không corticoid hay thiazide, không dạng Cushing, không dấu cường giáp (QĐ 5481 Phần 2 mục 2.4)."
+    },
+    {
+     "t": "Viêm phổi hoặc viêm họng liên cầu cần kháng sinh",
+     "n": "Không sốt, sinh hiệu và phổi bình thường; có ho, sổ mũi, khản tiếng (IDSA 2012; WHO AWaRe 2022)."
+    },
+    {
+     "t": "Bệnh thận đái tháo đường",
+     "n": "eGFR 78, UACR 18 mg/g: hiện chưa có; tiếp tục theo dõi hằng năm (ADA 2026 KC 11.1a)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngừng co-trimoxazol ngay, thu lại 2 viên còn; không kê kháng sinh thay; dặn không tự dùng lại toa cũ",
+     "v": "c",
+     "n": "Viêm đường hô hấp do virus không cần kháng sinh (WHO AWaRe 2022, mục Viêm phế quản; IDSA 2012). Sulfamethoxazol-trimethoprim làm tăng mạnh tác dụng sulfonylurea (ADA 2026 mục 6, tr. S143)."
+    },
+    {
+     "t": "Ngừng glimepiride",
+     "v": "c",
+     "n": "Vừa hạ đường huyết, 68 tuổi: giảm hoặc đổi thuốc gây hạ đường (ADA 2026 KC 6.6, 13.14a). Sulfonylurea nên tránh làm thuốc bậc 1–2 ở người cao tuổi, loại tác dụng dài gây hạ kéo dài (AGS Beers 2023)."
+    },
+    {
+     "t": "Tăng metformin từng bước đến 2000 mg/ngày nếu dung nạp, uống trong hoặc sau bữa ăn, báo trước tác dụng phụ tiêu hóa",
+     "v": "c",
+     "n": "Thêm 500 mg mỗi 5–7 ngày (QĐ 5481 Phụ lục 01) hoặc chậm hơn, mỗi 4 tuần (QĐ 5904/2019 phần ĐTĐ); eGFR 78 không cần giảm liều."
+    },
+    {
+     "t": "Thay glimepiride bằng thuốc ít gây hạ đường (DPP-4i như sitagliptin 100 mg, hoặc SGLT2i khi đã ăn uống bình thường và bớt rượu) HOẶC, nếu chưa kham nổi, tăng đủ metformin trước rồi thêm thuốc ở lần hẹn",
+     "v": "c",
+     "n": "Nguy cơ hạ đường cao thì ưu tiên DPP-4i, SGLT2i (QĐ 5481 Phần 4 mục 4.2e); tăng metformin đủ liều rồi mới thêm thuốc (QĐ 5904/2019, Phụ lục 2.3). SGLT2i cũng được gợi ý khi từ 55 tuổi có nhiều yếu tố nguy cơ tim mạch (ADA 2026 mục 9, chú thích Hình 9.4)."
+    },
+    {
+     "t": "Pioglitazon liều thấp vì vừa rẻ vừa ít gây hạ đường",
+     "v": "a",
+     "n": "QĐ 5481 Phần 4 mục 4.2e xếp TZD vào cả hai tình huống; phải cân giữ nước, suy tim, gãy xương ở người cao tuổi (ADA 2026 Bảng 9.2)."
+    },
+    {
+     "t": "Đổi sang gliclazide MR ngay hôm nay cho rẻ",
+     "v": "w",
+     "n": "Vừa hạ đường, 68 tuổi, co-trimoxazol mới uống tối qua: chưa đưa thêm sulfonylurea (AGS Beers 2023; QĐ 5481 Phần 4 mục 4.2j; ADA 2026 KC 6.6, mục 6 tr. S143)."
+    },
+    {
+     "t": "Dạy nhận biết và xử trí hạ đường huyết; mang theo đường, báo bà Sen; thử đường khi có triệu chứng; không chạy xe máy khi nghi hạ đường",
+     "v": "c",
+     "n": "Hôm nay thuốc cũ có thể còn tác dụng: ăn đủ bữa, có bà Sen bên cạnh. Uống 15–20 g glucose, thử lại sau 15 phút, rồi ăn nhẹ (QĐ 5481 Phần 6 mục 1c; ADA 2026 KC 6.15) hoặc 10–15 g (QĐ 5904/2019). ADA 2026 KC 6.18 và mục 6: giáo dục phòng hạ đường, tránh lái xe khi hạ."
+    },
+    {
+     "t": "Rượu bia: không quá 1–2 đơn vị/ngày (1 đơn vị khoảng 300 ml bia) HOẶC không uống; không uống khi đói, thử đường sau khi uống",
+     "v": "c",
+     "n": "QĐ 5481 Phần 4 mục 5.2.3f (mức tối đa) và QĐ 5904/2019 (không nên uống); hạ đường muộn sau rượu nhất là khi dùng thuốc kích thích tiết insulin (ADA 2026 KC 5.19)."
+    },
+    {
+     "t": "Hỏi chi phí, giải thích và chỉ làm trước xét nghiệm đổi quyết định: đường mao mạch, HbA1c, creatinin/eGFR, điện giải, UACR; hẹn phần còn lại",
+     "v": "c",
+     "n": "Cân nhắc chi phí khi lập kế hoạch cho người cao tuổi (ADA 2026 KC 13.15; QĐ 5481 Phần 4 mục 1b). Năm xét nghiệm này 370 nghìn theo giá phòng khám, vừa trong số tiền ông mang."
+    },
+    {
+     "t": "Hỏi ra nỗi lo từ ông bạn phải chạy thận, trả lời bằng kết quả thận của chính ông, hẹn kiểm tra hằng năm, dặn không tự bớt thuốc",
+     "v": "c",
+     "n": "eGFR 78, UACR 18 mg/g. Giữ đường huyết và huyết áp tốt để giảm nguy cơ bệnh thận (ADA 2026 KC 11.4); đánh giá thận ít nhất hằng năm (KC 11.1a)."
+    },
+    {
+     "t": "Đặt mục tiêu HbA1c dưới 7,5% (hoặc 7,0–7,5%), đường đói khoảng 5–7 mmol/L, tránh mọi cơn hạ",
+     "v": "c",
+     "n": "QĐ 5481 Bảng 5 (người cao tuổi mạnh khỏe: < 7,5%, đói 90–130 mg/dL); ADA 2026 mục 13 Bảng 13.2 (< 7,0–7,5%, đói 80–130 mg/dL)."
+    },
+    {
+     "t": "Uống đều losartan, đo huyết áp lại; mục tiêu dưới 130/80 nếu dung nạp HOẶC dưới 140/90",
+     "v": "c",
+     "n": "ADA 2026 KC 13.9 (< 130/80; nới < 140/90 khi nguy cơ tác dụng phụ cao); QĐ 5481 Bảng 5 (< 140/90). Hôm nay chưa uống thuốc, chưa nên chỉnh liều."
+    },
+    {
+     "t": "Tiếp tục atorvastatin; đo mỡ máu khi có điều kiện rồi chỉnh cường độ",
+     "v": "c",
+     "n": "ADA 2026 KC 10.20: 40–75 tuổi có thêm yếu tố nguy cơ dùng cường độ cao, LDL-C < 1,8 mmol/L; QĐ 5481 Bảng 4: < 2,6 mmol/L nếu chưa có bệnh tim mạch."
+    },
+    {
+     "t": "Tăng ngay atorvastatin lên 40 mg",
+     "v": "a",
+     "n": "Phù hợp ADA 2026 KC 10.20; đổi một lúc nhiều thuốc dễ nhầm, có thể làm ở lần hẹn."
+    },
+    {
+     "t": "Điều trị triệu chứng ho, họng (paracetamol khi đau, nước ấm); quay lại nếu sốt, khó thở, đau ngực, ho ra máu hoặc ho quá 2 tuần",
+     "v": "c",
+     "n": "Ho viêm phế quản thường 10–20 ngày (WHO AWaRe 2022); ho quá 2 tuần là nghi lao (hướng dẫn lao Bộ Y tế 2024, Bảng 1), cần gửi làm Xpert, X-quang ở nơi có máy."
+    },
+    {
+     "t": "Hẹn khám đáy mắt (đã 2 năm chưa khám), khám bàn chân định kỳ, lên lịch định lượng B12 và các xét nghiệm còn lại",
+     "v": "c",
+     "n": "Đáy mắt 1–2 năm một lần (QĐ 5481 Phần 4 mục 9; ADA 2026 KC 12.5) hoặc 3–6 tháng (QĐ 2558/2022 Bảng 5). Dùng metformin khoảng 9 năm: định lượng B12 hằng năm (ADA 2026 Bảng 4.1 ghi từ trên 5 năm, mục 13 ghi trên 4 năm)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần, đến ngay nếu hạ đường lại",
+     "v": "c",
+     "n": "Đang chỉnh thuốc: tái khám 0,5–1 tháng/lần (QĐ 5481 Phần 3 mục 2.3)."
+    },
+    {
+     "t": "Giữ lại phòng khám hoặc nhập viện theo dõi đường huyết thêm",
+     "v": "a",
+     "n": "Người dùng sulfonylurea bị hạ đường cần theo dõi tại viện trong đợt cấp (QĐ 5481 Phần 6 mục 3d). Cơn này đã hơn một ngày, đường 6,2, có vợ ở cùng nên không bắt buộc."
+    },
+    {
+     "t": "Giữ nguyên glimepiride 4 mg vì HbA1c còn cao",
+     "v": "h",
+     "n": "Vừa hạ đường ở người 68 tuổi (ADA 2026 KC 6.6, 13.14a; AGS Beers 2023)."
+    },
+    {
+     "t": "Cho uống hết 2 viên còn lại hoặc đổi sang kháng sinh khác (ciprofloxacin, clarithromycin)",
+     "v": "h",
+     "n": "Không có chỉ định; fluoroquinolon, clarithromycin cũng làm sulfonylurea gây hạ đường (ADA 2026 mục 6, tr. S143)."
+    },
+    {
+     "t": "Cho ngưng hết thuốc tiểu đường một thời gian vì sợ hạ đường, hại thận",
+     "v": "w",
+     "n": "Metformin đơn độc không gây hạ đường (QĐ 5481 Phụ lục 01); HbA1c 8,4% cần điều trị tiếp (QĐ 5481 Phần 4 mục 4.2)."
+    },
+    {
+     "t": "Chuyển sang tiêm insulin ngay",
+     "v": "w",
+     "n": "Chưa có dị hóa hay triệu chứng tăng đường; ngưỡng HbA1c ≥ 9% (QĐ 5481 Phần 4 mục 4.2f) hoặc > 10% (ADA 2026 mục 9); thêm nguy cơ hạ đường."
+    },
+    {
+     "t": "Làm trọn gói xét nghiệm, siêu âm, gửi đi chụp CT 'cho chắc'",
+     "v": "w",
+     "n": "Vượt khả năng chi trả mà không đổi xử trí hôm nay (ADA 2026 KC 13.15)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường típ 2, 9 năm, chưa đạt mục tiêu (HbA1c 8,4%)",
+     "Hạ đường huyết mức 1 (3,1 mmol/L) đêm hôm trước, tự xử trí được",
+     "Nguyên nhân cơn hạ: glimepiride 4 mg gặp co-trimoxazol tự uống lại, thêm rượu bia và ăn kém",
+     "Nhiễm virus đường hô hấp trên, không cần kháng sinh",
+     "Tăng huyết áp, đang dùng statin; chưa có bệnh thận (eGFR 78, UACR 18 mg/g), bàn chân bình thường; đáy mắt chưa đánh giá đủ",
+     "Chưa gợi ý típ 1/LADA hay đái tháo đường thứ phát"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: hỏi triệu chứng và cơn mệt ban đêm, ăn uống, rượu bia, mọi thuốc kể cả thuốc còn dư trong tủ, liều cuối; khám họng, phổi, bàn chân, huyết áp; chọn xét nghiệm theo khả năng chi trả; kết luận; rút thuốc gây hại rồi mới chỉnh đường huyết.",
+     "Vã mồ hôi, run, đói, tim nhanh lúc 3 giờ sáng, đường 3,1 mmol/L, hết sau ăn ngọt: hạ đường huyết mức 1 (< 3,9 và ≥ 3,0 mmol/L: QĐ 5481 Phần 6 mục 2). Dễ nhầm với sốt về đêm hay 'mất ngủ vì ho' nếu không hỏi kỹ.",
+     "Ba yếu tố cộng lại: co-trimoxazol làm tăng tác dụng sulfonylurea (ADA 2026 mục 6, tr. S143); glimepiride tác dụng dài, vừa tăng lên 4 mg (AGS Beers 2023); rượu bia và ăn kém gây hạ đường muộn (ADA 2026 KC 5.19).",
+     "HbA1c 8,4% không loại trừ cơn hạ: đây là trung bình khoảng 3 tháng (QĐ 5481 Phần 3 mục 2.4).",
+     "Típ 2 phù hợp: khởi phát 59 tuổi, thừa cân, mẹ cùng bệnh, 9 năm dùng thuốc viên, không ceton, không sụt cân (QĐ 5481 Bảng 1). Chỉ tìm kháng thể khi bệnh cảnh lệch, như gầy, sụt cân, nhanh cần insulin (ADA 2026 mục 2).",
+     "Đái tháo đường thứ phát: hỏi viêm tụy, phân mỡ, corticoid, thiazide, dấu hiệu nội tiết (QĐ 5481 Phần 2 mục 2.4). Rượu bia khiến câu hỏi về tụy càng cần hỏi.",
+     "Ho: có sổ mũi, khản tiếng, không sốt, phổi trong là virus (IDSA 2012; WHO AWaRe 2022). Không có X-quang không cản được quyết định hôm nay."
+    ],
+    "phan_tich_xu_tri": [
+     "Làm trước: rút hai thuốc đang đánh nhau, co-trimoxazol (không chỉ định) và glimepiride (ADA 2026 mục 6, tr. S143; KC 6.6, 13.14a).",
+     "Cơn hạ mức 1, đã hơn một ngày, đường hiện 6,2, có vợ ở cùng: về được, kèm dặn kỹ. QĐ 5481 Phần 6 mục 3d yêu cầu theo dõi tại viện với người dùng sulfonylurea trong đợt cấp; nếu cơn đang xảy ra hoặc mới vài giờ thì giữ lại. Chuyển tuyến khi hạ đường tái diễn, hôn mê hoặc ý thức không cải thiện (QĐ 5904/2019, phần chuyển tuyến).",
+     "Bỏ glimepiride thì đường sẽ tăng, nên phải bù ngay: tăng metformin từng bậc (QĐ 5481 Phụ lục 01) và thêm thuốc thứ hai, không trì hoãn (QĐ 5481 Phần 4 mục 4.2h).",
+     "Chọn thuốc thay thế: người này vừa có nguy cơ hạ đường vừa thiếu tiền (QĐ 5481 Phần 4 mục 4.2e, 4.2j). Sulfonylurea rẻ nhưng vừa gây cơn hạ ở người 68 tuổi, hôm nay chưa dùng lại (AGS Beers 2023). Hỏi ông trả nổi đến đâu: DPP-4i hoặc SGLT2i nếu được, không thì tăng metformin cho đủ rồi tính tiếp.",
+     "Ít tiền: ưu tiên xét nghiệm trả lời câu hỏi đang cần quyết (còn hạ không, kiểm soát ra sao, thận và kali), hẹn mỡ máu, men gan, B12, siêu âm (ADA 2026 KC 13.15).",
+     "Nỗi lo thật là thận: nói con số của chính ông, giải thích đường và huyết áp tốt là cách giữ thận (ADA 2026 KC 11.4), dặn không nghe lời mách mà bỏ thuốc."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "500 mg",
+      "lieu": "Tuần đầu 500 mg sáng, 1000 mg tối; từ ngày thứ 8 nếu dung nạp 1000 mg × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trong hoặc ngay sau bữa ăn",
+      "so_ngay": "Dùng lâu dài, đánh giá lại sau 2 tuần",
+      "ghi_chu": "Tăng mỗi 5–7 ngày, tối đa thường dùng 2000 mg/ngày (QĐ 5481 Phụ lục 01) hoặc tăng mỗi 4 tuần (QĐ 5904/2019). Giảm liều khi eGFR 30–45, ngưng khi < 30."
+     },
+     {
+      "thuoc": "Sitagliptin",
+      "ham_luong": "100 mg",
+      "lieu": "100 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Giờ cố định buổi sáng",
+      "so_ngay": "Đánh giá lại sau 2 tuần và theo HbA1c 3 tháng",
+      "ghi_chu": "eGFR 30–50 dùng 50 mg, < 30 dùng 25 mg (QĐ 5481 Bảng 14). Ngưng nếu nghi viêm tụy (ADA 2026 Bảng 9.2). Chưa kham nổi thì tăng đủ metformin trước, thêm ở lần hẹn (QĐ 5904/2019, Phụ lục 2.3)."
+     },
+     {
+      "thuoc": "Glimepiride",
+      "ham_luong": "4 mg",
+      "lieu": "NGƯNG",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "Từ hôm nay",
+      "ghi_chu": "Hạ đường huyết do tương tác (ADA 2026 KC 6.6; AGS Beers 2023). Thu lại để không uống nhầm."
+     },
+     {
+      "thuoc": "Co-trimoxazol (tự dùng)",
+      "ham_luong": "960 mg",
+      "lieu": "NGƯNG",
+      "duong": "—",
+      "thoi_diem": "—",
+      "so_ngay": "Từ hôm nay",
+      "ghi_chu": "Không có chỉ định cho nhiễm virus (WHO AWaRe 2022); làm sulfonylurea gây hạ đường (ADA 2026 mục 6, tr. S143)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg/lần khi đau họng hoặc sốt, cách nhau ít nhất 4–6 giờ, không quá 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Vài ngày",
+      "ghi_chu": "Người cao tuổi < 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3) hoặc tối đa 4 g/ngày (WHO AWaRe 2022); giữ mức thận trọng hơn."
+     },
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ nguyên thuốc đang dùng; đánh giá lại theo số đo (ADA 2026 KC 13.9)."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ nguyên, xét tăng cường độ khi có mỡ máu (ADA 2026 KC 10.20)."
+     }
+    ],
+    "dan_do": [
+     "Bỏ vỉ glimepiride và 2 viên co-trimoxazol ra khỏi ngăn thuốc hằng ngày; lần sau ho, sốt thì hỏi bác sĩ, đừng lấy toa cũ.",
+     "Run, vã mồ hôi, đói lả: uống ngay 15–20 g đường glucose pha nước (hoặc thức ăn, nước ngọt có đường), đo lại sau 15 phút, còn thấp thì uống lần nữa, rồi ăn nhẹ (QĐ 5481 Phần 6 mục 1c; QĐ 5904/2019 ghi 10–15 g). Lơ mơ, không uống được: người nhà gọi cấp cứu, không đổ nước vào miệng.",
+     "Luôn mang đường hoặc kẹo; không chạy xe chở cháu khi đang thấy triệu chứng (ADA 2026 mục 6).",
+     "Bia: nếu uống thì không quá 1–2 đơn vị mỗi ngày (1 đơn vị khoảng 300 ml bia), ăn kèm, không uống lúc đói; không uống là tốt nhất khi đang chỉnh thuốc (QĐ 5481 Phần 4 mục 5.2.3f; QĐ 5904/2019).",
+     "Uống metformin trong bữa ăn; đầy bụng, đi lỏng nhiều thì báo, đừng tự bỏ.",
+     "Đến ngay nếu sốt, khó thở, đau ngực, ho ra máu; ho quá 2 tuần thì quay lại để thử đờm (WHO AWaRe 2022, mục Viêm phế quản; hướng dẫn lao Bộ Y tế 2024, Bảng 1).",
+     "Tái khám sau 2 tuần, mang hết thuốc và sổ ghi đường (QĐ 5481 Phần 3 mục 2.3)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "ket_luan": "ve_hen",
+   "tiep_don": "Bác Khuông tái khám theo hẹn sau 2 tuần. Đã ngưng glimepiride và co-trimoxazol; dùng sitagliptin, metformin lên 1000 mg × 2 từ ngày thứ 8. Cân 67,5 kg. Đường huyết mao mạch lúc đói tại quầy 7,8 mmol/L.",
+   "neu_sai": {
+    "chuyen_tuyen": "Bác Khuông được gửi lên chuyên khoa tiêu hóa để siêu âm, nội soi, xét nghiệm tụy dù phân lỏng ngày một hai lần, không sốt, không máu, không đau nhiều, xuất hiện ngay sau tăng metformin. Đó là tác dụng phụ thường gặp, xử trí được bằng đổi dạng hoặc giảm liều (QĐ 5481 Phụ lục 01). Ông tốn thêm một khoản không có, và trong lúc chờ có thể tự bỏ hẳn metformin, đường huyết tăng lại.",
+    "nhap_vien": "Bác Khuông bị cho nhập viện vì rối loạn tiêu hóa, trong khi ăn uống được, không mất nước, huyết áp nằm và đứng ổn. Nằm viện không chữa nhanh hơn việc chỉnh metformin, thêm viện phí và nguy cơ lây nhiễm trong viện. Dấu hiệu khiến phải xét lại là mất nước, phân máu (WHO AWaRe 2022, mục Tiêu chảy), đau bụng dữ dội, sốt cao (cùng sách, mục C. difficile), hiện đều chưa có."
+   },
+   "loi_mo": "Bác sĩ ơi, ho hết rồi, đêm cũng không còn run nữa. Mà sao mấy bữa nay cái bụng tôi kỳ quá, chán cơm hẳn.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "134/80",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Năm, sáu ngày nay đầy bụng, sôi bụng, đi cầu phân lỏng sệt ngày 1–2 lần, buồn nôn nhẹ, miệng tanh như ngậm sắt, chán ăn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới đường tiêu hóa"
+    },
+    {
+     "id": "thoi_diem",
+     "noi_dung": "Bắt đầu một ngày sau khi lên 4 viên metformin mỗi ngày. Buổi sáng hay uống thuốc lúc chưa ăn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Liên quan thời gian với tăng liều, uống lúc đói"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hai ngày nay tự bớt còn 2 viên/ngày, đã đỡ một chút. Sitagliptin uống đều. Mua thêm men tiêu hóa. Không uống lại glimepiride, không kháng sinh, không thuốc nam.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thay đổi thuốc ngoài đơn"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sốt, phân không máu, không đen, không phải dậy đi cầu ban đêm, chưa ngày nào quá 2 lần. Không đau bụng dữ dội, không nôn, uống nước được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động, chưa tới ngưỡng tìm C. difficile"
+    },
+    {
+     "id": "tuy",
+     "noi_dung": "Phân không nổi váng mỡ, không đau thượng vị lan ra sau lưng, cân gần như không đổi. Trong nhà không ai bị tiêu chảy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không gợi ý bệnh tụy"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Không còn cơn run, vã mồ hôi nào. Máy mượn đo lúc sáng sớm được 7,2–8,4.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết hạ đường; đường đói còn trên mục tiêu"
+    },
+    {
+     "id": "ho_ruou",
+     "noi_dung": "Hết ho hơn một tuần. Hai tuần nay chỉ uống một lon bia hôm Chủ nhật, ăn kèm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien2",
+     "noi_dung": "Nếu phải xét nghiệm nữa thì cho biết giá trước, tháng này ông đã hụt tiền.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_bo_thuoc",
+     "noi_dung": "Ông Phúc bảo 'đau bụng là thuốc phá thận đó'. Ông đang tính bỏ hẳn metformin và uống lại glimepiride còn cất trong tủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông nghĩ bụng khó chịu do đâu, định làm gì, còn giữ thuốc cũ không, hoặc có lo gì nữa.",
+     "k": 1,
+     "y": "Nguy cơ tự bỏ thuốc và dùng lại sulfonylurea"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, cân 67,5 kg. Môi, niêm mạc ẩm, véo da mất nhanh: không mất nước. Không vàng da.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi chướng hơi, nhu động ruột tăng nhẹ; không điểm đau khu trú, không phản ứng thành bụng, gan lách không to, không sờ thấy khối.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/80, đứng 128/78 mmHg, không chóng mặt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p, lồng ngực di động đều.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường."
+      }
+     ]
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "7,8 mmol/L (lúc đói)",
+     "ab": 1,
+     "n": "Còn trên mục tiêu đói (QĐ 5481 Bảng 5; ADA 2026 Bảng 13.2) sau mới 2 tuần đổi thuốc."
+    },
+    "hba1c": {
+     "n": "Mới làm 2 tuần trước; làm lại sau khoảng 3 tháng (QĐ 5481 Phần 3; ADA 2026 KC 6.2)."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 94 µmol/L · eGFR 76",
+     "bang": {
+      "creat": 94,
+      "egfr": 76
+     },
+     "n": "Không mất nước, vừa đo 2 tuần trước; làm lại được nhưng không bắt buộc."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 4,3 · Cl 103 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.3,
+      "cl": 103
+     }
+    },
+    "b12": {
+     "v": "a",
+     "r": "310 pg/mL (trong giới hạn bình thường)",
+     "n": "Đưa vào đợt đánh giá hằng năm (ADA 2026 Bảng 4.1)."
+    },
+    "cdiff": {
+     "n": "Dưới 3 lần phân lỏng/24 giờ và có nguyên nhân rõ khác (metformin): chưa xét nghiệm (WHO AWaRe 2022, mục C. difficile)."
+    },
+    "soi_phan": {
+     "n": "Phân không máu, không sốt, mới vài ngày."
+    },
+    "cay_phan": {
+     "n": "Không dấu nhiễm khuẩn."
+    },
+    "lipase": {
+     "n": "Không đau bụng kiểu viêm tụy."
+    },
+    "elastase_phan": {
+     "n": "Không phân mỡ, không sụt cân, chưa từng viêm tụy."
+    },
+    "abdus": {
+     "n": "Không dấu báo động; chưa cần làm sớm, tốn thêm tiền."
+    },
+    "cxr": {
+     "n": "Ho đã hết."
+    },
+    "noi_soi": {
+     "n": "Không có chỉ định."
+    },
+    "ct_bung": {
+     "n": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "ĐTĐ típ 2 đang chỉnh thuốc; không dung nạp đường tiêu hóa khi tăng metformin dạng thường lên 2000 mg/ngày",
+     "ok": 1,
+     "n": "Đầy bụng, sôi bụng, phân lỏng, vị kim loại xuất hiện ngay sau tăng liều, đỡ khi tự giảm, khám bụng lành (QĐ 5481 Phụ lục 01; ADA 2026 Bảng 9.2)."
+    },
+    {
+     "t": "Tiêu chảy do Clostridioides difficile sau dùng kháng sinh",
+     "n": "Có dùng co-trimoxazol gần đây nên phải nghĩ tới; chưa đủ 3 lần phân lỏng/24 giờ, không sốt, không đau nhiều (WHO AWaRe 2022)."
+    },
+    {
+     "t": "Đái tháo đường thứ phát do bệnh tụy (viêm tụy mạn, suy tụy ngoại tiết)",
+     "n": "Không tiền sử viêm tụy, không phân mỡ, không sụt cân; đặc trưng của thể này là kèm suy tụy ngoại tiết (ADA 2026 mục 2)."
+    },
+    {
+     "t": "Viêm tụy cấp (đang dùng sitagliptin)",
+     "n": "Không đau thượng vị lan lưng, không nôn, bụng mềm (ADA 2026 Bảng 9.2)."
+    },
+    {
+     "t": "ĐTĐ típ 1 / LADA",
+     "n": "Đường đói 7,8, không ceton, không sụt cân sau khi đổi thuốc uống: không gợi ý thiếu insulin."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển metformin sang dạng phóng thích chậm 1000 mg/ngày cùng bữa tối, dung nạp thì tăng thêm từng 500 mg HOẶC giữ dạng thường ở liều chịu được (500 mg × 2), uống cùng bữa ăn, tăng chậm lại",
+     "v": "c",
+     "n": "Dùng liều thấp tăng dần, uống trong/sau ăn hoặc dạng XR giảm tác dụng phụ tiêu hóa (QĐ 5481 Phụ lục 01; ADA 2026 Bảng 9.2); XR 500–2000 mg uống 1 lần (QĐ 5481 Bảng 14)."
+    },
+    {
+     "t": "Giữ thuốc thứ hai đang dùng, không uống lại glimepiride; thu vỉ thuốc cũ",
+     "v": "c",
+     "n": "Vừa hạ đường với glimepiride; thuốc gây hạ đường cần giảm ở người cao tuổi (ADA 2026 KC 13.14a)."
+    },
+    {
+     "t": "Giải thích đây là tác dụng phụ tiêu hóa, không phải hỏng thận; nhắc lại kết quả thận; thỏa thuận không tự bỏ, tự đổi thuốc",
+     "v": "c",
+     "n": "Kết quả 2 tuần trước eGFR 78, UACR 18 mg/g. Tuân thủ điều trị, không tự bỏ hoặc giảm liều (QĐ 5904/2019, phần giáo dục người bệnh)."
+    },
+    {
+     "t": "Dặn dấu hiệu quay lại: từ 3 lần phân lỏng/24 giờ, sốt, phân máu, đau bụng dữ dội, nôn, không uống được; mất nước thì tạm ngưng metformin",
+     "v": "c",
+     "n": "Ngưỡng nghĩ C. difficile và cần xét nghiệm (WHO AWaRe 2022). Metformin chống chỉ định khi giảm tưới máu mô (QĐ 5481 Phụ lục 01)."
+    },
+    {
+     "t": "Uống đủ nước, không mua kháng sinh, thuốc cầm tiêu chảy",
+     "v": "c",
+     "n": "Đa số tiêu chảy cấp không cần kháng sinh (WHO AWaRe 2022, mục Tiêu chảy)."
+    },
+    {
+     "t": "Hẹn lại sau 2–4 tuần, đo HbA1c sau 3 tháng; tiếp tục ghi đường đói và theo dõi huyết áp",
+     "v": "c",
+     "n": "Đang chỉnh thuốc 0,5–1 tháng/lần (QĐ 5481 Phần 3 mục 2.3); không đạt mục tiêu sau 3 tháng thì tăng cường hoặc chuyển chuyên khoa (QĐ 5481 Phần 4 mục 9; QĐ 5904/2019)."
+    },
+    {
+     "t": "Lên lịch đánh giá còn lại (đáy mắt, mỡ máu, men gan, B12) theo khả năng chi trả",
+     "v": "a",
+     "n": "QĐ 5481 Bảng 2; ADA 2026 Bảng 4.1."
+    },
+    {
+     "t": "Dùng men vi sinh, men tiêu hóa đang có",
+     "v": "a",
+     "n": "Không có trong tài liệu đã tải; không cấm, nhưng không thay được việc chỉnh metformin."
+    },
+    {
+     "t": "Ngừng hẳn metformin, quay lại glimepiride",
+     "v": "w",
+     "n": "Bỏ thuốc nền còn dung nạp được ở liều thấp và trở lại thuốc vừa gây hạ đường (QĐ 5481 Phần 4 mục 4.2d; AGS Beers 2023)."
+    },
+    {
+     "t": "Giữ 2000 mg dạng thường, bảo cố chịu",
+     "v": "w",
+     "n": "Người bệnh sẽ tự bỏ; có cách giảm tác dụng phụ (QĐ 5481 Phụ lục 01)."
+    },
+    {
+     "t": "Kê metronidazol hoặc ciprofloxacin 'diệt khuẩn đường ruột'",
+     "v": "w",
+     "n": "Không có chỉ định, thêm nguy cơ rối loạn tiêu hóa (WHO AWaRe 2022)."
+    },
+    {
+     "t": "Làm ngay siêu âm, xét nghiệm tụy, cấy phân, gửi nội soi",
+     "v": "w",
+     "n": "Không có dấu báo động; tốn tiền mà không đổi xử trí."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường típ 2 đang chỉnh thuốc, đường đói 7,8 mmol/L còn trên mục tiêu",
+     "Không dung nạp tiêu hóa do tăng liều metformin dạng thường (có uống lúc đói)",
+     "Đã hết hạ đường huyết và hết nhiễm hô hấp",
+     "Chưa có dấu hiệu nhiễm C. difficile, bệnh tụy hay viêm tụy cấp",
+     "Nguy cơ tự bỏ metformin và dùng lại glimepiride vì tin lời mách về thận"
+    ],
+    "phan_tich_chan_doan": [
+     "Triệu chứng mới phải đặt cạnh ba thứ vừa đổi: metformin tăng liều, sitagliptin mới thêm, kháng sinh vừa uống. Hỏi ngày bắt đầu, số lần đi cầu, dấu báo động rồi mới kết luận.",
+     "Metformin hay gây buồn nôn, đau bụng, tiêu chảy, nhất là khi tăng liều (QĐ 5481 Phụ lục 01); thời điểm khớp, đỡ khi giảm liều.",
+     "Kháng sinh gần đây buộc nghĩ C. difficile: tiêu chảy từ 3 lần phân lỏng/24 giờ không có nguyên nhân khác thì xét nghiệm (WHO AWaRe 2022, mục C. difficile). Ở đây chưa đủ.",
+     "Người hay uống rượu bia, có rối loạn tiêu hóa: rà thể đái tháo đường do bệnh tụy, vốn hay bị nhầm là típ 2 và kèm suy tụy ngoại tiết (ADA 2026 mục 2). Không phân mỡ, không sụt cân, không tiền sử viêm tụy nên chưa cần elastase phân.",
+     "Sitagliptin: hỏi đau bụng kiểu viêm tụy trước khi tiếp tục (ADA 2026 Bảng 9.2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Giữ metformin nếu còn dung nạp được (QĐ 5481 Phần 4 mục 4.2d): đổi dạng phóng thích chậm hoặc hạ về liều chịu được, uống cùng bữa ăn, tăng chậm (QĐ 5481 Phụ lục 01; ADA 2026 Bảng 9.2).",
+     "Không tăng thêm thuốc ngay chỉ vì đường đói 7,8 sau 2 tuần; chỉnh cho uống được đã, đánh giá bằng HbA1c sau 3 tháng (ADA 2026 KC 6.2; QĐ 5481 Phần 4 mục 4.2i).",
+     "Chặn nguy cơ quay lại glimepiride: thu thuốc cũ, nói rõ vì sao (ADA 2026 KC 13.14a).",
+     "Lưới an toàn cụ thể thay cho xét nghiệm tốn kém: ngưỡng quay lại, tạm ngưng metformin khi mất nước."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin phóng thích chậm (XR)",
+      "ham_luong": "500 mg",
+      "lieu": "1000 mg × 1 lần/ngày; sau 1–2 tuần dung nạp tốt tăng 1500 mg, rồi tối đa 2000 mg",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa tối",
+      "so_ngay": "Dùng lâu dài, đánh giá lại sau 2–4 tuần",
+      "ghi_chu": "XR 500–2000 mg uống 1 lần (QĐ 5481 Bảng 14). Chưa có loại XR thì dùng dạng thường 500 mg × 2 trong bữa ăn."
+     },
+     {
+      "thuoc": "Sitagliptin",
+      "ham_luong": "100 mg",
+      "lieu": "100 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Đến khi đánh giá HbA1c",
+      "ghi_chu": "Giữ nguyên (QĐ 5481 Bảng 14); ngưng nếu đau bụng kiểu viêm tụy (ADA 2026 Bảng 9.2)."
+     },
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "50 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ nguyên; mục tiêu < 130/80 hoặc < 140/90 (ADA 2026 KC 13.9; QĐ 5481 Bảng 5)."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ nguyên, chỉnh khi có mỡ máu (ADA 2026 KC 10.20)."
+     }
+    ],
+    "dan_do": [
+     "Uống viên phóng thích chậm ngày 1 lần cùng bữa tối (QĐ 5481 Bảng 14). Không tự bỏ hay uống lại thuốc cũ.",
+     "Đi lỏng từ 3 lần/ngày, sốt, phân có máu, đau bụng dữ dội lan sau lưng, nôn, không uống được: đến khám ngay (WHO AWaRe 2022, mục Tiêu chảy và C. difficile; đau lan sau lưng nghĩ viêm tụy, ADA 2026 Bảng 9.2).",
+     "Đang mất nước thì tạm ngưng metformin và đi khám (QĐ 5481 Phụ lục 01).",
+     "Vẫn mang đường bên người; run, vã mồ hôi thì xử trí như đã dặn (QĐ 5481 Phần 6 mục 1c).",
+     "Ghi đường sáng sớm vào sổ; hẹn 2–4 tuần, HbA1c sau 3 tháng (QĐ 5481 Phần 3 mục 2.3).",
+     "Lần tới mang theo sổ, mọi vỉ thuốc, kể cả thuốc cất trong tủ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Đổi sang metformin phóng thích chậm, sau khoảng 2 tuần bụng êm, ăn ngon lại, tăng được 1500 mg/ngày; thử lên 2000 mg thì đầy bụng trở lại nên giữ 1500 mg. Không còn cơn hạ đường. Ba tháng sau HbA1c 7,7%, chưa đạt mục tiêu. Ông xin chưa thêm thuốc vì tiền; bác sĩ giữ toa, cùng ông bớt bia, ăn đúng bữa, đi bộ đều và hẹn đo lại. Sáu tháng HbA1c 7,4%, huyết áp 128/78, UACR vẫn bình thường; ông bớt nhậu, còn khoe kết quả với ông Phúc. Đường về đích chậm gấp đôi dự tính vì metformin không lên được liều tối đa và vì rào cản chi phí; đó vẫn là quỹ đạo chấp nhận được khi không sụt cân, không khát nhiều, không hạ đường. Bất thường là sụt cân, tiểu nhiều, hạ đường tái phát, hoặc tiêu chảy kéo dài, phân mỡ dù đã giảm metformin: khi đó phải xét lại chẩn đoán và gửi chuyên khoa.",
+ "nhieu": [
+  "Ho, rát họng sau buổi karaoke và vỉ kháng sinh cũ: dễ kéo sang kê thêm kháng sinh, trong khi đây là virus và chính kháng sinh đang gây hại.",
+  "Vã mồ hôi ban đêm kèm ho: dễ nghĩ tới sốt hay lao, thực ra là hạ đường huyết.",
+  "Tiêu chảy sau đợt kháng sinh: phải nghĩ C. difficile và bệnh tụy, nhưng thời điểm khớp với tăng liều metformin."
+ ],
+ "bai_hoc_bien": [
+  "Người cao tuổi dùng sulfonylurea: cơn hạ đường có thể chỉ được kể là 'mệt', 'vã mồ hôi'; hỏi mỗi lần khám (QĐ 5481 Phần 6 mục 1a; ADA 2026 KC 6.10, 13.4).",
+  "Kháng sinh theo toa cũ: hỏi 'đã lấy thuốc gì trong tủ ra uống'. Co-trimoxazol, fluoroquinolon, clarithromycin, metronidazol, fluconazol làm sulfonylurea mạnh lên (ADA 2026 mục 6, tr. S143).",
+  "Uống rượu bia rồi ăn ít là công thức hạ đường muộn lúc nửa đêm (ADA 2026 KC 5.19).",
+  "Ít tiền không có nghĩa là bỏ xét nghiệm: chọn cái đổi quyết định, hẹn cái còn lại (ADA 2026 KC 13.15).",
+  "Bạn thân chạy thận là lý do thật: hỏi nỗi lo, trả lời bằng eGFR, UACR của chính người bệnh.",
+  "Triệu chứng mới sau đổi thuốc: xếp theo thời gian bắt đầu, rồi loại các nguyên nhân nặng bằng hỏi và khám."
+ ],
+ "diem_nho": [
+  "Hạ đường huyết mức 1: < 3,9 và ≥ 3,0 mmol/L; mức 2: < 3,0; mức 3: rối loạn ý thức, cần người giúp (QĐ 5481 Phần 6 mục 2).",
+  "Xử trí người còn tỉnh: 15–20 g glucose, thử lại sau 15 phút, ăn nhẹ (QĐ 5481 Phần 6 mục 1c); trạm y tế xã: 10–15 g (QĐ 5904/2019).",
+  "Người cao tuổi vừa hạ đường: giảm hoặc bỏ sulfonylurea (ADA 2026 KC 6.6, 13.14a; AGS Beers 2023).",
+  "Mục tiêu HbA1c người cao tuổi mạnh khỏe: < 7,5% (QĐ 5481 Bảng 5) hoặc 7,0–7,5% (ADA 2026 Bảng 13.2).",
+  "Metformin không dung nạp: uống cùng bữa, tăng chậm, đổi XR (QĐ 5481 Phụ lục 01).",
+  "Kháng sinh gần đây, từ 3 lần phân lỏng/24 giờ không có nguyên nhân khác: xét nghiệm C. difficile (WHO AWaRe 2022)."
+ ],
+ "nguon": [
+  "Bộ Y tế, QĐ 5481/QĐ-BYT 2020, Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2 (TL-0031): Phần 2 mục 2.4–2.5, Bảng 1; Phần 3 Bảng 2, 3, mục 2.3; Phần 4 mục 1b, 4.2d, e, f, h, i, j, 5.2.3f, 9, Bảng 4, 5; Phần 6; Phụ lục 01, Bảng 14.",
+  "Bộ Y tế, QĐ 5904/QĐ-BYT 2019, quản lý bệnh không lây nhiễm tại trạm y tế xã (TL-0284), phần đái tháo đường.",
+  "ADA Standards of Care in Diabetes 2026 (TL-0296, TL-0674): mục 2, 4 (Bảng 4.1), 5 (KC 5.19), 6 (KC 6.2, 6.6, 6.10, 6.15, 6.18, tr. S143), 9 (Hình 9.4, Bảng 9.2, KC 9.10), 10 (KC 10.20), 11 (KC 11.1a, 11.4), 12 (KC 12.5), 13 (KC 13.4, 13.9, 13.14a, 13.15, Bảng 13.2).",
+  "AGS Beers Criteria 2023 (TL-0022): sulfonylurea; trimethoprim-sulfamethoxazol với ức chế men chuyển/chẹn thụ thể.",
+  "Bộ Y tế, QĐ 2558/QĐ-BYT 2022, bệnh võng mạc đái tháo đường (TL-0543), Bảng 5.",
+  "WHO AWaRe antibiotic book 2022 (TL-0018): Viêm phế quản, Viêm họng, Tiêu chảy, nhiễm C. difficile.",
+  "IDSA 2012, viêm họng do liên cầu nhóm A (TL-0158): đặc điểm virus không cần xét nghiệm.",
+  "Bộ Y tế 2024, Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao (TL-0123), Bảng 1.",
+  "Bộ Y tế, QĐ 361/QĐ-BYT 2014, bệnh cơ xương khớp (TL-0286), Phụ lục NSAID mục 3.3 (liều paracetamol người cao tuổi)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23. Đã đọc và đối chiếu bản chữ: TL-0031 (Phần 2, 3, 4, 6, Phụ lục 01), TL-0284 (phần đái tháo đường), TL-0296 và TL-0674 (mục 2, 5, 6, 9, 10, 11, 13), TL-0022, TL-0018, TL-0158, TL-0123, TL-0286.",
+  "Không có trong tài liệu đã tải: giá thuốc; số ngày chờ sau ngưng co-trimoxazol trước khi dùng lại sulfonylurea; thời gian để hết tác dụng phụ tiêu hóa sau đổi metformin XR; vai trò men vi sinh. Giá xét nghiệm theo danh mục phòng khám; nhân vật và kết cục là thiết kế.",
+  "Ghi cả hai cách theo sổ mâu thuẫn: lượng glucose khi hạ đường, tốc độ tăng metformin, rượu bia, mục tiêu HbA1c và huyết áp người cao tuổi, ngưỡng insulin, khoảng cách khám đáy mắt, ngưỡng thời gian dùng metformin để đo B12."
+ ]
+}

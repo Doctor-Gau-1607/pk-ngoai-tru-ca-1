@@ -1,0 +1,606 @@
+{
+ "ma_ca": "HH-0603",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-23)",
+ "benh": "HH_viem_phe_quan_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phế quản cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi cộng đồng",
+   "Ho gà"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "gioi": "Nam",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "nghe_nghiep": "Trẻ nhũ nhi (ba làm bốc vác ở kho gạo, mẹ bán hàng qua mạng tại nhà)",
+  "yeu_to_khoi_phat": "Khiêng vật nặng (hôm dọn phòng trọ, ba mẹ khiêng tủ, giường, bao gạo cả buổi; bé nằm một mình khóc lâu trong phòng đầy bụi)",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng (bình xịt của bà nội, bà xịt cho bé khi ho)",
+  "ly_do_that_su_den_kham": "Sợ mắc lao (người khiêng gạo chung với ba vừa được chẩn đoán lao phổi)",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Lưu Minh Đăng",
+  "tuoi": 0.42,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 7.4,
+  "chieu_cao": 65,
+  "xung_ho": "Bé trai 5 tháng, chưa nói được. Mẹ kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em'. Bà nội đi cùng: bác sĩ gọi là 'bác', bà xưng 'tui', gọi bé là 'thằng Đăng' hoặc 'cháu nội tui'.",
+  "tinh_cach": "Mẹ (chị Sương, 26 tuổi) nhỏ nhẹ, hay liếc sang mẹ chồng trước khi trả lời, sợ bị trách không biết giữ con. Bà nội (bà Lượm, 58 tuổi, bị hen) nói to, quả quyết 'ho thì khóc, khóc thì ọc sữa', tin vào kinh nghiệm nuôi con của mình. Cả hai đang lo, muốn được nghe phổi rồi lấy thuốc về. Bé quấy, khóc từng đợt, khó dỗ.",
+  "kieu_nhieu": "Tự uống thuốc trước 5 ngày: hỏi 'đã uống gì chưa' thì đáp 'dạ có cho uống thuốc rồi'; phải hỏi cụ thể tên thuốc, liều, số ngày, hoặc xin xem vỏ thuốc mới ra amoxicillin. Chuyện xịt thuốc hen chỉ nói khi hỏi về thuốc hít, thuốc xịt, thuốc người khác trong nhà. Bà nội hay chen ngang, lái mọi triệu chứng về cơn ho; mẹ không dám nhắc cục sưng ở bẹn vì bà đã gạt đi.",
+  "nguoi_nha": "Mẹ bé (chị Sương) và bà nội (bà Lượm) bế bé đến. Mọi câu trả lời là của mẹ hoặc bà (nguoi_noi = nguoi_nha); bé chỉ khóc, ê a, ho. Ba bé (anh Lợi) đang làm ca đêm ở kho gạo.",
+  "ten_nguoi_nha": "Mẹ bé (chị Sương)",
+  "ngoai_hinh": {
+   "da": "#efc6a0",
+   "toc": "#2a1c15",
+   "kieuToc": "tre",
+   "ao": "#f4d58d",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "dau",
+   "nguoiNha": {
+    "da": "#e8b894",
+    "toc": "#1f1712",
+    "kieuToc": "dai",
+    "ao": "#8fb3a3",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé ho gần một tuần, tối nay quấy khóc, ọc sữa; nhà xin khám phổi",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Tối thứ Bảy, ngoài giờ: kỹ thuật viên xét nghiệm, X-quang và siêu âm đã về, gọi lại cũng phải chờ nhiều giờ mới có kết quả."
+ },
+ "luot": [
+  {
+   "ten": "Khám tối thứ Bảy",
+   "tiep_don": "20 giờ 40 tối thứ Bảy. Mẹ và bà nội bế bé trai 5 tháng, 7,4 kg đến vì ho 6 ngày, tối nay quấy khóc, ọc sữa. Phòng khám ngoài giờ không có kỹ thuật viên; bệnh viện tỉnh cách đó 22 km. Sinh hiệu: nhiệt 37,9 °C (nách), mạch 168 l/p (bé đang khóc), nhịp thở 44 l/p, SpO₂ 98%.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Đem bé Đăng về với thuốc ho và lời dặn tái khám thì đêm nay khối ở bẹn phải vẫn kẹt, ruột tiếp tục bị ép; nghẹt kéo dài có thể làm tổn thương, thủng ruột và biến một lần giải ép thành mổ cắt ruột; khối đau không đẩy lên được cần phẫu thuật nhi đánh giá khẩn (WHO 2013 mục 9.4.7). Bà nội đã tin là do ho nên dễ đợi tới sáng, trong khi bé không bú được và còn nôn. Nếu gia đình đợi tới khuya mới quay lại, còn mất thêm thời gian gọi xe và chuyển.",
+    "theo_doi": "Giữ bé lại theo dõi, hạ sốt, rửa mũi rồi chờ bé nín chỉ làm mất thêm vài giờ: ở đây không có bác sĩ ngoại, không siêu âm, không gây mê. Dấu tắc ruột (nôn, chướng bụng) sẽ nặng dần và khi đó việc chuyển đêm khuya khó hơn. Khối thoát vị nghẹt cần phẫu thuật nhi xem khẩn (WHO 2013 mục 9.4.7).",
+    "chuyen_tuyen": "Viết giấy chuyển thường để gia đình tự đi xe máy, hoặc hẹn khám ngoại nhi sáng mai, là xử trí như thoát vị chưa biến chứng (loại chỉ cần mổ chương trình – WHO 2013 mục 9.4.6). Bé đang nôn, đi xe máy 22 km không ai theo dõi có nguy cơ hít sặc; nhà có thể ghé về lấy đồ, cho bú thêm cho bé nín, làm trễ giờ mổ và phải lùi gây mê.",
+    "nhap_vien": "Cho bé nằm lại điều trị 'viêm phế quản' bằng kháng sinh tiêm, khí dung là chữa nhầm chỗ: phổi không phải lý do bé khóc và nôn. Phòng khám không mổ được, mọi giờ nằm lại là giờ ruột bị ép thêm (WHO 2013 mục 9.4.7)."
+   },
+   "loi_mo": "Bác sĩ ơi, con em ho cả tuần rồi, tối nay ho quá ọc hết sữa, khóc hoài dỗ không nín. Nhà có cho uống thuốc rồi mà không hết, bác sĩ nghe phổi coi cháu có sao không.",
+   "sinh_hieu": {
+    "mach": 168,
+    "ha": "Không đo",
+    "nhiet": "37,9",
+    "nhip_tho": 44,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé ho, sổ mũi 6 ngày. Tối nay khóc nhiều, ọc sữa. Bà nội nói \"ho quá thì khóc, khóc thì ọc\".",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám: ho 6 ngày, tối nay quấy khóc, ọc"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho húng hắng, nghe đờm khò trong cổ, không ho rũ từng tràng, không rít khi hít vào, không tím, không ngưng thở, không ói ngay sau cơn ho. Hai hôm nay ho đã thưa hơn. Hai ngày đầu có sốt nhẹ 37,8 °C. Không nghe khò khè, thở không co rút.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm ho: đang đỡ, không cơn điển hình, không ngưng thở, không khò khè"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Sáu ngày trước nhà dọn phòng trọ: ba mẹ khiêng tủ, giường, bao gạo suốt buổi chiều, bé nằm võng một mình trong phòng mới đầy bụi, khóc lâu. Tối đó bé hắt hơi, hôm sau ho.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Hoàn cảnh khởi phát: hôm dọn nhà (khiêng đồ nặng, bụi, bé khóc lâu)"
+    },
+    {
+     "id": "khoc",
+     "noi_dung": "Khoảng 16 giờ bé đang nằm chơi thì khóc thét, từng cơn, co chân, rồi quấy liên tục tới giờ, bế vỗ không nín. Khóc cả những lúc không ho. Mấy hôm trước ho nhiều hơn mà không khóc kiểu này.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khóc thét từ 16 giờ, không đi theo cơn ho"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Ọc 3 lần từ 17 giờ: hai lần đầu ra sữa, lần lúc 20 giờ ra nước màu vàng. Lần nào cũng tự nhiên trào ra, không phải sau một tràng ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nôn 3 lần, lần cuối dịch vàng, không sau ho"
+    },
+    {
+     "id": "bu_ia",
+     "noi_dung": "Bú cữ cuối lúc 17 giờ chỉ được vài ngụm rồi nhả, 19 giờ cho bú thì quay đi. Tã từ chiều ướt ít hơn mọi ngày. Đi ngoài lần cuối buổi sáng, phân vàng, không máu, không nhầy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bỏ bú từ 17 giờ, tiểu ít đi, chưa đi ngoài lại, không máu"
+    },
+    {
+     "id": "ben",
+     "noi_dung": "Hôm dọn nhà bé khóc nhiều, mẹ thấy bẹn phải phồng một cục, nín thì xẹp; sau đó thêm vài lần khi bé ho, rặn. Chiều nay 17 giờ thay tã thấy cục đó xuống tới bìu, cứng, đụng vào bé thét lên, từ đó không xẹp nữa. Bà nội gạt đi: \"sa ruột là bệnh người khiêng nặng, con nít có khiêng gì đâu\", biểu đừng nắn, đừng nói.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Mẹ không tự kể. Nói khi bác sĩ hỏi về bẹn, bìu, cục sưng, lúc thay tã có thấy gì lạ; hoặc khi bác sĩ xin mở tã khám.",
+     "k": 1,
+     "y": "Cục ở bẹn phải: trước phồng xẹp, chiều nay cứng, đau, không xẹp"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Ngày ho thứ hai mẹ ra tiệm thuốc mua amoxicillin gói 250 mg, cho uống nửa gói sáng, nửa gói tối, tới nay 5 ngày; liều tối nay chưa uống vì bé ọc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tự mua amoxicillin 125 mg × 2 lần/ngày, 5 ngày"
+    },
+    {
+     "id": "xit_hen",
+     "noi_dung": "Ba ngày nay bà nội lấy bình xịt hen màu xanh của bà (salbutamol 100 mcg/nhát) xịt thẳng vào miệng bé một nhát mỗi khi ho nhiều, ngày 3–4 lần, không buồng đệm; lần cuối lúc 19 giờ 30. Bà thấy không bớt khóc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang được xịt salbutamol của bà, không buồng đệm, lần cuối 19 giờ 30"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "Sinh đủ tháng, nặng 3,1 kg. Đã chích lao (có sẹo), đủ 3 mũi 5 trong 1 lúc 2, 3, 4 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiêm chủng đủ: BCG, 3 mũi vắc xin có thành phần ho gà"
+    },
+    {
+     "id": "can_nang",
+     "noi_dung": "Bú mẹ là chính. Lúc 4 tháng cân 6,9 kg, hôm nay 7,4 kg; trước chiều nay vẫn chơi, cười, bú tốt. Không ra mồ hôi trộm bất thường, không sốt kéo dài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng cân tốt, không triệu chứng nghi lao"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không co giật. Không li bì, vẫn thức, nhìn theo mẹ. Chưa lần nào ngưng thở hay tím môi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không co giật, không li bì, không ngưng thở"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Nhà ở trọ một phòng: ba, mẹ, bé và bà nội. Không ai ho kéo dài (bà hen lâu năm, dạo này yên). Ba hút thuốc ngoài hiên. Ba khỏe, không ho, không sốt, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người trong nhà không ho kéo dài; khói thuốc lá"
+    },
+    {
+     "id": "tiep_xuc_lao",
+     "noi_dung": "Chú Phát, người khiêng gạo chung ca với ba, được chẩn đoán lao phổi hai tuần trước, đang uống thuốc. Chú chưa từng tới phòng trọ, chưa gặp bé. Ba chưa đi khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ba có tiếp xúc nơi làm với người lao phổi; bé không tiếp xúc trực tiếp"
+    },
+    {
+     "id": "lo_lao",
+     "noi_dung": "Thật ra mẹ sợ nhất là con lây lao qua quần áo của ba, vì nghe lao là ho lâu không dứt. Mẹ đã đọc \"lao trẻ con hay quấy, bỏ bú\" nên càng hoảng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi mẹ lo nhất điều gì, hoặc hỏi quanh nhà, chỗ làm có ai bị lao.",
+     "k": 1,
+     "y": "Lý do thật: sợ bé mắc lao"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "k": 1,
+     "a": "Tỉnh, nhìn theo mẹ, không li bì. Quấy khóc từng cơn, co hai chân, bế dỗ không nín. Môi hơi khô, khóc còn nước mắt, thóp trước phẳng, thời gian đổ đầy mao mạch 2 giây, tay chân ấm. Không tím. Nhiệt nách 37,9 °C."
+    },
+    "nhan_tram_tre": {
+     "k": 0,
+     "a": "Cân 7,4 kg, dài 65 cm, chu vi vòng cánh tay 14 cm; sổ cân lúc 4 tháng 6,9 kg: tăng cân đều."
+    },
+    "hong_tai_mui": {
+     "k": 0,
+     "a": "Mũi có dịch trong hơi đặc. Họng đỏ nhẹ, không giả mạc. Màng nhĩ hai bên bóng, không phồng."
+    },
+    "mat": {
+     "k": 0,
+     "a": "Không xuất huyết kết mạc, không mắt trũng."
+    },
+    "dau_mat_co": {
+     "k": 0,
+     "a": "Không nổi hạch cổ, cổ mềm."
+    },
+    "phoi": {
+     "k": 1,
+     "a": "Nhịp thở 44 l/p (đếm đủ 1 phút lúc bé tạm yên), không rút lõm lồng ngực, không thở rên, không phập phồng cánh mũi, không thở rít. Ran ngáy rải rác hai bên, đổi vị trí và giảm sau khi ho; không ran rít, không ran ẩm nhỏ hạt, thông khí hai bên đều, thì thở ra không kéo dài.",
+     "hien": "Nhịp thở 44 l/p (đếm đủ 1 phút lúc bé tạm yên). Không rút lõm lồng ngực, không phập phồng cánh mũi, không thở rên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy rải rác hai bên, đổi vị trí sau khi bé ho."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy rải rác hai bên, đổi vị trí sau khi bé ho."
+      }
+     ]
+    },
+    "tim": {
+     "k": 0,
+     "a": "Tim nhanh đều 168 l/p, T1 T2 rõ, không âm thổi.",
+     "hien": "Tim đều, tần số 168 l/p (bé đang khóc).",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, không âm thổi."
+      }
+     ]
+    },
+    "bung": {
+     "k": 1,
+     "a": "Bụng hơi chướng, nhu động tăng, mềm giữa các cơn khóc; không sờ thấy khối trong ổ bụng hay dọc khung đại tràng, gan lách không to. Rốn bình thường."
+    },
+    "bui_tinh_hoan": {
+     "k": 1,
+     "a": "Mở tã: khối vùng bẹn phải lan xuống bìu, khoảng 4 × 2,5 cm, căng chắc, đau (chạm vào bé thét), không sờ được giới hạn trên (liên tục vào ống bẹn), không tự xẹp và không đẩy lên được khi ấn rất nhẹ, soi đèn không thấu sáng. Da bẹn – bìu phải nề, ửng đỏ. Tinh hoàn phải sờ khó ở đáy bìu; bên trái bình thường, không sưng."
+    },
+    "quan_sat_bu_me": {
+     "k": 0,
+     "a": "Ngậm vú được vài nhịp rồi nhả ra, ưỡn người khóc."
+    },
+    "da": {
+     "k": 0,
+     "a": "Da thân mình, tay chân không ban, không chấm xuất huyết."
+    },
+    "than_kinh": {
+     "k": 0,
+     "a": "Tỉnh, trương lực cơ tốt, cử động đều hai bên, thóp phẳng, không cổ cứng."
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "4,6 mmol/L",
+     "n": "Nhũ nhi bỏ bú, sắp phải nhịn để mổ: thử nhanh, không làm chậm chuyển. Nhịn dự kiến trên 6 giờ thì truyền dịch có glucose (WHO 2013 mục 9.1.1)."
+    },
+    "sa_bui": {
+     "v": "a",
+     "r": "(Ở tuyến trên) quai ruột trong ống bẹn – bìu phải, thành dày, còn tưới máu; hai tinh hoàn còn dòng máu.",
+     "n": "Không chờ siêu âm: thoát vị nghẹt chẩn đoán bằng khám – khối đau không đẩy lên được ở chỗ thoát vị (WHO 2013 mục 9.4.7)."
+    },
+    "abdus": {
+     "v": "n",
+     "r": "(Ở tuyến trên) quai ruột giãn nhẹ, không thấy khối lồng.",
+     "n": "Không làm ở đây; đợi siêu âm bụng chỉ làm trễ chuyển."
+    },
+    "xq_bung": {
+     "v": "n",
+     "r": "(Ở tuyến trên) vài quai ruột giãn, mức nước – hơi.",
+     "n": "X-quang cho thấy tắc ruột (WHO 2013 mục 9.4.3) nhưng không đổi quyết định chuyển ngay."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "(Nếu chụp) thành phế quản hơi dày, không đông đặc.",
+     "n": "Không cần: thở 44 l/p, không rút lõm, không ran ẩm nhỏ hạt – chưa đủ dấu viêm phổi (WHO 2013 mục 4.2.2; QĐ 708/2015, Viêm phổi trẻ em mục 3.1)."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "(Nếu làm) không đông đặc.",
+     "n": "Không cần cho quyết định tối nay."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "(Nếu làm) BC 10,8 G/L, Lym ưu thế, Hb 115 g/L, TC 320 G/L.",
+     "n": "Công thức máu trước mổ do bệnh viện làm (trẻ < 6 tháng nên kiểm Hb nếu làm được – WHO 2013 mục 9.1.1); không chờ ở đây."
+    },
+    "crp": {
+     "v": "n",
+     "r": "(Nếu làm) 6 mg/L.",
+     "n": "Không đổi xử trí."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "(Ở tuyến trên) Na 137, K 4,6, Cl 101 mmol/L.",
+     "n": "Bệnh viện làm khi truyền dịch; không chờ."
+    },
+    "pcr_ho_ga": {
+     "v": "n",
+     "r": "Âm tính.",
+     "n": "Ho 6 ngày, đang đỡ, không cơn điển hình, không ngưng thở, đã tiêm 3 mũi: chưa nghi ho gà (WHO 2013 mục 4.7.1)."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Rhinovirus dương tính.",
+     "n": "Không đổi điều trị."
+    },
+    "xpert_tre": {
+     "v": "n",
+     "r": "Không phát hiện MTB.",
+     "n": "Bé không tiếp xúc hộ gia đình, không có triệu chứng nghi lao (QĐ 162/2024, Bảng 1); người cần khám trước là ba."
+    },
+    "igra": {
+     "v": "n",
+     "r": "Âm tính.",
+     "n": "Chưa có chỉ định khi ba chưa được xác định mắc lao (QĐ 162/2024, lao tiềm ẩn ở trẻ < 5 tuổi là trẻ tiếp xúc hộ gia đình)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phế quản cấp (nhiều khả năng do virus) kèm thoát vị bẹn phải nghẹt ở nhũ nhi nam 5 tháng",
+     "ok": 1,
+     "n": "Ho 6 ngày, sổ mũi, ran ngáy, không dấu viêm phổi; cộng khối bẹn – bìu phải đau, không đẩy lên được, nôn, chướng bụng (WHO 2013 mục 9.4.7)."
+    },
+    {
+     "t": "Viêm phế quản cấp đơn thuần (quấy khóc, ọc sữa do ho)",
+     "n": "Không giải thích được khóc thét ngoài cơn ho, nôn dịch vàng, bỏ bú khi ho đang đỡ, bụng chướng và khối ở bẹn. Đây là bẫy đóng hồ sơ sớm."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Thở 44 l/p (< 50 với 2–11 tháng), không rút lõm, không ran ẩm nhỏ hạt, SpO₂ 98% (WHO 2013 mục 4.2.2; QĐ 708/2015 mục 3.1). Bỏ bú ở đây do bụng, không phải phổi."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Ho 6 ngày, đang thưa, không cơn rũ, không rít, không ngưng thở, nôn không sau ho, đủ 3 mũi (WHO 2013 mục 4.7.1). Ho gà có thể gây thoát vị bẹn khi ho dữ dội (mục 4.7.1, Biến chứng), nhưng kiểu ho của bé không hợp."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Bé đúng lứa tuổi nhưng không khò khè, không ran rít hay ran ẩm nhỏ hạt, không rút lõm, không ứ khí (AAP 2014; WHO 2013 mục 4.5.1; QĐ 3312/2015)."
+    },
+    {
+     "t": "Lao phổi / lao trẻ em",
+     "n": "Bệnh diễn biến < 2 tuần, tăng cân đều, không tiếp xúc hộ gia đình với người lao (QĐ 162/2024, Bảng 1 và mục 1.5)."
+    },
+    {
+     "t": "Lồng ruột cấp",
+     "n": "Cũng khóc từng cơn, co chân, nôn (WHO 2013 mục 9.4.4), nhưng không phân máu, không khối trong bụng và đã có khối nghẹt ở bẹn giải thích được."
+    },
+    {
+     "t": "Tràn dịch tinh mạc / nang nước thừng tinh",
+     "n": "Tràn dịch soi đèn thấu sáng, thường không lan lên ống bẹn (WHO 2013 mục 9.4.6), không gây nôn."
+    },
+    {
+     "t": "Xoắn tinh hoàn",
+     "n": "Xoắn thì tinh hoàn rất đau, khu trú ở bìu; khối thoát vị nghẹt lan vào ống bẹn, không sờ được giới hạn trên (WHO 2013 mục 9.4.8). Vẫn là cấp cứu ngoại nếu không chắc."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển cấp cứu ngay đến bệnh viện có ngoại nhi vì thoát vị bẹn phải nghẹt; không chờ xét nghiệm, siêu âm hay sáng mai",
+     "v": "c",
+     "n": "WHO 2013 mục 9.4.7: cần phẫu thuật viên có kinh nghiệm nhi đánh giá khẩn; không đẩy lên dễ dàng thì phải mổ."
+    },
+    {
+     "t": "Cho bé nhịn hoàn toàn: không bú, không uống sữa hay nước, không thuốc uống",
+     "v": "c",
+     "n": "WHO 2013 mục 9.4.7 (nhịn đường miệng); trước gây mê trẻ < 12 tháng nhịn sữa mẹ 4 giờ, sữa công thức 6 giờ (mục 9.1.1)."
+    },
+    {
+     "t": "Không nắn đẩy cố khối thoát vị; không xoa dầu, chườm, đắp lá vùng bẹn",
+     "v": "c",
+     "n": "WHO 2013 mục 9.4.7: chỉ ấn nhẹ, đều để đẩy khi KHÔNG có dấu nghẹt hay thủng. Bé có da nề đỏ, rất đau, nôn dịch vàng: để phẫu thuật viên quyết."
+    },
+    {
+     "t": "Giải thích cho mẹ và bà nội: ngoài viêm phế quản còn một bệnh ở bẹn cần mổ sớm; em bé không khiêng nặng vẫn sa ruột được",
+     "v": "c",
+     "n": "WHO 2013 mục 9.4.6: thoát vị bẹn lộ ra khi trẻ khóc, rặn, ở đường thừng tinh đi ra khỏi bụng. Nói để bà đồng ý đi ngay và mẹ không bị trách."
+    },
+    {
+     "t": "Gọi báo trước bệnh viện, chuyển bằng xe cấp cứu có nhân viên y tế đi kèm, bàn giao đủ (giờ khởi phát, cữ bú cuối, giờ nôn, thuốc đã dùng, bé đang viêm phế quản)",
+     "v": "c",
+     "n": "Để ngoại và gây mê chuẩn bị, biết bé có nhiễm khuẩn hô hấp và giờ ăn cuối (WHO 2013 mục 9.1.1). Mẫu phiếu và trang bị xe: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Ngưng amoxicillin tự mua; không đổi hay thêm kháng sinh vì viêm phế quản",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4: ho, cảm lạnh không dùng kháng sinh; AWaRe 2022 (Bronchitis, tr. 31): không khuyến cáo; NICE NG120 2019 mục 1.1.9. Kháng sinh cho ruột nghẹt (nếu có) là chuyện khác."
+    },
+    {
+     "t": "Ngưng bình xịt hen của bà; không thuốc ho, long đờm, khí dung giãn phế quản cho viêm phế quản này",
+     "v": "c",
+     "n": "NICE NG120 2019 mục 1.1.6–1.1.7: không giãn phế quản, long đờm khi không có bệnh đường thở nền; WHO 2013 mục 4.4; SABA hay gây run, tim nhanh (GINA 2026, Phụ lục B). Bé không khò khè."
+    },
+    {
+     "t": "Trả lời nỗi lo lao: bé hiện không có dấu hiệu nghi lao; ba cần đi khám tầm soát lao vì làm cùng người bệnh",
+     "v": "c",
+     "n": "QĐ 162/2024 mục 1.5 và Phần IV mục 1.1.1: người làm việc cùng phòng là người tiếp xúc cần đánh giá. Nếu ba mắc lao thì bé phải được khám lại như trẻ tiếp xúc hộ gia đình (mục 1.2.1)."
+    },
+    {
+     "t": "Đặt đường truyền, dịch duy trì có glucose nếu làm nhanh được, không làm chậm chuyển",
+     "v": "a",
+     "n": "WHO 2013 mục 9.4.7 (truyền tĩnh mạch) và 10.2: 100 ml/kg/ngày cho 10 kg đầu (7,4 kg ≈ 31 ml/giờ); dùng NaCl 0,45% kèm glucose 5–10%, không dùng glucose 5% đơn thuần."
+    },
+    {
+     "t": "Liều đầu kháng sinh ampicillin + gentamicin + metronidazole trước chuyển nếu nghi ruột đã tổn thương và không làm trễ xe",
+     "v": "a",
+     "n": "WHO 2013 mục 9.4.7: cho khi nghi ruột bị tổn thương. Làm hay để bệnh viện quyết đều được; chuyển ngay là ưu tiên."
+    },
+    {
+     "t": "Đặt sonde dạ dày nếu còn nôn hoặc bụng chướng thêm (người làm quen tay)",
+     "v": "a",
+     "n": "WHO 2013 mục 9.4.7."
+    },
+    {
+     "t": "Lau sạch dịch mũi nhẹ nhàng, bế đầu cao, theo dõi nhịp thở và SpO₂ trên đường",
+     "v": "a",
+     "n": "WHO 2013 mục 4.4 (làm sạch dịch mũi bằng khăn se); bé đang viêm đường hô hấp và còn nôn nên cần người theo dõi."
+    },
+    {
+     "t": "Dặn thêm cho phần viêm phế quản: thở nhanh, rút lõm, không bú thì báo ngay; ho tới ngày 14 thì khám lại, quá 3–4 tuần là bất thường",
+     "v": "a",
+     "n": "WHO 2013 mục 4.4 (đa số hết trong 14 ngày); NICE NG120 2019 mục 1.1.5 và AWaRe 2022 (ho 10–20 ngày đến 3–4 tuần). Nói sau, không làm trễ xe."
+    },
+    {
+     "t": "Cố nắn đẩy khối xuống cho bằng được rồi cho về",
+     "v": "h",
+     "n": "WHO 2013 mục 9.4.7 chỉ cho ấn đẩy khi không có dấu nghẹt, thủng; đẩy mạnh có thể đưa quai ruột đã tổn thương vào bụng. Thoát vị từng kẹt cũng cần ngoại nhi đánh giá khẩn, không tự cho về."
+    },
+    {
+     "t": "Kê thuốc ho, hẹn tái khám hoặc chờ sáng mai có kỹ thuật viên siêu âm",
+     "v": "h",
+     "n": "Bỏ sót cấp cứu ngoại: WHO 2013 mục 9.4.7 đòi đánh giá khẩn."
+    },
+    {
+     "t": "Cho bú lại hoặc uống oresol để bù phần đã ọc",
+     "v": "h",
+     "n": "Trái lệnh nhịn đường miệng khi tắc ruột (WHO 2013 mục 9.4.3, 9.4.7); tăng nguy cơ hít sặc khi gây mê (mục 9.1.1)."
+    },
+    {
+     "t": "Thuốc chống nôn hoặc thuốc an thần cho bé nín khóc",
+     "v": "h",
+     "n": "Che dấu nôn, khóc, li bì đang cần theo dõi trên đường chuyển; thuốc uống trái lệnh nhịn (WHO 2013 mục 9.4.7)."
+    },
+    {
+     "t": "Đổi sang kháng sinh mạnh hơn (cefixim, azithromycin) cho viêm phế quản",
+     "v": "w",
+     "n": "Virus, không dấu viêm phổi, không nghi ho gà (WHO 2013 mục 4.4; AWaRe 2022)."
+    },
+    {
+     "t": "Khí dung salbutamol, corticoid, kê long đờm cho hết \"đờm\"",
+     "v": "w",
+     "n": "Bé không khò khè; không có chỉ định (NICE NG120 2019 mục 1.1.6–1.1.7; WHO 2013 mục 4.4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phế quản cấp, nhiều khả năng do virus, ngày thứ 6, ở nhũ nhi nam 5 tháng (ICD-10 J20)",
+     "Chưa viêm phổi (thở 44 l/p, không rút lõm, SpO₂ 98%)",
+     "Bệnh thứ hai: thoát vị bẹn phải nghẹt (ICD-10 K40.3), khởi phát đau khoảng 16 giờ, có dấu tắc ruột (nôn dịch vàng, chướng bụng) – cấp cứu ngoại",
+     "Yếu tố đi kèm: tự dùng amoxicillin 5 ngày và salbutamol của bà; ba tiếp xúc người lao phổi nơi làm"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự khai thác: diễn tiến ho (đang đỡ) → vì sao TỐI NAY mới đi khám → khóc, nôn, bú, phân, tã → mở tã. Với nhũ nhi quấy khóc, luôn cởi hết quần áo, nhìn bẹn và bìu.",
+     "Phần giải thích được bằng viêm phế quản: ho 6 ngày, sổ mũi, sốt nhẹ lúc đầu, ran ngáy đổi sau ho, không khó thở. AWaRe 2022 (Bronchitis): viêm tự giới hạn khí – phế quản, ho có/không sốt, đa số do virus. NICE NG120: ho, đờm có thể tới 3 tuần. Tài liệu Bộ Y tế đã tải không có bài viêm phế quản cấp cho trẻ em; dùng khung ho/cảm lạnh của WHO 2013 mục 4.4.",
+     "Cờ đỏ (cũng là dữ kiện viêm phế quản KHÔNG giải thích được): khóc thét từng cơn ngoài cơn ho; nôn không sau ho, lần cuối dịch vàng; bỏ bú đúng lúc ho đang thưa; bụng chướng; khối bẹn – bìu đau, không xẹp, da nề đỏ. Chỉ một dữ kiện lạc ra cũng đủ để phải tìm bệnh thứ hai.",
+     "Vì sao là thoát vị bẹn nghẹt: tiền sử khối bẹn phồng khi khóc, rặn rồi xẹp (WHO 2013 mục 9.4.6); tối nay khối đau, không đẩy lên, kèm nôn, chướng (mục 9.4.7). Liên tục vào ống bẹn, không thấu sáng nên không phải tràn dịch đơn thuần (mục 9.4.6, 9.4.8). Ho và khóc làm tăng áp lực bụng – cơ hội cho khối sa xuống.",
+     "Vì sao chưa viêm phổi: ngưỡng thở nhanh 2–12 tháng là ≥ 50 l/p (QĐ 708/2015 mục 3.1; WHO 2013 mục 4.2.2), không rút lõm, không ran ẩm nhỏ hạt. Chú ý: 'không bú được' là dấu hiệu nguy hiểm toàn thân, nhưng xếp viêm phổi nặng chỉ khi đi cùng dấu viêm phổi (mục 4.2.1).",
+     "Viêm phế quản hay viêm tiểu phế quản: ở tuổi này phải phân biệt. Viêm tiểu phế quản: viêm long rồi thở gắng sức và khò khè ở trẻ < 2 tuổi (AAP 2014); thở nhanh, rút lõm, ran ẩm nhỏ hạt và rít, bú khó vì suy hô hấp (WHO 2013 mục 4.5.1; QĐ 3312/2015). QĐ 3312 có nêu ran ngáy, nhưng bé không kèm các dấu còn lại.",
+     "Ho gà: nghi khi ho nặng > 2 tuần, có cơn rũ, tiếng rít, nôn sau ho; nhũ nhi có thể chỉ ngưng thở; chưa tiêm (WHO 2013 mục 4.7.1). Bé không có. Dặn: xuất hiện cơn ho rũ hay ngưng thở thì quay lại ngay; trẻ < 6 tháng nghi ho gà phải nhập viện.",
+     "Bẫy nhận thức: tìm được 'viêm phế quản' khớp lời kể rồi dừng (đóng hồ sơ sớm), nghe bà nội giải thích hộ, và tin rằng 'đã uống kháng sinh mà khóc hơn là phổi nặng lên'. Amoxicillin và salbutamol làm câu chuyện nhiễu: salbutamol có thể góp vào nhịp tim nhanh, nhưng 168 l/p (> 160 ở trẻ < 12 tháng – NICE NG143 Bảng 1) kèm bú kém không được gán cho thuốc khi chưa tìm chỗ đau."
+    ],
+    "phan_tich_xu_tri": [
+     "Một việc quyết định mọi thứ: chuyển cấp cứu ngoại nhi ngay. Ngoài giờ không có kỹ thuật viên không cản gì cả – thoát vị nghẹt là chẩn đoán bằng mắt và tay (WHO 2013 mục 9.4.7).",
+     "Trước khi đi (WHO 2013 mục 9.4.7, 10.2): nhịn hoàn toàn; không nắn cố; nếu làm nhanh được thì đường truyền có glucose (7,4 kg × 100 ml/kg/ngày = 740 ml/ngày ≈ 31 ml/giờ, mục 10.2), thử đường huyết, sonde nếu nôn tiếp. Không việc nào trong số này được làm trễ xe.",
+     "Nắn tay: WHO 2013 mục 9.4.7 cho phép ấn đều, nhẹ CHỈ khi không có dấu nghẹt, thủng. Ở bé này da nề đỏ, nôn dịch vàng, đau nhiều nên không nắn tại phòng khám.",
+     "Viêm phế quản: không kháng sinh, không thuốc ho, long đờm, không giãn phế quản (WHO 2013 mục 4.4; AWaRe 2022; NICE NG120 mục 1.1.6–1.1.9). AWaRe cho cân nhắc giãn phế quản khi có khò khè, long đờm/giảm ho tùy thực hành; NICE không dùng long đờm; WHO 2013 không dùng thuốc long đờm ở trẻ. Bé không khò khè nên không nguồn nào ủng hộ xịt thuốc.",
+     "Lý do thật (sợ lao): nói thẳng và ngắn – hôm nay bé không có dấu nghi lao, việc gấp là cái bẹn; người cần khám lao là ba (QĐ 162/2024 mục 1.5). Nói sau khi đã gọi xe, không để thành cuộc tư vấn dài.",
+     "Nói với gia đình: giữ lòng tin của bà ('bác nhận ra cháu khó chịu là đúng, nhưng chỗ đau không phải ở phổi'), giải tội cho mẹ (không ai làm cháu bị thoát vị do nằm khóc hôm dọn nhà).",
+     "Bàn giao (WHO 2013 mục 9.1.1): tuổi, cân 7,4 kg; khối bẹn phải, đau từ khoảng 16 giờ; bú cuối 17 giờ; nôn lần cuối 20 giờ; amoxicillin 125 mg × 2/ngày 5 ngày (liều cuối sáng nay); salbutamol lần cuối 19 giờ 30; viêm phế quản đang có – bác sĩ gây mê cần biết."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không thuốc uống, không đơn mang về",
+      "ham_luong": "Không áp dụng",
+      "lieu": "Ngưng amoxicillin, ngưng bình xịt của bà, không thuốc ho",
+      "duong": "Không",
+      "thoi_diem": "Ngay",
+      "so_ngay": "Không áp dụng",
+      "ghi_chu": "WHO 2013 mục 4.4 và 9.4.7; NICE NG120 2019 mục 1.1.6–1.1.9."
+     },
+     {
+      "thuoc": "Dịch duy trì có glucose (tùy chọn, không làm trễ chuyển)",
+      "ham_luong": "NaCl 0,45% + glucose 5% (hoặc 10%)",
+      "lieu": "100 ml/kg/ngày × 7,4 kg = 740 ml/ngày ≈ 31 ml/giờ",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Trong lúc chờ xe và trên đường",
+      "so_ngay": "Đến khi bệnh viện tiếp nhận",
+      "ghi_chu": "WHO 2013 mục 10.2 (không truyền glucose 5% đơn thuần); mục 9.1.1. Mất nước rõ thì bù nhanh NaCl 0,9% 10–20 ml/kg (74–148 ml) trước mổ (mục 9.1.1) – bé này chưa cần."
+     },
+     {
+      "thuoc": "Ampicillin (tùy chọn: khi nghi ruột tổn thương)",
+      "ham_luong": "Lọ 1 g (pha thành 10 ml: 100 mg/ml)",
+      "lieu": "50 mg/kg = 370 mg = 3,7 ml (khoảng cho phép 25–50 mg/kg)",
+      "duong": "Tiêm tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "1 liều trước chuyển",
+      "so_ngay": "Bệnh viện quyết tiếp",
+      "ghi_chu": "WHO 2013 mục 9.4.7 (25–50 mg/kg, 4 lần/ngày). Cách pha: theo tờ hướng dẫn lọ thuốc."
+     },
+     {
+      "thuoc": "Gentamicin (cùng điều kiện)",
+      "ham_luong": "Ống 80 mg/2 ml (40 mg/ml)",
+      "lieu": "7,5 mg/kg = 55,5 mg ≈ 1,4 ml",
+      "duong": "Tiêm tĩnh mạch hoặc tiêm bắp",
+      "thoi_diem": "1 liều trước chuyển",
+      "so_ngay": "Một lần/ngày, bệnh viện quyết tiếp",
+      "ghi_chu": "WHO 2013 mục 9.4.7. Ghi giờ tiêm vào phiếu chuyển."
+     },
+     {
+      "thuoc": "Metronidazol (cùng điều kiện)",
+      "ham_luong": "Chai 500 mg/100 ml (5 mg/ml)",
+      "lieu": "10 mg/kg = 74 mg = 14,8 ml",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "1 liều, không giữ bé lại chỉ để truyền cho hết",
+      "so_ngay": "3 lần/ngày, bệnh viện quyết tiếp",
+      "ghi_chu": "WHO 2013 mục 9.4.7 (10 mg/kg, 3 lần/ngày)."
+     }
+    ],
+    "dan_do": [
+     "Từ giờ không cho bé bú, uống gì, kể cả thìa nước đường, đến khi bác sĩ ngoại cho phép.",
+     "Không nắn, không xoa dầu, không đắp lá lên cục ở bẹn.",
+     "Đi ngay bằng xe cấp cứu, không ghé về nhà. Mang theo gói amoxicillin và bình xịt của bà cho bệnh viện xem.",
+     "Trên đường hoặc sau khi ra viện: bé li bì, co giật, tím, ngưng thở, thở nhanh hay rút lõm ngực, không bú được thì báo ngay (WHO 2013 mục 4.4 và 4.2.1).",
+     "Sau khi về: ho thường hết trong 14 ngày (WHO 2013 mục 4.4), viêm phế quản có thể ho 10–20 ngày đến 3–4 tuần (AWaRe 2022; NICE NG120). Đến ngày ho thứ 14 nên khám lại để tìm nguyên nhân khác; quá 3–4 tuần thì bắt buộc khám. Có cơn ho rũ, rít, ngưng thở thì đến ngay.",
+     "Không tự mua kháng sinh; không dùng bình xịt hoặc thuốc người lớn cho bé. Ba không hút thuốc trong phòng trọ hay gần bé.",
+     "Ba đi khám lao tại cơ sở chống lao (khám, X-quang ngực, xét nghiệm theo chỉ định) trong những ngày tới; có kết quả mắc lao thì đưa bé đi đánh giá ngay, bé ho trên 2 tuần, không tăng cân, sốt không rõ nguyên nhân hoặc giảm chơi cũng vậy (QĐ 162/2024, Bảng 1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "20 giờ 55 xe rời phòng khám, bé nhịn, có đường truyền. Bệnh viện tỉnh khám lúc 21 giờ 35, bác sĩ ngoại nhi thấy có dấu nghẹt nên không nắn, mổ cấp cứu lúc 22 giờ 30: quai hồi tràng trong túi thoát vị tím sẫm, hồng lại sau khi giải ép, không phải cắt ruột; tinh hoàn phải phù nhẹ, được giữ; khâu cao cổ túi. Hôm sau bé bú lại. Viêm phế quản tự lui, không kháng sinh, hết ho sau khoảng 10 ngày. Anh Lợi đi khám: X-quang ngực không tổn thương, không triệu chứng, được hẹn theo dõi.",
+ "nhieu": [
+  "Câu chuyện \"ho quá nên khóc, ọc\" do bà nội đưa sẵn: nghe hợp lý nhưng nôn và khóc không đi theo cơn ho.",
+  "Amoxicillin tự mua 5 ngày: gợi ý \"nhiễm trùng phổi không đáp ứng\" và kéo bác sĩ về đổi kháng sinh.",
+  "Salbutamol của bà: làm tim nhanh thêm, bé quấy; dễ gán nhịp tim 168 l/p cho thuốc hoặc cho sốt.",
+  "Hôm dọn phòng trọ, bụi và khóc lâu: đúng là mốc khởi phát ho, cũng là lần đầu khối bẹn lộ ra.",
+  "Nỗi sợ lao: thật và cần trả lời, nhưng không phải bệnh của bé tối nay.",
+  "Không có kỹ thuật viên: dễ tạo cảm giác \"phải chờ kết quả mới quyết được\"."
+ ],
+ "bai_hoc_bien": [
+  "Hai chẩn đoán cùng lúc: sau khi có chẩn đoán đầu, hỏi \"dữ kiện nào chưa được giải thích?\" trước khi kê đơn.",
+  "Nhũ nhi không nói được: khóc thét, bỏ bú, nôn phải được khám toàn thân không quần áo, gồm bẹn, bìu, rốn.",
+  "Khởi phát \"khiêng vật nặng\": người nhà hiểu sa ruột là bệnh của người lao động nặng; ở nhũ nhi, khóc và ho đã đủ làm khối sa lộ ra.",
+  "Tự dùng thuốc trước 5 ngày: hỏi tên, liều, số ngày, ai cho, thuốc của ai, giờ dùng cuối – cần cho cả gây mê.",
+  "Thuốc hít của người lớn xịt thẳng miệng nhũ nhi không buồng đệm: ngưng và giải thích.",
+  "Ngoài giờ không kỹ thuật viên: quyết định bằng lâm sàng, không lấy việc chờ xét nghiệm làm lý do giữ lại.",
+  "Sợ lao: tách bé (không tiếp xúc trực tiếp) và ba (tiếp xúc nơi làm) để trả lời đúng.",
+  "Chuyển kịp: gọi trước, nhịn đường miệng, ghi giờ, đi xe có người theo."
+ ],
+ "diem_nho": [
+  "Thoát vị bẹn nghẹt: khối đau không đẩy lên được ở bẹn, có thể kèm nôn, chướng bụng; phẫu thuật nhi đánh giá khẩn, nhịn đường miệng, truyền dịch, sonde nếu nôn (WHO 2013 mục 9.4.7).",
+  "Chỉ ấn đẩy nhẹ, đều khi không có dấu nghẹt, thủng (WHO 2013 mục 9.4.7).",
+  "Viêm phổi ở trẻ 2–12 tháng: thở ≥ 50 l/p hoặc rút lõm lồng ngực (QĐ 708/2015 mục 3.1; WHO 2013 mục 4.2.2).",
+  "Ho, cảm lạnh, viêm phế quản nhũ nhi: không kháng sinh, không thuốc ho, long đờm (WHO 2013 mục 4.4).",
+  "Viêm tiểu phế quản: viêm long rồi khò khè, thở gắng sức (AAP 2014).",
+  "Ho gà ở trẻ < 6 tháng phải nhập viện (WHO 2013 mục 4.7.1)."
+ ],
+ "nguon": [
+  "WHO Pocket book 2013 – Pocket book of hospital care for children, ấn bản 2 (tltk-10000-ca, 03 Nhi ngoại trú) – ĐÃ ĐỌC: mục 4.2.1–4.2.2, 4.4, 4.5.1, 4.7, 4.7.1, 9.1.1, 9.4.3–9.4.8 (tr. 283–286), 10.2, 10.3",
+  "QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh – TL-0015 – Viêm phổi cộng đồng ở trẻ em mục 3.1",
+  "QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em – TL-0037 – Viêm tiểu phế quản cấp",
+  "QĐ 162/QĐ-BYT 2024 – Chẩn đoán, điều trị và dự phòng lao – TL-0123 – mục 1.5, Bảng 1, Phần IV mục 1.1–1.2",
+  "TT 10/2024/TT-BYT – lịch tiêm chủng mở rộng – TL-0005",
+  "AWaRe 2022 – WHO AWaRe antibiotic book – TL-0018 – chương 4 Bronchitis",
+  "NICE NG120 2019 (cập nhật 2025) – Cough (acute): antimicrobial prescribing – mục 1.1",
+  "NICE NG143 (cập nhật 2021) – Fever in under 5s – TL-0262 – Bảng 1, Bảng 2",
+  "AAP 2014 – Bronchiolitis clinical practice guideline – TL-0267",
+  "GINA 2026 – TL-0137 – Phụ lục B, SABA"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-23: viết mới. Tài liệu đọc: TL-0250 (WHO 2013), TL-0015, TL-0037, TL-0123, TL-0005, TL-0018, NICE NG120, TL-0262, TL-0267, TL-0137 (mục như trong nguon).",
+  "Bệnh thứ hai chọn thoát vị bẹn nghẹt: chẩn đoán thuần lâm sàng, hợp ràng buộc không có kỹ thuật viên; ho/khóc làm khối sa xuống. Hướng đúng đặt là cap_cuu (chuyển cấp cứu) vì đây là cấp cứu ngoại; chuyển thường tính là chưa đủ khẩn.",
+  "Thiếu tài liệu: chưa có hướng dẫn Bộ Y tế về thoát vị bẹn nghẹt trẻ em và viêm phế quản cấp trẻ em; mẫu phiếu chuyển, trang bị xe cấp cứu; cách pha thuốc tiêm (theo tờ hướng dẫn lọ).",
+  "Âm thanh tim nhanh khoảng 115 l/p dùng cho mạch 168 l/p: tần số thể hiện bằng chữ. Chiều dài 65 cm, cân 7,4 kg là số tự đặt hợp lý theo tuổi."
+ ]
+}

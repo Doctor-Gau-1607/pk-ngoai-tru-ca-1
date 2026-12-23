@@ -1,0 +1,664 @@
+{
+ "ma_ca": "MT-0600",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_gut_con_cap_va_quan_ly",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Gút (cơn cấp và quản lý)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm khớp nhiễm khuẩn",
+   "Viêm khớp dạng thấp"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Mai Văn Quyến",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Buôn bán nhỏ: sạp đồ nhựa – nhôm gia dụng ở chợ xã, sáng tự chở hàng bằng xe máy",
+  "can_nang": 64,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Con gái gọi ông là 'ba'.",
+  "tinh_cach": "Xởi lởi kiểu người bán hàng, hay tính tiền, tiếc buổi chợ, xem nhẹ bệnh ('đau chân ai chẳng đau'). Thật thà nhưng trả lời qua loa cho mau xong. Nghe giải thích gắn với chuyện đi đứng, buôn bán thì chịu làm theo.",
+  "kieu_nhieu": "Đã tự uống thuốc 5 ngày: hỏi chung 'có uống gì chưa' thì đáp 'mấy viên nhức mỏi thôi'. Chỉ nói đúng tên, số viên, số ngày khi bác sĩ hỏi cụ thể tên thuốc, xin xem vỉ, hỏi mỗi ngày mấy viên, uống từ bữa nào. Viên uống sáng nay làm đau và sốt bớt lúc khám. Con gái hay trả lời thay.",
+  "nguoi_nha": "Con gái đi cùng, ngồi cạnh, hay chen lời nhắc ba khai cho đủ.",
+  "ten_nguoi_nha": "Chị Tuyền (con gái)",
+  "ngoai_hinh": {
+   "da": "#c4946e",
+   "toc": "#5a5550",
+   "kieuToc": "ngan",
+   "ao": "#5f7560",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#d9ab85",
+    "toc": "#1f1814",
+    "kieuToc": "dai",
+    "ao": "#8b5e7a"
+   }
+  }
+ },
+ "ly_do_kham": "Sưng đau bàn chân trái, đi khập khiễng; con gái đưa đi khám",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm được xét nghiệm cơ bản (công thức máu, CRP; sinh hóa gồm đường huyết, ure, creatinin, điện giải, men gan, mỡ máu, acid uric; tổng phân tích nước tiểu) và điện tim. Không có X-quang, siêu âm, CT, nội soi; không chọc dịch khớp, không soi tinh thể, không gửi dịch khớp đi nơi khác được; không làm RF, anti-CCP, HLA-B*5801. Cần thì chuyển người bệnh lên bệnh viện huyện hoặc tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Mai Văn Quyến, 66 tuổi, bán đồ gia dụng ở chợ xã, được con gái chở đến vì bàn chân trái sưng đau mấy ngày nay, đi khập khiễng. Ông nói 'có chút xíu, con nhỏ làm quá'. Sinh hiệu: HA 152/90 mmHg, mạch 88 l/p đều, nhiệt 37,5 °C, nhịp thở 18, SpO₂ 97%. Cân nặng 64 kg, cao 162 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Quyến bị cho nhập viện vì 'ba khớp sưng, người già'. Ông không rét run, không vết thương, ăn uống được, và cơn gút được điều trị bằng thuốc uống ngoại trú (NICE NG219 2022 mục 1.3.1); chuyển gấp dành cho trường hợp nghi viêm khớp nhiễm khuẩn (mục 1.1.4). Ông đóng sạp nhiều ngày giữa mùa bán, tốn tiền giường và người chăm, có thể từ chối luôn rồi về mua tiếp thuốc ngoài quầy, trong khi việc cần làm là ngưng ibuprofen và đổi viên thuốc huyết áp.",
+    "chuyen_tuyen": "Ông được viết giấy chuyển chuyên khoa khớp để 'làm cho rõ'. NICE NG219 2022 mục 1.6.1 gợi ý chuyển khi chẩn đoán chưa chắc, thuốc chống chỉ định, không dung nạp hoặc không hiệu quả, bệnh thận mạn giai đoạn 3b–5 hay ghép tạng; hôm nay ông chưa thuộc nhóm nào. Với tính ngại đi khám, ông dễ cất giấy, về uống tiếp ibuprofen 4 viên mỗi ngày cùng viên perindopril/indapamid, và chức năng thận giảm thêm mà không ai đo lại (AGS Beers 2023 Bảng 2: thuốc chống viêm không steroid tăng huyết áp và gây tổn thương thận).",
+    "theo_doi": "Ông bị giữ lại phòng khám nhiều giờ để xem khớp có bớt không. Viêm của cơn gút kéo dài nhiều ngày, thường 5–7 ngày rồi mới giảm dần (QĐ 361/2014 bài Bệnh gút mục 3.1), nên vài giờ không cho biết gì. Ông sốt ruột bỏ về giữa chừng, chưa có đơn thay ibuprofen, chưa biết dấu hiệu nào phải quay lại ngay."
+   },
+   "loi_mo": "Chào bác sĩ. Cái chân nó nhức mấy bữa nay, có gì đâu mà con gái tôi làm um lên, bắt đóng sạp chở đi. Bác sĩ coi cho nó yên bụng, kê ít thuốc rồi tôi về bán hàng.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "152/90",
+    "nhiet": "37,5",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bàn chân trái sưng, đỏ, đau, đi phải chống gót, mấy ngày nay không ngồi xổm bán hàng được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Viêm khớp cấp vùng bàn chân"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đúng 5 ngày trước, chừng 3 giờ sáng, đang ngủ thì ngón cái chân trái nhức buốt. Tối đi ngủ còn bình thường, sáng ra đã sưng đỏ bóng, tấm mền chạm vô cũng đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát đột ngột ban đêm ở khớp bàn–ngón I"
+    },
+    {
+     "id": "lan",
+     "noi_dung": "Hai ba hôm sau mu bàn chân sưng theo, từ hôm qua cổ chân trái cũng đau và sưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lan sang khớp giữa bàn chân và cổ chân"
+    },
+    {
+     "id": "khong_ro",
+     "noi_dung": "Trước đó không đám tiệc, không nhậu, ăn cơm nhà như mọi ngày, không vấp ngã, không vác nặng hơn, không ốm, không đổi thuốc gì. Tự nhiên nó đau vậy thôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không rõ yếu tố khởi phát cấp"
+    },
+    {
+     "id": "con_truoc",
+     "noi_dung": "Chừng 16 tháng trước ngón cái chân trái cũng sưng đỏ đau giữa đêm, 6 ngày thì hết. Bảy tháng trước ngón cái bên phải bị y vậy, một tuần. Giữa mấy lần đó đi lại bình thường. Tôi tưởng đá phải đồ nên không đi khám.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã hai cơn tự khỏi hoàn toàn trong dưới 2 tuần"
+    },
+    {
+     "id": "thuoc_tu_uong",
+     "noi_dung": "Sáng đầu tiên tôi ra quầy thuốc đầu chợ mua ibuprofen 400 mg, còn vỉ trong túi. Ba ngày đầu uống ngày 3 viên, đỡ chừng một nửa; hai ngày nay đau lại nên uống ngày 4 viên. Sáng nay uống 1 viên lúc 6 giờ.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tự uống ibuprofen 5 ngày, tăng tới 1.600 mg/ngày; viên sáng nay che bớt đau, sốt",
+     "dieu_kien_lo": "Hỏi chung 'uống gì chưa' thì chỉ nói 'mấy viên nhức mỏi'. Kể đủ khi bác sĩ hỏi tên thuốc, xin xem vỉ, hỏi ngày mấy viên hoặc uống từ hôm nào."
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống kháng sinh, không thuốc nam, thuốc bắc, không chích hay truyền gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không kháng sinh, không corticoid tự mua"
+    },
+    {
+     "id": "thuoc_ha",
+     "noi_dung": "Tôi cao máu 4 năm nay. Bà nhà lãnh thuốc ở bệnh viện huyện, viên phối hợp perindopril 5 mg với indapamid 1,25 mg, sáng một viên, uống đều hơn 2 năm. Sáng nay cũng uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang dùng ức chế men chuyển phối hợp lợi tiểu giống thiazide"
+    },
+    {
+     "id": "tieu_uong",
+     "noi_dung": "Ở sạp đi vệ sinh xa nên tôi ít uống nước. Hai hôm nay đi tiểu ít hơn, nước tiểu sậm, vớ hằn cổ chân bên lành sâu hơn mọi khi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Uống ít, tiểu giảm, phù nhẹ trong đợt uống ibuprofen"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Hai hôm nay cồn cào, nóng rát trên rốn sau uống thuốc, ợ chua. Không nôn ra máu, phân không đen. Trước giờ chưa nghe ai nói tôi bị loét.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khó chịu dạ dày do thuốc chống viêm, chưa có dấu xuất huyết"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Không rét run. Tối qua người hơi ấm, không đo. Ăn vẫn được, đầu óc tỉnh táo.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt rét run, không vẻ nhiễm trùng"
+    },
+    {
+     "id": "duong_vao",
+     "noi_dung": "Không gai đâm, không trầy xước, không chích lể, chưa ai tiêm vô khớp, chưa mổ, không khớp giả. Không tiểu buốt, không chảy mủ, không tiêu chảy, không đau mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đường vào, không dấu nhiễm khuẩn ở nơi khác"
+    },
+    {
+     "id": "khop_khac",
+     "noi_dung": "Tay, gối, vai không sưng đau gì. Ngủ dậy tay chân không cứng. Hai đầu ngón trỏ có cục gồ cứng lâu năm, không đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không viêm khớp nhỏ đối xứng, không cứng khớp buổi sáng"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không tiểu đường, không bệnh tim, không hen, chưa bị sỏi thận hay tiểu ra máu. Chưa dị ứng thuốc nào; trong nhà không ai bị phản ứng thuốc nặng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh kèm, tiền sử sỏi, dị ứng thuốc"
+    },
+    {
+     "id": "xn_cu",
+     "noi_dung": "Chị Tuyền mở ảnh tờ khám sức khỏe 6 tháng trước ở bệnh viện huyện: creatinin 96 µmol/L, acid uric 512 µmol/L, đường máu đói 5,9 mmol/L. Ở đó chỉ dặn bớt nhậu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Acid uric cao từ trước; creatinin nền 96"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Đứng, đi ở sạp cả ngày, sáng chở hàng. Thích mắm, canh cua đồng; giỗ chạp mới một hai lon bia. Không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Lối sống; đứng bán cả ngày"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Thiệt ra tôi không muốn đi. Con gái hăm gọi thằng Hai ở Bình Dương về nên tôi mới chịu. Đang mùa bán Tết, đóng sạp một buổi là mất mối; tôi ngại bị giữ nằm viện, bắt uống thuốc suốt đời rồi kiêng đủ thứ.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: gia đình ép; lo mất buổi chợ, ngại điều trị dài",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi ai bảo đi khám, sao hôm nay mới đi, hoặc bác ngại, lo điều gì."
+    },
+    {
+     "id": "con_gai",
+     "noi_dung": "Chị Tuyền: đêm ba rên, đi nhón chân, bữa nay ngồi bệt mà bán. Con sợ ba uống thuốc giảm đau hoài hư thận.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người nhà quan sát và lo thận"
+    },
+    {
+     "id": "co_ruot",
+     "noi_dung": "Chị Tuyền: bà cô ruột của ba bị thấp khớp, mấy ngón tay co quắp. Con sợ ba cũng bị vậy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người nhà lo viêm khớp dạng thấp",
+     "nhieu": 1
+    },
+    {
+     "id": "dep_moi",
+     "noi_dung": "Tôi nghĩ tại đôi dép nhựa mới lấy ở sạp, nó bó ngón chân.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tự quy cho giày dép",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, không vẻ nhiễm trùng, môi lưỡi hơi khô. Đi chống gót chân trái. BMI 24,4. Ấn lõm nhẹ mắt cá bên phải.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Khớp bàn–ngón chân cái trái sưng to, da đỏ bóng, nóng, ấn đau chói, gấp duỗi gần như không được. Mu giữa bàn chân trái nề, ấm, ấn đau. Cổ chân trái sưng vừa, ấm, vận động được khoảng nửa tầm, đau. Da trên các khớp nguyên vẹn, không đường đỏ lan. Bàn chân phải, hai gối, cổ tay, khớp bàn–ngón và liên đốt gần hai tay không sưng nóng; vài cục cứng kiểu Heberden ở khớp liên đốt xa ngón trỏ. Không thấy hạt tôphi ở vành tai, khuỷu, gân gót, ngón chân.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không mụn mủ, không vết chích, kẽ ngón chân lành, móng bình thường. Không hạch bẹn sưng đau.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân và chày sau bắt rõ hai bên, đầu ngón ấm, hồng.",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "HA tay phải 152/90, tay trái 150/88 mmHg.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 88 l/p. T1, T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 88 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran. Nhịp thở 18 lần/phút.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, ấn tức nhẹ thượng vị, không phản ứng thành bụng, gan lách không to, chạm thận âm tính.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "acid_uric": {
+     "v": "e",
+     "r": "476 µmol/L",
+     "ab": 1,
+     "n": "Trên 420 µmol/L (QĐ 361/2014 bài Bệnh gút mục 3.2) và trên 360 µmol/L để xác nhận chẩn đoán lâm sàng (NICE NG219 2022 mục 1.1.7). Khoảng 40% cơn cấp có acid uric bình thường (QĐ 361/2014), nên trị số bình thường không loại được gút. Cần số đo hôm nay để theo dõi đích."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 9,2 mmol/L · Creatinin 128 µmol/L · eGFR 53 mL/ph/1,73m²",
+     "ab": 1,
+     "bang": {
+      "ure": 9.2,
+      "creat": 128,
+      "egfr": 53
+     },
+     "n": "So với 96 µmol/L sáu tháng trước (eGFR khoảng 76) tăng một phần ba. Đang dùng ibuprofen, ức chế men chuyển, lợi tiểu và uống ít nước. Chưa đủ gọi bệnh thận mạn (cần kéo dài trên 3 tháng: KDIGO 2024 Bảng 1); tiêu chuẩn tổn thương thận cấp cần mốc 48 giờ hoặc 7 ngày (KDIGO 2012 mục 2.1.1) mà ta không có. Phải đo lại. Kết quả này đổi cách chọn thuốc."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 137 · K 4,6 · Cl 102 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 4.6,
+      "cl": 102
+     },
+     "n": "Kali cần biết khi đang dùng ức chế men chuyển cùng thuốc chống viêm (NSAID làm giữ kali: KDIGO 2024, bảng thuốc ảnh hưởng kali)."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 11,4 G/L · Neutrophil 76% · Hb 139 g/L · TC 276 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 11.4,
+      "neu_pct": 76,
+      "neu": 8.66,
+      "lym_pct": 16,
+      "lym": 1.82,
+      "mono_pct": 6,
+      "mono": 0.68,
+      "eos_pct": 2,
+      "eos": 0.23,
+      "rbc": 4.6,
+      "hgb": 139,
+      "hct": 0.415,
+      "mcv": 90.2,
+      "mch": 30.2,
+      "mchc": 335,
+      "plt": 276
+     },
+     "n": "Bạch cầu tăng nhẹ gặp cả ở gút lẫn viêm khớp nhiễm khuẩn (QĐ 361/2014 bài Viêm khớp nhiễm khuẩn mục 3.2): một mình nó không phân biệt được."
+    },
+    "crp": {
+     "v": "u",
+     "r": "42 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 42
+     },
+     "n": "CRP bình thường hoặc tăng trong gút (QĐ 361/2014 mục 3.2), cũng tăng trong viêm khớp nhiễm khuẩn. Dùng làm mốc so sánh nếu khớp không đỡ. Ngưỡng phân biệt: không có trong tài liệu đã tải."
+    },
+    "glu": {
+     "v": "u",
+     "r": "6,2 mmol/L (sáng chưa ăn)",
+     "bang": {
+      "glu": 6.2
+     },
+     "n": "Cần trước khi dùng prednisolon: theo dõi tăng đường máu (QĐ 361/2014, phụ lục glucocorticoid mục 1). Tầm soát bệnh đi kèm (EULAR 2016 nguyên tắc C)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 27 U/L · ALT 33 U/L",
+     "n": "Trị số nền trước khi dùng thuốc hạ acid uric về sau."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Tỷ trọng 1,022 · pH 5,5 · protein, hồng cầu, bạch cầu, nitrit, glucose âm tính",
+     "bang": {
+      "u_sg": 1.022,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_ery": "Âm tính"
+     },
+     "n": "Tìm protein niệu, máu niệu (QĐ 361/2014 mục 3.1: thận do urat, sỏi). Nước tiểu toan là điều kiện thuận lợi cho sỏi urat."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol 5,7 · TG 2,3 · HDL-C 1,1 · LDL-C 3,5 mmol/L",
+     "ab": 1,
+     "n": "Người gút cần tầm soát nguy cơ tim mạch (EULAR 2016 nguyên tắc C; NICE NG219 2022 mục 1.3.6 lúc tái khám). Làm lúc tái khám cũng được."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 86 l/p, không dày thất, không biến đổi ST-T.",
+     "n": "Người tăng huyết áp, làm được tại chỗ; không quyết định xử trí cơn gút."
+    },
+    "dich_khop": {
+     "v": "a",
+     "r": "Phòng khám không làm được: không chọc khớp, không soi tinh thể, không gửi mẫu dịch đi được. Muốn làm phải chuyển người bệnh lên bệnh viện huyện hoặc tỉnh.",
+     "n": "Tìm thấy tinh thể urat là tiêu chuẩn xác định (QĐ 361/2014 mục 3.3), nhưng ở cơn điển hình có tiền sử, Bennet và Wood chẩn đoán được bằng lâm sàng. NICE NG219 2022 mục 1.1.8: chọc khi chẩn đoán còn chưa chắc. Sốt, rét run hoặc không đỡ thì chuyển."
+    },
+    "hla_b5801": {
+     "v": "a",
+     "r": "Phòng khám không làm được; muốn thử phải lên bệnh viện tỉnh, nên có kết quả trước khi uống allopurinol.",
+     "n": "ACR 2020 Bảng 4 gợi ý thử ở người gốc Đông Nam Á trước allopurinol (khuyến cáo có điều kiện). Không vội hôm nay nếu allopurinol hoãn tới tái khám."
+    },
+    "rf_cccp": {
+     "v": "n",
+     "r": "Phòng khám không làm được.",
+     "n": "Không có viêm khớp nhỏ đối xứng, bệnh 5 ngày: không có chỉ định tìm RF, anti-CCP."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Phòng khám không cấy được.",
+     "n": "Không sốt rét run, không ổ nhiễm khuẩn. Nếu nghi viêm khớp nhiễm khuẩn thì chuyển ngay để cấy máu, cấy dịch khớp trước kháng sinh (QĐ 361/2014 bài Viêm khớp nhiễm khuẩn mục 4.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Gút: cơn cấp tái phát ở khớp bàn–ngón chân cái, khớp giữa bàn chân và cổ chân trái (lần thứ ba trong khoảng 16 tháng), acid uric cao, đang dùng indapamid; chưa thấy tôphi",
+     "ok": 1,
+     "n": "Bennet và Wood: hai đợt sưng đau khởi phát đột ngột, khỏi hoàn toàn dưới 2 tuần, lại đau khớp bàn–ngón chân cái: đủ 2 yếu tố (QĐ 361/2014 mục 3.3). Acid uric 476 µmol/L."
+    },
+    {
+     "t": "Giảm chức năng thận mới (creatinin 96 → 128 µmol/L) nghi do ibuprofen trên nền ức chế men chuyển, lợi tiểu và uống ít nước",
+     "ok": 1,
+     "n": "Thuốc chống viêm không steroid có thể gây tổn thương thận, tăng huyết áp ở người cao tuổi (AGS Beers 2023 Bảng 2). Chưa xếp được cấp hay mạn từ một lần đo: hẹn đo lại."
+    },
+    {
+     "t": "Viêm khớp nhiễm khuẩn",
+     "n": "Phải nghĩ tới ở khớp sưng nóng đỏ (NICE NG219 2022 mục 1.1.3). Ít nghĩ: không rét run, không đường vào, không khớp giả, cổ chân còn vận động được, có hai cơn tự khỏi trước. Không chọc dịch nên chưa loại tuyệt đối; nhiệt 37,5 °C đo sau viên ibuprofen. Đặt mốc xem lại và dấu hiệu chuyển ngay."
+    },
+    {
+     "t": "Viêm khớp dạng thấp",
+     "n": "Không viêm khớp nhỏ bàn tay đối xứng, không cứng khớp sáng, bệnh mới 5 ngày. Thang ACR/EULAR 2010: khớp bàn–ngón chân I không được tính, cổ chân một khớp lớn 0 điểm, dưới 6 tuần 0 điểm, CRP tăng 1 điểm; dù RF dương cao thêm 3 điểm vẫn chưa tới 6, và đã có bệnh khác giải thích tốt hơn. Heberden ở ngón trỏ là thoái hóa."
+    },
+    {
+     "t": "Giả gút (lắng đọng calci pyrophosphat)",
+     "n": "Chẩn đoán phân biệt (QĐ 361/2014 mục 3.5). Ít nghĩ: khớp bàn–ngón chân cái là vị trí của gút, ba đợt cùng kiểu, acid uric cao."
+    },
+    {
+     "t": "Viêm mô tế bào bàn chân",
+     "n": "Phân biệt (QĐ 361/2014 mục 3.5). Da không trầy, không đường đỏ lan, không hạch; đau nằm ở khớp, hạn chế vận động khớp."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng ibuprofen ngay, không thay bằng thuốc chống viêm không steroid khác; nói rõ vì thận, dạ dày và huyết áp",
+     "v": "c",
+     "n": "eGFR 53, đang dùng ức chế men chuyển và lợi tiểu. Gút kèm giảm chức năng thận: colchicin liều thấp hoặc corticoid được ưu tiên hơn NSAID (KDIGO 2024 PP 3.14.3); người cao tuổi, tăng huyết áp: tránh NSAID nếu có thể (QĐ 361/2014, phụ lục NSAID mục 3.3; AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Cắt cơn bằng corticoid uống: prednisolon 30–35 mg/ngày 3–5 ngày, hoặc 0,5 mg/kg/ngày giảm 5 mg mỗi 2 ngày, hoặc giảm dần trong 14–21 ngày kèm colchicin liều thấp",
+     "v": "c",
+     "n": "EULAR 2016 KC 2 (30–35 mg, 3–5 ngày); KDIGO 2024 PP 3.14.3 (ví dụ 30 mg 3–5 ngày); QĐ 2388/2024 Bảng 22 (0,5 mg/kg, giảm 5 mg mỗi 2 ngày); Hội Thấp khớp Trung Quốc 2024 mục 3.3 (gút hay tái phát: giảm dần 14–21 ngày). Cả ba cách đều được. QĐ 361/2014 mục 4.2.2 cho corticoid khi thuốc khác không dùng được: ở đây NSAID chống chỉ định tương đối, colchicin đã trễ."
+    },
+    {
+     "t": "Thêm colchicin 0,5 mg/ngày ngay hôm nay (phối hợp cho cơn nhiều khớp)",
+     "v": "a",
+     "n": "EULAR 2016 cho phối hợp colchicin với corticoid khi cơn nặng, nhiều khớp. Giảm liều khi thận giảm: 0,5 mg/ngày (QĐ 2388/2024 mục 4.7.2). Không dùng liều nạp vì đã quá 12 giờ (EULAR 2016 KC 2)."
+    },
+    {
+     "t": "Ngưng viên perindopril/indapamid; hạ áp bằng thuốc không làm tăng acid uric (amlodipin, sau đó thêm hoặc đổi sang losartan; hoặc losartan + amlodipin ngay, xem lại creatinin, kali)",
+     "v": "c",
+     "n": "Bỏ lợi tiểu khi được: QĐ 3192/2010 xếp gút là chống chỉ định của lợi tiểu thiazid; EULAR 2016 KC 11 (thay lợi tiểu, chọn losartan hoặc chẹn kênh calci); ACR 2020 Bảng 8 (ưu tiên losartan; khuyến cáo đổi của ACR nêu riêng hydrochlorothiazid). ESH 2023 mục 20.5 vẫn cho dùng lợi tiểu thận trọng khi cần để đạt huyết áp; ở ông còn thuốc thay được. Tạm ngưng ức chế men chuyển lúc thận đang bị ảnh hưởng bất lợi được KDIGO 2024 PP 4.3.3 cho phép cân nhắc, kèm kế hoạch dùng lại (PP 4.3.2)."
+    },
+    {
+     "t": "Hẹn tái khám sau 3–5 ngày xem khớp, và đo lại creatinin, kali, huyết áp trong khoảng 1 tuần",
+     "v": "c",
+     "n": "Mốc ngày do bác sĩ chọn (không có trong tài liệu đã tải). Ngưng thuốc trong đợt bệnh phải có kế hoạch dùng lại (KDIGO 2024 PP 4.3.2)."
+    },
+    {
+     "t": "Dặn đến ngay nếu sốt từ 38 °C hay rét run, sưng đỏ lan, thêm khớp mới, không đỡ sau 48 giờ, tiểu rất ít, đi cầu phân đen; khi đó chuyển chọc dịch khớp",
+     "v": "c",
+     "n": "Nghi viêm khớp nhiễm khuẩn thì chuyển ngay (NICE NG219 2022 mục 1.1.4); cấy trước kháng sinh (QĐ 361/2014 bài Viêm khớp nhiễm khuẩn mục 4.1). Mốc 48 giờ mượn từ mốc đáp ứng colchicin (QĐ 361/2014 mục 3.3); mốc riêng cho prednisolon không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Theo dõi huyết áp, đường huyết khi dùng prednisolon; thêm omeprazol 20 mg buổi tối",
+     "v": "c",
+     "n": "Theo dõi tăng đường máu, tăng huyết áp, tổn thương dạ dày; ức chế bơm proton khi prednisolon trên 10 mg (QĐ 361/2014, phụ lục glucocorticoid mục 1 và 4). Ông vừa nóng rát sau ibuprofen. Corticoid làm tăng huyết áp (ESH 2023 mục 20.5)."
+    },
+    {
+     "t": "Kế hoạch hạ acid uric: allopurinol liều thấp 50–100 mg kèm dự phòng colchicin, khởi khi cơn lui và thận đã xem lại (hoặc khởi ngay trong cơn); đích dưới 360 µmol/L",
+     "v": "c",
+     "n": "Chỉ định: cơn tái phát, từ 2 cơn mỗi năm (ACR 2020 Bảng 1; EULAR 2016 KC 5; NICE NG219 2022 mục 1.5.1 gồm cả người dùng lợi tiểu). Thời điểm: ngay trong cơn (ACR 2020 Bảng 2; EULAR 2016 KC 5), hoặc sau cơn lui 2–4 tuần (NICE mục 1.5.4) hay 1–2 tuần (QĐ 361/2014 mục 4.2.2). Cả hai cách đều được. Liều: ≤ 100 mg (ACR 2020); 50–100 mg khi eGFR từ 30 (QĐ 2388/2024 Bảng 21). Đích: ACR 2020 Bảng 3, EULAR 2016 KC 6."
+    },
+    {
+     "t": "Giải thích cho ông và con gái: gút là bệnh mạn, hai lần tự khỏi không phải khỏi hẳn; uống đủ nước, bớt nội tạng, hải sản, rượu bia; không cần kiêng cực đoan",
+     "v": "c",
+     "n": "Giải thích bệnh và nguy cơ cho người bệnh, người nhà (NICE NG219 2022 mục 1.2.1). Hạn chế rượu, purin (ACR 2020 Bảng 7; EULAR 2016 nguyên tắc B; QĐ 361/2014 mục 4.2.1); NICE mục 1.4.1 chỉ khuyên ăn cân đối vì bằng chứng cho chế độ riêng còn yếu."
+    },
+    {
+     "t": "Chườm lạnh khớp, kê cao chân, hạn chế đứng bán vài ngày",
+     "v": "a",
+     "n": "Chườm lạnh: ACR 2020 Bảng 6, NICE NG219 2022 mục 1.3.5. Kê chân, hạn chế đứng: nhận định lâm sàng, không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Paracetamol khi còn đau, không quá 3 g/ngày",
+     "v": "a",
+     "n": "Người cao tuổi, tăng huyết áp: dưới 3 g/ngày (QĐ 361/2014, phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Chỉ dùng colchicin liều thấp cắt cơn, không corticoid",
+     "v": "a",
+     "n": "NICE NG219 2022 mục 1.3.1 xếp colchicin ngang hàng đầu tay; nhưng EULAR 2016 KC 2 nêu dùng trong 12 giờ đầu và ông đã ở ngày thứ 6, thận đang giảm: kém hơn corticoid, không sai."
+    },
+    {
+     "t": "Tiêm thuốc chống viêm không steroid hoặc truyền dịch 'cho mau hết' tại phòng khám",
+     "v": "w",
+     "n": "NSAID tiêm vẫn là NSAID: thận đang giảm (KDIGO 2024 PP 3.14.3; AGS Beers 2023 Bảng 2). Đường uống được ưu tiên hơn đường tiêm (QĐ 361/2014, phụ lục NSAID mục 2). Chỉ định truyền dịch trong cơn gút không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh 'phòng khớp nhiễm trùng'",
+     "v": "w",
+     "n": "Không có bằng chứng nhiễm khuẩn; nếu nghi thì phải cấy máu, cấy dịch khớp trước khi dùng (QĐ 361/2014 bài Viêm khớp nhiễm khuẩn mục 4.1)."
+    },
+    {
+     "t": "Colchicin liều cao (1 mg × 3 lần ngày đầu rồi giảm)",
+     "v": "w",
+     "n": "QĐ 361/2014 mục 4.2.2 có nêu khi không dùng được NSAID nhưng cùng mục khuyên không dùng liều cao vì độc; ACR 2020 Bảng 6 khuyến cáo mạnh liều thấp. Ông 66 tuổi, eGFR 53."
+    },
+    {
+     "t": "Khởi allopurinol 300 mg ngay, không dự phòng cơn",
+     "v": "w",
+     "n": "Khởi liều cao tăng nguy cơ quá mẫn và cơn bùng phát; ACR 2020 Bảng 2 khuyến cáo mạnh khởi ≤ 100 mg và có dự phòng."
+    },
+    {
+     "t": "Để ông uống tiếp ibuprofen (hoặc đổi NSAID mạnh hơn) cùng viên perindopril/indapamid, không xem thận",
+     "v": "h",
+     "n": "NSAID gây tổn thương thận, tăng huyết áp (AGS Beers 2023 Bảng 2; ESH 2023 mục 20.5). Thận đang giảm, tiểu ít: phải tránh NSAID (KDIGO 2024 PP 3.14.3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Gút: cơn cấp tái phát (lần thứ ba trong khoảng 16 tháng), nhiều khớp một bên: bàn–ngón chân cái, giữa bàn chân, cổ chân trái",
+     "Acid uric cao (476 µmol/L; 512 µmol/L sáu tháng trước), chưa thấy tôphi, chưa biết sỏi thận",
+     "Không rõ yếu tố khởi phát cấp; yếu tố nền: indapamid, uống ít nước",
+     "Giảm chức năng thận mới (creatinin 128, eGFR 53) nghi do ibuprofen tự uống trên nền ức chế men chuyển + lợi tiểu",
+     "Tăng huyết áp chưa đạt mục tiêu (152/90, đang đau và đang dùng NSAID)",
+     "Khó chịu thượng vị do ibuprofen",
+     "Loại trừ tạm: viêm khớp nhiễm khuẩn (theo dõi), viêm khớp dạng thấp"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh theo thứ tự: khởi phát (giờ, khớp đầu tiên) → lan → các đợt trước và mỗi đợt kéo bao lâu → thuốc đã uống (tên, liều, ngày) → thuốc thường dùng → sốt, đường vào → khớp khác → bệnh kèm, xét nghiệm cũ → điều ông ngại.",
+     "Gút điển hình: nửa đêm, khớp bàn–ngón chân cái, đỏ bóng, viêm lên tối đa trong một ngày, rồi lan sang bàn chân, cổ chân (QĐ 361/2014 mục 3.1; NICE NG219 2022 mục 1.1.1, 1.1.2). Hai đợt trước tự hết dưới 2 tuần. Bennet và Wood đủ 2 yếu tố (QĐ 361/2014 mục 3.3). Acid uric cao chỉ là thêm chứng cớ; bình thường cũng không loại được.",
+     "Theo ILAR/OMERACT 2000 (QĐ 361/2014 mục 3.3): viêm tối đa trong một ngày, hơn một cơn, đỏ khớp, sưng đau và viêm một bên khớp bàn–ngón I, viêm cổ chân một bên, sưng không đối xứng, acid uric ≥ 420 µmol/L: vượt ngưỡng 6/12.",
+     "Yếu tố khởi phát: nhiều khi không rõ (QĐ 361/2014 mục 3.1), đừng cố gán cho đôi dép mới. Nền thuận lợi là lợi tiểu (mục 2.2), tăng huyết áp, giảm đào thải acid uric.",
+     "Viêm khớp nhiễm khuẩn: thường một khớp, hay gặp ở gối, kèm sốt, rét run, môi khô (QĐ 361/2014 bài Viêm khớp nhiễm khuẩn mục 3.1). Ở đây không có đường vào, nhiều khớp cùng một bàn chân, đã hai cơn tự khỏi. Nhưng bạch cầu, CRP tăng không phân biệt được, ibuprofen sáng nay che sốt, không chọc được khớp: chẩn đoán lâm sàng phải đi kèm mốc xem lại và tiêu chí chuyển.",
+     "Viêm khớp dạng thấp: viêm khớp nhỏ đối xứng kéo dài, cứng khớp sáng; thang ACR/EULAR 2010 chỉ tính được tối đa 4 điểm kể cả khi RF cao (cần ≥ 6). Cô ruột 'thấp khớp' là nỗi lo, không phải dữ kiện của ông.",
+     "Thận: creatinin 96 → 128 µmol/L, eGFR khoảng 76 → 53. Độ thanh thải Cockcroft–Gault khoảng 45 mL/phút. Ba thuốc và uống ít nước cùng lúc: ibuprofen, perindopril, indapamid. Chưa gọi bệnh thận mạn khi chưa đủ 3 tháng (KDIGO 2024 Bảng 1).",
+     "Liều ibuprofen 1.600 mg/ngày hai ngày nay cao hơn khoảng 400–1.200 mg/24 giờ trong bảng của QĐ 361/2014 (phụ lục NSAID)."
+    ],
+    "phan_tich_xu_tri": [
+     "Bước một là bỏ cái đang gây hại: ibuprofen, và viên có indapamid. Thuốc chống viêm còn lại chọn theo thận, dạ dày và thời gian đã bệnh (KDIGO 2024 PP 3.14.3; NICE NG219 2022 mục 1.3.1).",
+     "Corticoid uống là lựa chọn hợp nhất: đã quá 12 giờ cho colchicin theo EULAR 2016, NSAID nên tránh. Liều và lịch có ba cách: 30–35 mg × 3–5 ngày (EULAR 2016 KC 2), 0,5 mg/kg giảm 5 mg mỗi 2 ngày (QĐ 2388/2024 Bảng 22), hoặc giảm dần 14–21 ngày kèm colchicin ở người hay tái phát (Hội Thấp khớp Trung Quốc 2024 mục 3.3). Đơn mẫu: 30 mg 5 ngày, tái khám, chưa hết thì giảm dần.",
+     "Quỹ đạo bình thường và bất thường: cơn để tự nhiên thường 5–7 ngày (QĐ 361/2014 mục 3.1). Điều trị trễ, nhiều khớp, vẫn đứng bán thì lui chậm hơn: còn sưng nhẹ ở tuần thứ hai chưa phải thất bại nếu đang đỡ dần. Đáng lo khi không đỡ sau 48 giờ, đỡ rồi nặng lại kèm sốt, hoặc thêm khớp: xem lại tuân thủ, thuốc tự mua, rồi mở lại chẩn đoán nhiễm khuẩn.",
+     "Huyết áp: amlodipin trước (QĐ 5904/2019 Phần 3 mục G: khởi 5 mg), dùng lại nhóm ức chế renin–angiotensin khi creatinin về gần nền, chọn losartan (hạ nhẹ acid uric: EULAR 2016 KC 11; ACR 2020 Bảng 8; ESH 2023 mục 20.5). Mục tiêu dưới 130/80 nếu dung nạp (VSH/VNHA 2024). Huyết áp hôm nay còn do đau, NSAID.",
+     "Hạ acid uric là phần 'quản lý' không được bỏ: cơn lui không có nghĩa tinh thể đã hết. Khởi sớm trong cơn (ACR, EULAR) hay đợi cơn lui (NICE, QĐ 361) đều được. Ở đây đợi một đến bốn tuần có thêm lợi: biết creatinin mới, có kết quả HLA-B*5801 nếu ông chịu đi thử (ACR 2020 Bảng 4), và không trộn thêm thuốc mới khi đang theo dõi thận.",
+     "Dự phòng cơn khi khởi hạ acid uric: colchicin 0,5 mg/ngày (EULAR 2016 KC 4: 0,5–1 mg, giảm khi thận giảm), 3–6 tháng (ACR 2020 Bảng 2) hoặc 6 tháng (EULAR KC 4; QĐ 361/2014 mục 4.2.2).",
+     "Với ông Quyến, nói bằng chuyện buôn bán thì ông nghe: mỗi cơn là mất một, hai tuần đứng sạp; uống thuốc đều thì đỡ mất buổi chợ. Gọi con gái vào cùng nghe kế hoạch nhưng hỏi ông trước.",
+     "Không nhập viện, không chuyển hôm nay: không dấu nhiễm khuẩn, uống được, có người chở quay lại. Chuyển khi nghi nhiễm khuẩn, không đáp ứng, hoặc eGFR dưới 45 kéo dài (G3b: NICE NG219 2022 mục 1.6.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ibuprofen (tự mua)",
+      "ham_luong": "400 mg",
+      "lieu": "NGƯNG",
+      "duong": "—",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "Kể cả thuốc 'nhức mỏi' khác ở quầy (KDIGO 2024 PP 3.14.3; AGS Beers 2023 Bảng 2; QĐ 361/2014 phụ lục NSAID mục 3.3)."
+     },
+     {
+      "thuoc": "Viên phối hợp perindopril/indapamid",
+      "ham_luong": "5 mg/1,25 mg",
+      "lieu": "NGƯNG",
+      "duong": "—",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại indapamid; nhóm ức chế renin–angiotensin xem lại sau 1 tuần",
+      "ghi_chu": "QĐ 3192/2010 (gút: chống chỉ định lợi tiểu thiazid); EULAR 2016 KC 11; KDIGO 2024 PP 4.3.3 và 4.3.2 (tạm ngưng có kế hoạch dùng lại)."
+     },
+     {
+      "thuoc": "Prednisolon",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "30 mg (6 viên) một lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng",
+      "so_ngay": "5 ngày; tái khám ngày 3–5, chưa hết thì giảm dần, tổng không quá 14–21 ngày",
+      "ghi_chu": "EULAR 2016 KC 2; KDIGO 2024 PP 3.14.3. Cách khác: 0,5 mg/kg (khoảng 32 mg) giảm 5 mg mỗi 2 ngày (QĐ 2388/2024 Bảng 22); giảm dần 14–21 ngày (Hội Thấp khớp Trung Quốc 2024 mục 3.3). Uống buổi sáng là nhận định thực hành, không có trong tài liệu gút đã tải."
+     },
+     {
+      "thuoc": "Colchicin",
+      "ham_luong": "Viên 0,5 mg hoặc viên 1 mg bẻ đôi được",
+      "lieu": "0,5 mg một lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn tối",
+      "so_ngay": "Từ hôm nay; giữ làm dự phòng khi khởi allopurinol, ít nhất 3–6 tháng",
+      "ghi_chu": "Phối hợp với corticoid là tùy chọn cho cơn nhiều khớp (EULAR 2016 KC 2 và bàn luận). QĐ 2388/2024 mục 4.7.2 (giảm 0,5 mg/ngày); EULAR 2016 KC 4. Ngưng và báo nếu tiêu chảy, yếu cơ, tê. Không dùng cùng clarithromycin, erythromycin (EULAR 2016 KC 4; QĐ 2147/2026 Phụ lục 3)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg một lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài, chỉnh theo huyết áp",
+      "ghi_chu": "QĐ 5904/2019 Phần 3 mục G (khởi 5 mg, 5–10 mg). Đang bỏ hai hoạt chất mà mới thay một: đo lại huyết áp ngày 3–5, còn cao thì tăng 10 mg hoặc thêm losartan (nhận định lâm sàng). Theo dõi phù cổ chân. Tái khám: creatinin, kali ổn thì thêm losartan 25 mg (QĐ 3192/2010: khởi 25 mg), nhắm dưới 130/80 (VSH/VNHA 2024)."
+     },
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg một lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối trước khi đi ngủ",
+      "so_ngay": "Trong thời gian uống prednisolon, thêm vài ngày nếu còn nóng rát",
+      "ghi_chu": "QĐ 361/2014 phụ lục glucocorticoid mục 4."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg–1 g/lần, tối đa 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau, cách nhau ít nhất 6 giờ",
+      "so_ngay": "Vài ngày đầu",
+      "ghi_chu": "QĐ 361/2014 phụ lục thuốc giảm đau (mục 3.1: cách 6–8 giờ) và phụ lục NSAID mục 3.3 (dưới 3 g/ngày)."
+     }
+    ],
+    "dan_do": [
+     "Bỏ vỉ ibuprofen; không mua thuốc 'nhức mỏi', thuốc tiêm ở quầy. Đau thì dùng thuốc trong đơn.",
+     "Thuốc huyết áp: cất viên cũ, uống viên mới mỗi sáng; đem cả vỉ cũ, mới khi tái khám; đo huyết áp ở trạm hoặc tại nhà.",
+     "Uống nước đều trong ngày, để chai ở sạp; khoảng 2 lít trở lên nếu không phù, khó thở (QĐ 361/2014 mục 4.2.1 ghi 2–4 lít).",
+     "Vài ngày này ngồi bán, gác chân, chườm lạnh 15–20 phút vài lần (thời lượng là nhận định thực hành); nhờ người khuân, chở hàng.",
+     "Đi khám ngay (không đợi hẹn) khi sốt từ 38 °C, rét run; sưng đỏ lan lên cẳng chân; thêm khớp mới; sau 48 giờ không đỡ; tiểu rất ít, phù; đi cầu phân đen, đau bụng (nghi nhiễm khuẩn khớp thì chuyển ngay: NICE NG219 2022 mục 1.1.4; mốc 48 giờ và 38 °C là ngưỡng thực hành, không có ngưỡng riêng trong tài liệu đã tải).",
+     "Đang uống prednisolon: khát, tiểu nhiều bất thường thì báo. Không tự uống thêm hay ngưng ngang khi đã uống dài hơn đơn.",
+     "Hẹn: ngày 3–5 xem khớp; khoảng 1 tuần thử máu lại (creatinin, kali, đường); 2–4 tuần sau khi hết sưng bàn thuốc hạ acid uric lâu dài (NICE NG219 2022 mục 1.3.6, 1.5.4; mốc ngày 3–5 và 1 tuần không có trong tài liệu đã tải). Gút phải điều trị cả khi không đau.",
+     "Con gái: nhắc ba lịch hẹn và giữ đơn; ba là người quyết, mình nói lý do cho ba nghe."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông Quyến ngưng ibuprofen, đổi thuốc huyết áp, uống prednisolon 30 mg và colchicin. Ngày thứ 3 đỡ khoảng một nửa, không sốt; creatinin sau 1 tuần về 104 µmol/L. Hết 5 ngày prednisolon, vì ông vẫn đứng bán cả buổi chợ Tết nên mu bàn chân và cổ chân sưng đau lại; bác sĩ khám lại, không thấy dấu nhiễm khuẩn, cho giảm liều dần thêm khoảng một tuần. Khớp hết sưng hẳn vào khoảng tuần thứ ba kể từ khi khởi phát, chậm hơn hai đợt trước (6–7 ngày). Lý do: điều trị đúng muộn (ngày 6), viêm nhiều khớp, vẫn đứng bán cả ngày, đợt corticoid ngắn chưa đủ cho người hay tái phát chưa từng dự phòng. Sau đó creatinin 98 µmol/L, thêm losartan; con gái đưa đi thử HLA-B*5801 âm tính, khởi allopurinol 50 mg kèm colchicin. Ba tháng sau acid uric 402 µmol/L, tăng liều; sáu tháng 338 µmol/L, không còn cơn.",
+ "nhieu": [
+  "Ông kể 'mấy viên nhức mỏi': thật ra là ibuprofen 5 ngày, liều tăng, che bớt đau và sốt lúc khám, đồng thời làm thận giảm.",
+  "Cô ruột 'thấp khớp' biến dạng tay: không phải dữ kiện của ông; ông không có viêm khớp nhỏ đối xứng.",
+  "Đôi dép mới bó ngón chân và chuyện 'tự nhiên đau': không có yếu tố khởi phát rõ, đừng cố gán.",
+  "Con gái chen lời, ông khai cho qua: hỏi trực tiếp ông, dùng người nhà bổ sung (xét nghiệm cũ, đêm rên)."
+ ],
+ "bai_hoc_bien": [
+  "Tự uống thuốc 5 ngày: hỏi tên, hàm lượng, số viên mỗi ngày, ngày bắt đầu, viên gần nhất; xin xem vỉ. NSAID che sốt và đau, hại thận, dạ dày; có kháng sinh thì ảnh hưởng cấy (ở ca này không có).",
+  "Thuốc hạ áp đang dùng không phải chi tiết phụ: lợi tiểu làm tăng acid uric, NSAID trên nền ức chế men chuyển + lợi tiểu đe dọa thận.",
+  "Chỉ có xét nghiệm cơ bản: chẩn đoán gút dựa lâm sàng (Bennet và Wood), ghi rõ cái chưa loại được và ngưỡng chuyển.",
+  "Gia đình ép đi: người bệnh xem nhẹ, dễ bỏ hẹn. Gắn kế hoạch với điều họ quan tâm (buổi chợ), cho người nhà một việc cụ thể.",
+  "Khỏi chậm: biết quỹ đạo thường (5–7 ngày), các lý do chậm (trễ thuốc, nhiều khớp, thận hạn chế thuốc, vẫn đứng cả ngày) và dấu hiệu khiến phải mở lại chẩn đoán."
+ ],
+ "diem_nho": [
+  "Bennet và Wood: 2 trong các yếu tố (hai đợt đột ngột tự khỏi ≤ 2 tuần; khớp bàn–ngón chân cái; tôphi; đáp ứng colchicin) (QĐ 361/2014 mục 3.3).",
+  "Gút + thận giảm: corticoid hoặc colchicin liều thấp, tránh NSAID (KDIGO 2024 PP 3.14.3).",
+  "Gút kèm tăng huyết áp: bỏ thiazid khi được, ưu tiên losartan hoặc chẹn kênh calci (EULAR 2016 KC 11).",
+  "Từ 2 cơn mỗi năm: hạ acid uric, khởi thấp, đích < 360 µmol/L, có dự phòng cơn (ACR 2020 Bảng 1–3).",
+  "Sốt, rét run, không đáp ứng: nghĩ nhiễm khuẩn, chuyển ngay, cấy trước kháng sinh."
+ ],
+ "nguon": [
+  "Bộ Y tế, Quyết định 361/QĐ-BYT 2014, Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp (TL-0286): bài Bệnh gút, Viêm khớp nhiễm khuẩn, phụ lục NSAID, glucocorticoid, thuốc giảm đau.",
+  "Bộ Y tế, QĐ 2388/2024, Hướng dẫn chẩn đoán và điều trị bệnh thận mạn (TL-0280): mục 4.7.2, Bảng 21, 22.",
+  "Bộ Y tế, QĐ 5904/2019 (TL-0284), Phần 3 mục G; QĐ 3192/2010 tăng huyết áp (TL-0287); QĐ 2147/2026 (TL-0121), Phụ lục 3.",
+  "ACR 2020 Guideline for the Management of Gout (TL-0318), Bảng 1–4, 6–8.",
+  "EULAR 2016 recommendations for the management of gout (TL-0325), nguyên tắc B, C; KC 2, 4, 5, 6, 11.",
+  "NICE NG219 2022 Gout: diagnosis and management, mục 1.1–1.6.",
+  "KDIGO 2024 CKD (TL-0308): Bảng 1, PP 3.14.3, 4.3.2, 4.3.3; KDIGO 2012 AKI (TL-0329), mục 2.1.1.",
+  "ACR/EULAR 2010 Rheumatoid arthritis classification criteria (TL-0391), Bảng 3.",
+  "Hội Thấp khớp học Trung Quốc 2024 (TL-0306), mục 3.3.",
+  "AGS Beers Criteria 2023 (TL-0022), Bảng 2; ESH 2023 (TL-0312), mục 20.5 và thuốc làm tăng huyết áp; VSH/VNHA 2024 (TL-0288)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 23/12/2026. Tài liệu đã đọc: TL-0286 (gút mục 2–4; viêm khớp nhiễm khuẩn mục 3–4; phụ lục), TL-0318 (Bảng 1–4, 6–8), TL-0325 (Bảng 1, phần KC 2 và 11), NICE NG219 (1.1–1.6), TL-0306 (mục 3.3), TL-0308 (PP 3.14.3, 4.3.2, 4.3.3), TL-0280 (mục 4.7.2, Bảng 21–22), TL-0391 Bảng 3, TL-0022, TL-0312 mục 20.5, TL-0284 Phần 3 mục G, TL-0287 bảng thuốc.",
+  "Chỗ thiếu tài liệu: mốc đáp ứng và lịch giảm liều prednisolon trong cơn gút; ngưỡng CRP phân biệt với viêm khớp nhiễm khuẩn; hàm lượng colchicin lưu hành; mốc ngày tái khám; thời lượng chườm lạnh; uống prednisolon buổi sáng; kê chân, nghỉ đứng.",
+  "Mâu thuẫn dùng lại sổ: liều và lịch corticoid (MT-0578 mục 8, MT-0556 mục 2), liều colchicin (MT-0578 mục 1), thời điểm và liều khởi allopurinol (MT-0578 mục 3, 6; MT-0579), HLA-B*5801 (mục 7), chế độ ăn (MT-0612)."
+ ]
+}

@@ -1,0 +1,746 @@
+{
+ "ma_ca": "MT-0323",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "MT_dtd_tip2_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Đái tháo đường type 2 (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "ĐTĐ type 1/LADA",
+   "ĐTĐ thứ phát"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "thuoc_dang_dung": "Kháng sinh theo toa cũ",
+  "ly_do_that_su_den_kham": "Đọc thông tin trên mạng lo lắng"
+ },
+ "benh_nhan": {
+  "ten": "Mai Văn Đạt",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Chủ tiệm tạp hóa nhỏ tại nhà, kiêm bán gạo lẻ, tự chở gạo giao khách bằng xe máy",
+  "can_nang": 70,
+  "chieu_cao": 166,
+  "xung_ho": "Bác sĩ gọi là 'chú'. Chú tự xưng 'chú' hoặc 'tui', gọi 'bác sĩ'; giọng miền Nam, hay nói đùa.",
+  "tinh_cach": "Xởi lởi, hay nói đùa, sĩ diện, ngại bị bác sĩ rầy chuyện nhậu; rảnh là lướt điện thoại đọc tin sức khỏe.",
+  "kieu_nhieu": "Giấu tiền sử viêm tụy cấp do rượu",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c9946e",
+   "toc": "#6b6560",
+   "kieuToc": "ngan",
+   "ao": "#4f6d7a",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Tái khám lấy thuốc đái tháo đường; còn ho mấy hôm",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (CT, nội soi cũng không)."
+ },
+ "luot": [
+  {
+   "ten": "Khám định kỳ, lấy thuốc đái tháo đường (còn ho)",
+   "tiep_don": "Chú Mai Văn Đạt, 66 tuổi, chủ tiệm tạp hóa bán gạo. Sổ quản lý: đái tháo đường type 2 11 năm, tăng huyết áp, rối loạn mỡ máu. Điều dưỡng Linh đo sinh hiệu trước.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cơn hạ đường đã qua 3 đêm, chú tỉnh, phổi trong, SpO2 97% nên nằm viện không thêm được gì so với ngưng clarithromycin và giảm gliclazide ngay tại phòng khám (ADA 2026 KC 6.19). Tiệm gạo tết không ai trông, chú bực, dễ giấu kỹ thêm chuyện rượu và lần sau ngại khám.",
+    "chuyen_tuyen": "Gửi lên tỉnh mà chưa ngưng clarithromycin, chưa giảm gliclazide thì tối nay chú vẫn uống đủ ba thứ đó, hạ đường có thể lặp lại (ADA 2026 mục 6). Chuyển khám Thận–Nội tiết có thể làm song song (QĐ 5481 Phần 4 mục 9) nhưng không thay việc xử trí hôm nay."
+   },
+   "loi_mo": "Bác sĩ ơi, chú tới lấy thuốc theo hẹn. À, còn ho chút đỉnh, chú có thuốc ở nhà uống rồi, đỡ nhiều.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "142/84",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)",
+     "noi_dung": "Tới hẹn lấy thuốc tiểu đường. Ho chừng mười ngày, có uống thuốc ở nhà, giờ đỡ cỡ bảy phần."
+    },
+    {
+     "id": "tien_su_dtd",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh sử đái tháo đường: khởi phát, điều trị, gia đình",
+     "noi_dung": "Phát hiện năm 55 tuổi khi khám sức khỏe: đường đói 8,6 mmol/L, không sụt cân, không khát nhiều; lúc đó nặng 74 kg, bụng to. Uống thuốc viên từ đó, chưa bao giờ phải chích insulin, chưa từng nhiễm toan ceton. Mẹ và anh trai cũng bị tiểu đường; bản thân không có bệnh tự miễn."
+    },
+    {
+     "id": "thuoc_nen",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng và cách uống",
+     "noi_dung": "Metformin 1000 mg ngày 2 lần sau ăn sáng và tối; gliclazide MR 30 mg uống 3 viên buổi sáng; simvastatin 20 mg buổi tối; perindopril 5 mg và amlodipine 5 mg buổi sáng. Uống đều, ít quên."
+    },
+    {
+     "id": "benh_su_ho",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm ho và dấu hiệu nguy hiểm",
+     "noi_dung": "Mở đầu bằng rát họng, sổ mũi sau khi giữ đứa cháu đang cảm. Ho khan, thỉnh thoảng ít đàm trắng, bớt dần. Không sốt, không khó thở, không đau ngực, không ho ra máu, không sụt cân."
+    },
+    {
+     "id": "lao",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lao: tiền sử, tiếp xúc, thuốc lá",
+     "noi_dung": "Chưa từng bị lao, nhà không ai bị lao. Bỏ thuốc lá 8 năm nay."
+    },
+    {
+     "id": "toa_cu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Kháng sinh uống theo toa cũ",
+     "dieu_kien_lo": "Hỏi ho đã uống thuốc gì, thuốc ở đâu ra, hoặc bảo cho xem vỏ thuốc, toa thuốc.",
+     "noi_dung": "Lấy lại toa viêm phế quản của phòng mạch tư 5 tháng trước, ra tiệm mua đủ 10 ngày: clarithromycin 500 mg ngày 2 viên, kèm acetylcystein và paracetamol. Uống được 6 ngày rồi, còn 8 viên kháng sinh trong túi."
+    },
+    {
+     "id": "ha_duong",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cơn hạ đường huyết ban đêm",
+     "dieu_kien_lo": "Hỏi vã mồ hôi, run tay, đói cồn cào, hồi hộp, chuyện lạ ban đêm, hoặc hỏi có lần nào tụt đường.",
+     "noi_dung": "Đêm ba hôm trước, khoảng 2 giờ sáng thức dậy vã mồ hôi ướt áo, run tay, đói cồn cào, tim đập mạnh; tự pha ly nước đường uống, chừng 15 phút thì hết, vẫn tỉnh, không cần ai đỡ. Chú nghĩ là 'trúng gió'. Gần trưa hôm sau khiêng gạo lại run, ăn cái bánh thì đỡ. Ở nhà không có máy thử đường."
+    },
+    {
+     "id": "ruou_bia",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rượu bia và bữa ăn quanh cơn hạ đường",
+     "dieu_kien_lo": "Hỏi cụ thể trước đêm đó ăn uống gì, uống mấy lon, mấy ly, nhẹ nhàng không phán xét.",
+     "noi_dung": "Tối hôm đó tất niên với mối hàng: 5 lon bia 330 ml và chừng 3 ly nhỏ rượu đế, chỉ ăn mồi, không ăn cơm. Sáng vẫn uống đủ thuốc, tối vẫn uống metformin và kháng sinh. Ngày thường 1–2 ly rượu thuốc buổi tối, cuối tuần 4–5 lon bia."
+    },
+    {
+     "id": "viem_tuy",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tiền sử viêm tụy cấp do rượu (bị giấu)",
+     "dieu_kien_lo": "Hỏi chung 'còn bệnh gì khác' thì chú nói 'đâu có'. Chỉ kể khi bác sĩ hỏi nhẹ nhàng, không trách, về lần nằm viện ở nơi khác, cơn đau bụng dữ sau khi nhậu, hoặc từng được bác sĩ dặn bỏ rượu; hoặc khi giải thích vì sao thông tin này quyết định việc chọn thuốc.",
+     "noi_dung": "Hai mươi tháng trước xuống Bình Dương thăm con, nhậu xong đau thượng vị dữ dội lan ra sau lưng, nằm viện 5 ngày, giấy ra viện ghi 'viêm tụy cấp do rượu', được dặn bỏ rượu. Vợ ở quê chỉ biết là 'đau bao tử'; chú đã hứa bỏ mà không giữ được nên không muốn nhắc. Ảnh giấy ra viện còn trong điện thoại."
+    },
+    {
+     "id": "sau_viem_tuy",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng tụy sau đợt viêm",
+     "dieu_kien_lo": "Hỏi sau khi đã biết đợt viêm tụy, hoặc hỏi phân mỡ, tiêu chảy, đau bụng tái phát, sụt cân.",
+     "noi_dung": "Từ đó không đau lại, đi cầu phân khuôn bình thường, không váng mỡ, cân giữ quanh 70 kg."
+    },
+    {
+     "id": "so_cu",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Xét nghiệm cũ trong sổ: HbA1c, creatinin, UACR",
+     "dieu_kien_lo": "Hỏi xin sổ khám bệnh hoặc kết quả xét nghiệm cũ.",
+     "noi_dung": "Sổ khám: 6 tháng trước HbA1c 7,0%, creatinin 138 µmol/L (eGFR 49), UACR 88 mg/g, kali 4,5. Một năm trước eGFR 50, UACR 72 mg/g."
+    },
+    {
+     "id": "bien_chung",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng biến chứng mạn",
+     "noi_dung": "Tê rần hai bàn chân về đêm chừng một năm; nhìn xa mờ hơn, hai năm chưa soi đáy mắt; chảy máu chân răng khi đánh răng. Không đau ngực, không đau bắp chân khi đi."
+    },
+    {
+     "id": "dau_co",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau cơ mới xuất hiện",
+     "noi_dung": "Ba ngày nay ê mỏi hai đùi và bắp tay, chú đổ cho khiêng gạo tết. Không yếu, không nước tiểu sậm màu, tiểu bình thường."
+    },
+    {
+     "id": "loi_song",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ăn uống, vận động, đo huyết áp",
+     "noi_dung": "Ăn cơm ngày 3 bữa, mùa tết hay bỏ bữa vì đông khách; vận động chủ yếu là khuân hàng. Đo huyết áp ở tiệm thuốc thường 138–145/85."
+    },
+    {
+     "id": "lo_mang",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: đọc mạng rồi sợ, tính bỏ thuốc tây",
+     "dieu_kien_lo": "Hỏi chú đang lo điều gì nhất, có đọc hay nghe gì về thuốc, có định đổi thuốc hay dùng thêm gì.",
+     "noi_dung": "Sau đêm đó chú lên mạng đọc 'người tiểu đường uống rượu, ngủ rồi tụt đường chết luôn' và 'metformin làm hư thận, hư tụy'; mất ngủ hai đêm. Chú đặt mua 'trà tiểu đường gia truyền' trên mạng, chưa nhận hàng, tính nghỉ hết thuốc tây."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. BMI 25,4 (70 kg, 166 cm), vòng eo 93 cm. Không dấu gai đen; không mặt tròn, rạn da tím hay teo cơ gốc chi kiểu Cushing; không sạm da. Niêm hồng, không vàng da.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ thành sau, không mủ, amiđan không to; niêm mạc mũi còn phù nhẹ. Màng nhĩ bình thường.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Lồng ngực cân đối, không co kéo, rì rào phế nang rõ hai bên, không ran nổ, không ran rít.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Nghe hai phế trường trước và sau."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không tiếng thổi.",
+     "k": 0,
+     "hien": "Tim đều 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim và ổ van động mạch chủ",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "Nghe các ổ van tim."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, ấn thượng vị không đau, không khối; gan lách không sờ chạm.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù. Da hai bàn chân khô, chai gót, không loét, móng dày nhẹ. Monofilament 10 g: mất cảm nhận 2/10 điểm thử ở ngón cái hai bên. Âm thoa 128 Hz: giảm rung ở ngón cái. Mạch mu chân, chày sau bắt rõ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt, không dấu thần kinh khu trú; phản xạ gân gót giảm nhẹ hai bên; nói năng, định hướng tốt.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Ấn cơ tứ đầu đùi hai bên đau nhẹ, không sưng nóng; khớp không viêm; đứng lên từ ghế không cần vịn tay.",
+     "k": 1
+    },
+    "suc_co": {
+     "a": "Sức cơ gốc chi và ngọn chi 5/5, ngồi xổm đứng dậy được.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch bẹn, khoeo, mu chân, chày sau hai bên rõ, không âm thổi động mạch cảnh và đùi.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Lợi đỏ, dễ chảy máu, nhiều cao răng; không áp xe, không nấm miệng.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc không vàng; thị lực nhìn xa giảm nhẹ hai mắt, đục thủy tinh thể nhẹ.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Soi qua đồng tử không giãn chỉ thấy một phần võng mạc, chưa thấy xuất huyết hay phù gai; không đủ để loại trừ bệnh võng mạc.",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 142/84, tay trái 140/82 mmHg.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 140/84, đứng 3 phút 132/80 mmHg, không chóng mặt.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da không ban, không vết bầm; không xanthoma.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "Đường huyết mao mạch 7,8 mmol/L (2 giờ sau ăn sáng).",
+     "n": "Đo ngay cho người vừa có cơn nghi hạ đường; kết quả lúc này không loại trừ cơn ban đêm."
+    },
+    "glu": {
+     "v": "u",
+     "r": "Không nhịn đói; glucose huyết tương 8,1 mmol/L (2 giờ sau ăn)."
+    },
+    "hba1c": {
+     "v": "e",
+     "r": "HbA1c 6,8%.",
+     "n": "Con số 'đẹp' nhưng đi kèm cơn hạ đường và eGFR giảm: phải giảm thuốc chứ không khen."
+    },
+    "creat": {
+     "v": "e",
+     "ab": 1,
+     "r": "Creatinin 152 µmol/L, eGFR 43 (6 tháng trước 138 µmol/L, eGFR 49).",
+     "n": "Bắt buộc trước khi giữ hay đổi metformin, gliclazide, SGLT2i.",
+     "bang": {
+      "ure": 8.9,
+      "creat": 152,
+      "egfr": 43
+     }
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139, K 4,6, Cl 104 mmol/L.",
+     "n": "Nền trước khi tăng liều ức chế men chuyển.",
+     "bang": {
+      "na": 139,
+      "k": 4.6,
+      "cl": 104
+     }
+    },
+    "uacr": {
+     "v": "e",
+     "ab": 1,
+     "r": "UACR 96 mg/g (6 tháng trước 88, một năm trước 72).",
+     "n": "Albumin niệu A2 dai dẳng."
+    },
+    "lipid": {
+     "v": "e",
+     "ab": 1,
+     "r": "Cholesterol toàn phần 4,6; LDL-C 2,4; HDL-C 1,0; triglycerid 2,6 mmol/L."
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Gan nhiễm mỡ độ I–II. Đường mật không giãn, không sỏi túi mật. Tụy quan sát được không to, ống tụy không giãn, không vôi hóa, không nang. Hai thận dài khoảng 9,5 cm, nhu mô tăng âm nhẹ, không ứ nước.",
+     "n": "Tìm dấu viêm tụy mạn/bệnh tụy và tắc nghẽn đường tiểu."
+    },
+    "chuc_nang_gan": {
+     "v": "u",
+     "ab": 1,
+     "r": "GGT 128 U/L, bilirubin toàn phần 14 µmol/L, albumin 40 g/L, INR 1,0."
+    },
+    "liver": {
+     "v": "u",
+     "ab": 1,
+     "r": "AST 48 U/L, ALT 52 U/L."
+    },
+    "b12": {
+     "v": "u",
+     "r": "Vitamin B12 352 pg/mL (trong khoảng tham chiếu của phòng xét nghiệm).",
+     "n": "Dùng metformin nhiều năm, tê chân."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 76 l/p, trục trung gian, không sóng Q, không thay đổi ST–T."
+    },
+    "ck": {
+     "v": "a",
+     "ab": 1,
+     "r": "CK 412 U/L (phòng xét nghiệm ghi bình thường dưới 190): tăng khoảng 2 lần.",
+     "n": "Đau cơ nhẹ khi dùng simvastatin cùng clarithromycin: đo hay không đo đều được, miễn là ngừng thuốc."
+    },
+    "lipase": {
+     "v": "a",
+     "r": "Lipase 38 U/L (bình thường).",
+     "n": "Không đau bụng thì không chẩn đoán viêm tụy bằng lipase."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Công thức máu không gợi ý nhiễm khuẩn; MCV 96 fL.",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 62,
+      "neu": 4.46,
+      "lym_pct": 28,
+      "lym": 2.02,
+      "mono_pct": 7,
+      "mono": 0.5,
+      "eos_pct": 2.5,
+      "eos": 0.18,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.35,
+      "hgb": 134,
+      "hct": 0.418,
+      "mcv": 96.1,
+      "mch": 30.8,
+      "mchc": 321,
+      "rdw": 13.4,
+      "plt": 232
+     }
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 6 mg/L.",
+     "bang": {
+      "crp": 6
+     }
+    },
+    "ua": {
+     "v": "a",
+     "r": "Protein vết; glucose, ceton, bạch cầu, nitrit âm tính."
+    },
+    "xpert": {
+     "v": "a",
+     "r": "Bệnh phẩm đờm: Xpert MTB/RIF không phát hiện vi khuẩn lao.",
+     "n": "Ho chưa đến 2 tuần; làm ngay cũng chấp nhận được vì ĐTĐ, bệnh thận mạn."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Nếu chụp được: tim không to, hai phổi không tổn thương.",
+     "n": "Phòng khám không có X-quang: ho tròn 2 tuần chưa hết thì gửi chụp ở tuyến có máy."
+    },
+    "gad_cpep": {
+     "v": "n",
+     "r": "Anti-GAD65 âm tính; C-peptid trong giới hạn.",
+     "n": "Bệnh cảnh không gợi ý type 1/LADA."
+    },
+    "tsh": {
+     "v": "n",
+     "r": "TSH, FT4 bình thường."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Troponin T hs không tăng."
+    },
+    "abi": {
+     "v": "n",
+     "r": "ABI phải 1,08; trái 1,05.",
+     "n": "Mạch rõ, không đau cách hồi."
+    },
+    "ct_bung": {
+     "v": "n",
+     "r": "Không có chỉ định."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái tháo đường type 2 (11 năm), HbA1c 6,8%, vừa có cơn hạ đường huyết có triệu chứng ban đêm (gliclazide + clarithromycin + rượu, ăn ít, eGFR giảm)",
+     "ok": 1,
+     "n": "Khởi phát tuổi 55, thừa cân, gia đình, 11 năm chỉ cần thuốc uống; cơn vã mồ hôi – run – đói đáp ứng nước đường sau nhậu (ADA 2026 mục 6; QĐ 5481 Bảng 1)."
+    },
+    {
+     "t": "Bệnh thận mạn do ĐTĐ/tăng huyết áp, G3b A2 (eGFR 43, UACR 96 mg/g)",
+     "ok": 1,
+     "n": "eGFR dưới 60 và UACR trên 30 mg/g kéo dài hơn 3 tháng theo sổ cũ (QĐ 5481 Phần 8 mục 1.2; ADA 2026 mục 11)."
+    },
+    {
+     "t": "Bệnh thần kinh ngoại biên đối xứng ngọn chi do ĐTĐ (cần loại nguyên nhân khác: rượu, thiếu B12)",
+     "ok": 1,
+     "n": "Tê đêm, giảm monofilament và rung; B12 bình thường; rượu có thể góp phần (ADA 2026 KC 12.17–12.18)."
+    },
+    {
+     "t": "Tiền sử viêm tụy cấp do rượu, đang uống rượu lại (hỏi AUDIT)",
+     "ok": 1,
+     "n": "Giấy ra viện 20 tháng trước; quyết định việc tránh thuốc nhóm incretin và phải bỏ rượu (ADA 2026 mục 2; IAP/APA 2025 mục XVII)."
+    },
+    {
+     "t": "Ho cấp sau nhiễm trùng hô hấp trên / viêm phế quản cấp, nhiều khả năng do virus, đang đỡ",
+     "ok": 1,
+     "n": "Rát họng, sổ mũi, không sốt, phổi trong, giảm dần; thường hết trong 3–4 tuần (NICE NG120 1.1.1)."
+    },
+    {
+     "t": "Đau cơ nghi do tương tác clarithromycin – simvastatin (CK tăng nhẹ)",
+     "ok": 1,
+     "n": "Đau xuất hiện khi dùng chung thuốc chống chỉ định phối hợp (QĐ 2147/2026 Phụ lục 3)."
+    },
+    {
+     "t": "ĐTĐ type 1 / LADA",
+     "n": "Loại: khởi phát tuổi 55, thừa cân, không sụt cân, không ceton, 11 năm không cần insulin, không bệnh tự miễn (QĐ 5481 Bảng 1; ADA 2026 mục 2). Xét nghiệm anti-GAD không cần."
+    },
+    {
+     "t": "ĐTĐ thứ phát do bệnh tụy (sau viêm tụy cấp)",
+     "n": "Ít khả năng là nguyên nhân: ĐTĐ có trước đợt viêm tụy khoảng 9 năm, không phân mỡ, không sụt cân, siêu âm không vôi hóa hay giãn ống tụy (ADA 2026 mục 2, phần ĐTĐ do bệnh tụy; QĐ 5481 Phần 2 mục 2.4). Vẫn theo dõi vì viêm tụy có thể làm đường huyết xấu thêm; elastase phân chưa có ở phòng khám."
+    },
+    {
+     "t": "ĐTĐ thứ phát do thuốc (corticoid, thiazid…) hoặc bệnh nội tiết (Cushing, to đầu chi, cường giáp)",
+     "n": "Loại: không dùng corticoid, thuốc nam không nhãn hay lợi tiểu; không kiểu hình Cushing, to đầu chi, không triệu chứng cường giáp (QĐ 5481 Phần 2 mục 2.4)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt, không khó thở, SpO2 97%, phổi không ran."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Ho mới 10 ngày, không sụt cân, không tiếp xúc; nhưng ĐTĐ, bệnh thận mạn, uống rượu là yếu tố nguy cơ: ho quá 2 tuần phải xét nghiệm (QĐ 162/2024 Bảng 1, mục 1.3)."
+    },
+    {
+     "t": "Trúng gió / suy nhược do làm việc mùa tết",
+     "n": "Vã mồ hôi, run, đói lúc 2 giờ sáng và hết sau nước đường là hạ đường huyết cho đến khi chứng minh khác."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngừng clarithromycin ngay (thu lại số thuốc còn)",
+     "v": "c",
+     "n": "Làm tăng tác dụng sulfonylurea gây hạ đường (ADA 2026 mục 6, phần thuốc gây hạ đường); chống chỉ định dùng cùng simvastatin (QĐ 2147/2026 Phụ lục 3)."
+    },
+    {
+     "t": "Không kê kháng sinh thay, giải thích và hẹn lại; HOẶC (vì bệnh thận mạn) kê kháng sinh không tương tác: amoxicilin/acid clavulanic hoặc doxycyclin",
+     "v": "c",
+     "n": "Ho do virus thường không cần kháng sinh (NICE NG120 1.1.8–1.1.9; QĐ 708/2015 mục 4.1a). Bệnh thận kèm theo: QĐ 708 mục 4.1a và Bảng II.1; NICE NG120 1.1.15–1.1.16 cho phép cân nhắc kê."
+    },
+    {
+     "t": "Giảm gliclazide MR từ 90 mg còn 30 mg/ngày, hoặc ngừng hẳn",
+     "v": "c",
+     "n": "Vừa hạ đường, HbA1c thấp hơn đích, cao tuổi, eGFR giảm (ADA 2026 KC 6.6, 13.14a; QĐ 5481 Phụ lục 01 mục 1)."
+    },
+    {
+     "t": "Giảm metformin còn 1000 mg/ngày (500 mg × 2)",
+     "v": "c",
+     "n": "eGFR 30–44: giảm nửa liều (KDIGO 2022 PP 4.1.3, Hình 27; QĐ 5481 Phụ lục 01 mục 2)."
+    },
+    {
+     "t": "Thêm thuốc ức chế SGLT2 (dapagliflozin hoặc empagliflozin 10 mg) khi ăn uống đều, đã ngưng rượu: hôm nay hoặc ở lần hẹn 2 tuần",
+     "v": "c",
+     "n": "ĐTĐ có bệnh thận mạn, độc lập HbA1c (ADA 2026 KC 11.7a; QĐ 5481 Phần 8 mục 1.2d; KDIGO 2022 KC 1.3.1)."
+    },
+    {
+     "t": "Perindopril: tăng dần đến liều tối đa dung nạp được (hôm nay, hoặc ở hẹn 2 tuần sau khi creatinin, kali ổn) HOẶC giữ 5 mg vì CrCl khoảng 42 mL/phút; kiểm creatinin và kali sau 7–14 ngày",
+     "v": "c",
+     "n": "Albumin niệu, eGFR dưới 60, huyết áp trên đích (ADA 2026 KC 11.6a–b). Trần liều: 8 mg (QĐ 2388/2024 Bảng 12) hoặc 10 mg (QĐ 5904 Phần 3 mục G); nhãn perindopril arginin ghi 2,5 mg/ngày khi CrCl 30–60 (nguồn bổ sung tự tìm) nên không vội tăng cũng đúng; con số của nhãn thận trọng hơn."
+    },
+    {
+     "t": "Tạm ngưng simvastatin; khi hết đau cơ và đã ngưng clarithromycin thì chuyển atorvastatin cường độ cao",
+     "v": "c",
+     "n": "ADA 2026 KC 10.20, Bảng 10.1; ESC/EAS 2019 lưu đồ xử trí đau cơ do statin; QĐ 2147/2026 Phụ lục 3."
+    },
+    {
+     "t": "Đo CK khi đau cơ (ESC/EAS 2019) HOẶC không đo, chỉ ngừng thuốc và theo dõi vì đau nhẹ, sức cơ bình thường (ACC/AHA 2026)",
+     "v": "c",
+     "n": "Cả hai cách đều được: ESC/EAS 2019 mục 11; ACC/AHA 2026 mục 4.2.11 khuyến cáo 1."
+    },
+    {
+     "t": "Ngừng hẳn rượu bia; sàng lọc AUDIT/AUDIT-C và can thiệp, giới thiệu hỗ trợ cai",
+     "v": "c",
+     "n": "Đã viêm tụy cấp do rượu: cai rượu để ngừa tái phát (IAP/APA 2025 mục XVII, câu 91); phân mức nguy cơ bằng AUDIT/AUDIT-C (Canada 2023 về rượu); thêm nguy cơ hạ đường muộn (ADA 2026 KC 5.19)."
+    },
+    {
+     "t": "Hỏi rõ tiền sử viêm tụy, ghi hồ sơ 'viêm tụy cấp do rượu'; không dùng thuốc nhóm incretin (DPP-4i, GLP-1 RA, tirzepatide)",
+     "v": "c",
+     "n": "ADA 2026 mục 2 (ĐTĐ do bệnh tụy): tránh thuốc nhóm incretin ở người có viêm tụy."
+    },
+    {
+     "t": "Dạy nhận biết và xử trí hạ đường: 15–20 g glucose, đo/đánh giá lại sau 15 phút, ăn nhẹ; mang theo đường, báo người nhà",
+     "v": "c",
+     "n": "QĐ 5481 Phần 6 mục 1c; ADA 2026 KC 6.15."
+    },
+    {
+     "t": "Trang bị máy thử đường tại nhà: thử khi có triệu chứng, trước khi ngủ và sau khi uống rượu bia; không lái xe khi đường thấp",
+     "v": "c",
+     "n": "ADA 2026 KC 5.19; mục 6 phần giáo dục hạ đường huyết."
+    },
+    {
+     "t": "Đặt mục tiêu HbA1c dưới 8,0% (nhiều bệnh, sức khỏe trung bình), có thể dưới 7,5% nếu đạt mà không hạ đường; mục tiêu huyết áp dưới 130/80 nếu dung nạp hoặc dưới 140/90; LDL-C dưới 1,8 hoặc dưới 1,4 mmol/L",
+     "v": "c",
+     "n": "ADA 2026 KC 13.7b, Bảng 13.2, KC 11.5, KC 10.20; QĐ 5481 Phần 4 Bảng 4, Bảng 5 và mục 6.2.2."
+    },
+    {
+     "t": "Giải đáp nỗi sợ đọc trên mạng; không tự ngưng thuốc tây, không dùng 'trà/viên tiểu đường' không rõ thành phần",
+     "v": "c",
+     "n": "Đánh giá thực phẩm, thảo dược đang dùng (ADA 2026 KC 5.16; QĐ 5481 Phần 3 mục 2.1)."
+    },
+    {
+     "t": "Hẹn mốc cho ho: tròn 2 tuần chưa hết hoặc sốt, khó thở, sụt cân thì xét nghiệm Xpert đờm và chuyển chụp X-quang ngực",
+     "v": "c",
+     "n": "QĐ 162/2024 mục 1.1 Bảng 1 và mục 1.3; NICE NG120 1.1.5."
+    },
+    {
+     "t": "Hẹn tái khám khoảng 2 tuần (đang chỉnh thuốc), xét nghiệm lại creatinin, kali; HbA1c sau 3 tháng",
+     "v": "c",
+     "n": "QĐ 5481 Phần 3 mục 2.3 (0,5–1 tháng khi đang chỉnh thuốc) và Phần 4 mục 2; ADA 2026 KC 11.6b."
+    },
+    {
+     "t": "Chuyển khám đáy mắt (giãn đồng tử), đánh giá bàn chân định kỳ, khám răng",
+     "v": "c",
+     "n": "QĐ 5481 Phần 4 mục 9; ADA 2026 KC 12.4–12.5, 12.23–12.25, 4.15."
+    },
+    {
+     "t": "Gửi khám Nội tiết/Thận (không khẩn) để phối hợp theo dõi bệnh thận giai đoạn 3",
+     "v": "a",
+     "n": "QĐ 5481 Phần 4 mục 9 ghi 'có thể cần' với bệnh thận mạn giai đoạn 3; chuyển thận bắt buộc khi eGFR dưới 30 hoặc giảm nhanh (ADA 2026 KC 11.12a)."
+    },
+    {
+     "t": "Kê glucagon dự phòng, hướng dẫn người nhà",
+     "v": "a",
+     "n": "ADA 2026 KC 6.16 (người nguy cơ cao hạ đường)."
+    },
+    {
+     "t": "Tiêm vắc xin cúm, phế cầu, viêm gan B khi hết đợt ho",
+     "v": "a",
+     "n": "QĐ 5481 Phần 4 mục 8."
+    },
+    {
+     "t": "Khen HbA1c 6,8% rồi giữ nguyên liều gliclazide và metformin",
+     "v": "w",
+     "n": "Bỏ qua cơn hạ đường và eGFR 43; liều metformin 2000 mg vượt mức giảm ở eGFR 30–44 (KDIGO 2022 Hình 27; ADA 2026 KC 13.14a)."
+    },
+    {
+     "t": "Cho uống nốt clarithromycin cho đủ 10 ngày",
+     "v": "h",
+     "n": "Tăng nguy cơ hạ đường do gliclazide và tiêu cơ vân do simvastatin (ADA 2026 mục 6; QĐ 2147/2026 Phụ lục 3)."
+    },
+    {
+     "t": "Thay gliclazide bằng sitagliptin/linagliptin hoặc thêm GLP-1 RA/tirzepatide",
+     "v": "h",
+     "n": "Người có viêm tụy cấp do rượu: tránh thuốc nhóm incretin (ADA 2026 mục 2; Bảng 9.2)."
+    },
+    {
+     "t": "Ngưng toàn bộ thuốc đái tháo đường vì sợ hạ đường và hại thận",
+     "v": "h",
+     "n": "Bỏ điều trị ĐTĐ có biến chứng; chỉ cần giảm đúng thuốc (ADA 2026 KC 13.14a: giảm, đổi thuốc theo mục tiêu cá thể)."
+    },
+    {
+     "t": "Nhập viện để theo dõi",
+     "v": "w",
+     "n": "Cơn hạ đường đã hết từ 3 đêm, tỉnh, không hạ lại lúc khám; xử trí làm được tại phòng khám (ADA 2026 KC 6.19)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường type 2, 11 năm; HbA1c 6,8%; cơn hạ đường huyết có triệu chứng 3 đêm trước (tự xử trí, chưa đo đường nên không xếp được mức 1–2; không phải mức 3).",
+     "Yếu tố làm hạ đường: clarithromycin (toa cũ) + gliclazide MR 90 mg + rượu, ăn ít + eGFR giảm, cao tuổi.",
+     "Bệnh thận mạn G3b A2; bệnh thần kinh ngoại biên; tăng huyết áp chưa đạt đích; rối loạn lipid máu.",
+     "Tiền sử viêm tụy cấp do rượu (giấu); đang dùng rượu có hại cần sàng lọc.",
+     "Đau cơ nghi do tương tác statin; ho cấp nhiều khả năng do virus, đang đỡ.",
+     "Đã loại: ĐTĐ type 1/LADA và ĐTĐ thứ phát (tụy, thuốc, nội tiết)."
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: (1) lý do khám và điều đang lo; (2) thuốc nền từng loại và mọi thuốc uống thêm, kể cả toa cũ; (3) hạ đường huyết ở mỗi lần khám (QĐ 5481 Phần 6 mục 1a); (4) rượu bia bằng số lon, số ly; (5) các lần nằm viện ở nơi khác; (6) biến chứng mạn và sổ xét nghiệm cũ.",
+     "Khám: cân nặng, vòng eo, huyết áp (cả đứng), tim phổi, họng, bụng, bàn chân (monofilament, rung, mạch), cơ, răng miệng, đáy mắt (QĐ 5481 Phần 3 mục 2.2; ADA 2026 KC 12.23–12.25).",
+     "Cận lâm sàng: đường mao mạch, HbA1c, creatinin/eGFR, điện giải, UACR, lipid, siêu âm bụng; B12, men gan, ECG là hữu ích (QĐ 5481 Bảng 2; ADA 2026 KC 11.1a). Không cần anti-GAD, C-peptid, CT.",
+     "Type 1/LADA: khởi phát muộn, thừa cân, có gia đình, 11 năm thuốc uống, chưa từng nhiễm ceton (QĐ 5481 Bảng 1; ADA 2026 mục 2).",
+     "ĐTĐ thứ phát: hỏi bệnh tụy, thuốc và dấu nội tiết (QĐ 5481 Phần 2 mục 2.4). Viêm tụy cấp một đợt cũng có thể gây ĐTĐ sau viêm tụy (ADA 2026 mục 2), nhưng ở chú ĐTĐ có trước đợt viêm khoảng 9 năm và không có dấu suy tụy ngoại tiết; vẫn là tiền sử đổi cả lựa chọn thuốc.",
+     "Cơn lúc 2 giờ sáng: rượu gây hạ đường muộn, nhất là khi dùng sulfonylurea và ăn ít (ADA 2026 KC 5.19); clarithromycin tăng mạnh tác dụng sulfonylurea (ADA 2026 mục 6). HbA1c 6,8% không chứng minh 'kiểm soát tốt' khi có cơn hạ đường.",
+     "Giấu tiền sử: câu hỏi chung không lấy được. Hỏi cụ thể, bình thường hóa ('nhiều người uống rồi phải nằm viện, chú có lần nào như vậy không'), nói rõ câu trả lời dùng để chọn thuốc an toàn, không để rầy.",
+     "Dừng lại kiểm tra (diagnostic timeout): người tới xin thuốc nhưng có ba việc cùng lúc (ho, hạ đường, đau cơ), cùng chung một gốc là thuốc và rượu."
+    ],
+    "phan_tich_xu_tri": [
+     "Gỡ nguyên nhân trước: ngưng clarithromycin. Không có chỉ định kháng sinh rõ; nếu chọn kê vì bệnh thận mạn thì dùng loại không tương tác (QĐ 708/2015 Bảng II.1: beta-lactam kèm ức chế beta-lactamase ở người bệnh mạn; NICE NG120 Bảng 1: doxycyclin). Nếu kê: doxycyclin 200 mg ngày đầu, rồi 100 mg/ngày thêm 4 ngày (NICE NG120 Bảng 1), hoặc beta-lactam kèm ức chế beta-lactamase 7–10 ngày (QĐ 708/2015 mục 4.1; liều theo chức năng thận không có trong tài liệu đã đọc cho ca này).",
+     "Sulfonylurea khi gặp clarithromycin: giảm hoặc tạm ngưng (ADA 2026 mục 6). Nếu lúc này người bệnh đang hạ đường do sulfonylurea thì phải theo dõi trong bệnh viện vì tác dụng kéo dài (QĐ 5481 Phần 6 mục 3d); cơn đã qua 3 ngày, đang tỉnh, ngưng được thuốc gây tương tác nên theo dõi ngoại trú (suy luận lâm sàng).",
+     "Metformin ở eGFR 30–44: còn 1000 mg/ngày (KDIGO 2022 Hình 27; QĐ 5481 chỉ ghi 'giảm liều'); theo dõi eGFR mỗi 3–6 tháng (ADA 2026 mục 13). Trả lời nỗi lo 'metformin làm hư thận': tài liệu yêu cầu giảm liều hoặc ngừng theo chức năng thận vì nguy cơ nhiễm acid lactic khi thận kém, không phải vì thuốc phá thận; chống chỉ định khi eGFR dưới 30 (QĐ 5481 Phụ lục 01 mục 2; ADA 2026 mục 13).",
+     "Đừng đổi quá nhiều thuốc ảnh hưởng lọc cầu thận cùng một ngày: CrCl ước tính khoảng 42 mL/phút (Cockcroft–Gault), tăng perindopril và thêm SGLT2i nên lần lượt, có xét nghiệm xen giữa (suy luận lâm sàng). SGLT2i và ức chế men chuyển là hai thuốc bảo vệ thận (ADA 2026 KC 11.6a, 11.7a). eGFR 43 nên SGLT2i hạ đường ít (ADA 2026 Bảng 9.2: tác dụng giảm đường thấp khi eGFR dưới 45), nhưng vẫn lợi cho thận; eGFR có thể giảm cấp lúc đầu (KDIGO 2022, sơ đồ khởi SGLT2i). Nhậu nhịn ăn là lúc phải tạm ngưng vì nguy cơ toan ceton (ADA 2026 Bảng 9.2).",
+     "Statin: clarithromycin – simvastatin chống chỉ định (QĐ 2147/2026 Phụ lục 3). Sau đó atorvastatin 40 mg (ADA 2026 KC 10.20: statin cường độ cao khi có yếu tố nguy cơ, LDL-C dưới 1,8 mmol/L; QĐ 5481 Phần 4 xếp người có đạm niệu là nguy cơ rất cao, LDL-C dưới 1,4 mmol/L); atorvastatin 10–20 mg cũng chấp nhận (ADA 2026 KC 10.18).",
+     "Mục tiêu người cao tuổi nhiều bệnh: HbA1c dưới 8,0% (ADA 2026 Bảng 13.2; QĐ 5481 Bảng 5). Huyết áp: dưới 130/80 (ADA 2026 KC 11.5; QĐ 5481 Bảng 4 khi có biến chứng thận) hoặc dưới 140/90 (QĐ 5481 Bảng 5); cả hai đúng.",
+     "Tiêm chủng, mắt, bàn chân, răng là phần theo dõi ĐTĐ không nên bỏ khi bận xử trí việc cấp (QĐ 5481 Phần 4 mục 8–9).",
+     "Lý do thật: nỗi sợ 'chết trong lúc ngủ' có cơ sở một phần (hạ đường ban đêm sau rượu) nên đừng gạt đi; công nhận, rồi đưa việc cụ thể để giảm nguy cơ. Không đi mua 'trà gia truyền'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg × 2 lần/ngày (giảm từ 2000 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng và tối",
+      "so_ngay": "Dùng lâu dài; xem lại mỗi 3–6 tháng theo eGFR",
+      "ghi_chu": "eGFR 30–44: giảm nửa liều, ngưng khi eGFR dưới 30 (KDIGO 2022 Hình 27; QĐ 5481 Phụ lục 01 mục 2). Tạm ngưng khi ốm nặng, mất nước, trước chụp cản quang (ADA 2026 mục 13); ngưng 24 giờ trước chụp cản quang (QĐ 5481 Phụ lục 01 mục 2)."
+     },
+     {
+      "thuoc": "Gliclazide MR",
+      "ham_luong": "30 mg",
+      "lieu": "30 mg × 1 lần/ngày (giảm từ 90 mg) — hoặc ngừng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "Trước ăn sáng 15 phút (QĐ 5904) hoặc 30 phút (QĐ 5481); không uống khi bỏ bữa",
+      "so_ngay": "Xem lại sau 2 tuần theo đường máu tại nhà",
+      "ghi_chu": "Giảm thuốc gây hạ đường sau cơn (ADA 2026 KC 6.6, 13.14a). Dạng phóng thích chậm 30–120 mg/ngày (QĐ 5481 Phụ lục 01). Thời điểm: QĐ 5904 Phụ lục 2.3 hoặc QĐ 5481 Phụ lục 01."
+     },
+     {
+      "thuoc": "Dapagliflozin (hoặc empagliflozin)",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng; bắt đầu hôm nay hoặc ở hẹn 2 tuần khi đã ăn đều, ngưng rượu",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Bảo vệ thận (ADA 2026 KC 11.7a: khởi khi eGFR từ 20; QĐ 5481 Phần 8 mục 1.2d: eGFR từ 30, UACR trên 30). Liều KDIGO 2022; QĐ 5481 Phụ lục 01. Tạm ngưng khi ốm, nhịn ăn, nhậu nhiều; vệ sinh vùng kín (ADA 2026 Bảng 9.2)."
+     },
+     {
+      "thuoc": "Perindopril",
+      "ham_luong": "5 mg (viên đang dùng)",
+      "lieu": "5 mg × 1 lần/ngày; tăng dần khi creatinin, kali ổn (trần 8 mg hoặc 10 mg/ngày tùy nguồn)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài; creatinin, kali sau 7–14 ngày mỗi lần đổi liều",
+      "ghi_chu": "Liều tối đa dung nạp (ADA 2026 KC 11.6a–b). QĐ 2388/2024 Bảng 12: tối đa 8 mg, không dùng khi CrCl dưới 30; QĐ 5904 mục G: duy trì 5–10 mg. Nhãn perindopril arginin (nguồn bổ sung tự tìm, medicines.org.uk) ghi 2,5 mg/ngày khi CrCl 30–60: thận trọng hơn, nên chỉ tăng khi xét nghiệm lại ổn. Creatinin tăng không quá 30% và kali bình thường thì giữ thuốc (ADA 2026 KC 11.6d)."
+     },
+     {
+      "thuoc": "Amlodipine",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ nguyên, đang dùng; đánh giá lại huyết áp ở lần hẹn."
+     },
+     {
+      "thuoc": "Atorvastatin (thay simvastatin)",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối; bắt đầu khi hết đau cơ (thường ở hẹn 2 tuần)",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Statin cường độ cao (ADA 2026 KC 10.20, Bảng 10.1: atorvastatin 40–80 mg). Dùng lại sau đau cơ có thể khởi 20 mg rồi tăng (ESC/EAS 2019, lưu đồ CK: dùng lại, cân nhắc liều thấp). Ngưng simvastatin ngay hôm nay. Atorvastatin cũng tương tác clarithromycin nên chỉ bắt đầu sau khi đã ngưng kháng sinh (QĐ 2147/2026 Phụ lục 3)."
+     }
+    ],
+    "dan_do": [
+     "Đưa lại hết thuốc kháng sinh còn dư; không tự mua theo toa cũ, mọi lần khám nói rõ đang uống thuốc tiểu đường.",
+     "Đêm nay và vài đêm tới: nếu vã mồ hôi, run, đói, hồi hộp, nói lẫn thì uống ngay 15–20 g glucose (hoặc nước đường), 15 phút sau thử hoặc đánh giá lại, lặp lại nếu chưa đỡ, rồi ăn (QĐ 5481 Phần 6 mục 1c; ADA 2026 KC 6.15).",
+     "Người nhà gọi cấp cứu 115 nếu chú lơ mơ hoặc không tự uống được (ADA 2026 mục 6, xử trí hạ đường); cơn tái lại sau khi đã ăn thì vào viện vì gliclazide tác dụng kéo dài (QĐ 5481 Phần 6 mục 3d).",
+     "Bỏ rượu bia, kể cả ly rượu thuốc (IAP/APA 2025 mục XVII câu 91: bỏ nguyên nhân để ngừa viêm tụy tái phát). Đau thượng vị dữ dội lan ra lưng thì đi viện ngay.",
+     "Ăn đúng bữa nhất là mùa tết; không chạy xe giao gạo khi đường thấp hoặc mới hạ; mang theo viên đường; vợ con biết cách xử trí (ADA 2026 mục 6).",
+     "Ngưng metformin và SGLT2i tạm thời khi nôn, tiêu chảy, không ăn được; báo bác sĩ (KDIGO 2024 PP 3.7.2, 4.3.2); khi nào uống lại phải hỏi và ghi rõ.",
+     "Quay lại sớm nếu sốt, khó thở, ho ra máu, đau ngực, nước tiểu sậm, đùi đau tăng hoặc yếu. Ho tròn 2 tuần chưa hết thì đi xét nghiệm đờm, chụp phim (QĐ 162/2024 Bảng 1).",
+     "Hẹn sau khoảng 2 tuần (QĐ 5481 Phần 3 mục 2.3): mang sổ đường máu, làm creatinin, kali; vợ đi cùng nếu chú đồng ý. Chuyện viêm tụy do chú chọn cách nói với vợ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Cơn hạ đường không tái phát sau khi ngưng clarithromycin và giảm gliclazide. Ho không hết nhanh như chú nghĩ: kéo tới gần 4 tuần; ở mốc 2 tuần Xpert đờm âm tính, phim phổi chụp nơi khác bình thường, không cần kháng sinh thêm. Đau đùi hết sau hơn một tuần, CK về bình thường, bắt đầu atorvastatin ở lần hẹn hai tuần. eGFR giảm nhẹ khi bắt đầu dapagliflozin rồi giữ quanh 42; huyết áp 130/78. Qua tết chú còn uống lại vài lần, HbA1c sau 3 tháng 7,9%; sau khi được vợ đỡ và tham vấn cai rượu, sau 6 tháng còn 7,3%, không thêm cơn hạ đường. Quỹ đạo 'chậm' này vẫn bình thường vì không có dấu nguy hiểm và có mốc kiểm lại; bất thường là sốt, khó thở, ho quá 3–4 tuần, cơn hạ đường tái phát hoặc đau thượng vị.",
+ "nhieu": [
+  "Ho và rát họng: việc người bệnh muốn nói, nhưng quan trọng là thuốc ho chú đang uống.",
+  "Đau đùi 'do khiêng gạo tết': thật ra là dấu hiệu của tương tác thuốc.",
+  "Vã mồ hôi đêm được chú gọi là 'trúng gió'; dễ bị nghĩ sang lao vì đang ho.",
+  "Tê chân mạn tính là biến chứng, không phải nguyên nhân cơn đêm đó.",
+  "HbA1c 6,8% 'đẹp' dễ khiến bác sĩ khen và kê lại toa cũ."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: hỏi cụ thể, không phán xét (nằm viện ở đâu khác, đau bụng sau nhậu); giải thích vì sao cần biết thì người bệnh mới nói. Tiền sử viêm tụy đổi hẳn lựa chọn thuốc đái tháo đường.",
+  "Kháng sinh theo toa cũ: ngoài chuyện đúng bệnh hay không, phải hỏi tên thuốc vì clarithromycin tương tác cả sulfonylurea lẫn simvastatin.",
+  "Sau uống rượu: hạ đường muộn ban đêm; ca 'ổn định' nên được hỏi cơn hạ đường mỗi lần.",
+  "Không có X-quang: ho cấp phổi trong không cần phim ngay, đặt mốc thời gian và điều kiện chuyển.",
+  "Khỏi chậm: ho 3–4 tuần sau virus còn trong giới hạn; nói trước để người bệnh khỏi tự mua thêm kháng sinh.",
+  "Lo lắng do đọc mạng có phần đúng: công nhận, giải thích, đưa việc cụ thể thay vì gạt đi."
+ ],
+ "diem_nho": [
+  "Sulfonylurea + clarithromycin / fluoroquinolon / cotrimoxazol / metronidazol / fluconazol: nghĩ hạ đường (ADA 2026 mục 6).",
+  "Metformin: eGFR 30–44 giảm nửa liều; dưới 30 ngưng (KDIGO 2022 Hình 27).",
+  "Viêm tụy + đái tháo đường: tránh thuốc nhóm incretin (ADA 2026 mục 2).",
+  "Người cao tuổi nhiều bệnh: HbA1c dưới 8,0%, ưu tiên tránh hạ đường (ADA 2026 Bảng 13.2; QĐ 5481 Bảng 5)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 5481/QĐ-BYT 2020 (TL-0031): Phần 2 mục 2.4, Bảng 1; Phần 3 mục 2; Bảng 2; Phần 4 (Bảng 4, 5, mục 2, 4, 5.2f, 6, 8, 9); Phần 6; Phần 8 mục 1.2; Phụ lục 01.",
+  "Bộ Y tế – QĐ 5904/QĐ-BYT 2019 (TL-0284): Phần 3 mục G; Phụ lục 2.3.",
+  "Bộ Y tế – QĐ 2388/QĐ-BYT 2024 (TL-0280): Bảng 12.",
+  "Bộ Y tế – QĐ 2147/QĐ-BYT 2026 (TL-0121), Phụ lục 3 (tương tác chống chỉ định).",
+  "Bộ Y tế – QĐ 162/QĐ-BYT 2024 (TL-0123): Phần II mục 1.1 (Bảng 1), 1.3.",
+  "Bộ Y tế – QĐ 708/QĐ-BYT 2015 (TL-0015): viêm phế quản cấp ở người lớn, mục 4.1, Bảng II.1.",
+  "Canada 2023 – Clinical guideline for high-risk drinking and alcohol use disorder (TL-0579): AUDIT/AUDIT-C.",
+  "Nguồn bổ sung tự tìm: SmPC Coversyl Arginine 5 mg, mục 4.2 (chỉnh liều theo CrCl) – https://www.medicines.org.uk/emc/product/10545/smpc",
+  "ADA Standards of Care in Diabetes 2026 (TL-0296): mục 2, 4, 5, 6, 9, 10, 11, 12, 13.",
+  "KDIGO 2022 Diabetes in CKD (TL-0316); KDIGO 2024 CKD (TL-0308) PP 4.3.2–4.3.3.",
+  "ESC/EAS 2019 (TL-0320); ACC/AHA 2026 lipid (TL-0292); IAP/APA 2025 viêm tụy cấp; NICE NG120 (2019, cập nhật 2025)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 23/12/2026. Ca không cài bẫy cấu trúc: thông tin đều lấy được bằng hỏi đúng; cái khó là người bệnh giấu viêm tụy.",
+  "Đã đọc: TL-0031, TL-0284, TL-0280 (Bảng 12), TL-0121 (Phụ lục 3), TL-0123, TL-0015, TL-0296 (mục 2, 5, 6, 9–13), TL-0316, TL-0320, TL-0292, IAP/APA 2025, NICE NG120, TL-0579.",
+  "Thiếu trong tài liệu đã tải: cách chỉnh liều amoxicilin/acid clavulanic theo eGFR cho ca này; mức CK bình thường theo phòng xét nghiệm (số 190 U/L là giả định của ca).",
+  "Mâu thuẫn đã có trong sổ: HA người cao tuổi ĐTĐ, mục tiêu LDL-C, đo CK khi đau cơ nhẹ, liều perindopril ở bệnh thận mạn, thời điểm uống gliclazide, kháng sinh viêm phế quản ở người bệnh mạn."
+ ]
+}

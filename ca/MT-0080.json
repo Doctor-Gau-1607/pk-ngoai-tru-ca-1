@@ -1,0 +1,627 @@
+{
+ "ma_ca": "MT-0080",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Bảo vệ",
+  "yeu_to_khoi_phat": "Sau tự uống kháng sinh",
+  "thuoc_dang_dung": "Thuốc bôi ngoài da không rõ loại",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời"
+ },
+ "benh_nhan": {
+  "ten": "Lương Thị Nhẫn",
+  "tuoi": 77,
+  "gioi": "Nữ",
+  "nghe": "Bảo vệ trực đêm kho vật liệu xây dựng",
+  "can_nang": 46,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bác' hoặc 'bà'. Bà xưng 'tui', gọi 'bác sĩ'.",
+  "tinh_cach": "Hiền, tằn tiện, nói thật thà, hay nhắc chuyện tiền. Quen ra tiệm thuốc mua cắt liều, ngại đi khám. Sợ mất việc gác kho. Ít biết chữ y khoa, gọi huyết áp là 'áp huyết'.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: hễ nghe nói xét nghiệm, đi bệnh viện là hỏi giá và từ chối ('thôi, tui không có tiền'). Chịu nghe khi được giải thích cụ thể cần làm gì, tốn bao nhiêu, ai giúp được.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c8956d",
+   "toc": "#e4e1dc",
+   "kieuToc": "bui",
+   "ao": "#6b6f5a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 4,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Nặng đầu buổi sáng",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm máu, nước tiểu, không X-quang, không siêu âm. Chỉ có máy đo huyết áp, đèn soi đáy mắt và máy điện tim (50 nghìn một lần)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà cụ 77 tuổi, bảo vệ trực đêm, đi một mình đến khám vì nặng đầu buổi sáng khoảng hai tuần nay. Vừa hết ca gác đã ra phòng khám. Sinh hiệu lúc tiếp đón: HA 178/88 mmHg, mạch 76 l/p, nhiệt 36,6 °C, SpO₂ 97%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Nhẫn được cho về với đơn thuốc, kể cả vài ngày trụ sinh, và hẹn một tháng. Phòng khám không thử được creatinin, kali, nước tiểu nên không ai biết thận đã tổn thương chưa và có nguyên nhân thứ phát không, trong khi người mới phát hiện THA mà tuyến này không làm được xét nghiệm phải chuyển (QĐ 5904 Phần 1 Bước 4 mục A.5). Không thẻ bảo hiểm, không ai hướng dẫn, bà dễ bỏ hẹn khi đỡ nặng đầu, còn trụ sinh chỉ tốn tiền và thêm nguy cơ kháng thuốc (QĐ 708/2015).",
+    "cap_cuu": "Bà Nhẫn bị đưa đi cấp cứu vì con số 170/86 mà không đau ngực, không khó thở, không dấu thần kinh: không đạt tiêu chuẩn cấp cứu (QĐ 5904 Phần 3 mục D.1). Người cao tuổi bị hạ áp mạnh, tiêm thuốc khi không có tổn thương cấp là không nên (AHA/ACC 2025 mục 6.2). Bà mất tiền xe, viện phí, bỏ ca gác, và lần sau càng ngại đi khám.",
+    "nhap_vien": "Bà Nhẫn nhập viện nằm vài ngày để hạ áp. HA 170/86 không tổn thương cơ quan đích cấp điều trị được bằng thuốc uống ngoại trú (AHA/ACC 2025 mục 6.2). Bà không có bảo hiểm nên gánh viện phí, mất việc gác kho là thu nhập chính, đứa cháu ở nhà một mình.",
+    "theo_doi": "Bà Nhẫn nằm lại phòng khám theo dõi vài giờ, huyết áp xuống còn 160 rồi cho về mà không chuyển. Một lần HA giảm sau nghỉ không thay được việc đánh giá thận, tim, nguyên nhân; phòng khám vẫn không làm được xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 4 mục A.5). Bà tưởng đã khỏi, không uống thuốc, không đi tuyến trên."
+   },
+   "loi_mo": "Bác sĩ ơi, mấy bữa nay sáng ra cái đầu tui nặng trịch, người lâng lâng, gác đêm về càng rõ. Chắc cái cảm chưa dứt. Bác sĩ đừng bắt xét nghiệm gì nghen, tui không có tiền.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "178/88",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chừng hai tuần nay sáng ngủ dậy (hoặc hết ca gác về) nặng đầu, mỏi sau gáy, người lâng lâng; tới trưa thì đỡ.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "tinh_chat_dau",
+     "noi_dung": "Nặng nặng thôi, không đau dữ dội, không đột ngột, không nôn. Vẫn đi gác được. Không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất đau đầu, loại dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "dot_cam",
+     "noi_dung": "Khoảng ba tuần trước bị sổ mũi, rát họng nhẹ, không sốt cao. Chừng một tuần thì hết. Giờ không ho, không sổ mũi, không đau họng, không đau nhức mặt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đợt cảm đã khỏi, không còn dấu nhiễm trùng"
+    },
+    {
+     "id": "tu_uong_ks",
+     "noi_dung": "Bữa đó ra tiệm mua mấy viên trụ sinh amoxicillin với mấy gói thuốc cảm cắt liều (không biết trong gói có gì). Uống ba ngày thì ngưng vì đỡ và tiếc tiền; còn dư 4 viên amoxicillin với một gói, cất để dành.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi đã uống thuốc gì cho đợt cảm, có tự mua thuốc không, hoặc ở nhà còn thuốc gì.",
+     "k": 1,
+     "y": "Yếu tố khởi phát: tự uống kháng sinh, gói thuốc không rõ"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Bà tin nặng đầu là do cảm 'còn nhiễm trùng' vì uống trụ sinh chưa đủ, muốn bác sĩ kê trụ sinh mạnh hơn hoặc chích một mũi cho dứt, vì sợ mệt ngủ gục lúc gác bị chủ cho nghỉ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà nghĩ mình bị gì, lo điều gì, hay mong bác sĩ làm gì, kê gì hôm nay.",
+     "k": 1,
+     "y": "Lý do thật: muốn được kê kháng sinh"
+    },
+    {
+     "id": "cap_cuu_am",
+     "noi_dung": "Không đau ngực, không khó thở, nằm một gối được. Không nhìn mờ, không yếu tê tay chân, không nói khó, không lơ mơ. Đi tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ cơn tăng huyết áp cấp cứu"
+    },
+    {
+     "id": "thu_phat_am",
+     "noi_dung": "Không có cơn hồi hộp, vã mồ hôi, đau đầu từng đợt. Không yếu cơ, chuột rút. Không phù, không tiểu máu, chưa nghe ai nói bị bệnh thận. Cân không đổi, da không dễ bầm. Cháu nói ngoại ngủ không ngáy to.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc tăng huyết áp thứ phát"
+    },
+    {
+     "id": "ha_cu",
+     "noi_dung": "Hai năm trước khám người cao tuổi ở trạm, được nói áp huyết hơi cao (tờ giấy ghi 152/80), dặn đo lại mà bà không đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết áp đã cao từ trước, không phải mới đột ngột"
+    },
+    {
+     "id": "nha_thuoc",
+     "noi_dung": "Tuần rồi đi mua dầu gió, tiệm thuốc đo cho: 176/84.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thuoc_uong",
+     "noi_dung": "Không uống thuốc huyết áp, thuốc đau khớp, thuốc nam, thuốc ngủ; không nhỏ thuốc mũi. Ngoài mấy viên trụ sinh với gói cảm thì không uống gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc uống làm tăng huyết áp"
+    },
+    {
+     "id": "thuoc_boi",
+     "noi_dung": "Hai ống chân khô ngứa, mua ngoài chợ một hũ kem không nhãn, người bán nói trị ngứa hay lắm. Bôi mỏng ngày một lần chừng tám tháng nay, ngứa thì bôi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi về thuốc bôi, thuốc ngoài da, hoặc thấy vết gãi ở chân rồi hỏi bà đang bôi gì.",
+     "k": 1,
+     "y": "Thuốc bôi ngoài da không rõ loại"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Cơm hay ăn với mắm, cá khô; đêm gác ăn mì gói, húp hết nước. Pha bình trà đậm uống suốt đêm cho tỉnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn mặn, trà đặc ban đêm"
+    },
+    {
+     "id": "ngu_nghe",
+     "noi_dung": "Gác từ 6 giờ tối tới 6 giờ sáng, ban ngày ngủ được 4–5 tiếng chập chờn. Đêm đi một vòng quanh bãi vật liệu mỗi hai tiếng, đi bộ được, không phải dừng thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngủ, vận động, khả năng gắng sức"
+    },
+    {
+     "id": "ruou_thuoc_la",
+     "noi_dung": "Không hút thuốc, không rượu bia.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Chưa thử đường, mỡ máu, thử thận bao giờ. Trước giờ không nằm viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có xét nghiệm nào, chưa biết bệnh kèm"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ với anh ruột cao máu; mẹ bị tai biến lúc ngoài 70.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "'Tui còn có trăm rưỡi trong túi, xét nghiệm gì tốn lắm thì thôi.' Chịu đo điện tim khi nghe giá và hiểu để làm gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không đủ tiền xét nghiệm"
+    },
+    {
+     "id": "bhyt",
+     "noi_dung": "Không có thẻ bảo hiểm y tế, không lương hưu, chưa làm hồ sơ trợ cấp gì; chỉ có lương gác kho với tiền con gái gửi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rào cản chi phí, quyền lợi người ≥ 75 tuổi"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Ở với đứa cháu trai 16 tuổi. Con gái làm công nhân xa, tối nào cũng gọi về.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "goi_moi",
+     "noi_dung": "Gác đêm hay ngồi ghế bố gối đầu lên cái bao, bà đoán chắc mỏi cổ do vậy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Nghỉ ngồi 10 phút, máy bắp tay: tay phải 172/86, tay trái 168/84 mmHg; đo lại tay phải sau 2 phút 170/86 mmHg. Hai tay chênh dưới 10 mmHg. Mạch 76 l/p, đều.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Ngồi 172/86; đứng 1 phút 164/84; đứng 3 phút 166/86 mmHg. Không chóng mặt. Không đạt ngưỡng hạ huyết áp tư thế (giảm ≥ 20/10 mmHg).",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, trả lời đúng, nhanh nhẹn. Nặng 46 kg, cao 150 cm, BMI 20,4; vòng eo 74 cm. Không mặt tròn, không mỡ sau gáy, không rạn da tím, không mảng bầm, không phù.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Soi đáy mắt: động mạch võng mạc hẹp, có dấu bắt chéo động–tĩnh mạch. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt, không méo miệng, nói rõ, đi vững. Không dấu màng não, không dấu khu trú.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1, T2 rõ, không âm thổi, không T3. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "k": 1,
+     "hien": "Tim đều, tần số 76 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên, thở êm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, amidan không sưng không mủ, niêm mạc mũi không chảy mủ, màng nhĩ bình thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không ấn đau các xoang, không hạch cổ, tuyến giáp không to, tĩnh mạch cổ không nổi.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch bẹn, mạch mu chân đều hai bên, mạch bẹn không chậm hơn mạch quay. Không âm thổi động mạch cảnh.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không âm thổi cạnh rốn, không sờ thấy thận to.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    },
+    "da": {
+     "a": "Hai mặt trước cẳng chân da khô, vài mảng nhỏ bong vảy mịn kèm vết gãi; không mủ, không sưng nóng. Vùng bôi kem không teo da, không giãn mạch, không rạn.",
+     "k": 0,
+     "hien": "Hai mặt trước cẳng chân da khô, vài mảng nhỏ bong vảy, có vết gãi."
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "ab": 1,
+     "r": "Nhịp xoang đều 76 l/p, trục trái nhẹ. SV1 + RV5 = 38 mm. Không ST chênh, không sóng Q bệnh lý, không rung nhĩ.",
+     "n": "Sokolow-Lyon > 35 mm là dày thất trái (VSH/VNHA 2024 Bảng 11; ESC 2024 Hình 12). ECG nằm trong bộ đánh giá ban đầu (QĐ 5904 Phần 1 Bước 2) và là thứ duy nhất ở đây làm được."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Creatinin 82 µmol/L · eGFR (CKD-EPI 2021) khoảng 64 mL/ph/1,73m²",
+     "n": "Cần trước khi dùng ức chế men chuyển (QĐ 5904 Phần 3 mục G) và để tìm tổn thương thận; phòng khám không làm được, là một lý do chuyển."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 140 · K 4,1 · Cl 103 mmol/L",
+     "n": "Kali thấp gợi ý cường aldosteron (VSH/VNHA 2024 Bảng 9); phải làm ở tuyến trên."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Protein vết · Không hồng cầu · Không glucose",
+     "n": "Tổng phân tích nước tiểu và protein niệu là xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "uacr": {
+     "v": "u",
+     "ab": 1,
+     "r": "38 mg/g",
+     "n": "UACR > 30 mg/g là tổn thương cơ quan đích (VSH/VNHA 2024 Bảng 11)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,6 mmol/L",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "lipid": {
+     "v": "u",
+     "ab": 1,
+     "r": "Cholesterol TP 5,6 · LDL-C 3,5 · HDL-C 1,2 · TG 1,6 mmol/L",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Hb 121 g/L · BC 6,4 G/L · TC 231 G/L",
+     "n": "QĐ 5904 Phần 1 Bước 2 có Hb. Bạch cầu không cần để quyết định kháng sinh khi không có dấu nhiễm trùng."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 24 · ALT 19 U/L"
+    },
+    "acid_uric": {
+     "v": "u",
+     "r": "330 µmol/L"
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mIU/L",
+     "n": "ESC 2024 Bảng 8 xếp vào xét nghiệm thường quy, QĐ 5904 Phần 1 Bước 2 không liệt kê."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Aldosteron/renin không tăng",
+     "n": "Đắt, chưa có gợi ý; tuyến trên cân nhắc."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Phì đại đồng tâm thất trái nhẹ, EF 62%.",
+     "n": "Đánh giá chi tiết tổn thương tim, làm ở tuyến trên (VSH/VNHA 2024 Bảng 10)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Hai thận kích thước bình thường, không ứ nước.",
+     "n": "Đánh giá chi tiết (VSH/VNHA 2024 Bảng 10), không phải việc bắt buộc ngay."
+    },
+    "doppler_than": {
+     "n": "Không có âm thổi bụng, không có gợi ý hẹp động mạch thận.",
+     "v": "n"
+    },
+    "cortisol_sang": {
+     "n": "Không có kiểu hình Cushing; hỏi thuốc bôi và ngưng là đủ lúc này (Endocrine Society 2008 mục 3.1).",
+     "v": "n"
+    },
+    "crp": {
+     "n": "Không sốt, không ổ nhiễm khi khám: không có lý do tìm nhiễm trùng.",
+     "v": "n"
+    },
+    "cxr": {
+     "n": "Không triệu chứng hô hấp hay suy tim.",
+     "v": "n"
+    },
+    "ct_nao": {
+     "n": "Không dấu thần kinh, không đau đầu dữ dội.",
+     "v": "n"
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Phòng khám không có que thử nước tiểu."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Phòng khám không có máy thử đường huyết."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "Phòng khám không có máy đo huyết áp 24 giờ.",
+     "n": "Thay bằng đo tại nhà hoặc trạm y tế (ESC 2024 Bảng khuyến cáo 6)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát nhiều khả năng (theo dõi), độ 2, tâm thu đơn độc, có dày thất trái trên điện tim",
+     "ok": 1,
+     "n": "Huyết áp tâm thu 160–179 mmHg là độ 2 (QĐ 5904 Phần 1 Bước 3A); tâm thu ≥ 140 và tâm trương < 90 là tâm thu đơn độc (ESC 2024 mục 9.4.1). Cao từ hai năm trước, gia đình có người cao huyết áp, chưa thấy chỉ điểm thứ phát. Ghi 'theo dõi' vì chưa đo ngoài phòng khám và chưa có xét nghiệm."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát (thận, cường aldosteron, ngưng thở khi ngủ, nội tiết)",
+     "n": "Hỏi và khám chưa thấy gợi ý ở VSH/VNHA 2024 Bảng 9: không cơn vã mồ hôi, không yếu cơ, không ngáy to, không tiểu máu, không âm thổi bụng, mạch bẹn không chậm. Chưa loại hẳn được khi thiếu creatinin, kali, nước tiểu, nên chuyển tuyến."
+    },
+    {
+     "t": "Tăng huyết áp do thuốc (kem không nhãn nghi có corticoid, gói thuốc cảm)",
+     "n": "Corticoid, NSAID, thuốc co mạch làm tăng huyết áp (QĐ 3192 Phụ lục 1; ESH 2023 Bảng 20). Nhưng huyết áp đã cao trước khi bôi kem, không có kiểu hình Cushing; tác dụng toàn thân của corticoid bôi là hiếm (AAD/NPF 2021). Chưa thể quy cho kem, vẫn ngưng và mang theo."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 170/86, không đau ngực, khó thở, nhìn mờ, dấu thần kinh, lơ mơ hay giảm tiểu: không đạt tiêu chuẩn (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1)."
+    },
+    {
+     "t": "Nhiễm trùng hô hấp hoặc viêm xoang còn tồn tại (cần kháng sinh)",
+     "n": "Đợt cảm đã hết sau khoảng một tuần, không sốt, họng và mũi bình thường, không đau xoang: không có ổ nhiễm khuẩn."
+    },
+    {
+     "t": "Hạ huyết áp tư thế",
+     "n": "Đứng 1 và 3 phút không giảm ≥ 20/10 mmHg (ESC 2024 mục 5.5.3)."
+    },
+    {
+     "t": "Tăng huyết áp áo choàng trắng",
+     "n": "Đã cao ở nhà thuốc và hai năm trước, có dày thất trái; vẫn nên đo ngoài phòng khám để xác nhận (ESC 2024 Bảng khuyến cáo 6)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến có hẹn (không cấp cứu) lên bệnh viện đa khoa khu vực trong 1–2 tuần, kèm giấy chuyển ghi các lần đo HA, điện tim, thuốc đang dùng",
+     "v": "c",
+     "n": "Tăng huyết áp mới phát hiện mà tuyến này không làm được xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 4 mục A.5); cần đánh giá tổn thương cơ quan đích, loại thứ phát (QĐ 3192 mục 4.4). Mốc 1–2 tuần do ca đặt, không quá 1 tháng (ESC 2024 Bảng khuyến cáo 6)."
+    },
+    {
+     "t": "Khởi amlodipin liều thấp 2,5–5 mg hôm nay, HOẶC chưa kê, đo HA tại nhà hay trạm 3–7 ngày rồi quyết định sớm (không quá 1 tháng)",
+     "v": "c",
+     "n": "Cách 1: khởi trị khi HA ≥ 140/90 ở người < 80 tuổi (QĐ 5904 Phần 1 Bước 5 mục A.5). Cách 2: HA 160–179/100–109 nên xác nhận trong 1 tháng, ưu tiên đo tại nhà (ESC 2024 Bảng khuyến cáo 6; VSH/VNHA 2024 Đ1.2.2). Chọn chẹn kênh canxi vì chưa có creatinin, kali."
+    },
+    {
+     "t": "Không kê kháng sinh, giải thích vì sao; dặn không uống 4 viên amoxicillin dư và gói thuốc cảm",
+     "v": "c",
+     "n": "Không điều trị kháng sinh khi không có bệnh nhiễm khuẩn, kể cả khi người bệnh yêu cầu (QĐ 708/2015, Đề kháng kháng sinh mục c, tr. 70); cảm lạnh không dùng kháng sinh (ACP/CDC 2016, khuyến cáo 4); không dùng kháng sinh dư (WHO AWaRe 2022 Bảng 2.3)."
+    },
+    {
+     "t": "Ngưng kem không nhãn, mang hũ kem và gói thuốc còn lại khi đi tuyến trên; chăm da khô bằng kem dưỡng ẩm có nhãn",
+     "v": "c",
+     "n": "Kem bôi da có thể chứa corticoid mà người bệnh không biết, cần hỏi và xem (Endocrine Society 2008 mục 3.1). Dưỡng ẩm dùng nhiều lần trong ngày, chọn loại không có dị nguyên (QĐ 4416/2023, Viêm da tiếp xúc mục 3.2)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay nếu đau ngực, đau đầu dữ dội, nhìn mờ, khó thở, yếu liệt, nói khó, lơ mơ, co giật, tiểu ít, buồn nôn và nôn",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1."
+    },
+    {
+     "t": "Giảm muối dưới 5 g/ngày (bớt mắm, cá khô, không húp nước mì), vận động vừa đủ 150 phút/tuần, đo HA đúng cách và ghi sổ",
+     "v": "c",
+     "n": "QĐ 5904 Phụ lục 3.2 và Phần 1 Bước 5 mục D.1. Trước khi đo không trà, cà phê 2 giờ (QĐ 5904 Phụ lục 1.1) hoặc ít nhất 30 phút (VSH/VNHA 2024 Đ1.2); 2 giờ thận trọng hơn."
+    },
+    {
+     "t": "Gỡ rào cản chi phí: hướng dẫn hồ sơ trợ cấp hưu trí xã hội (kèm thẻ bảo hiểm y tế), gọi con gái, ghi rõ xét nghiệm nào cần làm trước",
+     "v": "c",
+     "n": "Từ đủ 75 tuổi, không có lương hưu, trợ cấp BHXH hằng tháng, có văn bản đề nghị thì được trợ cấp hưu trí xã hội, ngân sách đóng BHYT (Luật BHXH 41/2024/QH15 Điều 21; nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Đặt mục tiêu HA hạ dần: mốc đầu tâm thu 140–150 hoặc dưới 140, rồi 130–139 hoặc dưới 130/80 (tâm thu 120–129) nếu dung nạp; theo dõi HA tư thế đứng",
+     "v": "c",
+     "n": "130–< 140 khi ≥ 65 tuổi (QĐ 5904 Bước 5 mục A.2); < 140/90, nguy cơ cao < 130/80 (QĐ 3192 mục 4.1); < 130/80 (VSH/VNHA 2024 Bảng 4; AHA/ACC 2025 mục 5.2.7); 120–129 nếu dung nạp (ESC 2024 Bảng khuyến cáo 18); tâm thu đơn độc 65–79 tuổi: 140–150, hướng 130–139 nếu dung nạp (ESH 2023 Hình 10 và bảng mục tiêu HA)."
+    },
+    {
+     "t": "Hẹn quay lại phòng khám sau khi đi tuyến trên, trong 2–4 tuần, mang sổ đo HA",
+     "v": "c",
+     "n": "Theo dõi sát tháng đầu khi khởi trị (QĐ 5904 Phần 1 Bước 2); tái khám mỗi 2–4 tuần trong 2–3 tháng đầu (VSH/VNHA 2024 Đ4.1)."
+    },
+    {
+     "t": "Phối hợp đôi liều thấp ngay hôm nay",
+     "v": "a",
+     "n": "THA độ 2 có thể khởi phối hợp (QĐ 5904 Phần 1 Bước 5 mục B.2, C.3; VSH/VNHA 2024 Bảng 4). Nhưng chưa có creatinin, kali để dùng ức chế men chuyển hay chẹn thụ thể an toàn (QĐ 5904 Phần 3 mục G)."
+    },
+    {
+     "t": "Paracetamol 500 mg khi nặng đầu, không quá 3 g/ngày",
+     "v": "a",
+     "n": "Người cao tuổi hoặc THA: < 3 g/ngày (QĐ 361/2014 Phụ lục mục 3.3), AHA/ACC 2025 Bảng 11: < 4 g/ngày; 3 g thận trọng hơn. Dùng gần như hằng ngày tăng nguy cơ THA (ESH 2023 Bảng 20)."
+    },
+    {
+     "t": "Đề nghị tuyến trên đo HA lưu động 24 giờ",
+     "v": "a",
+     "n": "Giúp xác nhận chẩn đoán (ESC 2024 Bảng khuyến cáo 6)."
+    },
+    {
+     "t": "Kê kháng sinh 'cho yên tâm' hoặc chích thêm một mũi",
+     "v": "w",
+     "n": "Trái QĐ 708/2015 mục c; thêm tiền, thêm nguy cơ tác dụng phụ, kháng thuốc, còn huyết áp thì bị bỏ qua."
+    },
+    {
+     "t": "Cho về hẹn một tháng, không chuyển tuyến",
+     "v": "w",
+     "n": "Bỏ qua chỉ định chuyển để làm xét nghiệm lần đầu (QĐ 5904 Phần 1 Bước 4 mục A.5)."
+    },
+    {
+     "t": "Gọi xe chuyển cấp cứu",
+     "v": "w",
+     "n": "Không đạt tiêu chuẩn cấp cứu (QĐ 5904 Phần 3 mục D.1; AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Dùng chẹn beta làm thuốc đầu tay",
+     "v": "w",
+     "n": "Chẹn beta chỉ khi có chỉ định riêng (ESC 2024 Bảng khuyến cáo 16; ESH 2023 mục 15.3.1.3); tâm thu đơn độc nên tránh (ESC 2024 mục 9.4.2)."
+    },
+    {
+     "t": "Tiếp tục bôi kem không nhãn",
+     "v": "w",
+     "n": "Không biết thành phần; có thể là corticoid (Endocrine Society 2008 mục 3.1)."
+    },
+    {
+     "t": "Ngậm hoặc uống nifedipin tác dụng nhanh để hạ áp ngay",
+     "v": "h",
+     "n": "Hạ áp mạnh, khó kiểm soát (QĐ 5904 Phần 3 mục D.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát nhiều khả năng (theo dõi), độ 2, HA 170/86 mmHg, tâm thu đơn độc",
+     "Tổn thương cơ quan đích: dày thất trái trên điện tim; áp lực mạch 84 mmHg; nguy cơ tim mạch cao",
+     "Không phải cơn tăng huyết áp cấp cứu; không hạ huyết áp tư thế",
+     "Chưa thấy chỉ điểm thứ phát; chưa loại hẳn vì chưa có creatinin, kali, nước tiểu",
+     "Đợt cảm đã khỏi: không có chỉ định kháng sinh",
+     "Kèm: đang bôi kem không nhãn, da cẳng chân khô; không bảo hiểm, khó khăn chi phí"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: nặng đầu thế nào, từ bao giờ; đợt cảm và mọi thuốc đã uống (kể cả trụ sinh còn dư, gói cắt liều); dấu nguy hiểm; dấu gợi ý thứ phát; thuốc bôi; huyết áp trước đây; ăn, ngủ, việc làm; tiền và bảo hiểm; điều bà mong.",
+     "Khám: đo HA đúng cách, cả hai tay, đo lại (QĐ 5904 Phụ lục 1.1); đo tư thế đứng ở người cao tuổi (QĐ 3192 Phụ lục 2); tim, phổi, mạch, bụng, đáy mắt, thần kinh; họng mũi xoang để loại ổ nhiễm; da. CLS: điện tim là thứ làm được.",
+     "Vì sao là tăng huyết áp: 170/86 hôm nay, 176/84 ở nhà thuốc, 152/80 hai năm trước; ngưỡng phòng khám ≥ 140/90 (VSH/VNHA 2024 Đ1.1; QĐ 5904 Bước 3A). Theo ESC 2024 Bảng khuyến cáo 6 vẫn nên xác nhận ngoài phòng khám, nên ghi 'theo dõi'.",
+     "Phân độ, tổn thương: độ 2 (160–179). Sokolow-Lyon 38 mm > 35 mm, áp lực mạch 170 − 86 = 84 mmHg, người > 60 tuổi từ 60 mmHg đã bất thường (VSH/VNHA 2024 Bảng 11); dày thất trái xếp nguy cơ cao (QĐ 5904 Bước 3B). Đáy mắt hẹp, bắt chéo mạch mà không xuất huyết, phù gai: chưa đạt ngưỡng Keith–Wagener độ III–IV của Bảng 11.",
+     "Cấp cứu: không, vì dưới 180/110 và không có tổn thương cơ quan đích cấp. Nặng đầu buổi sáng nhẹ, không phải đau đầu dữ dội.",
+     "Thuốc: gói cảm cắt liều không rõ thành phần, có thể chứa thuốc co mạch, NSAID hay corticoid (QĐ 3192 Phụ lục 1) nhưng chỉ uống ba ngày cách nay ba tuần, không giải thích được huyết áp cao từ hai năm trước. Kem bôi: corticoid bôi hiếm khi gây tác dụng toàn thân (AAD/NPF 2021), diện bôi nhỏ, không kiểu hình Cushing. Amoxicillin không nằm trong danh mục thuốc làm tăng huyết áp (ESH 2023 Bảng 20; AHA/ACC 2025 Bảng 11).",
+     "Kháng sinh: nặng đầu xuất hiện sau khi tự uống thuốc không có nghĩa là 'còn nhiễm trùng': cảm đã khỏi, không sốt, khám không có ổ nhiễm."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến có hẹn là xử trí chính: trạm, phòng khám chưa làm được đủ xét nghiệm cơ bản cho người mới phát hiện THA thì chuyển (QĐ 5904 Phần 1 Bước 4 mục A.5); THA cần đánh giá tổn thương cơ quan đích và nghi thứ phát cũng là lý do chuyển (QĐ 3192 mục 4.4). Không phải cấp cứu vì HA 170/86 không tổn thương cấp.",
+     "Thuốc trước khi đi: QĐ 5904 khởi trị ngay từ 140/90 ở người < 80 tuổi; ESC 2024 cho xác nhận trong 1 tháng với 160–179/100–109. Cả hai đều chấp nhận. Với THA độ 2, QĐ 5904 (Phần 1 Bước 5 mục C.3) và VSH/VNHA 2024 (Bảng 4) còn khuyên phối hợp hai thuốc; ở đây kê trước một thuốc chẹn kênh canxi liều thấp vì chưa có creatinin, kali cho nhóm ức chế RAS (QĐ 5904 Phần 3 mục G), tuyến trên thêm thuốc khi đủ xét nghiệm.",
+     "Kháng sinh: nói thẳng là không cần, giải thích huyết áp mới là việc cần xử lý, để bà không ra tiệm mua tiếp (QĐ 708/2015 mục c; ACP/CDC 2016 khuyến cáo 4; WHO AWaRe 2022 Bảng 2.3).",
+     "Tiền: nói giá điện tim, mục đích; làm giấy chuyển đủ để khỏi làm lại; hướng dẫn trợ cấp hưu trí xã hội và BHYT. Người bệnh không đi vì tiền thì chỉ định chuyển chỉ nằm trên giấy.",
+     "Kem: ngưng, mang hũ theo, dùng dưỡng ẩm; nếu có corticoid liều cao hoặc bôi kéo dài cần nghĩ ức chế thượng thận (ESE/Endocrine Society 2024, khuyến cáo 2.9). Ở đây mới tám tháng, lượng ít, chưa cần xét nghiệm.",
+     "Mục tiêu huyết áp khác nhau giữa các nguồn: QĐ 5904 (2019, tuyến xã) nới hơn cho người từ 65 tuổi; VSH/VNHA, ESC 2024 và AHA/ACC 2025 thấp hơn dựa trên thử nghiệm điều trị tích cực; ESH 2023 thận trọng hơn với tâm thu đơn độc. Ghi cả, hạ dần, đo HA đứng.",
+     "Không làm: nifedipin nhanh, chuyển cấp cứu, chẹn beta đầu tay, kháng sinh chiều lòng, cho về hẹn một tháng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "2,5 mg (nửa viên) hoặc 5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng hết ca gác, cùng một giờ mỗi ngày",
+      "so_ngay": "4 tuần, tái khám trong 2–4 tuần; tuyến trên chỉnh",
+      "ghi_chu": "Liều 2,5–10 mg (QĐ 3192 Phụ lục 6); QĐ 5904 Phần 3 mục G khởi đầu 5 mg. Người lớn tuổi nên bắt đầu liều thấp và tăng chậm (ESH 2023 mục 15.3.1.2). Tác dụng phụ: phù mắt cá, đỏ mặt, đánh trống ngực (cùng mục G). Cách kia: chưa kê, đo HA tại nhà 3–7 ngày rồi quyết định (ESC 2024 Bảng khuyến cáo 6)."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không có dị nguyên (có nhãn)",
+      "ham_luong": "Tuýp",
+      "lieu": "Thoa mỏng nhiều lần trong ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Khi da khô ngứa",
+      "so_ngay": "Dùng tiếp theo nhu cầu",
+      "ghi_chu": "Thay kem không nhãn. Cách dùng dưỡng ẩm lấy theo QĐ 4416/2023, Viêm da tiếp xúc mục 3.2 (chưa chẩn đoán được bệnh da). Mảng ngứa không đỡ thì khám da liễu."
+     }
+    ],
+    "dan_do": [
+     "Đây không phải cảm còn nhiễm trùng mà là huyết áp cao; không uống trụ sinh còn dư, không mua thêm.",
+     "Đi bệnh viện khu vực trong 1–2 tuần, không để quá 1 tháng (ESC 2024 Bảng khuyến cáo 6), đem theo giấy chuyển, điện tim, hũ kem, gói thuốc cảm còn lại; nhờ con gái hoặc cháu đi cùng.",
+     "Uống amlodipin (nếu đã kê) mỗi ngày, đừng ngưng khi thấy đỡ (QĐ 5904 Bước 5 mục D.2); phù chân, chóng mặt khi đứng thì báo ngay.",
+     "Đo huyết áp ở trạm hoặc nhà người quen: ngồi nghỉ 5–10 phút (QĐ 5904 Phụ lục 1.1); không trà, cà phê trước đo 2 giờ (QĐ 5904 Phụ lục 1.1) hoặc ít nhất 30 phút (VSH/VNHA 2024 Đ1.2), giữ 2 giờ cho chắc; đo 2 lần cách 1–2 phút, sáng và tối, 3–7 ngày, ghi sổ (VSH/VNHA 2024 Đ1.2).",
+     "Ăn nhạt dưới 5 g muối/ngày: bớt mắm, cá khô, mì gói thì bỏ bớt gói nêm và không húp nước (QĐ 5904 Phụ lục 3.2).",
+     "Đau ngực, đau đầu dữ dội, nhìn mờ, khó thở, yếu liệt, nói khó, lơ mơ, co giật, tiểu ít hay nôn: đi cấp cứu ngay (QĐ 5904 Phần 3 mục D.1).",
+     "Hỏi phường, xã về trợ cấp hưu trí xã hội và thẻ bảo hiểm y tế cho người từ 75 tuổi (Luật BHXH 41/2024/QH15 Điều 21)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Nhẫn làm hồ sơ trợ cấp hưu trí xã hội, con gái gửi tiền xe; chín ngày sau bà đi bệnh viện khu vực cùng cháu. Creatinin 82 µmol/L (eGFR khoảng 64), K 4,1, UACR 38 mg/g, siêu âm tim dày đồng tâm thất trái nhẹ, EF 62%; không tìm thấy nguyên nhân thứ phát. Chẩn đoán tăng huyết áp nguyên phát có tổn thương tim, thận sớm. Tuyến trên giữ amlodipin, thêm thuốc ức chế RAS liều thấp sau khi có kali, creatinin, rồi chuyển về trạm quản lý. Da cẳng chân đỡ khi bôi dưỡng ẩm. Bà vẫn đi gác.",
+ "nhieu": [
+  "Đợt cảm ba tuần trước đã khỏi: không liên quan cơn nặng đầu hiện tại.",
+  "Gối, ghế bố lúc gác đêm: không giải thích được HA 170/86.",
+  "Bốn viên amoxicillin còn dư và gói cảm: chỉ có ý nghĩa để dặn ngưng và xem thành phần."
+ ],
+ "bai_hoc_bien": [
+  "Không đủ tiền xét nghiệm: chỉ định chuyển chỉ có giá trị khi người bệnh đi được; phải giải quyết tiền, bảo hiểm, người đi cùng.",
+  "Không có xét nghiệm nào: điện tim và hỏi khám vẫn tìm được dày thất trái, loại cấp cứu; phần còn lại phải chuyển.",
+  "Muốn được kê kháng sinh: hỏi điều bà mong mới lộ; từ chối có giải thích, rồi chuyển sang việc thật.",
+  "Thuốc bôi không rõ loại: phải hỏi riêng thuốc bôi, người bệnh không coi đó là 'thuốc'.",
+  "Sau tự uống kháng sinh: trùng thời gian không phải nguyên nhân."
+ ],
+ "diem_nho": [
+  "THA mới phát hiện mà tuyến cơ sở không làm được xét nghiệm cơ bản: chuyển tuyến (QĐ 5904 Phần 1 Bước 4 mục A.5).",
+  "Không tổn thương cơ quan đích cấp thì không phải cấp cứu dù HA cao (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1).",
+  "Người cao tuổi: đo HA đứng phút 1 và 3 (QĐ 3192 Phụ lục 2; VSH/VNHA 2024 Đ1.2).",
+  "Kháng sinh không dùng khi không có nhiễm khuẩn, kể cả khi người bệnh xin (QĐ 708/2015)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, 3A, 3B, 4 mục A, 5 mục A, B, D; Phụ lục 1.1), Phần 3 mục D.1, G; Phụ lục 3.2.",
+  "BYT – QĐ 3192/QĐ-BYT 2010, Chẩn đoán và điều trị THA – TL-0287 – mục 4.1, 4.4; Phụ lục 1, 2, 6.",
+  "VSH/VNHA 2024 – Chiến lược quản lý THA tại Việt Nam – TL-0288 – Bảng 4, 9, 10, 11; Đ1.1, Đ1.2, Đ4.1.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – mục 5.5.3, 9.4, 10.1.1; Bảng 8; Hình 12; Bảng khuyến cáo 6, 16, 18.",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – mục 15.3.1; Hình 10, Bảng 20.",
+  "2025 AHA/ACC Guideline for High BP in Adults – TL-0297 – mục 5.2.7, 6.2; Bảng 11.",
+  "BYT – QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – Đề kháng kháng sinh, mục c, tr. 70.",
+  "ACP/CDC 2016, Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults – TL-0156 – High-Value Care Advice 4.",
+  "WHO AWaRe antibiotic book 2022 – TL-0018 – chương 2, Bảng 2.3 (tr. 15).",
+  "Endocrine Society 2008, Diagnosis of Cushing's Syndrome – TL-0331 – mục 3.1.",
+  "AAD/NPF 2021 (điều trị tại chỗ vảy nến) – TL-0425 – tác dụng phụ toàn thân của corticoid bôi.",
+  "ESE/Endocrine Society 2024, Glucocorticoid-induced adrenal insufficiency – TL-0063 – khuyến cáo 2.9.",
+  "BYT – QĐ 4416/QĐ-BYT 2023, Bệnh da liễu – Viêm da tiếp xúc, mục 3.2.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – TL-0286 – Phụ lục mục 3.3.",
+  "Luật Bảo hiểm xã hội 41/2024/QH15, Điều 21 (trợ cấp hưu trí xã hội, BHYT) – nguồn bổ sung tự tìm: https://luatvietnam.vn/lao-dong-tien-luong/nguoi-tu-75-tuoi-khong-co-luong-huu-duoc-huong-tro-cap-nao-562-101743-article.html"
+ ],
+ "phien_ban_ca": "1 – viết mới 2026-12-23",
+ "ghi_chu_bien_tap": [
+  "2026-12-23: viết theo đặc tả sổ cái; đọc QĐ 5904 (TL-0284), QĐ 3192 (TL-0287), VSH/VNHA 2024 (TL-0288), ESC 2024 (TL-0305), ESH 2023 (TL-0312), AHA/ACC 2025 (TL-0297), QĐ 708 (TL-0015), ACP/CDC 2016 (TL-0156), WHO AWaRe (TL-0018), TL-0331, TL-0063, TL-0425, QĐ 4416.",
+  "Lý do chuyển tuyến: không làm được xét nghiệm cơ bản cho THA mới phát hiện (QĐ 5904) và cần đánh giá tổn thương cơ quan đích (QĐ 3192). Khoảng 1–2 tuần là mốc do ca đặt.",
+  "Thiếu tài liệu: thủ tục cụ thể xin trợ cấp hưu trí xã hội và thẻ BHYT; giá thuốc; chăm sóc da khô ngứa chưa rõ chẩn đoán (mượn cách dùng dưỡng ẩm của bài Viêm da tiếp xúc)."
+ ]
+}

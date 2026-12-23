@@ -1,0 +1,926 @@
+{
+ "ma_ca": "HH-1178",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "HH_copd_dot_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "COPD đợt cấp",
+  "chan_doan_phai_loai_tru": [
+   "Suy tim",
+   "Thuyên tắc phổi",
+   "Viêm phổi"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Không có xét nghiệm nào",
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Sau chơi thể thao",
+  "thuoc_dang_dung": "NSAID tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Vũ Thị Hảo",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Hưu trí: nguyên công nhân đóng bao nhà máy xi măng 22 năm; nay ở nhà, sáng sinh hoạt ở đội bóng chuyền hơi người cao tuổi phường",
+  "can_nang": 48,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bà' hoặc 'bác'. Bà xưng 'tôi', gọi 'bác sĩ'. Con gái gọi bà là 'mẹ', xưng 'cháu' với bác sĩ.",
+  "tinh_cach": "Nhanh nhẹn, hay tự quyết, sĩ diện: không thích bị coi là già yếu, không muốn chuyện nhà lọt ra ngoài. Tin chai nước biển, chai đạm hơn thuốc uống. Khi được giải thích rõ ràng, tôn trọng thì nghe; bị gạt đi thì nói dỗi 'thôi tôi ra ngoài quầy thuốc truyền'.",
+  "kieu_nhieu": "Đòi truyền dịch: mở đầu đã xin chai nước biển và chai đạm, kể hồi Tết truyền một chai là khỏe; hỏi bệnh gì cũng quay về chuyện truyền. Chỉ thôi khi được giải thích nguy cơ cụ thể và được đưa cách thay thế.",
+  "nguoi_nha": "Con gái, chị Thắm, 49 tuổi, bán tạp hóa tại nhà, ở cùng mẹ. Lo lắng, cũng nghĩ truyền dịch cho mẹ 'lại sức'. Biết mẹ chơi bóng và uống thuốc giảm đau, nhưng không biết mẹ lo chuyện buổi hòa giải đến mức nào. Trả lời thay (nguoi_noi = nguoi_nha) khi hỏi về giấc ngủ, việc uống thuốc ở nhà.",
+  "ten_nguoi_nha": "Chị Thắm (con gái)",
+  "ngoai_hinh": {
+   "da": "#d9a77e",
+   "toc": "#d8d4cf",
+   "kieuToc": "bui",
+   "ao": "#8c5a6b",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d3a07a",
+    "toc": "#241c18",
+    "kieuToc": "dai",
+    "ao": "#4f7a6a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho, mệt, thở nặng mấy hôm nay; xin truyền dịch",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không làm được xét nghiệm nào (không công thức máu, CRP, sinh hóa, khí máu, D-dimer, NT-proBNP, que thử nước tiểu hay đường mao mạch), không X-quang, siêu âm, CT. Có máy điện tim, máy đo SpO₂, lưu lượng đỉnh kế, máy khí dung khí nén, bình oxy, buồng đệm. Bệnh viện đa khoa khu vực (có khoa Hô hấp, Hồi sức) cách 18 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Vũ Thị Hảo, 78 tuổi, hưu trí, con gái Thắm đưa đến vì ho, mệt, thở nặng mấy hôm nay. Sinh hiệu: nhiệt độ 37,4 °C, mạch 92 l/p, HA 148/84 mmHg, nhịp thở 22 l/p, SpO₂ 93% khí trời (sổ khám hai tháng trước: 94%), cân nặng 48 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bà đang thở 22 l/p, SpO₂ 93% gần mức nền, tỉnh, có con gái ở cùng: chưa có tiêu chuẩn nhập viện (QĐ 2131/2026 mục 3.4.2). Vào viện lúc này bà phải nằm ghép giữa mùa bệnh hô hấp, con gái đóng hàng đi trông, mà việc bà thật sự cần – hít đúng, bỏ diclofenac – lại dễ bị bỏ qua.",
+    "chuyen_tuyen": "Gửi bà đi 18 km để chụp phim, thử máu khi chưa có dấu hiệu gợi ý viêm phổi hay suy tim là quá tay (QĐ 2131/2026 mục 3.4.1: đợt nhẹ điều trị ngoại trú). Bà dễ bỏ không đi, ra quầy thuốc truyền dịch, và mấy ngày đầu không có kháng sinh, không ai dạy lại thuốc hít.",
+    "cap_cuu": "Gọi xe cấp cứu cho một đợt cấp mức nhẹ làm bà hoảng, tốn kém, và mất niềm tin khi tuyến trên cho về ngay trong ngày. Không dấu hiệu nào của suy hô hấp cấp hôm nay (QĐ 2131/2026 Bảng 3.3)."
+   },
+   "loi_mo": "Bác sĩ truyền cho tôi chai nước biển với chai đạm nhé. Mấy hôm nay ho, thở mệt quá, truyền một chai là khỏe ngay thôi.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "148/84",
+    "nhiet": "37,4",
+    "nhip_tho": 22,
+    "spo2": 93,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mệt, ho nhiều đờm, thở nặng mấy hôm nay. Con gái đưa đi.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Bà xin truyền chai nước biển và chai đạm: 'Hồi Tết tôi truyền một chai là khỏe ngay, chứ uống thuốc xót ruột lắm.'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "dau_vai",
+     "noi_dung": "Đau vai phải và mạn sườn phải, giơ tay hay vặn người thì đau hơn, hít sâu bình thường thì không đau thêm. Đau từ hôm sau trận bóng.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Đau cơ sau đập bóng, không phải đau kiểu màng phổi"
+    },
+    {
+     "id": "the_thao",
+     "noi_dung": "Sáng thứ Năm tuần trước (4 ngày trước) đánh giải bóng chuyền hơi người cao tuổi phường, chơi đủ 3 séc ngoài sân, trời vừa trở lạnh; ra mồ hôi rồi đứng gió. Chị ghép đôi hôm đó đang ho, sổ mũi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi hỏi mấy hôm trước làm gì, vì sao đau vai, có ai quanh mình bị ho sốt.",
+     "k": 1,
+     "y": "Yếu tố khởi phát: gắng sức trong lạnh, tiếp xúc người ho"
+    },
+    {
+     "id": "tien_trieu",
+     "noi_dung": "Từ thứ Sáu sổ mũi nước, rát họng nhẹ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi về sổ mũi, đau họng, cảm trước đó.",
+     "k": 0,
+     "y": "Nhiễm virus đường hô hấp trên khởi phát đợt cấp"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Từ thứ Bảy ho tăng, đờm nhiều gấp đôi mọi ngày, từ trắng chuyển vàng đục đặc; khó thở hơn hẳn (bà tự chấm 4/10): đi từ nhà ra đầu ngõ phải dừng, trước đi một mạch. Hâm hấp nóng một lần, không rét run.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi từ bao giờ, ho, lượng và màu đờm, khó thở so với ngày thường, sốt. Nếu hỏi chung 'bà thấy sao' thì bà đáp 'mệt, truyền chai cho khỏe'.",
+     "k": 1,
+     "y": "Đủ 3 triệu chứng chính Anthonisen: tăng khó thở, tăng đờm, đờm mủ"
+    },
+    {
+     "id": "loai_tru",
+     "noi_dung": "Không đau ngực nhói khi hít sâu, không ho ra máu, không ngất, không hồi hộp. Không phải ngồi dậy vì ngạt thở giữa đêm; ngủ kê hai gối đã vài năm nay. Bắp chân không đau, không nằm lâu, không đi xe đường dài, không phẫu thuật, chưa từng bị huyết khối hay ung thư.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau ngực, ho máu, khó thở khi nằm, đêm dậy thở, đau sưng bắp chân, nằm lâu, tiền sử huyết khối, ung thư.",
+     "k": 1,
+     "y": "Không dấu gợi ý thuyên tắc phổi, suy tim cấp"
+    },
+    {
+     "id": "phu",
+     "noi_dung": "Hai hôm nay chiều tối cổ chân hơi căng, đi dép thấy chật hơn một chút, sáng ra đỡ. Trước đó ít khi để ý.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi phù chân, tăng cân, đi tiểu ít.",
+     "k": 1,
+     "y": "Phù cổ chân nhẹ hai bên, mới để ý (NSAID? amlodipin? suy tim?)"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Được chẩn đoán bệnh phổi tắc nghẽn mạn tính 5 năm trước ở bệnh viện tỉnh; bà còn tờ đo chức năng hô hấp: FEV1 46% dự đoán. Tết năm ngoái một đợt ho đờm, khó thở, uống kháng sinh và corticoid 5 ngày ở nhà, không nằm viện. Tăng huyết áp khoảng 8 năm. Chưa ai nói bị tim hay tiểu đường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bệnh đã có, có đo hô hấp ký chưa, năm ngoái có đợt nào không, tim mạch, tiểu đường.",
+     "k": 1,
+     "y": "COPD FEV1 46%, 1 đợt cấp năm trước, tăng huyết áp"
+    },
+    {
+     "id": "phoi_nhiem",
+     "noi_dung": "22 năm đóng bao xi măng, hồi trẻ đun bếp rơm, sau đun than tổ ong. Không hút thuốc; chồng hút thuốc lào trong nhà hơn 30 năm, mất 4 năm trước.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi nghề cũ, hút thuốc, bếp đun, người nhà hút thuốc.",
+     "k": 0,
+     "y": "Bụi nghề nghiệp, khói bếp, khói thuốc thụ động"
+    },
+    {
+     "id": "thuoc_hit",
+     "noi_dung": "Có thuốc hít dạng nang indacaterol + glycopyrronium, mỗi sáng 1 nang, nhưng thấy khỏe thì bỏ, tuần chỉ hít 3–4 hôm. Mấy hôm nay xịt salbutamol liên tục, 8–10 lần một ngày, xịt thẳng vào miệng, không có buồng đệm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi thuốc hít, thuốc xịt đang dùng, dùng đều không, mấy hôm nay xịt mấy lần; bảo bà đưa thuốc ra.",
+     "k": 1,
+     "y": "Dùng thuốc duy trì không đều, xịt cắt cơn sai dụng cụ"
+    },
+    {
+     "id": "giam_dau",
+     "noi_dung": "Từ thứ Sáu ra quầy thuốc mua vỉ diclofenac 50 mg về uống ngày 3 viên cho đỡ đau vai, đau gối; sáng nay vẫn uống. Ngoài ra uống amlodipin 5 mg mỗi sáng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'đang uống thuốc gì' bà chỉ kể thuốc huyết áp. Lộ khi hỏi riêng thuốc giảm đau, thuốc mua ở quầy, thuốc cho vai gối, hoặc bảo chị Thắm đưa hết thuốc ra.",
+     "k": 1,
+     "y": "NSAID tự mua 4 ngày ở người 78 tuổi"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không đau thượng vị, phân vàng bình thường, không đen. Vẫn đi tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau dạ dày, phân đen, tiểu ít.",
+     "k": 1,
+     "y": "Chưa có dấu hiệu xuất huyết tiêu hóa, thiểu niệu"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn được nửa bát cháo mỗi bữa, uống nước được, không nôn, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ăn uống, nôn.",
+     "k": 1,
+     "y": "Uống được, không mất nước đáng kể: không có lý do truyền dịch"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc. Ba tháng nay không uống kháng sinh.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi dị ứng, kháng sinh gần đây.",
+     "k": 1,
+     "y": "Không dị ứng, không dùng kháng sinh trong 3 tháng"
+    },
+    {
+     "id": "xa_hoi",
+     "noi_dung": "Ở với con gái, ban ngày chị Thắm bán hàng ngay tại nhà. Nhà cách phòng khám 2 km, có điện thoại, chị Thắm chở mẹ đi được.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ở với ai, ai chăm, đi lại.",
+     "k": 1,
+     "y": "Có người chăm sóc tại nhà, đi lại được"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Sáng thứ Sáu này (còn 4 ngày) phường hòa giải tranh chấp lối đi với người em chồng. Bà sợ đang cãi thì hụt hơi, nói không ra lời, lại không muốn mang tiếng trốn. Bà muốn 'giấy nghỉ ốm' để xin hoãn, nhưng nếu truyền chai mà khỏe thì vẫn đi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi bà cần gì thêm, lo điều gì, sắp tới có việc gì; nói riêng, nhẹ nhàng. Hỏi dồn thì bà gạt: 'Chuyện nhà thôi'.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy nghỉ ốm để hoãn buổi hòa giải"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói được cả câu, chỉ ngừng lấy hơi khi kể dài. Không tím, không vã mồ hôi. Da niêm mạc hồng, lưỡi không khô, véo da mất nhanh. Cân 48 kg, cao 152 cm.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p. Lồng ngực hình thùng, gõ vang đều hai bên. Thở ra kéo dài, không co kéo cơ hô hấp phụ lúc nghỉ. Rì rào phế nang giảm hai bên, ran rít và ran ngáy rải rác hai phổi. Không ran nổ khu trú, không hội chứng đông đặc, không tiếng cọ màng phổi.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Lồng ngực hình thùng, gõ vang đều hai bên. Không co kéo cơ hô hấp phụ lúc nghỉ.",
+     "media": [
+      {
+       "vi_tri": "Vùng giữa phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít thì thở ra."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi khi ngồi 45 độ. Không phù mặt.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Phù rất nhẹ quanh mắt cá hai bên, đối xứng, ấn lõm nông. Bắp chân mềm, không đau, không nóng đỏ, chu vi hai bên bằng nhau.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau cơ delta và cơ ngực lớn bên phải, đau tăng khi giơ tay chống đối; xương sườn không đau chói. Hai gối lạo xạo nhẹ, không sưng, không nóng.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau thượng vị, gan không to.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, mũi ít dịch trong; amidan không sưng, không giả mạc.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng ngày giờ, không run vẫy, không yếu liệt.",
+     "k": 0
+    },
+    "ky_thuat_hit": {
+     "a": "Hít nang: không thở ra hết trước khi hít, hít nhanh và nông, không nín thở. Bình xịt salbutamol: xịt trước rồi mới hít, thuốc đọng ở miệng; không dùng buồng đệm.",
+     "k": 1
+    },
+    "di_bo_spo2": {
+     "a": "Đi chậm 20 m trong phòng khám: SpO₂ 93% → 91%, nhịp thở 27 l/p, phải dừng một lần; ngồi nghỉ 2 phút SpO₂ về 93%.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 92 l/p, P hơi nhọn ở D2, trục trung gian, không rối loạn nhịp, không biến đổi ST–T.",
+     "n": "Người 78 tuổi, tăng huyết áp, khó thở: điện tim giúp phát hiện rối loạn nhịp, thiếu máu cục bộ (GOLD 2026 Hình 4.3, tr. 97; QĐ 2131/2026 mục 4.1.3c). Không phải điều kiện để điều trị đợt cấp hôm nay."
+    },
+    "pef": {
+     "v": "n",
+     "r": "PEF 150 L/phút.",
+     "n": "Đo lưu lượng đỉnh không nằm trong tiêu chí phân độ đợt cấp (QĐ 2131/2026 mục 3.3.4a) và làm bà thêm mệt."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Phòng khám không có que thử đường huyết.",
+     "n": "Người cao tuổi dùng corticoid nên theo dõi đường máu khi làm được; ở đây theo dõi triệu chứng khát, tiểu nhiều."
+    },
+    "que_nt": {
+     "v": "n",
+     "r": "Phòng khám không có que thử nước tiểu.",
+     "n": "Không liên quan quyết định."
+    },
+    "test_nhanh_virus": {
+     "v": "n",
+     "r": "Phòng khám không có que thử.",
+     "n": "Không liên quan bệnh cảnh."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Phòng khám không có X-quang.",
+     "n": "X-quang giúp phát hiện viêm phổi, tràn khí, tràn dịch (QĐ 2131/2026 mục 3.3.2). Hôm nay không sốt cao, không ran nổ khu trú, SpO₂ gần mức nền: chưa cần chuyển chỉ để chụp; hẹn xem lại đáp ứng."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "Chẩn đoán đợt cấp chủ yếu dựa lâm sàng (QĐ 2131/2026 mục 3.3.3)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "Ở nơi không có xét nghiệm, phân độ Rome bằng VAS, nhịp thở, mạch, SpO₂ (GOLD 2026 tr. 95)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "Phòng khám không làm được.",
+     "n": "Wells 0 điểm (mạch ≤ 100, không dấu huyết khối tĩnh mạch sâu, không bất động, không ho máu, đợt cấp COPD là chẩn đoán phù hợp hơn – AHA/ACC 2026 Thuyên tắc phổi, Bảng 3): chưa cần D-dimer."
+    },
+    "nt_probnp": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "NT-proBNP hỗ trợ phân biệt suy tim (QĐ 2131/2026 mục 3.3.2); lúc này không có dấu sung huyết."
+    },
+    "abg": {
+     "v": "n",
+     "r": "Phòng khám không làm được.",
+     "n": "SpO₂ 93% (nền 94%), tỉnh: không có lý do làm khí máu hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp bệnh phổi tắc nghẽn mạn tính mức độ nhẹ (Rome), đủ 3 triệu chứng chính Anthonisen, khởi phát sau nhiễm virus và gắng sức trong lạnh; nền tắc nghẽn mức nặng (FEV1 46%); đau cơ vai phải sau chơi bóng; tăng huyết áp",
+     "ok": 1,
+     "n": "Triệu chứng nặng lên trong 14 ngày: ho, đờm, khó thở (QĐ 2131/2026 mục 3.1, 3.3.3). VAS 4, thở 22, mạch 92, SpO₂ 93% (nền 94%): mức nhẹ (mục 3.3.4a; GOLD 2026 Hình 4.2)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt cao, không ran nổ khu trú, không đông đặc, không đau ngực màng phổi. Người cao tuổi viêm phổi có thể không rầm rộ, thậm chí không sốt (QĐ 2147/2026 mục 3.1.1): chưa loại tuyệt đối khi không có X-quang, phải hẹn xem lại."
+    },
+    {
+     "t": "Suy tim mất bù",
+     "n": "Không khó thở kịch phát về đêm, tĩnh mạch cổ không nổi, không ran ẩm đáy, không T3; phù cổ chân rất nhẹ (QĐ 2131/2026 mục 4.1.3b). NSAID có thể giữ nước, theo dõi phù và cân."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Wells 0 điểm, đau vai–sườn tăng theo cử động và ấn đau (AHA/ACC 2026 Bảng 3); triệu chứng giải thích tốt bằng đợt cấp."
+    },
+    {
+     "t": "Cảm lạnh đơn thuần",
+     "n": "Cảm chỉ là yếu tố khởi phát; khó thở tăng, đờm mủ trên nền COPD là đợt cấp."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị ngoại trú, con gái theo dõi; hẹn khám lại sau 3 ngày, gọi điện hỏi mỗi ngày; quay lại ngay khi nặng lên",
+     "v": "c",
+     "n": "Đợt cấp nhẹ điều trị ngoại trú (QĐ 2131/2026 mục 3.4.1); tuổi cao chỉ là tiêu chuẩn nhập viện khi không có người chăm sóc (mục 3.4.2); GOLD 2026 tr. 98. Đánh giá đáp ứng sau 3–5 ngày (Biểu đồ 3.1)."
+    },
+    {
+     "t": "Salbutamol xịt qua buồng đệm: 2–4 nhát (QĐ) hoặc 1–2 nhát (GOLD) mỗi 1 giờ cho 2–3 liều đầu, rồi thưa dần theo đáp ứng",
+     "v": "c",
+     "n": "QĐ 2131/2026 mục 3.4.3a: MDI ± buồng đệm, 2–4 nhát/lần, 1 giờ/lần cho 2–3 liều, sau đó mỗi 2–4 giờ rồi 6–8 giờ; GOLD 2026 tr. 103: 1–2 nhát, tránh liều cao. Khác nhau do GOLD thận trọng tác dụng phụ; mạch 92, 78 tuổi nên bắt đầu 2 nhát."
+    },
+    {
+     "t": "Tiếp tục indacaterol/glycopyrronium đều mỗi sáng, dạy lại kỹ thuật hít và xịt, cho bà làm lại tại chỗ",
+     "v": "c",
+     "n": "Tiếp tục thuốc giãn phế quản tác dụng kéo dài trong đợt cấp (QĐ 2131/2026 mục 3.4.3b; GOLD 2026 tr. 103). Ngưng thuốc duy trì, hít sai là nguyên nhân gây đợt cấp (mục 3.2). Thở ra hết, hít sâu, nín thở 10 giây (mục 2.3.2)."
+    },
+    {
+     "t": "Kháng sinh uống amoxicillin/acid clavulanic 875/125 mg × 2 lần/ngày (hoặc 500/125 mg × 3), 5–7 ngày (QĐ) hoặc 5 ngày (GOLD)",
+     "v": "c",
+     "n": "Đủ 3 triệu chứng chính có đờm mủ (QĐ 2131/2026 mục 3.4.3d; GOLD 2026 tr. 104). Có yếu tố nguy cơ kết cục xấu (FEV1 < 50%, ≥ 65 tuổi; Biểu đồ 3.1, mục 3.3.4d), không nguy cơ Pseudomonas. Thời gian: thường 5–7 ngày (Biểu đồ 3.1) so với ≤ 5 ngày cho ngoại trú (GOLD 2026 tr. 105, dựa phân tích gộp, hạn chế kháng thuốc)."
+    },
+    {
+     "t": "Ngừng diclofenac, giảm đau bằng paracetamol (tổng dưới 3 g/ngày); dặn không mua lại thuốc giảm đau ở quầy",
+     "v": "c",
+     "n": "NSAID không chọn lọc ở người > 75 tuổi hoặc đang uống corticoid: tăng loét, chảy máu tiêu hóa, tăng huyết áp, tổn thương thận (AGS Beers 2023 Bảng 2); người cao tuổi, tăng huyết áp: tránh NSAID, acetaminophen < 3 g/ngày (QĐ 361/2014 Phụ lục NSAID mục 3.3); nếu có suy tim thì NSAID không được khuyến cáo (ESC 2026 Suy tim, class III)."
+    },
+    {
+     "t": "Không truyền dịch: giải thích nguy cơ cụ thể, thay bằng uống nước từng ngụm, ăn nhiều bữa nhỏ, khí dung/xịt thuốc đúng cách",
+     "v": "c",
+     "n": "Bà uống được, không mất nước; không tài liệu đã tải nào chỉ định truyền dịch cho đợt cấp COPD ngoại trú. GOLD 2026 tr. 105 chỉ nêu cân bằng dịch phù hợp; NSAID thúc đẩy giữ nước (AGS Beers 2023 Bảng 3), 78 tuổi dễ quá tải."
+    },
+    {
+     "t": "Viết kế hoạch hành động: dấu hiệu phải đi cấp cứu (khó thở cả khi nghỉ, lơ mơ, ngủ nhiều, lú lẫn, tím, phù chân tăng, tức ngực, ho máu)",
+     "v": "c",
+     "n": "QĐ 2131/2026 Phụ lục 6 (đợt cấp nặng cần khám cấp cứu) và mục 3.4.2."
+    },
+    {
+     "t": "Cấp giấy xác nhận/tóm tắt đúng tình trạng hôm nay để bà tự quyết việc xin hoãn hòa giải; không ghi nặng hơn sự thật",
+     "v": "c",
+     "n": "Người bệnh được cung cấp bản tóm tắt hồ sơ bệnh án khi có yêu cầu bằng văn bản (Luật KBCB 2023 Điều 12 khoản 1, Điều 69); cấm lập giấy tờ khống về kết quả khám (Điều 7 khoản 10). Bà đã nghỉ hưu nên đây không phải giấy nghỉ việc hưởng BHXH."
+    },
+    {
+     "t": "Prednisolon 30–40 mg × 5 ngày buổi sáng, hoặc chưa dùng vì đợt cấp đang ở mức nhẹ",
+     "v": "a",
+     "n": "QĐ 2131/2026 mục 3.4.3c: 30–40 mg × 5 ngày cho ngoại trú; GOLD 2026 tr. 103: 40 mg × 5 ngày, khuyến cáo cho đợt trung bình/nặng, đợt ngắn vẫn tăng nguy cơ viêm phổi. Cả hai cách chấp nhận (khuyến cáo đợt trung bình/nặng: GOLD tr. 92); nếu dùng thì càng phải ngừng NSAID."
+    },
+    {
+     "t": "Thuốc ức chế bơm proton ngắn ngày trong lúc uống corticoid, sau mấy ngày dùng diclofenac",
+     "v": "a",
+     "n": "Beers 2023 Bảng 2 khuyên bảo vệ dạ dày khi buộc dùng NSAID cùng corticoid; dùng PPI khi đã ngừng NSAID: không có khuyến cáo trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm SAMA (fenoterol/ipratropium xịt) nếu salbutamol chưa đủ",
+     "v": "a",
+     "n": "SABA kèm hoặc không kèm SAMA (QĐ 2131/2026 mục 3.4.3a; GOLD 2026 tr. 103)."
+    },
+    {
+     "t": "Kháng sinh khác: levofloxacin/moxifloxacin, hoặc macrolid, cephalosporin uống",
+     "v": "a",
+     "n": "Quinolon có trong nhánh nguy cơ (Biểu đồ 3.1) nhưng thận trọng gân, tim, thần kinh, đường huyết ở người cao tuổi (mục 3.4.3d); GOLD 2026 tr. 104 cho cả macrolid. Với FEV1 < 50%, QĐ xếp macrolid/cephalosporin vào nhánh không nguy cơ."
+    },
+    {
+     "t": "Sau khi ổn định: tư vấn tiêm vắc xin cúm, phế cầu (PCV20/21), RSV",
+     "v": "a",
+     "n": "GOLD 2026 tr. 57–59 (RSV khuyến cáo cho mọi người ≥ 75 tuổi chưa tiêm); QĐ 2131/2026 mục 2.2.3."
+    },
+    {
+     "t": "Truyền chai nước biển, chai đạm theo yêu cầu",
+     "v": "w",
+     "n": "Không chỉ định; tốn kém, nguy cơ quá tải tuần hoàn và làm bà tưởng đã khỏi."
+    },
+    {
+     "t": "Cho nhập viện hoặc chuyển cấp cứu ngay hôm nay",
+     "v": "w",
+     "n": "Đợt nhẹ, có người chăm, không tiêu chuẩn nào ở QĐ 2131/2026 mục 3.4.2."
+    },
+    {
+     "t": "Viết giấy 'nghỉ ốm' ghi bệnh nặng, phải nằm nghỉ dài ngày cho chắc được hoãn",
+     "v": "w",
+     "n": "Giấy khống về kết quả khám bị cấm (Luật KBCB 2023 Điều 7 khoản 10)."
+    },
+    {
+     "t": "Cho tiếp tục diclofenac hoặc tiêm thuốc giảm đau NSAID cùng corticoid",
+     "v": "h",
+     "n": "Nguy cơ loét, chảy máu tiêu hóa, suy thận ở người 78 tuổi (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Kê thuốc ngủ, an thần vì bà ho mất ngủ",
+     "v": "h",
+     "n": "Thuốc an thần, thuốc ngủ có thể gây đợt cấp (QĐ 2131/2026 mục 3.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp bệnh phổi tắc nghẽn mạn tính",
+     "Mức độ nhẹ theo Rome (VAS 4, thở 22, mạch 92, SpO₂ 93%, nền 94%)",
+     "Anthonisen: đủ 3 triệu chứng chính → có chỉ định kháng sinh",
+     "Yếu tố khởi phát: nhiễm virus hô hấp trên, gắng sức trong lạnh; kèm dùng thuốc duy trì không đều, hít sai",
+     "Nền: GOLD 3 (FEV1 46%), nhóm E (1 đợt cấp phải dùng kháng sinh + corticoid năm trước)",
+     "Đồng mắc: tăng huyết áp; đau cơ vai phải; đang tự dùng diclofenac",
+     "Chưa thấy viêm phổi, suy tim, thuyên tắc phổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh theo thứ tự: diễn biến (ho – đờm – khó thở so ngày thường) → khởi phát → dấu báo động (đau ngực, ho máu, khó thở khi nằm, chân) → tiền sử, hô hấp ký, đợt cấp cũ → thuốc (kể cả thuốc tự mua, cách hít) → người chăm → điều bà lo.",
+     "Đủ 3 triệu chứng chính là mức 'nặng' của Anthonisen (nguy cơ nhiễm khuẩn) nhưng Rome chỉ 'nhẹ': hai thang trả lời hai câu hỏi khác nhau – có kháng sinh không và điều trị ở đâu (QĐ 2131/2026 mục 3.3.4a–b).",
+     "Không có xét nghiệm, chẩn đoán đợt cấp vẫn dựa lâm sàng; loại trừ bằng dấu hiệu (QĐ 2131/2026 mục 3.3.3). Viêm phổi ở người già có thể im lặng (QĐ 2147/2026 mục 3.1.1) nên lịch hẹn lại chính là 'xét nghiệm' của phòng khám.",
+     "Phù cổ chân mới để ý: nghĩ tới NSAID, amlodipin (phù chi dưới tùy liều – AHA/ACC 2025 Tăng huyết áp, Bảng 13), suy tim; hiện không có dấu sung huyết khác.",
+     "Đau vai–sườn: tái hiện khi ấn, tăng khi cử động, không theo nhịp thở – đau cơ, không phải đau màng phổi."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: nhẹ, con gái ở cùng, đi lại được → ngoại trú có hẹn (QĐ 2131/2026 mục 3.4.1–3.4.2; GOLD 2026 tr. 98).",
+     "Bốn việc hôm nay: giãn phế quản đúng dụng cụ, giữ thuốc duy trì, kháng sinh vì đờm mủ, bỏ diclofenac. Corticoid dùng hay chưa dùng đều chấp nhận ở đợt nhẹ.",
+     "Truyền dịch: nói thẳng 'bà uống được thì nước vào bằng đường uống an toàn hơn; 78 tuổi, đang uống thuốc giảm đau giữ nước, truyền vào dễ ứ ở phổi và chân. Thứ làm bà dễ thở là thuốc hít đúng cách'. Đưa ngay cách thay thế để bà không tìm quầy truyền.",
+     "Giấy: hỏi ra lý do thật, viết đúng điều mình khám thấy; bà tự nộp. Không hứa phường sẽ hoãn.",
+     "Ngừng ở đây một nhịp: điều gì sẽ buộc đổi quyết định? Thở ≥ 24, mạch ≥ 95, SpO₂ < 92%, lơ mơ, không đỡ sau điều trị."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Salbutamol bình xịt định liều + buồng đệm",
+      "ham_luong": "100 µg/nhát",
+      "lieu": "2 nhát/lần (QĐ 2131/2026: 2–4 nhát; GOLD 2026: 1–2 nhát)",
+      "duong": "Xịt hít qua buồng đệm",
+      "thoi_diem": "Mỗi 1 giờ cho 2–3 liều đầu khi khó thở, sau đó mỗi 2–4 giờ, rồi mỗi 6–8 giờ",
+      "so_ngay": "Trong đợt cấp, sau đó chỉ khi cần",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.3a; GOLD 2026 tr. 103. Run tay, tim đập nhanh thì giãn cữ."
+     },
+     {
+      "thuoc": "Indacaterol/glycopyrronium (thuốc đang dùng)",
+      "ham_luong": "nang 110/50 µg",
+      "lieu": "1 nang/ngày",
+      "duong": "Hít qua dụng cụ",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng đều, lâu dài",
+      "ghi_chu": "QĐ 2131/2026 Phụ lục 1 và mục 3.4.3b. Không nuốt nang; thở ra hết, hít sâu, nín thở 10 giây (mục 2.3.2)."
+     },
+     {
+      "thuoc": "Amoxicillin/acid clavulanic",
+      "ham_luong": "875/125 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng, tối",
+      "so_ngay": "5 ngày (GOLD 2026) hoặc 5–7 ngày (QĐ 2131/2026); khám lại ngày thứ 3",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.3d, Biểu đồ 3.1; liều chuẩn khi ClCr > 30 mL/phút (Phụ lục 10) – không đo được creatinin, nếu biết ClCr ≤ 30 phải giảm liều."
+     },
+     {
+      "thuoc": "Prednisolon",
+      "ham_luong": "5 mg",
+      "lieu": "30 mg/ngày (6 viên), uống 1 lần",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "5 ngày, không kéo dài",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.3c (30–40 mg); GOLD 2026 tr. 103 (40 mg). Đợt nhẹ: chưa dùng cũng chấp nhận."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần khi đau, tổng dưới 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau vai, gối",
+      "so_ngay": "Vài ngày, khi cần",
+      "ghi_chu": "QĐ 361/2014 Phụ lục NSAID mục 3.3. Thay diclofenac."
+     }
+    ],
+    "dan_do": [
+     "Hít thuốc sáng mỗi ngày kể cả khi thấy khỏe; xịt salbutamol qua buồng đệm, từng nhát một.",
+     "Uống đủ kháng sinh, không tự ngừng khi đỡ.",
+     "Vứt vỉ diclofenac; đau thì uống paracetamol, tổng không quá 3 g/ngày (QĐ 361/2014).",
+     "Đi cấp cứu ngay, không chờ ngày hẹn: khó thở cả khi ngồi nghỉ, không nằm được, ngủ li bì hoặc nói lẫn, môi tím, tức ngực, ho ra máu, phù tăng (QĐ 2131/2026 Phụ lục 6); đi ngoài phân đen.",
+     "Khám lại sáng thứ Năm, mang theo mọi thuốc và dụng cụ hít; chị Thắm nhận điện thoại mỗi tối.",
+     "Giữ ấm cổ ngực (QĐ 2131/2026 mục 2.2.5); tạm nghỉ bóng đến khi bác sĩ xem lại."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – 3 ngày sau",
+   "tiep_don": "Sáng thứ Năm, bà Hảo tái khám theo hẹn, con gái dìu vào, ngồi chống tay, thở gấp. Sinh hiệu: nhiệt độ 37,6 °C, mạch 108 l/p, HA 142/84 mmHg, nhịp thở 28 l/p, SpO₂ 87% khí trời.",
+   "ket_luan": "cap_cuu",
+   "neu_sai": {
+    "ve_hen": "Bà về nhà trong tình trạng SpO₂ 87%, ngủ gà: CO₂ tiếp tục ứ, đêm đó có thể hôn mê, ngừng thở trước khi kịp quay lại. Đây là tiêu chuẩn nhập viện rõ (không đáp ứng, giảm oxy, ngủ gà – QĐ 2131/2026 mục 3.4.2), đổi thuốc uống không đủ.",
+    "theo_doi": "Nằm lại phòng khám truyền dịch, khí dung 'cho đỡ rồi tính' làm mất vài giờ quý: phòng khám không có khí máu và máy thở; bà li bì hẳn thì không còn dùng được thở máy không xâm nhập (QĐ 2131/2026 mục 3.4.4f), phải đặt nội khí quản.",
+    "chuyen_tuyen": "Viết giấy chuyển tuyến thường để gia đình tự thu xếp đi là không đủ: bà đang suy hô hấp cấp, cần chuyển cấp cứu có oxy và nhân viên đi kèm ngay (QĐ 2131/2026 Bảng 3.3). Đi xe máy 18 km không oxy có thể ngừng thở dọc đường."
+   },
+   "loi_mo": "Bác sĩ... cho tôi... chai đạm... Mai... tôi còn... ra phường.",
+   "sinh_hieu": {
+    "mach": 108,
+    "ha": "142/84",
+    "nhiet": "37,6",
+    "nhip_tho": 28,
+    "spo2": 87,
+    "canh_bao": [
+     "SpO₂ 87% khí trời",
+     "Nhịp thở 28 l/p, co kéo cơ hô hấp phụ",
+     "Ngủ gà"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Chị Thắm: 'Đúng hẹn cháu đưa mẹ sang, mà từ hôm qua mẹ không đỡ, còn mệt hơn.' Bà: 'Tôi... chỉ cần... chai đạm... với tờ giấy.'",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ sau 3 ngày, nói đứt quãng"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Chị Thắm xin: 'Bác sĩ truyền cho mẹ cháu chai nước biển, nằm đây một buổi cho lại sức rồi về, mai mẹ cháu còn ra phường.'",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Chiều hôm qua khó thở tăng, bà tự chấm 7/10; đêm phải ngồi ôm gối, không nằm được, không ngủ. Sáng nay đau đầu, ngồi thì gật, gọi mới mở mắt, có lúc hỏi nhầm hôm nay là ngày hòa giải. Đờm vẫn vàng đặc, nhiều hơn, chiều qua hâm hấp nóng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi so với thứ Hai, đêm qua ngủ thế nào, sáng nay tỉnh táo không; chị Thắm trả lời.",
+     "k": 1,
+     "y": "Nặng lên, đau đầu, ngủ gà, lẫn: nghi ứ CO₂"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Chị Thắm đếm: kháng sinh đủ 6 viên từ tối thứ Hai đến sáng nay, prednisolon 30 mg đủ 4 sáng, hít nang mỗi sáng có con đứng xem, xịt qua buồng đệm, đêm qua xịt liên tục mà đỡ rất ít. Diclofenac chị cất, bà không uống viên nào nữa.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có uống đủ thuốc không, xịt thế nào, có uống lại thuốc giảm đau không.",
+     "k": 1,
+     "y": "Tuân thủ tốt, đã bỏ NSAID: thất bại điều trị thật"
+    },
+    {
+     "id": "tri_hoan",
+     "noi_dung": "Hôm qua chị Thắm gọi hỏi, bà bảo 'đỡ rồi' vì muốn thứ Sáu vẫn đi phường. Đêm qua con định đưa đi, bà gạt: 'Sáng đằng nào cũng hẹn'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi hỏi vì sao đêm qua không đi ngay, hoặc khi nói chuyện riêng với chị Thắm.",
+     "k": 0,
+     "y": "Giấu triệu chứng vì buổi hòa giải"
+    },
+    {
+     "id": "loai_tru",
+     "noi_dung": "Không đau ngực, không ho ra máu. Hai chân hết căng từ hôm kia. Không đau bắp chân. Ba hôm nay phần lớn ngồi, nằm trên giường, ít đi lại.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau ngực, ho máu, chân, mấy hôm nay đi lại thế nào.",
+     "k": 1,
+     "y": "Không dấu huyết khối rõ; mới ít vận động"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Uống ít hơn từ chiều qua vì mệt, vẫn đi tiểu 3–4 lần/ngày, phân bình thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ăn uống, tiểu, phân.",
+     "k": 0,
+     "y": "Chưa mất nước nặng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Mệt nhiều, ngủ gà, gọi thì mở mắt, trả lời đúng nhưng chậm, có lúc lẫn ngày. Nói từng cụm 3–4 từ. Vã mồ hôi trán, môi hơi tím. Ngồi chống tay lên đùi, không chịu nằm.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 28 l/p, thở ra kéo dài, co kéo cơ ức đòn chũm và liên sườn. Gõ vang đều hai bên. Rì rào phế nang giảm nhiều cả hai phổi, ran rít, ran ngáy thưa hơn lần trước (luồng khí giảm). Không ran nổ khu trú, không đông đặc, không lệch khí quản.",
+     "k": 1,
+     "hien": "Nhịp thở 28 l/p, co kéo cơ hô hấp phụ. Gõ vang đều hai bên, khí quản không lệch.",
+     "media": [
+      {
+       "vi_tri": "Vùng giữa phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít, rì rào phế nang giảm."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều nhanh 108 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều nhanh, tần số 108 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh đều, không âm thổi, không T3."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ phồng nhẹ thì thở ra, xẹp khi hít vào; không nổi thường xuyên.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù. Bắp chân hai bên mềm, không đau, chu vi bằng nhau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Ngủ gà, đánh thức được; run vẫy khi duỗi hai bàn tay; không yếu liệt, không méo miệng, đồng tử đều.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau thượng vị.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang nhanh 108 l/p, P cao nhọn ở D2, D3, aVF, trục lệch phải nhẹ; không rung nhĩ, không S1Q3T3, không biến đổi ST chênh.",
+     "n": "Loại rối loạn nhịp, thiếu máu cơ tim trước khi chuyển (GOLD 2026 Hình 4.3; QĐ 2131/2026 mục 3.3.2); P phế phù hợp bệnh phổi. Không loại được thuyên tắc phổi. Không để việc ghi điện tim làm chậm xe."
+    },
+    "pef": {
+     "v": "n",
+     "r": "Bà thổi không hết hơi, không đo được giá trị tin cậy.",
+     "n": "Đo lưu lượng đỉnh không nằm trong tiêu chí phân độ đợt cấp (QĐ 2131/2026 mục 3.3.4a) và làm bà thêm mệt."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Phòng khám không có que thử đường huyết.",
+     "n": "Người cao tuổi dùng corticoid nên theo dõi đường máu khi làm được; ở đây theo dõi triệu chứng khát, tiểu nhiều."
+    },
+    "que_nt": {
+     "v": "n",
+     "r": "Phòng khám không có que thử nước tiểu.",
+     "n": "Không liên quan quyết định."
+    },
+    "test_nhanh_virus": {
+     "v": "n",
+     "r": "Phòng khám không có que thử.",
+     "n": "Không liên quan bệnh cảnh."
+    },
+    "abg": {
+     "v": "e",
+     "r": "Phòng khám không làm được.",
+     "n": "Ngủ gà, đau đầu, run vẫy: nghi tăng CO₂; phải có khí máu để quyết định thông khí không xâm nhập (QĐ 2131/2026 mục 3.4.4f) – lý do chuyển."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Phòng khám không có X-quang.",
+     "n": "Không đỡ sau 3 ngày phải tìm viêm phổi, tràn khí, suy tim (QĐ 2131/2026 mục 3.3.2, Biểu đồ 3.1) – chụp ở tuyến trên."
+    },
+    "ddimer": {
+     "v": "u",
+     "r": "Phòng khám không làm được.",
+     "n": "Mạch > 100 (1,5) và ít vận động ≥ 3 ngày (1,5): Wells 3 điểm (AHA/ACC 2026 Bảng 3) – không còn loại được thuyên tắc phổi bằng khám; D-dimer theo tuổi (tuổi × 10, ESC 2019 mục 4.4.1) làm ở viện."
+    },
+    "nt_probnp": {
+     "v": "u",
+     "r": "Phòng khám không làm được.",
+     "n": "Khó thở khi nằm mới xuất hiện ở người 78 tuổi: cần loại suy tim (QĐ 2131/2026 mục 4.1.3) ở tuyến trên."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Phòng khám không làm được.",
+     "n": "Làm ở viện cùng cấy đờm (QĐ 2131/2026 Biểu đồ 3.1)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "CRP ≥ 10 mg/L là một tiêu chí Rome (mục 3.3.4a); không đổi quyết định chuyển."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Phòng khám không làm được.",
+     "n": "Đổi kháng sinh theo nhuộm Gram, cấy đờm khi không đáp ứng (QĐ 2131/2026 Biểu đồ 3.1) – làm ở viện."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp bệnh phổi tắc nghẽn mạn tính không đáp ứng điều trị ban đầu, tiến triển nặng: suy hô hấp cấp, nghi tăng CO₂",
+     "ok": 1,
+     "n": "Rome: VAS 7, thở 28, mạch 108, SpO₂ 87% (giảm > 3%) – đạt 4 tiêu chí, ít nhất mức trung bình; mức nặng cần khí máu (QĐ 2131/2026 mục 3.3.4a). Ngủ gà mới xuất hiện, co kéo cơ phụ: suy hô hấp đe dọa tính mạng (Bảng 3.3)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không ran nổ khu trú nhưng người cao tuổi viêm phổi có thể âm thầm (QĐ 2147/2026 mục 3.1.1); đang đợt cấp không đáp ứng phải tìm (QĐ 2131/2026 Biểu đồ 3.1). Cần X-quang."
+    },
+    {
+     "t": "Suy tim mất bù",
+     "n": "Không nằm được, nhưng phù đã hết, không T3, không ran ẩm; chưa loại được khi không có NT-proBNP, siêu âm (mục 4.1.3)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Mạch 108, ít vận động 3 ngày, người già, COPD đang đợt cấp: Wells 3 điểm, cần D-dimer/CT ở viện (AHA/ACC 2026 Bảng 3; GOLD 2026 Hình 4.3)."
+    },
+    {
+     "t": "Tràn khí màng phổi",
+     "n": "Gõ vang đều, khí quản không lệch, không đau ngực đột ngột; X-quang ở viện loại trừ chắc (QĐ 2131/2026 mục 3.3.2)."
+    },
+    {
+     "t": "Lo âu trước buổi hòa giải",
+     "n": "Không giải thích được SpO₂ 87%, ngủ gà, run vẫy; chỉ nghĩ tới sau khi loại nguyên nhân thực thể."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển cấp cứu ngay lên bệnh viện có khoa Hô hấp/Hồi sức làm được khí máu, X-quang, thông khí không xâm nhập; xe cấp cứu có oxy, nhân viên y tế đi kèm",
+     "v": "c",
+     "n": "Không đáp ứng điều trị ban đầu, giảm bão hòa oxy, ngủ gà (QĐ 2131/2026 mục 3.4.2); Bảng 3.3: rối loạn tri giác mới → điều trị tại ICU; GOLD 2026 Hình 4.4."
+    },
+    {
+     "t": "Thở oxy có kiểm soát qua gọng mũi, khởi đầu 1–2 L/phút rồi chỉnh để SpO₂ 88–92%",
+     "v": "c",
+     "n": "QĐ 2131/2026 mục 3.4.4f (đích 88–92%). Mức khởi đầu ≤ 2 L/phút QĐ nêu cho oxy dài hạn (mục 2.5.3), áp dụng thận trọng tương tự vì nghi ứ CO₂."
+    },
+    {
+     "t": "Khí dung salbutamol/ipratropium 2,5/0,5 mg chạy bằng máy nén khí (không bằng oxy), trước và trong khi chờ xe",
+     "v": "c",
+     "n": "QĐ 2131/2026 mục 3.4.4a (khí nén, tránh tăng CO₂; 3–4 lần/ngày và khi cần); GOLD 2026 tr. 103."
+    },
+    {
+     "t": "Giữ corticoid toàn thân: hôm nay đã uống prednisolon thì không cho thêm; nếu chưa uống hoặc không nuốt an toàn thì methylprednisolon 40 mg tiêm tĩnh mạch",
+     "v": "c",
+     "n": "Methylprednisolon 40–80 mg/ngày, thường 5 ngày (QĐ 2131/2026 mục 3.4.4c); GOLD 2026 tr. 103: 40 mg × 5 ngày, uống tương đương tiêm."
+    },
+    {
+     "t": "Theo dõi liên tục SpO₂, mạch, nhịp thở, tri giác; gọi báo trước bệnh viện; giấy chuyển ghi giờ và liều mọi thuốc, FEV1 nền, diclofenac đã dùng",
+     "v": "c",
+     "n": "Ngủ gà, rối loạn ý thức là chống chỉ định thở máy không xâm nhập và là dấu cần cân nhắc thông khí xâm nhập (QĐ 2131/2026 mục 3.4.4f): tri giác xấu đi phải báo bên nhận để sẵn sàng đặt ống."
+    },
+    {
+     "t": "Nói rõ với bà và chị Thắm: hôm nay truyền chai không chữa được việc phổi không thải được khí; phải đi ngay, giấy để báo phường sẽ lo",
+     "v": "c",
+     "n": "Truyền dịch không có chỉ định; trì hoãn làm lỡ cơ hội thông khí không xâm nhập sớm (QĐ 2131/2026 mục 2.6a)."
+    },
+    {
+     "t": "Giao chị Thắm giấy xác nhận bà đang được chuyển viện cấp cứu để nộp phường",
+     "v": "a",
+     "n": "Ghi đúng sự thật, theo yêu cầu người bệnh (Luật KBCB 2023 Điều 7 khoản 10, Điều 12)."
+    },
+    {
+     "t": "Tiêm liều ceftriaxon 1–2 g trước khi chuyển nếu đường đi chậm; bằng không để viện lấy đờm rồi đổi kháng sinh",
+     "v": "a",
+     "n": "Không đáp ứng: nhuộm Gram, cấy đờm và xem lại (QĐ 2131/2026 Biểu đồ 3.1); liều ceftriaxon nội trú (mục 3.4.4d). Không để việc tiêm làm chậm xe."
+    },
+    {
+     "t": "Đổi sang kháng sinh uống khác, tăng prednisolon, cho về hẹn 2 ngày",
+     "v": "w",
+     "n": "Đã đủ tiêu chuẩn nhập viện (QĐ 2131/2026 mục 3.4.2)."
+    },
+    {
+     "t": "Để gia đình tự chở bà bằng xe máy lên viện, không oxy",
+     "v": "w",
+     "n": "Bà ngủ gà, SpO₂ 87%: có thể ngừng thở giữa đường; cần xe có oxy và người theo dõi."
+    },
+    {
+     "t": "Cho thở oxy lưu lượng cao qua mặt nạ để SpO₂ lên 98–100%",
+     "v": "h",
+     "n": "Làm nặng tăng CO₂, toan máu (QĐ 2131/2026 mục 3.4.4f: đích 88–92%)."
+    },
+    {
+     "t": "Cho thuốc an thần/ngủ vì bà bứt rứt, mất ngủ",
+     "v": "h",
+     "n": "Thuốc an thần gây đợt cấp (QĐ 2131/2026 mục 3.2), ức chế hô hấp khi đang ngủ gà."
+    },
+    {
+     "t": "Truyền chai nước biển, chai đạm rồi nằm theo dõi ở phòng khám",
+     "v": "h",
+     "n": "Trì hoãn chuyển viện ở người suy hô hấp, nguy cơ quá tải dịch; không chỉ định."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp bệnh phổi tắc nghẽn mạn tính không đáp ứng điều trị ban đầu",
+     "Suy hô hấp cấp, nghi tăng CO₂ (ngủ gà, đau đầu, run vẫy) – cần khí máu",
+     "Nền GOLD 3, nhóm E, 78 tuổi",
+     "Chưa loại được viêm phổi, suy tim, thuyên tắc phổi; tràn khí ít khả năng",
+     "Đã tuân thủ điều trị và ngừng NSAID"
+    ],
+    "phan_tich_chan_doan": [
+     "Chạy đúng quy trình thất bại điều trị: có uống đủ không → hít đúng không → còn yếu tố làm nặng không (NSAID, thuốc ngủ) → chẩn đoán có sai hay có thêm bệnh (viêm phổi, suy tim, thuyên tắc phổi, tràn khí) → kháng thuốc (QĐ 2131/2026 Biểu đồ 3.1).",
+     "Trả lời: tuân thủ tốt, đã bỏ diclofenac, tức là bệnh tiến triển hoặc còn nguyên nhân mà phòng khám không nhìn thấy được.",
+     "Ran rít thưa đi mà bà mệt hơn không phải là đỡ: luồng khí giảm. Đọc cùng nhịp thở, SpO₂, tri giác.",
+     "So hai lượt: VAS 4→7, thở 22→28, mạch 92→108, SpO₂ 93→87%, tỉnh→ngủ gà."
+    ],
+    "phan_tich_xu_tri": [
+     "Quyết định chuyển không chờ xét nghiệm: ngủ gà và giảm oxy là đủ (QĐ 2131/2026 mục 3.4.2, Bảng 3.3).",
+     "Oxy là thuốc: đích 88–92%, không 'càng cao càng tốt' (mục 3.4.4f).",
+     "Truyền dịch lúc này nguy hiểm nhất ở chỗ làm mất thời gian. Câu nói: 'Chai nước không làm phổi bà thở ra được khí độc; ở viện có máy giúp bà thở, phải đi bây giờ'.",
+     "Chuyện giấy: giải quyết bằng một tờ xác nhận đang chuyển viện, để bà yên tâm đi.",
+     "Quyết định thứ Hai đúng với dữ kiện lúc đó (nhẹ, có người chăm, đã hẹn và dặn dấu cấp cứu). Diễn tiến xấu không tự chứng minh quyết định sai; điều nên rút là hỏi thẳng con gái chứ không chỉ hỏi bà qua điện thoại khi người bệnh có lý do để nói 'đỡ'."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "bình oxy",
+      "lieu": "1–2 L/phút, chỉnh theo SpO₂ đích 88–92%",
+      "duong": "Gọng mũi",
+      "thoi_diem": "Ngay, duy trì trên đường chuyển",
+      "so_ngay": "Đến khi viện tiếp nhận",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.4f, 2.5.3."
+     },
+     {
+      "thuoc": "Salbutamol/ipratropium khí dung",
+      "ham_luong": "2,5 mg/0,5 mg trong 2,5 mL",
+      "lieu": "1 ống",
+      "duong": "Khí dung bằng máy nén khí",
+      "thoi_diem": "Ngay; lặp khi cần trong lúc chờ",
+      "so_ngay": "Liều trước chuyển",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.4a."
+     },
+     {
+      "thuoc": "Methylprednisolon (chỉ khi chưa uống prednisolon sáng nay hoặc không nuốt được)",
+      "ham_luong": "40 mg",
+      "lieu": "40 mg một liều",
+      "duong": "Tiêm tĩnh mạch",
+      "thoi_diem": "Trước chuyển",
+      "so_ngay": "Tính chung đợt corticoid 5 ngày",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.4c. Ghi rõ vào giấy chuyển."
+     }
+    ],
+    "dan_do": [
+     "Đi ngay bằng xe cấp cứu; chị Thắm đi cùng, mang túi thuốc, bình hít, tờ đo chức năng hô hấp.",
+     "Trên đường: ngồi đầu cao, không ăn, không tự tăng oxy.",
+     "Gọi điện cho phòng khám khi bà ra viện; hẹn đánh giá sớm trong vòng 4 tuần, muộn nhất 12 tuần (QĐ 2131/2026 mục 3.4.4g)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà được chuyển bằng xe cấp cứu có oxy. Bệnh viện khu vực: khí máu pH 7,29, PaCO₂ 64 mmHg, PaO₂ 49 mmHg; X-quang phổi ứ khí, không đông đặc, không tràn khí; NT-proBNP 240 pg/mL, siêu âm tim chức năng thất trái bình thường; D-dimer 610 µg/L, dưới ngưỡng theo tuổi 780 (ESC 2019 mục 4.4.1). Sau thở oxy có kiểm soát và khí dung, bà tỉnh táo trở lại, được thở máy không xâm nhập 4 ngày; cấy đờm ra Haemophilus influenzae kháng amoxicillin/acid clavulanic, đổi ceftriaxon. Ra viện ngày thứ 14, đi lại phải vịn, SpO₂ nghỉ 89–90%, còn thở oxy ngắt quãng, hẹn đánh giá chỉ định oxy dài hạn khi ổn định (QĐ 2131/2026 mục 2.5.2). Hai tháng sau bà vẫn chưa về mức cũ, bỏ bóng chuyền; buổi hòa giải được hoãn sang tháng sau. Đến 8 tuần có tới 20% người bệnh chưa hồi phục về mức trước đợt cấp (GOLD 2026 tr. 100). Mọi quyết định ở phòng khám đúng với dữ kiện lúc đó; bệnh vẫn xấu đi vì vi khuẩn kháng thuốc trên nền phổi dự trữ thấp ở tuổi 78.",
+ "nhieu": [
+  "Đòi truyền dịch ở cả hai lượt, con gái ủng hộ: cần nói nguy cơ cụ thể và đưa việc thay thế.",
+  "Đau vai, mạn sườn phải sau đập bóng: dễ bị nghĩ viêm màng phổi, thuyên tắc phổi – ấn và cử động tái hiện đau.",
+  "Phù cổ chân rất nhẹ sau vài ngày diclofenac, đang dùng amlodipin: dễ neo vào suy tim.",
+  "Buổi hòa giải khiến bà giảm nhẹ triệu chứng qua điện thoại."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi (≥ 75): ≥ 65 tuổi đã là yếu tố nguy cơ kết cục xấu (QĐ 2131/2026 mục 3.3.4d); viêm phổi có thể âm thầm; thuốc phải soi theo tuổi (NSAID).",
+  "Không có xét nghiệm: phân độ bằng VAS, nhịp thở, mạch, SpO₂, tri giác (GOLD 2026 tr. 95); lịch hẹn sát thay cho xét nghiệm; giới hạn của cơ sở quyết định ngưỡng chuyển.",
+  "NSAID tự mua: phải hỏi riêng 'thuốc giảm đau ở quầy'; bỏ NSAID trước khi nghĩ tới corticoid.",
+  "Sau chơi thể thao: gắng sức trong lạnh, cùng đội đang ho – khởi phát điển hình, đau cơ kèm theo gây nhiễu.",
+  "Đòi truyền dịch: từ chối kèm lý do của riêng bà và phương án thay thế.",
+  "Xin giấy nghỉ ốm: tìm việc sau tờ giấy; viết đúng sự thật.",
+  "Không đỡ: chạy quy trình thất bại điều trị, không chỉ đổi thuốc.",
+  "Xử trí đúng mà diễn tiến xấu: chấm quyết định bằng thông tin lúc quyết định, không bằng kết cục."
+ ],
+ "diem_nho": [
+  "Đợt cấp: nặng lên trong 14 ngày, khó thở và/hoặc ho đờm (QĐ 2131/2026 mục 3.1).",
+  "Rome nhẹ: VAS < 5, thở < 24, mạch < 95, SpO₂ > 92% theo QĐ 2131/2026 mục 3.3.4a hoặc ≥ 92% theo GOLD 2026 Hình 4.2, và/hoặc thay đổi ≤ 3% so giá trị đã biết, CRP < 10 mg/L.",
+  "Kháng sinh: cả 3 triệu chứng chính, hoặc đờm mủ kèm 1 triệu chứng còn lại (QĐ 2131/2026 mục 3.4.3d).",
+  "Ngoại trú: SABA ± SAMA, giữ thuốc tác dụng kéo dài, prednisolon 30–40 mg × 5 ngày (QĐ 2131/2026 mục 3.4.3).",
+  "Nhập viện: nặng lên nhiều, lơ mơ, giảm oxy, không đáp ứng, bệnh đồng mắc nặng, già không người chăm (QĐ 2131/2026 mục 3.4.2).",
+  "Oxy trong đợt cấp: SpO₂ đích 88–92%; khí dung bằng khí nén (QĐ 2131/2026 mục 3.4.4a, f).",
+  "Người > 75 tuổi hoặc đang dùng corticoid: nguy cơ loét, chảy máu tiêu hóa do NSAID tăng – tránh dùng (AGS Beers 2023 Bảng 2; QĐ 361/2014 Phụ lục NSAID mục 3.3)."
+ ],
+ "nguon": [
+  "QĐ 2131/QĐ-BYT 14/07/2026 – Hướng dẫn chẩn đoán và điều trị BPTNMT: mục 1.4, 2.2, 2.3.2, 2.5, 2.6, 3.1–3.4, 4.1.3, Phụ lục 1, 6, 10",
+  "GOLD 2026 Report: chương 3 (vắc xin, tr. 57–59), chương 4 (tr. 92–105), Hình 4.2–4.4",
+  "QĐ 2147/QĐ-BYT 2026 – Viêm phổi cộng đồng người lớn, mục 3.1.1",
+  "AGS Beers Criteria 2023, Bảng 2",
+  "QĐ 361/QĐ-BYT 2014 – Bệnh cơ xương khớp, Phụ lục NSAID mục 3.3",
+  "ESC 2026 Suy tim (NSAID, class III)",
+  "AHA/ACC 2026 Thuyên tắc phổi cấp, Bảng 3",
+  "ESC 2019 Thuyên tắc phổi cấp, mục 4.4.1",
+  "Luật Khám bệnh, chữa bệnh 2023 (Điều 7, 12, 69)"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-24 – soạn theo CLAUDE.md mục 3. Lượt 1 ve_hen (Rome nhẹ, Anthonisen đủ 3, có con gái); lượt 2 cap_cuu (chuyển cấp cứu: ngủ gà, SpO₂ 87%). Khóa cls: xn, sieu_am (kéo theo X-quang, CT, nội soi); điện tim, lưu lượng đỉnh còn dùng; que thử khai 'không có'.",
+  "Tài liệu đã đọc: TL-0120 (mục 1.4, 2.2, 2.3.2, 2.4–2.5, chương 3, 4.1.3, Phụ lục 1, 4, 6, 10); TL-0138 (tr. 57–59, 92–105, Hình 4.3, 4.4); TL-0121 mục 3.1.1; TL-0022 Bảng 2; TL-0286 Phụ lục NSAID; TL-0294 (NSAID); TL-0045 Bảng 3; TL-0089 mục 4.4.1; TL-0007 Điều 7, 12, 69.",
+  "Mâu thuẫn đã có trong sổ, ghi cả hai: liều salbutamol MDI (HH-1192), corticoid đợt nhẹ (HH-1192, chấm a), số ngày kháng sinh ngoại trú (HH-1216).",
+  "Thiếu tài liệu: truyền dịch trong đợt cấp COPD (không có chỉ định), PPI khi chỉ dùng corticoid, thời gian dùng buồng đệm/salbutamol sau đợt cấp. Kết cục (khí máu, cấy đờm…) là chi tiết giả định."
+ ]
+}

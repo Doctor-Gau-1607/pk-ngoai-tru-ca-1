@@ -1,0 +1,742 @@
+{
+ "ma_ca": "MT-0588",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Gút (cơn cấp và quản lý)",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Gút (cơn cấp và quản lý)",
+  "chan_doan_phai_loai_tru": [
+   "Viêm khớp nhiễm khuẩn",
+   "Viêm khớp dạng thấp"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Sau dùng NSAID",
+  "thuoc_dang_dung": "Thuốc bắc không rõ",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Trịnh Công Định",
+  "tuoi": 68,
+  "gioi": "Nam",
+  "nghe": "Hưu trí (nguyên nhân viên bưu điện), ở nhà uốn hoa giấy bán dịp Tết, đón cháu",
+  "can_nang": 64,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông tự xưng 'tôi' hoặc 'bác', gọi bác sĩ là 'bác sĩ'. Vợ là bà Hồng, gọi chồng là 'ông ấy'.",
+  "tinh_cach": "Vui tính, nói dài, nhớ nhiều chuyện nhưng lẫn thứ tự; tự hào về giàn hoa giấy. Tin lời hàng xóm và người quen hơn tờ giấy khám. Sợ nằm viện vì đang vào vụ Tết.",
+  "kieu_nhieu": "Kể lể lộn xộn: trộn chuyện cháu bị tay chân miệng, gai hoa giấy đâm, đau răng, thầy lang vào một câu, nhảy mốc thời gian ('hôm cháu nghỉ học', 'trước đám giỗ'). Chỉ trả lời rõ khi bác sĩ hỏi từng mốc, từng khớp, từng loại thuốc; bà Hồng sửa giúp khi được hỏi.",
+  "nguoi_nha": "Vợ",
+  "ten_nguoi_nha": "Bà Hồng",
+  "ngoai_hinh": {
+   "da": "#d29c78",
+   "toc": "#9b9691",
+   "kieuToc": "hoi",
+   "ao": "#5b6f4f",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d9a682",
+    "toc": "#4a3d38",
+    "kieuToc": "bui",
+    "ao": "#8a5a6b",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Sưng đau cổ tay, bàn tay phải và gối trái, sốt nhẹ 3 ngày",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 – Đau sưng nhiều khớp sau đợt đau răng",
+   "tiep_don": "Nam 68 tuổi, hưu trí, vợ đưa đến vì sưng đau cổ tay, bàn tay phải và đầu gối trái, người hâm hấp mấy ngày nay. Sinh hiệu lúc tiếp đón: HA 148/88 mmHg, mạch 92 l/p, nhiệt 37,9 °C, SpO₂ 97%. Điều dưỡng Linh ghi: đi chậm, không chống được tay phải khi ngồi xuống.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Định nằm viện cho chắc và nhiều khả năng được truyền kháng sinh theo ý ông, trong khi dịch khớp có tinh thể urat, Gram âm, sinh hiệu ổn (QĐ 361/2014, Viêm khớp nhiễm khuẩn mục 3.3). Ông bỏ vụ hoa Tết nhiều ngày, tốn viện phí, và nếu bệnh phòng không biết viên thuốc bắc để thay corticoid, ông có thể vào cơn suy thượng thận sau vài ngày không uống (ESE/ES 2024 R 2.10, R 3.2).",
+    "chuyen_tuyen": "Bà Hồng phải thuê xe đưa ông lên tuyến trên và ngồi chờ khám lại từ đầu, trong khi cơ sở đã chọc được dịch khớp, chụp X-quang và cấy. Gút ở người eGFR 55, chẩn đoán đã rõ, không thuộc nhóm NICE NG219 2022 mục 1.6.1 khuyên chuyển. Thuốc cắt cơn và việc thay corticoid bị trễ một, hai ngày, ông lại ra quầy thuốc tiêm tiếp.",
+    "cap_cuu": "Ông bị đẩy vào cấp cứu dù HA 148/88, không nôn, không tụt huyết áp tư thế, chưa có dấu hiệu cơn suy thượng thận (ESE/ES 2024 R 3.2). Ông phải chờ hàng giờ, có thể bị tiêm thêm thuốc không cần thiết; cả nhà hoảng và lần sau ông né viện, tự uống thuốc bắc tiếp."
+   },
+   "loi_mo": "Bác sĩ ơi, chuyện nó dài lắm. Hôm thằng cháu nội bị tay chân miệng tôi bế nó suốt, rồi tỉa giàn hoa giấy... à mà trước đó tôi còn đau răng mấy hôm nữa cơ. Giờ thì cổ tay, mấy khớp tay với cái đầu gối nó sưng lên, đêm không cầm nổi cái kéo. Bà ấy cứ bắt đi khám.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "148/88",
+    "nhiet": "37,9",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Cổ tay phải, mấy khớp ở gốc ngón tay phải và gối trái sưng, đau, người hâm hấp; không cầm được kéo tỉa cây.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám: viêm nhiều khớp kèm sốt nhẹ"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Ba hôm trước, nửa đêm cổ tay phải đau nhức rồi sưng; sáng ra thêm khớp gốc ngón trỏ, ngón giữa tay phải; chiều hôm sau gối trái cứng, căng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mốc khởi phát và thứ tự khớp: cấp tính, không đối xứng"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Nhà đo được 37,8 đến 38 độ, không rét run, không nôn, không đi ngoài, vẫn ăn được. Đau vừa, chịu được, không kinh khủng như mấy lần trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt nhẹ, đau bị che bớt; chưa có dấu hiệu huyết động xấu"
+    },
+    {
+     "id": "tien_su_con",
+     "noi_dung": "Khoảng ba năm trước nửa đêm ngón chân cái phải sưng đỏ, đau, đi cà nhắc năm ngày tự khỏi, tưởng đá phải đồ. Năm ngoái cổ chân trái sưng chừng một tuần rồi hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử cơn viêm khớp cấp tự khỏi, có khớp bàn ngón chân cái"
+    },
+    {
+     "id": "cuc_khuyu",
+     "noi_dung": "Hai khuỷu nổi cục cứng chừng hai năm nay, không đau, tôi nghĩ là mỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghi hạt tôphi"
+    },
+    {
+     "id": "cuc_chay",
+     "noi_dung": "Cái cục khuỷu phải có lần cọ vào bàn rách da, chảy ra cái gì trắng trắng như phấn, mấy hôm thì liền.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Chất trắng như phấn: urat",
+     "dieu_kien_lo": "Khi hỏi cục đó có bao giờ vỡ, chảy gì không, hoặc khi đã khám khuỷu và hỏi về cục đó"
+    },
+    {
+     "id": "nsaid",
+     "noi_dung": "Chừng mười ngày trước đau răng hàm, ra hiệu thuốc mua diclofenac 50 mg, uống ngày hai viên được năm ngày, hết đau răng thì thôi, ngưng bốn hôm nay. Sau đó một hôm thì tay bắt đầu sưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố trước cơn: dùng NSAID; còn lại phải xem thận và thuốc đi kèm"
+    },
+    {
+     "id": "thuoc_bac",
+     "noi_dung": "Từ đợt đau cổ chân năm ngoái, tôi uống viên đen của một thầy lang, gói trắng không nhãn, sáng tối mỗi lần một nắm nhỏ, chừng mười tháng nay. Uống vào khớp hết hẳn; quên một hai hôm là người rã rời, đau mỏi khắp.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Thuốc không rõ thành phần dùng kéo dài; nghỉ là mệt: nghi corticoid",
+     "dieu_kien_lo": "Khi hỏi cụ thể thuốc nam, thuốc bắc, viên không nhãn, thuốc uống hằng ngày, hoặc hỏi vì sao cả năm nay không đau khớp"
+    },
+    {
+     "id": "cushing",
+     "noi_dung": "Mười tháng nay tôi lên chừng bốn cân, mặt tròn ra, va nhẹ cũng bầm, đứng lên khỏi ghế thấp phải chống tay, ăn khỏe mà ngủ kém.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu thừa corticoid ngoại sinh"
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Hai hôm trước ra quầy thuốc đầu ngõ, cô bán thuốc tiêm mông cho một mũi bảo là kháng viêm với kháng sinh, thêm hai gói thuốc viên. Đỡ được nửa ngày rồi đâu lại đấy. Bà Hồng còn giữ hai vỏ ống: dexamethason 4 mg và lincomycin 600 mg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã tiêm corticoid và kháng sinh trước khi đến: che lấp triệu chứng, ảnh hưởng cấy"
+    },
+    {
+     "id": "gai",
+     "noi_dung": "Sáu hôm trước tỉa hoa giấy bị gai đâm mu bàn tay trái, bầm một mảng to, không mủ, giờ gần lành. Tôi nghĩ nhiễm trùng nó chạy sang tay kia.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vết gai đâm ở tay trái, khớp sưng ở tay phải"
+    },
+    {
+     "id": "buoi_sang",
+     "noi_dung": "Trước đợt này tay tôi không đau, không cứng gì. Đợt này sáng dậy cứng chừng hai chục phút rồi đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có viêm khớp đối xứng mạn tính; bệnh mới 3 ngày"
+    },
+    {
+     "id": "tien_su_benh",
+     "noi_dung": "Trạm y tế đo huyết áp cao mấy lần mà tôi chưa uống thuốc. Chưa ai bảo bị tiểu đường, thận, dạ dày. Không uống thuốc lợi tiểu hay aspirin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh kèm: tăng huyết áp chưa điều trị"
+    },
+    {
+     "id": "giay_kham",
+     "noi_dung": "Bà Hồng đưa tờ khám sức khỏe hưu trí năm ngoái: creatinin 92 µmol/L, đường máu đói 5,6 mmol/L, acid uric 540 µmol/L, bác sĩ dặn ăn kiêng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng acid uric đã lâu; mốc chức năng thận cũ"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Tối hay làm hai lon bia, giỗ chạp ăn lòng, ngại uống nước vì sợ đi tiểu đêm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Thói quen ảnh hưởng acid uric"
+    },
+    {
+     "id": "da_day",
+     "noi_dung": "Không đau thượng vị, phân vàng, không đen.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chưa có dấu hiệu chảy máu tiêu hóa"
+    },
+    {
+     "id": "chau",
+     "noi_dung": "Cháu nội bị tay chân miệng tuần trước, tôi không loét miệng, không nổi ban ở tay chân.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nhiễu: không liên quan"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Chưa dị ứng thuốc nào; trong nhà không ai bị phản ứng thuốc nặng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cần trước khi kê thuốc và tính chuyện hạ acid uric"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Ông hàng xóm bị gai đâm rồi nhiễm trùng phải tháo một đốt ngón. Tôi muốn bác sĩ kê kháng sinh loại mạnh uống mấy ngày cho chắc, tay mà hỏng thì lấy gì uốn hoa bán Tết.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: muốn kháng sinh vì sợ mất ngón, mất vụ Tết",
+     "dieu_kien_lo": "Khi hỏi ông lo nhất điều gì, mong được giúp gì, hoặc sau khi giải thích nghi là gút mà ông còn băn khoăn"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, kể lan man. Mặt tròn, đỏ; hố trên đòn và sau gáy đầy mỡ; bụng to hơn tay chân; da mỏng, vài mảng bầm cũ ở cẳng tay. Cân 64 kg, cao 162 cm, BMI 24,4. Không phù, không vàng da.",
+     "k": 1,
+     "hien": "Tỉnh, tiếp xúc tốt. Mặt tròn, đỏ; hố trên đòn và sau gáy đầy; bụng to hơn tay chân; da mỏng, vài mảng tím cũ ở cẳng tay. Cân 64 kg, cao 162 cm (BMI 24,4)."
+    },
+    "ha_tu_the": {
+     "a": "Nằm 146/86 mmHg, mạch 90 l/p; đứng 3 phút 140/84 mmHg, mạch 96 l/p, không chóng mặt: không tụt huyết áp tư thế.",
+     "k": 0,
+     "hien": "Nằm 146/86 mmHg, đứng 3 phút 140/84 mmHg, không chóng mặt."
+    },
+    "co_xuong_khop": {
+     "a": "Cổ tay phải sưng, ấm, hồng nhẹ, hạn chế gấp duỗi. Khớp bàn–ngón II, III tay phải sưng, ấn đau. Gối trái tràn dịch lượng ít–vừa (bập bềnh xương bánh chè dương tính), ấm. Hai mỏm khuỷu có nốt cứng 1–2 cm, không đau; nốt bên phải thấy chất trắng ngà dưới da mỏng (nghi tôphi). Khớp bàn–ngón chân cái phải hơi to, không đau lúc này. Không biến dạng lệch trụ, không sưng khớp đối xứng bên trái. Khớp háng, vai, cột sống bình thường.",
+     "k": 1,
+     "hien": "Cổ tay phải sưng, ấm, hồng nhẹ, khó gấp duỗi; khớp gốc ngón II, III tay phải sưng, ấn đau. Gối trái có dịch, ấm. Hai khuỷu có nốt cứng 1–2 cm không đau, nốt bên phải lộ chất trắng ngà dưới lớp da mỏng. Ngón chân cái phải hơi to, không đau."
+    },
+    "co_tay_ban_tay": {
+     "a": "Cổ tay phải và khớp bàn–ngón II, III phải sưng, ấn đau, nắm tay không kín. Tay trái không sưng khớp, chỉ có mảng đổi màu ở mu tay.",
+     "k": 0,
+     "hien": "Cổ tay phải, khớp gốc ngón II, III phải sưng đau, nắm không kín. Tay trái không sưng khớp."
+    },
+    "da": {
+     "a": "Da mỏng, nhăn, dễ bầm. Mu bàn tay trái: mảng xuất huyết dưới da phẳng khoảng 2 cm, giữa có chấm đâm đã khô, vài vết xước; không quầng đỏ, không nóng, không sưng, không mủ, không hạch nách. Cẳng tay có vài mảng bầm cũ. Không ban ở lòng bàn tay, bàn chân.",
+     "k": 1,
+     "hien": "Mu bàn tay trái: một mảng đổi màu phẳng khoảng 2 cm, giữa có chấm nhỏ đã khô, vài vết xước; sờ không nóng. Cẳng tay hai bên có vài mảng tương tự nhỏ hơn.",
+     "media": [
+      {
+       "vi_tri": "Mu bàn tay trái",
+       "id": "HA-DA-0867",
+       "chu": "Da mu tay mỏng, nhăn, có mảng tím phẳng và vài vết xước nhỏ, không sưng."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng sạch, không loét miệng. Vành tai trái có nốt nhỏ cứng màu trắng ngà, không đau (nghi tôphi).",
+     "k": 0,
+     "hien": "Họng sạch. Vành tai trái có một nốt nhỏ cứng màu trắng ngà, không đau."
+    },
+    "rang_ham_mat": {
+     "a": "Răng hàm dưới phải sâu vỡ, lợi quanh răng không sưng, không mủ, không đau khi gõ.",
+     "k": 0,
+     "hien": "Một răng hàm dưới phải sâu vỡ, lợi không sưng, không mủ."
+    },
+    "dau_mat_co": {
+     "a": "Niêm mạc hồng, không hạch cổ, tuyến giáp không to.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi thông khí đều, không ran. Nhịp thở 18.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, tích mỡ quanh rốn, không điểm đau thượng vị, gan lách không to.",
+     "k": 0
+    },
+    "suc_co": {
+     "a": "Sức cơ gốc chi hai bên 4/5 (đùi, vai), ngọn chi 5/5 (trừ chỗ đau khớp): yếu cơ gốc chi nhẹ.",
+     "k": 0,
+     "hien": "Đứng dậy khỏi ghế phải chống tay; sức cơ đùi hai bên 4/5."
+    },
+    "chi_duoi": {
+     "a": "Không phù, không đỏ da lan dọc cẳng chân; mạch mu chân rõ. Gối trái có dịch.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, định hướng đúng.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mu chân hai bên bắt rõ, đều.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "dich_khop": {
+     "v": "e",
+     "r": "Chọc gối trái: 15 mL dịch vàng đục, độ nhớt giảm. Bạch cầu 18.400/mm³, đa nhân trung tính 84%. Kính phân cực: tinh thể urat hình kim trong và ngoài tế bào; không thấy tinh thể calci pyrophosphat. Nhuộm Gram: không thấy vi khuẩn. Cấy: đã gửi, chưa có kết quả.",
+     "ab": 1,
+     "n": "Xét nghiệm quyết định: thấy tinh thể urat là chẩn đoán xác định gút (QĐ 361/2014 bài Bệnh gút mục 3.3, tiêu chuẩn a). Vẫn phải cấy: tinh thể không loại trừ nhiễm khuẩn đi kèm. Ngưỡng mủ trong viêm khớp nhiễm khuẩn là > 100.000 tế bào với > 80% đa nhân (QĐ 361/2014 bài Viêm khớp nhiễm khuẩn mục 3.3); thấp hơn ngưỡng không loại trừ hẳn, nhất là đã tiêm kháng sinh và corticoid."
+    },
+    "cay": {
+     "v": "u",
+     "r": "Đã lấy cấy máu (sau mũi lincomycin 2 ngày trước); chưa có kết quả trong hôm nay.",
+     "n": "Người sốt, đang dùng corticoid: cấy máu trước khi quyết định kháng sinh (QĐ 361/2014 Viêm khớp nhiễm khuẩn mục 4.1). Kháng sinh đã tiêm có thể làm giảm khả năng mọc."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Bạch cầu 12,4 G/L, trung tính 82%, lympho 11%; Hb 128 g/L; tiểu cầu 288 G/L.",
+     "ab": 1,
+     "n": "Bạch cầu trung tính tăng gặp cả ở gút, nhiễm khuẩn và do corticoid: không dùng để phân biệt.",
+     "bang": {
+      "wbc": 12.4,
+      "neu_pct": 82,
+      "neu": 10.2,
+      "lym_pct": 11,
+      "lym": 1.4,
+      "mono_pct": 6,
+      "mono": 0.7,
+      "eos_pct": 0.5,
+      "eos": 0.06,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 4.3,
+      "hgb": 128,
+      "hct": 0.39,
+      "mcv": 91,
+      "mch": 29.8,
+      "mchc": 328,
+      "rdw": 13.8,
+      "plt": 288
+     }
+    },
+    "crp": {
+     "v": "e",
+     "r": "68 mg/L",
+     "ab": 1,
+     "n": "Viêm rõ; CRP không phân biệt được gút với nhiễm khuẩn."
+    },
+    "acid_uric": {
+     "v": "e",
+     "r": "486 µmol/L",
+     "ab": 1,
+     "n": "≥ 420 µmol/L ở nam (QĐ 361/2014 mục 3.3, tiêu chuẩn ILAR) và > 480 µmol/L là mức rất cao (EULAR 2016 KC 5). Giá trị trong cơn có thể thấp hơn nền; không dùng một mình để chẩn đoán hay loại trừ."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 8,6 mmol/L · Creatinin 124 µmol/L · eGFR 55 mL/ph/1,73m² (CKD-EPI 2021)",
+     "ab": 1,
+     "n": "Năm ngoái creatinin 92 µmol/L: đang giảm chức năng thận (gợi ý NSAID gần đây). Chưa đủ 3 tháng để gọi bệnh thận mạn (QĐ 2388/2024, chẩn đoán bệnh thận mạn); kiểm lại, tính liều thuốc theo mức thận giảm.",
+     "bang": {
+      "ure": 8.6,
+      "creat": 124,
+      "egfr": 55
+     }
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 137 · K 4,1 · Cl 101 mmol/L",
+     "n": "Kali, natri bình thường không loại trừ suy thượng thận do corticoid (QĐ 3879/2014 bài Suy thượng thận do dùng corticoid: không giảm aldosteron nên kali không tăng)."
+    },
+    "glu": {
+     "v": "u",
+     "r": "7,5 mmol/L",
+     "ab": 1,
+     "n": "Tăng đường máu do corticoid hoặc đái tháo đường chưa biết; theo dõi khi dùng prednisolon (QĐ 361/2014 Phụ lục glucocorticoid mục 1)."
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "6,3%",
+     "ab": 1,
+     "n": "Cao hơn bình thường; corticoid làm tăng đường máu, kiểm lại sau khi ổn."
+    },
+    "xq_khop": {
+     "v": "u",
+     "r": "Bàn chân phải: khuyết xương bờ rõ kiểu đục lỗ ở khớp bàn–ngón I. Cổ tay, bàn tay: sưng phần mềm, không mất vôi quanh khớp, không hẹp khe đồng đều, không vôi hóa sụn.",
+     "ab": 1,
+     "n": "Khuyết xương là tổn thương do urat (QĐ 361/2014 mục 3.2) và là chỉ định hạ acid uric (ACR 2020 Bảng 1)."
+    },
+    "rf_cccp": {
+     "v": "u",
+     "r": "RF 28 IU/mL (bình thường < 14) · anti-CCP âm tính",
+     "ab": 1,
+     "n": "RF dương thấp không chẩn đoán viêm khớp dạng thấp; dùng trong bảng điểm ACR/EULAR 2010 khi không có bệnh khác giải thích tốt hơn."
+    },
+    "hla_b5801": {
+     "v": "u",
+     "r": "Đã lấy máu gửi; chưa có kết quả hôm nay.",
+     "n": "Lấy hôm nay để có kết quả trước khi khởi allopurinol sau này (ACR 2020 Bảng 4: khuyến cáo có điều kiện ở người gốc Đông Nam Á)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Tỷ trọng 1,015; pH 5,5; protein, glucose, bạch cầu, hồng cầu âm tính.",
+     "n": "Tìm tổn thương thận, sỏi đi kèm gút (QĐ 361/2014 mục 3.1)."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 5,6; LDL-C 3,5; HDL-C 1,0; triglycerid 2,4 mmol/L",
+     "ab": 1,
+     "n": "Sàng lọc bệnh kèm theo (EULAR 2016 nguyên tắc C); có thể làm khi ổn."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 92 l/p, không rối loạn nhịp, không dấu thiếu máu."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 28 · ALT 34 U/L · Bilirubin bình thường."
+    },
+    "pct": {
+     "v": "a",
+     "r": "0,18 ng/mL",
+     "n": "Procalcitonin tăng khi nhiễm trùng nặng (QĐ 361/2014 Viêm khớp nhiễm khuẩn mục 3.2); trị số thấp không loại trừ nhiễm khuẩn khớp khu trú."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim không to; không tổn thương nhu mô."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Hai thận kích thước bình thường, không sỏi, không ứ nước; gan nhiễm mỡ nhẹ."
+    },
+    "sa_khop": {
+     "v": "a",
+     "r": "Gối, khớp bàn–ngón chân cái: hình đường đôi trên sụn; nốt khuỷu dạng tôphi.",
+     "n": "Có ích khi không chọc được khớp (NICE NG219 2022 mục 1.1.9); ở đây đã có tinh thể."
+    },
+    "dxa": {
+     "v": "a",
+     "r": "T-score cột sống thắt lưng −1,8; cổ xương đùi −1,6.",
+     "n": "Corticoid kéo dài: đánh giá xương khi ổn (QĐ 361/2014 Phụ lục glucocorticoid mục 4)."
+    },
+    "acid_uric_nieu_24h": {
+     "v": "a",
+     "r": "Chưa lấy đủ 24 giờ.",
+     "n": "QĐ 361/2014 mục 3.2 nêu để phân loại; ACR 2020 (Bảng 4) khuyên không làm trước khi dùng thuốc tăng thải. Không cần cho quyết định hôm nay."
+    },
+    "cortisol_sang": {
+     "v": "n",
+     "r": "Không phiên giải được: tối qua còn uống viên thuốc bắc, hai ngày trước tiêm dexamethason.",
+     "n": "Không đo thường quy khi đang dùng liều trên sinh lý (ESE/ES 2024 R 2.4); khi cần, đo 8–9 giờ sáng sau ngưng corticoid ≥ 24 giờ ở mức liều sinh lý (R 2.7)."
+    },
+    "ana": {
+     "v": "n",
+     "r": "ANA âm tính.",
+     "n": "Không có biểu hiện bệnh mô liên kết; không thay đổi xử trí."
+    },
+    "aslo": {
+     "v": "n",
+     "r": "ASLO bình thường.",
+     "n": "Không có viêm họng liên cầu hay bệnh cảnh thấp khớp cấp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Gút: cơn cấp nhiều khớp (cổ tay, bàn–ngón tay phải, gối trái) trên gút mạn có hạt tôphi và khuyết xương; tăng acid uric máu; chức năng thận giảm; kèm hội chứng Cushing do thuốc (nghi corticoid trong thuốc bắc), nguy cơ suy thượng thận",
+     "n": "Tinh thể urat trong dịch khớp là tiêu chuẩn xác định (QĐ 361/2014 mục 3.3); thêm tiền sử cơn ở khớp bàn–ngón chân cái, hạt tôphi, khuyết xương, acid uric tăng. Không điển hình: tuổi khởi phát muộn so với thường gặp (QĐ 361/2014 mục 3.1), nhiều khớp cả chi trên, đau vừa và sốt nhẹ do corticoid che, có thể lẫn với nhiễm khuẩn hoặc viêm khớp dạng thấp.",
+     "ok": 1
+    },
+    {
+     "t": "Viêm khớp nhiễm khuẩn",
+     "n": "Phải loại trừ thật sự: tuổi cao, sốt, đang dùng corticoid, vết gai đâm, đã tiêm kháng sinh. Hiện ít khả năng: nhiều khớp, dịch gối 18.400 tế bào (dưới ngưỡng > 100.000 với > 80% đa nhân của QĐ 361/2014), Gram âm, có tinh thể urat, sinh hiệu ổn. Chưa loại trừ hẳn: chờ cấy dịch khớp, cấy máu; khám lại theo hẹn."
+    },
+    {
+     "t": "Viêm khớp dạng thấp",
+     "n": "Loại: bệnh mới 3 ngày, không đối xứng, có các cơn tự khỏi. ACR/EULAR 2010 chỉ áp dụng khi viêm khớp không được giải thích tốt hơn bởi bệnh khác (nêu gút). Tính thử cũng chỉ 5/10 (cổ tay và 2 khớp bàn–ngón: 3 khớp nhỏ 2 điểm; RF dương thấp 2; CRP tăng 1; dưới 6 tuần 0), dưới ngưỡng 6; anti-CCP âm. Nốt khuỷu là tôphi: hạt dưới da dạng thấp hiếm gặp ở Việt Nam (QĐ 361/2014 bài Viêm khớp dạng thấp)."
+    },
+    {
+     "t": "Giả gút (lắng đọng calci pyrophosphat)",
+     "n": "Tinh thể thấy được là urat, không thấy calci pyrophosphat; X-quang không có vôi hóa sụn. Đây là chẩn đoán phân biệt đầu bảng (QĐ 361/2014 mục 3.5)."
+    },
+    {
+     "t": "Viêm mô tế bào hoặc nhiễm khuẩn lan từ vết gai đâm",
+     "n": "Vết đâm ở mu tay trái không đỏ, không nóng, không mủ; khớp sưng ở tay phải và gối trái (QĐ 361/2014 mục 3.5 phân biệt với viêm mô tế bào)."
+    },
+    {
+     "t": "Viêm khớp phản ứng",
+     "n": "Không tiêu chảy, không viêm niệu đạo; bệnh cháu (tay chân miệng) không lây biểu hiện sang ông. Tinh thể urat giải thích được."
+    },
+    {
+     "t": "Thoái hóa khớp đợt cấp",
+     "n": "Không giải thích được sốt, dịch khớp viêm, tinh thể."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng viên thuốc bắc và diclofenac (mọi thuốc giảm đau kháng viêm không steroid); mang hết thuốc còn lại đến; không để corticoid bị cắt đột ngột mà thay bằng glucocorticoid biết rõ liều",
+     "v": "c",
+     "n": "Coi như có suy thượng thận do glucocorticoid khi có dạng Cushing ngoại sinh (ESE/ES 2024 R 2.10); thuốc gia truyền có thể trộn corticoid (QĐ 3879/2014, Suy thượng thận do dùng corticoid, mục I); NSAID làm tăng HA, hại thận ở người cao tuổi (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Cắt cơn bằng prednisolon uống 30–35 mg/ngày vài ngày rồi giảm dần về mức sinh lý (khoảng 5 mg/ngày), theo dõi đường máu, huyết áp",
+     "v": "c",
+     "n": "EULAR 2016 KC 2 (30–35 mg/ngày, 3–5 ngày); QĐ 2388/2024 Bảng 22 (0,5 mg/kg/ngày, giảm 5 mg mỗi 2 ngày); giảm dần trong 1 tháng khi gút tái phát (TQ 2024 KC 6); giảm tới gần mức sinh lý 4–6 mg prednison (ESE/ES 2024 R 2.2). QĐ 361/2014 mục 4.2.2 chỉ dùng corticoid toàn thân khi thuốc khác không hiệu quả hoặc chống chỉ định: ở đây NSAID tránh được, colchicin đã quá 12 giờ đầu."
+    },
+    {
+     "t": "Colchicin liều thấp 0,5 mg/ngày (giảm vì thận), giữ trong lúc giảm corticoid và khi khởi thuốc hạ acid uric",
+     "v": "c",
+     "n": "QĐ 2388/2024 (mục gút ở bệnh thận mạn: giảm 0,5 mg/ngày ở giai đoạn 3); TQ 2024 KC 7 (dự phòng khi giảm corticoid); EULAR 2016 KC 4 (dự phòng 6 tháng, giảm liều khi thận giảm)."
+    },
+    {
+     "t": "Hôm nay chưa dùng kháng sinh; giải thích bằng kết quả dịch khớp; theo dõi cấy dịch khớp và cấy máu, dương tính thì nhập viện dùng kháng sinh tĩnh mạch",
+     "v": "c",
+     "n": "Cấy trước khi cho kháng sinh, điều trị bằng ít nhất một kháng sinh tĩnh mạch nếu nhiễm khuẩn (QĐ 361/2014, Viêm khớp nhiễm khuẩn mục 4.1); tiêu chuẩn mục 3.3 chưa đạt."
+    },
+    {
+     "t": "Bảo vệ dạ dày bằng ức chế bơm proton (omeprazol 20 mg buổi tối) trong thời gian dùng corticoid",
+     "v": "c",
+     "n": "QĐ 361/2014 Phụ lục glucocorticoid mục 4; trên 60 tuổi là yếu tố nguy cơ tiêu hóa cao, vừa dùng NSAID (Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Lập kế hoạch corticoid: dặn liều khi ốm, giấy ghi đang dùng corticoid, đo cortisol 8 giờ sáng khi đã về mức sinh lý trước khi ngưng",
+     "v": "c",
+     "n": "ESE/ES 2024 R 2.7, R 3.1, R 3.1A, Bảng 8; QĐ 3879/2014 mục V.2.2 (ngưỡng cortisol khác, ghi cả hai)."
+    },
+    {
+     "t": "Hẹn tái khám 48–72 giờ đọc cấy, đánh giá đáp ứng, đo HA, đường máu, creatinin; dặn dấu hiệu phải đi viện ngay (sốt cao rét run, nôn, tiêu chảy, lả, tụt HA, phân đen, khớp sưng đỏ tăng)",
+     "v": "c",
+     "n": "Cơn suy thượng thận: huyết động xấu, nôn, tiêu chảy (ESE/ES 2024 R 3.2); triệu chứng khớp đáp ứng thuốc trong 24–48 giờ (QĐ 361/2014 mục 4.2.2, nêu cho colchicin). Mốc 48–72 giờ do người soạn chọn (không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Giải thích gút là bệnh cần hạ acid uric lâu dài; khởi allopurinol liều thấp (≤ 100 mg, thận giảm thì 50 mg) sau khi cơn lui và HLA-B*58:01 âm tính, tăng dần tới đích; hoặc khởi ngay trong cơn khi đã có kết quả (ACR)",
+     "v": "c",
+     "n": "Chỉ định: tôphi, khuyết xương (ACR 2020 Bảng 1). Liều khởi thấp (ACR 2020 Bảng 2; QĐ 2388/2024 Bảng 21: 50–100 mg/ngày; QĐ 361/2014 mục 4.2.2: 100 mg). Thời điểm: QĐ 361 sau 1–2 tuần colchicin; NICE NG219 2022 mục 1.5.4 ít nhất 2–4 tuần sau cơn; ACR 2020 Bảng 2 cho khởi trong cơn. HLA: ACR 2020 Bảng 4."
+    },
+    {
+     "t": "Tư vấn lối sống: bỏ rượu bia, uống đủ nước (2–4 lít/ngày nếu không phù, suy tim), hạn chế nội tạng, hải sản, mắm; ăn uống lành mạnh, giữ cân",
+     "v": "c",
+     "n": "QĐ 361/2014 mục 4.2.1 (hạn chế tạng, thịt, hải sản; uống 2–4 lít/ngày) và ACR 2020 Bảng 7 (hạn chế purin, bằng chứng thấp); NICE NG219 2022 mục 1.4.1: chưa đủ bằng chứng cho chế độ ăn đặc hiệu, khuyên ăn cân đối (mục 1.4.2: rượu nhiều làm nặng cơn). Hai cách đều đúng: các nguồn khác nhau vì mức bằng chứng thấp. Số lít nước chỉ từ QĐ 361."
+    },
+    {
+     "t": "Paracetamol khi còn đau, tổng dưới 3 g/ngày",
+     "v": "a",
+     "n": "Người cao tuổi, tăng huyết áp, thận giảm (QĐ 361/2014 Phụ lục NSAID, bảng nguy cơ cao)."
+    },
+    {
+     "t": "Chườm lạnh khớp đau, kê cao, nghỉ tỉa cây vài ngày",
+     "v": "a",
+     "n": "ACR 2020 Bảng 6; NICE NG219 2022 mục 1.3.5."
+    },
+    {
+     "t": "Canxi 1000 mg + vitamin D 800 UI mỗi ngày; đo mật độ xương khi ổn",
+     "v": "a",
+     "n": "QĐ 361/2014 Phụ lục glucocorticoid mục 4."
+    },
+    {
+     "t": "Hội chẩn chuyên khoa nội tiết và cơ xương khớp (không khẩn)",
+     "v": "a",
+     "n": "Không bắt buộc (ESE/ES 2024 R 1.1; NICE NG219 2022 mục 1.6.1 nêu CKD 3b–5 hoặc chẩn đoán chưa chắc), hợp lý khi trục thượng thận chậm hồi phục (R 2.11)."
+    },
+    {
+     "t": "Nhổ hoặc điều trị răng sâu khi ổn; theo dõi và điều trị tăng huyết áp ở lần sau",
+     "v": "a",
+     "n": "Sàng lọc và xử trí bệnh kèm (EULAR 2016 nguyên tắc C, KC 11)."
+    },
+    {
+     "t": "Kê kháng sinh uống 5–7 ngày cho chắc theo ý người bệnh",
+     "v": "w",
+     "n": "Không có bằng chứng nhiễm khuẩn; kháng sinh uống không đủ cho viêm khớp nhiễm khuẩn (cần tĩnh mạch, QĐ 361/2014 mục 4.1) mà còn che triệu chứng, giảm khả năng cấy."
+    },
+    {
+     "t": "Tiếp tục hoặc kê thêm NSAID (diclofenac, meloxicam…) cùng corticoid",
+     "v": "w",
+     "n": "Thận đang giảm, trên 60 tuổi (QĐ 361/2014 Phụ lục NSAID); tránh dùng định kỳ cùng corticoid uống (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Tiếp tục viên thuốc bắc vì đang đỡ đau",
+     "v": "w",
+     "n": "Không biết thành phần và liều; QĐ 361/2014 Phụ lục glucocorticoid mục 1: dùng ngắn nhất, có theo dõi."
+    },
+    {
+     "t": "Tiêm corticoid vào khớp ngay hôm nay",
+     "v": "w",
+     "n": "Chỉ sau khi loại trừ viêm khớp nhiễm khuẩn và do chuyên khoa (QĐ 361/2014 mục 4.2.2)."
+    },
+    {
+     "t": "Colchicin liều cao (1 mg × 3 lần/ngày)",
+     "v": "w",
+     "n": "Đã quá 12 giờ đầu, thận giảm (QĐ 2388/2024 giảm nửa liều ở giai đoạn 3; ACR 2020 Bảng 6 ưu tiên liều thấp)."
+    },
+    {
+     "t": "Kê allopurinol 300 mg/ngày ngay hôm nay, chưa có HLA-B*58:01",
+     "v": "h",
+     "n": "Khởi liều cao bị ACR 2020 khuyến cáo mạnh chống lại; HLA-B*58:01 làm tăng mạnh nguy cơ phản ứng quá mẫn do allopurinol (ACR 2020 phần HLA); thận giảm."
+    },
+    {
+     "t": "Bảo bỏ ngay thuốc bắc rồi cho về, không thay corticoid (chỉ kê giảm đau/colchicin)",
+     "v": "h",
+     "n": "Nguy cơ cơn suy thượng thận khi ngưng đột ngột ở người có dạng Cushing (ESE/ES 2024 R 2.10, R 3.2)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Gút: cơn cấp nhiều khớp (cổ tay phải, bàn–ngón II–III tay phải, gối trái)",
+     "Thể mạn: hạt tôphi (khuỷu, vành tai), khuyết xương bàn–ngón chân I; tăng acid uric máu",
+     "Yếu tố trước cơn: dùng diclofenac 5 ngày; kèm bia, ít nước",
+     "Chức năng thận giảm (eGFR 55, chưa đủ 3 tháng để gọi bệnh thận mạn)",
+     "Hội chứng Cushing do thuốc, nghi corticoid trong thuốc bắc và mũi dexamethason: coi như có suy thượng thận do glucocorticoid",
+     "Tăng huyết áp chưa điều trị; đường máu tăng nhẹ",
+     "Đã loại trừ tạm viêm khớp nhiễm khuẩn (chờ cấy); không đủ tiêu chuẩn viêm khớp dạng thấp"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: từng khớp và mốc thời gian → sốt, rét run, nôn → cơn cũ, hạt dưới da → thuốc đang dùng (hỏi riêng thuốc mua, thuốc tiêm, thuốc nam bắc) → bệnh kèm, giấy tờ cũ → điều ông lo. Bà Hồng và vỏ ống thuốc giúp xếp lại mốc.",
+     "Khám: toàn trạng (dạng Cushing), khớp (đếm khớp, tràn dịch, tôphi ở khuỷu, tai), da quanh vết gai, sức cơ. Dấu hiệu nặng cần tìm: huyết động, sốt cao, đỏ lan.",
+     "Cận lâm sàng: chọc dịch khớp gối trước khi dùng thêm corticoid hay kháng sinh, soi tinh thể, Gram, cấy, đếm tế bào; thêm cấy máu, CTM, CRP, creatinin, acid uric. Tinh thể urat chốt gút (QĐ 361/2014 mục 3.3), nhưng cấy vẫn cần.",
+     "Không điển hình: khởi phát muộn so với thường gặp (QĐ 361/2014 mục 3.1: cơn đầu thường ở 35–55 tuổi, ít khi sau 65; ở ông cơn đầu khoảng 65), nhiều khớp nhỏ tay, đau vừa và sốt nhẹ vì corticoid che; dễ nhầm viêm khớp dạng thấp hoặc nhiễm khuẩn từ gai đâm.",
+     "Viêm khớp dạng thấp: ACR/EULAR 2010 yêu cầu không có bệnh khác giải thích tốt hơn; dù tính thử vẫn chỉ 5/10. RF dương thấp ở người lớn tuổi không đổi kết luận.",
+     "Viêm khớp nhiễm khuẩn: dịch gối không đạt ngưỡng mủ, Gram âm; nhưng corticoid che dấu hiệu và lincomycin có thể làm cấy âm, nên phải hẹn sớm, không coi là xong.",
+     "Vì sao có NSAID là yếu tố trước cơn: thời điểm sau đợt diclofenac và creatinin tăng so với năm ngoái; không tài liệu đã tải nào nói NSAID trực tiếp gây cơn gút, nên nói là liên quan về thời gian."
+    ],
+    "phan_tich_xu_tri": [
+     "Ưu tiên an toàn trước: dạng Cushing sau 10 tháng thuốc không nhãn thì không được cắt đột ngột; đổi sang prednisolon có liều rõ, rồi giảm dần (ESE/ES 2024 R 2.2, R 2.10).",
+     "Cơn nhiều khớp, đã quá 12 giờ, NSAID tránh, nên corticoid uống là lựa chọn chính, thêm colchicin liều thấp (EULAR 2016 KC 2; QĐ 2388/2024 Bảng 22). QĐ 361/2014 xếp corticoid sau các thuốc khác: bối cảnh này các thuốc kia hoặc chống chỉ định tương đối hoặc đã muộn nên hai cách không trái nhau.",
+     "Kháng sinh: ông muốn, nhưng dịch khớp chỉ ra tinh thể, không vi khuẩn. Nói rõ điều sẽ làm nếu cấy dương để ông yên tâm, thay vì kê cho vừa lòng.",
+     "Allopurinol: có chỉ định (tôphi, khuyết xương) nhưng chưa có HLA, thận đang giảm: lên kế hoạch, lấy HLA hôm nay; liều khởi thấp, tăng theo acid uric. Đích: dưới 360 µmol/L, hoặc dưới 320 µmol/L khi có tôphi (QĐ 361/2014 mục 4.1) / dưới 300 µmol/L (EULAR 2016 KC 6, NICE NG219 2022 mục 1.5.7); ACR 2020 Bảng 3 chỉ nêu dưới 6 mg/dL (360 µmol/L).",
+     "Corticoid: nếu ông ốm sốt khi đang dùng prednisolon dưới 10 mg/ngày phải tăng lên 10 mg trong 2–5 ngày; từ 10 mg/ngày trở lên thường không cần tăng (ESE/ES 2024 Bảng 8). Đo cortisol: ESE/ES 2024 R 2.7 (> 10 µg/dL hồi phục; 5–10 giữ liều, đo lại) và QĐ 3879/2014 (< 3 suy; 3–20 làm nghiệm pháp; > 20 loại trừ): ghi cả hai.",
+     "Người dễ sai nhất trong chuỗi trước đó: cô bán thuốc tiêm dexamethason và lincomycin không khám, không chọc dịch; cùng ông tự uống thuốc không nhãn và diclofenac. Lần này may: cấy âm, chưa chảy máu dạ dày, chưa cơn suy thượng thận. Kết cục tốt không làm những việc đó đúng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Prednisolon",
+      "ham_luong": "viên 5 mg",
+      "lieu": "30 mg × 1 lần/ngày trong 4 ngày, rồi 25, 20, 15, 10 mg, mỗi mức 2 ngày, rồi 5 mg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng sau ăn",
+      "so_ngay": "4 ngày + 8 ngày giảm, sau đó 5 mg duy trì tới khi đo cortisol",
+      "ghi_chu": "EULAR 2016 KC 2 (30–35 mg/ngày); QĐ 2388/2024 Bảng 22 (0,5 mg/kg/ngày, giảm 5 mg mỗi 2 ngày); ESE/ES 2024 R 2.2 (dừng ở mức sinh lý, không ngưng ngay). Số ngày ở liều đầu và lịch giảm do người soạn chọn trong khoảng các nguồn."
+     },
+     {
+      "thuoc": "Colchicin",
+      "ham_luong": "viên 1 mg (bẻ đôi) hoặc 0,5 mg",
+      "lieu": "0,5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng giờ mỗi ngày",
+      "so_ngay": "Đến khi hết cơn, giữ qua giai đoạn khởi và tăng allopurinol (6 tháng)",
+      "ghi_chu": "QĐ 2388/2024: giảm 0,5 mg/ngày ở bệnh thận mạn giai đoạn 3 (chức năng thận giảm, áp dụng thận trọng); EULAR 2016 KC 4 (6 tháng); tránh khi eGFR < 30 (QĐ 2388/2024); kiểm tra thuốc ức chế CYP3A4/P-gp (EULAR 2016 KC 2)."
+     },
+     {
+      "thuoc": "Omeprazol",
+      "ham_luong": "viên 20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối trước khi ngủ",
+      "so_ngay": "Suốt đợt prednisolon trên mức sinh lý",
+      "ghi_chu": "QĐ 361/2014 Phụ lục glucocorticoid mục 4 và Phụ lục NSAID mục 3.3."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "viên 500 mg",
+      "lieu": "500 mg mỗi lần khi đau, cách nhau ≥ 6 giờ, tối đa 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Vài ngày đầu",
+      "ghi_chu": "Người cao tuổi, tăng huyết áp, thận giảm: dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID, nhóm nguy cơ cao); cách nhau 6–8 giờ (QĐ 361/2014 Phụ lục thuốc giảm đau mục 3.1)."
+     },
+     {
+      "thuoc": "Calci + vitamin D3",
+      "ham_luong": "calci 500 mg; D3 400 UI (hoặc viên phối hợp tương đương)",
+      "lieu": "Calci 500 mg × 2 và D3 800 UI/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn",
+      "so_ngay": "Trong thời gian dùng corticoid",
+      "ghi_chu": "QĐ 361/2014 Phụ lục glucocorticoid mục 4 (1000 mg calci, 800 UI vitamin D)."
+     }
+    ],
+    "dan_do": [
+     "Mang tất cả gói thuốc bắc, vỏ thuốc, giấy khám đến lần sau; không uống thêm viên nào của thầy lang, không tiêm ở quầy thuốc, không tự mua thuốc giảm đau kháng viêm.",
+     "Không tự ngưng prednisolon dù hết đau. Luôn mang giấy ghi đang dùng corticoid; khi sốt, ốm mà đang ở liều dưới 10 mg/ngày thì báo bác sĩ ngay để tăng lên 10 mg trong 2–5 ngày (ESE/ES 2024 Bảng 8).",
+     "Đến viện ngay nếu: nôn, tiêu chảy, lả, choáng khi đứng (ESE/ES 2024 R 3.2); sốt cao rét run, khớp đỏ nóng tăng, đau tăng (nghi nhiễm khuẩn khớp, QĐ 361/2014); phân đen, đau bụng dữ dội.",
+     "Tái khám 48–72 giờ (mốc do người soạn chọn, không có trong tài liệu đã tải); sau đó đo cortisol, acid uric, creatinin, đường máu theo hẹn.",
+     "Allopurinol chỉ uống khi bác sĩ kê sau khi có HLA-B*58:01; sốt, nôn, đau đầu, nổi ban đỏ, dị ứng khi đang uống thì ngưng và đi khám ngay (QĐ 361/2014 mục 4.2.2 dặn theo dõi sát).",
+     "Bỏ bia rượu; hạn chế nội tạng, hải sản, mắm (QĐ 361/2014 mục 4.2.1; NICE NG219 2022 mục 1.4.1 cho rằng chỉ cần ăn cân đối); uống đủ nước, 2–4 lít/ngày nếu không phù, không suy tim (QĐ 361/2014 mục 4.2.1).",
+     "Đeo găng khi tỉa hoa giấy; vết gai đỏ nóng lan hoặc có mủ thì đến khám."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông được chọc dịch, ngưng thuốc bắc và diclofenac, đổi sang prednisolon kèm colchicin liều thấp. Sau 48 giờ khớp bớt sưng rõ, hết sốt; cấy dịch khớp và cấy máu sau đó đều âm tính. Gói thuốc đem kiểm nghiệm có dexamethason. Ba tuần sau, khi HLA-B*58:01 âm tính, ông bắt đầu allopurinol 50 mg/ngày, tăng dần theo acid uric; cortisol sáng còn thấp nên giữ prednisolon liều sinh lý, hội chẩn nội tiết và vài tháng sau mới ngưng được. Xử trí ẩu trước đó là của quầy thuốc (tiêm dexamethason và lincomycin không khám, không chọc dịch, che dấu hiệu và giảm khả năng cấy) và của chính ông (chồng ba nguồn corticoid/NSAID, giấu thuốc bắc). May mắn: khớp không nhiễm khuẩn, không chảy máu dạ dày, chưa cơn suy thượng thận. Không phải vì những việc đó an toàn.",
+ "nhieu": [
+  "Cháu nội bị tay chân miệng: ông không loét miệng, không ban lòng tay chân; không liên quan viêm khớp.",
+  "Gai hoa giấy đâm mu tay trái: chỉ để lại mảng bầm (da mỏng do corticoid); khớp sưng ở tay phải, nên chuyện 'nhiễm trùng chạy sang' không đứng vững nhưng vẫn phải xem da.",
+  "RF dương thấp (28 IU/mL): không chẩn đoán viêm khớp dạng thấp khi đã có tinh thể urat và anti-CCP âm.",
+  "Đau răng: chỉ quan trọng vì làm ông uống diclofenac; răng không áp xe."
+ ],
+ "bai_hoc_bien": [
+  "Kể lộn xộn: dựng lại dòng thời gian bằng từng khớp, từng thuốc, từng mốc; vỏ ống thuốc và tờ khám cũ của người nhà là bằng chứng tốt hơn trí nhớ.",
+  "Thuốc bắc không rõ: hỏi cụ thể 'viên uống hằng ngày không nhãn', hỏi nghỉ thì thế nào; dạng Cushing là lý do để xử trí như có suy thượng thận.",
+  "Sau dùng NSAID: nhắc kiểm thận và thuốc; corticoid che đau và sốt nên gút và nhiễm khuẩn đều kín đáo hơn.",
+  "Muốn kháng sinh: đáp bằng kết quả dịch khớp và kế hoạch nếu cấy dương, không kê cho vừa lòng.",
+  "Loại trừ thật: viêm khớp nhiễm khuẩn bằng dịch khớp và cấy; viêm khớp dạng thấp bằng tiêu chuẩn và nguyên nhân giải thích tốt hơn.",
+  "Xử trí ẩu mà may: hỏi ra mũi tiêm ở quầy thuốc và thuốc không nhãn, ghi lại, giải thích cho cả hai vợ chồng vì sao lần sau không được làm thế."
+ ],
+ "diem_nho": [
+  "Tinh thể urat trong dịch khớp hoặc tôphi xác định gút (QĐ 361/2014 mục 3.3).",
+  "Acid uric trong cơn có thể bình thường (khoảng 40%, QĐ 361/2014 mục 3.2).",
+  "Cơn cấp: colchicin trong 12 giờ, NSAID hoặc corticoid uống; chọn theo bệnh kèm (EULAR 2016 KC 2; ACR 2020 Bảng 6).",
+  "Tôphi hay khuyết xương là chỉ định hạ acid uric, khởi liều thấp, thận giảm thì thấp hơn (ACR 2020 Bảng 1–2).",
+  "Người dạng Cushing do thuốc: coi như suy thượng thận, không ngưng đột ngột, dặn liều khi ốm (ESE/ES 2024 R 2.10, R 3.1)."
+ ],
+ "nguon": [
+  "QĐ 361/QĐ-BYT 2014 – Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp: Bệnh gút mục 3–4; Viêm khớp nhiễm khuẩn mục 3–4; Viêm khớp dạng thấp mục 3; Phụ lục NSAID, glucocorticoid",
+  "QĐ 2388/QĐ-BYT 2024 – Bệnh thận mạn: gút ở bệnh thận mạn, Bảng 21, Bảng 22",
+  "QĐ 3879/QĐ-BYT 2014 – Nội tiết – chuyển hóa: Suy thượng thận do dùng corticoid",
+  "ACR 2020 – Guideline for the Management of Gout (Bảng 1–4, 6, 7)",
+  "EULAR 2016 – Updated recommendations for the management of gout (Bảng 1)",
+  "NICE NG219 2022 – Gout: diagnosis and management",
+  "ACR/EULAR 2010 – Rheumatoid arthritis classification criteria (Bảng 3)",
+  "ESE/ES 2024 – Glucocorticoid-induced adrenal insufficiency (R 1.1–3.2, Bảng 7, 8)",
+  "TQ 2024 – Đồng thuận chẩn đoán và điều trị gút (KC 6, 7; mục 3.3)",
+  "AGS Beers Criteria 2023 (Bảng 2, 6)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-23. Tài liệu đã đọc: TL-0286 (gút 3–4, viêm khớp nhiễm khuẩn 3–4, viêm khớp dạng thấp 3, phụ lục NSAID và glucocorticoid), TL-0280 (gút trong bệnh thận mạn, Bảng 21–22), TL-0039 (suy thượng thận do corticoid), TL-0318, TL-0325, TL-0306, TL-0391, TL-0063, TL-0022, NICE NG219.",
+  "Thiếu trong tài liệu đã tải: mốc tái khám cụ thể sau cơn (48–72 giờ do người soạn chọn); lịch giảm prednisolon chính xác (ghép từ các nguồn); liều colchicin/allopurinol theo eGFR 55 ở người chưa đủ tiêu chuẩn bệnh thận mạn (dùng liều giai đoạn 3 cho thận trọng); không tài liệu nào nói NSAID trực tiếp gây cơn gút.",
+  "Ảnh da dùng lại HA-DA-0867 (mu tay người cao tuổi, mảng bầm) cho mu tay trái; nguồn gốc ảnh là nữ 60–69, chỉ dùng hình da mu tay.",
+  "Chế độ ăn purin ghi theo mục sẵn có trong sổ mâu thuẫn (MT-0612).",
+  "Ngưỡng cortisol sáng khác nhau giữa ESE/ES 2024 và QĐ 3879: đã ghi theo mục có sẵn trong sổ mâu thuẫn."
+ ]
+}

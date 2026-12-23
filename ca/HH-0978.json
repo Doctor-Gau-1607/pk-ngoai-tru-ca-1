@@ -1,0 +1,938 @@
+{
+ "ma_ca": "HH-0978",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo kho tài liệu (2026-12-23)",
+ "benh": "HH_viem_mui_xoang_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm mũi xoang cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm mô tế bào ổ mắt",
+   "Nấm xoang xâm lấn"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Sau nhiễm siêu vi",
+  "thuoc_dang_dung": "Men tiêu hóa tự mua",
+  "ly_do_that_su_den_kham": "Không yên tâm với chẩn đoán trước",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Hà Quang Khải",
+  "tuoi": 11,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 6",
+  "can_nang": 36,
+  "chieu_cao": 143,
+  "xung_ho": "Bé 11 tuổi, xưng 'con', gọi bác sĩ là 'bác sĩ'; mẹ (chị Diệu) xưng 'em' với bác sĩ, bác sĩ gọi 'chị'.",
+  "tinh_cach": "Khải ít nói, nhăn trán vì đau, trả lời đúng câu được hỏi, hơi sợ tiêm. Mẹ 37 tuổi, làm kế toán, lo lắng, nói nhiều, từng nghe chuyện con người quen bị u não; tin truyền nước biển cho mau khỏe.",
+  "kieu_nhieu": "Đòi truyền dịch: mẹ xin truyền chai nước biển/đạm cho con khỏe để thi, nhắc lại vài lần, lấy lời bà nội làm áp lực. Được giải thích bằng tiêu chí cụ thể thì chịu nhưng vẫn lo. Mẹ không tự nói nỗi sợ u não.",
+  "nguoi_nha": "Mẹ, chị Diệu, 37 tuổi, đi cùng; kể bệnh sử, thuốc và diễn tiến. Triệu chứng cơ thể (đau chỗ nào, nhìn đôi, khạc đàm) hỏi thẳng Khải thì Khải tự trả lời.",
+  "ten_nguoi_nha": "Mẹ (chị Diệu)",
+  "ngoai_hinh": {
+   "da": "#eec3a2",
+   "toc": "#1c1411",
+   "kieuToc": "tre",
+   "ao": "#eef2f7",
+   "aoKieu": "thun",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e9b895",
+    "toc": "#2a1c16",
+    "kieuToc": "bui",
+    "ao": "#8fae8b",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nhức đầu gần một tuần, buồn nôn buổi sáng, ăn kém; nơi khám trước nói do học nhiều; mẹ xin truyền nước",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Phòng khám đa khoa tư chỉ làm được xét nghiệm cơ bản (công thức máu, CRP, đường huyết, ure–creatinin, điện giải, tổng phân tích nước tiểu) và đo SpO₂; không có X-quang, siêu âm, CT, MRI, nội soi, không cấy vi khuẩn. Bệnh viện đa khoa tỉnh (tai mũi họng, mắt, nhi, CT) cách khoảng 30 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Em Hà Quang Khải, 11 tuổi, học sinh lớp 6, mẹ đưa đến vì nhức đầu gần một tuần, buồn nôn buổi sáng, ăn kém; đã khám một phòng mạch nói nhức đầu do học nhiều. Cân nặng 36 kg, cao 143 cm. Sinh hiệu: nhiệt độ 38,2 °C, mạch 104 l/p, HA 106/66 mmHg, nhịp thở 20 l/p, SpO₂ 98% khí trời. Em tỉnh, đeo kính cận, tự đi vào.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho Khải nhập viện hoặc nằm truyền chai nước biển theo ý mẹ là can thiệp không có chỉ định: em uống được, không nôn vọt, không mất nước, mà TT 51/2017/TT-BYT Điều 4 khoản 1 yêu cầu chỉ tiêm khi không dùng được đường khác. Kim truyền thêm nguy cơ phản ứng, tốn tiền, em lỡ buổi ôn thi mà ổ nhiễm trong xoang không được điều trị. Gia đình dễ yên tâm giả sau chai dịch và bỏ qua mốc tái khám.",
+    "chuyen_tuyen": "Chuyển Khải đi bệnh viện tỉnh ngay hôm nay khi mắt, thần kinh bình thường và đau đầu mức vừa, còn đáp ứng thuốc là quá sớm: chưa có dấu hiệu nào trong danh sách chuyển ngay (EPOS 2020 Bảng 4.5.1) hay dấu cảnh báo biến chứng (WHO AWaRe 2022 tr. 65), CT chỉ đặt ra khi nghi biến chứng mủ (IDSA 2012 khuyến cáo 24). Mẹ con đi 30 km, chờ lâu, tốn kém và có thể bắt đầu điều trị muộn hơn. Cái cần làm là điều trị tại chỗ, hẹn 48–72 giờ và dặn rõ dấu hiệu phải đi ngay.",
+    "theo_doi": "Giữ Khải nằm lại phòng khám vài giờ, truyền dịch rồi xem hết nhức đầu chưa không trả lời được câu hỏi nào: đáp ứng kháng sinh chỉ đánh giá được sau 48–72 giờ (IDSA 2012 khuyến cáo 19). Em sinh hiệu ổn, uống được, nên theo dõi tại nhà với dấu hiệu quay lại cụ thể (EPOS 2020 Bảng 4.5.1) an toàn và đỡ tốn hơn."
+   },
+   "loi_mo": "Bác sĩ ơi, thằng Khải nhà em nhức đầu cả tuần nay, sáng ra là buồn nôn, cơm không chịu ăn. Đi phòng mạch người ta nói do học nhiều, em nghe mà không yên. Bác sĩ truyền cho cháu chai nước biển cho khỏe, sắp thi học kỳ rồi.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "106/66",
+    "nhiet": "38,2",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nhức đầu khoảng 6 ngày nay, sáng ngủ dậy buồn nôn, ăn còn nửa phần, mệt. Phòng mạch cách đây 3 ngày nói nhức đầu do học nhiều, viêm họng nhẹ, cho paracetamol và viên ngậm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "13 ngày trước cả lớp bị cảm, em sổ mũi trong, đau họng, ho, sốt nhẹ 2 ngày. Đến ngày thứ 5–6 hết sốt, hết sổ mũi, đi học và đá bóng lại. Từ ngày thứ 8 sốt lại 38–38,5 °C buổi chiều, bắt đầu nhức đầu, mệt hẳn, đến giờ chưa đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đỡ rồi nặng lại sau nhiễm siêu vi (diễn tiến hai pha)"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Đau sâu giữa đầu, lên đỉnh đầu và sau hai mắt, âm ỉ liên tục, cúi đầu hay ngồi học lâu thì tăng. Chừng 5/10; uống thuốc còn 2–3 được vài giờ. Ngủ được, không phải thức dậy vì đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vị trí và mức độ đau đầu"
+    },
+    {
+     "id": "mui_hong",
+     "noi_dung": "Con ít nghẹt mũi, không chảy mũi ra trước. Sáng nào cũng khịt rồi khạc đàm vàng đặc từ sau mũi xuống, hay hắng giọng, nằm thì ho, miệng hôi, ăn không thấy thơm như trước.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy mũi sau đổi màu, ho, hơi thở hôi, ngửi kém"
+    },
+    {
+     "id": "mat_ht",
+     "noi_dung": "Mắt con không sưng, không đỏ, nhìn vẫn rõ như mọi khi, không thấy một thành hai, liếc qua liếc lại không đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng ổ mắt"
+    },
+    {
+     "id": "than_kinh_ht",
+     "noi_dung": "Không co giật, không ngủ li bì, nói chuyện bình thường, cổ không cứng, tay chân không yếu. Buồn nôn lúc sáng nhưng chưa nôn lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nội sọ"
+    },
+    {
+     "id": "yeu_to_nam",
+     "noi_dung": "Không tiểu đường, không uống corticoid hay thuốc gì làm giảm miễn dịch, không sụt cân, không khát nước hay tiểu nhiều. Không chảy máu mũi, không tê mặt, mũi không có vảy đen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ và dấu hiệu nấm xoang xâm lấn"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Paracetamol 500 mg ngày 2–3 lần và viên ngậm theo phòng mạch. Mẹ tự mua men tiêu hóa (gói men vi sinh) cho uống 5 ngày nay vì tưởng cháu đau bụng, rối loạn tiêu hóa. Một tháng nay không dùng kháng sinh. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng, men tiêu hóa tự mua, dị ứng, kháng sinh gần đây"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Ăn cháo ít nhưng uống nước, sữa được, không nôn thức uống, đi tiểu 5–6 lần một ngày, nước tiểu vàng nhạt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, tình trạng nước"
+    },
+    {
+     "id": "me_lo",
+     "noi_dung": "Mẹ nói nhỏ: con chị đồng nghiệp em cũng nhức đầu, buồn nôn buổi sáng, ban đầu bảo do học nhiều, sau mới ra u não. Em sợ lắm mà phòng mạch chẳng khám mắt mũi gì, chỉ bảo đi đo kính.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Lý do thật: không yên tâm với chẩn đoán trước, sợ u não",
+     "dieu_kien_lo": "Mẹ chỉ nói khi được hỏi điều chị lo nhất, vì sao chưa tin chẩn đoán trước, hoặc được mời nói riêng và không bị gạt đi."
+    },
+    {
+     "id": "phong_mach",
+     "noi_dung": "Ở phòng mạch bác sĩ nghe tim phổi, coi họng qua loa. Tiệm kính đo lại: độ cận 1 đi-ốp không đổi, đeo kính vẫn nhìn rõ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đã khám gì trước đó"
+    },
+    {
+     "id": "bong",
+     "noi_dung": "Khoảng ba tuần trước đá bóng bị bóng đập vào trán, không ngất, không nôn, hôm sau hết đau.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Chấn thương cũ (nhiễu)",
+     "nhieu": 1
+    },
+    {
+     "id": "tablet",
+     "noi_dung": "Tối nào cũng ôn bài, xem máy tính bảng tới gần 11 giờ vì sắp thi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Học đường (nhiễu)",
+     "nhieu": 1
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Khỏe từ nhỏ, không hen, không dị ứng, tiêm chủng đủ theo trường, chưa mổ xoang hay VA.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử"
+    },
+    {
+     "id": "truyen",
+     "noi_dung": "Bà nội ở nhà giục đưa đi truyền đạm cho cháu lại sức; mẹ cũng tin truyền xong cháu sẽ ăn được, kịp thi.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Đòi truyền dịch",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mệt vẻ nhiễm trùng nhẹ. Môi hơi khô, niêm mạc miệng ẩm, véo da mất nhanh, mạch quay rõ, chi ấm: không mất nước. 36 kg, 143 cm (BMI 17,6).",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Soi mũi trước: niêm mạc hai bên phù nhẹ, ít nhầy đục ở sàn mũi, không vảy đen, không hoại tử, không máu. Họng: dải mủ nhầy vàng chảy từ vòm xuống thành sau họng, thành sau đỏ, có hạt; amidan độ I không mủ. Hơi thở hôi. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Thị lực đeo kính mắt phải 10/10, mắt trái 10/10. Mi không phù, không đỏ; không phù kết mạc; không lồi mắt; không sụp mi. Vận nhãn đủ mọi hướng, không đau khi liếc, không nhìn đôi. Đồng tử đều 3 mm, phản xạ ánh sáng tốt hai bên.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Trán, quanh mắt và gốc mũi không sưng, không đỏ. Gõ, ấn xoang hàm và xoang trán không đau rõ. Hạch dưới hàm nhỏ, mềm, di động.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trả lời đúng. Cổ mềm, Kernig và Brudzinski âm tính. Dây III, IV, VI, VII bình thường, cảm giác mặt đều. Sức cơ, phối hợp, dáng đi bình thường.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Gai thị hai bên bờ rõ, hồng, không phù.",
+     "k": 0
+    },
+    "day_v": {
+     "a": "Cảm giác chạm và kim châm ba nhánh dây V hai bên đều, bình thường.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Răng hàm trên không sâu, gõ không đau, nướu không sưng.",
+     "k": 0
+    },
+    "thu_khuu_giac": {
+     "a": "Nhận mùi chậm, nhận được 2 trong 3 mùi quen ở mỗi bên.",
+     "k": 0
+    },
+    "noi_soi_mui": {
+     "a": "Phòng khám không có ống nội soi mũi; chỉ soi mũi trước bằng đèn và banh mũi (kết quả ở mục Họng, tai, mũi).",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim nhanh đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, không co lõm lồng ngực. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 20 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, không điểm đau, gan lách không to.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "crp": {
+     "v": "u",
+     "r": "38 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 38
+     },
+     "n": "Hữu ích ở ca không điển hình: CRP/ESR tăng là một trong các tiêu chuẩn chọn viêm xoang do vi khuẩn (EPOS 2020 Hình 1.4.1). Không bắt buộc: chẩn đoán dựa vào lâm sàng (IDSA 2012 khuyến cáo 1)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 12,8 G/L · Neutrophil 74% (9,5 G/L) · Hb 128 g/L · TC 322 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 12.8,
+      "neu_pct": 74,
+      "neu": 9.5,
+      "lym_pct": 18,
+      "lym": 2.3,
+      "mono_pct": 7,
+      "mono": 0.9,
+      "eos_pct": 0.7,
+      "eos": 0.09,
+      "baso_pct": 0.3,
+      "baso": 0.04,
+      "rbc": 4.7,
+      "hgb": 128,
+      "hct": 0.38,
+      "mcv": 81,
+      "mch": 27.2,
+      "mchc": 337,
+      "rdw": 13.1,
+      "plt": 322
+     },
+     "n": "WHO AWaRe 2022 tr. 64: thường không cần xét nghiệm máu. Ở đây hữu ích để thấy bạch cầu trung tính không giảm khi phải loại nấm xâm lấn do suy giảm miễn dịch (QĐ 5643/2015 Viêm mũi xoang cấp tính mục 3.1.2 nêu xét nghiệm đánh giá suy giảm miễn dịch trong một số trường hợp)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,6 mmol/L (sau ăn sáng)",
+     "n": "Tầm soát nhanh đái tháo đường, yếu tố nguy cơ nấm xoang xâm lấn (EPOS 2020 mục 4.5.3.4; QĐ 5643/2015 Viêm mũi xoang do nấm mục 2)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "5,5 mmol/L (lấy sau ăn sáng, không phải lúc đói)",
+     "bang": {
+      "glu": 5.5
+     },
+     "n": "Như đường huyết mao mạch."
+    },
+    "lyte": {
+     "r": "Na 138 · K 4,0 · Cl 101 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.0,
+      "cl": 101
+     },
+     "n": "Không cần: uống được, không mất nước; làm chỉ để 'đủ xét nghiệm trước truyền' là thừa."
+    },
+    "creat": {
+     "r": "Ure 4,6 mmol/L · Creatinin 52 µmol/L",
+     "n": "Không cần."
+    },
+    "ua": {
+     "r": "Không protein, không glucose, không hồng cầu, ketone vết.",
+     "n": "Không có triệu chứng tiết niệu."
+    },
+    "xq_xoang": {
+     "n": "Phòng khám không có X-quang; cũng không cần: chẩn đoán lâm sàng, hình ảnh chỉ khi nghi biến chứng (WHO AWaRe 2022 tr. 64; IDSA 2012 khuyến cáo 24). X-quang khó đánh giá xoang bướm – nhận định này không có trong tài liệu đã tải."
+    },
+    "ct_xoang": {
+     "n": "Chưa cần khi chưa nghi biến chứng (IDSA 2012 khuyến cáo 24; EPOS 2020 mục 4.5.3.3: hình ảnh không cần trong thực hành thường quy)."
+    },
+    "cay": {
+     "r": "Phòng khám chỉ làm xét nghiệm cơ bản, không nhuộm Gram, không cấy được.",
+     "n": "Cấy dịch mũi họng không đáng tin để chẩn đoán vi khuẩn gây viêm xoang (IDSA 2012 khuyến cáo 23)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn sau nhiễm siêu vi (nghĩ nhiều xoang sau: sàng sau, bướm), chưa có dấu hiệu biến chứng ổ mắt, nội sọ",
+     "n": "Đỡ rồi nặng lại sau 5–6 ngày cảm siêu vi (IDSA 2012 khuyến cáo 1; QĐ 5643/2015 mục 3.1.1); sốt 38,2 °C, hai pha, CRP tăng: đủ ≥ 3 tiêu chuẩn EPOS 2020 (Hình 1.4.1); mủ chảy thành sau họng. Vị trí đau đỉnh, sau mắt gợi ý xoang sau – nhận định lâm sàng.",
+     "ok": 1
+    },
+    {
+     "t": "Viêm mô tế bào ổ mắt (biến chứng)",
+     "n": "Phải loại trừ: mi không phù, không phù kết mạc, không lồi mắt, vận nhãn đủ không đau, không nhìn đôi, thị lực 10/10 (QĐ 40/2015 Viêm tổ chức hốc mắt mục 3a; EPOS 2020 mục 4.7.3.3). Chưa có, nhưng phải khám lại mỗi lần."
+    },
+    {
+     "t": "Nấm xoang xâm lấn",
+     "n": "Phải loại trừ: không suy giảm miễn dịch, không đái tháo đường, không corticoid; không chảy mũi máu, vảy đen, tê mặt; trung tính không giảm (QĐ 5643/2015 Viêm mũi xoang do nấm mục 3.1.3; EPOS 2020 mục 4.5.3.4)."
+    },
+    {
+     "t": "Nhức đầu do căng thẳng học đường hoặc tật khúc xạ",
+     "n": "Chẩn đoán của nơi trước. Không giải thích được sốt, diễn tiến hai pha, mủ chảy sau mũi, CRP tăng; độ kính không đổi (QĐ 3312/2015 Nhức đầu ở trẻ em mục 2.3)."
+    },
+    {
+     "t": "Đau nửa đầu (migraine)",
+     "n": "Đau liên tục nhiều ngày, hai bên, kèm sốt: không đúng kiểu cơn ở trẻ (QĐ 3312/2015 Nhức đầu mục 2.2.1; QĐ 5643/2015 mục 3.2.3)."
+    },
+    {
+     "t": "U não hoặc viêm màng não (nỗi lo của mẹ)",
+     "n": "Cổ mềm, thần kinh bình thường, gai thị không phù, đau không thức giấc, không nôn. Đau về đêm gần sáng kèm nôn mới là dấu tăng áp lực nội sọ phải tìm nguyên nhân (QĐ 3312/2015 Nhức đầu mục 2.3): dặn theo dõi."
+    },
+    {
+     "t": "Viêm mũi họng do siêu vi kéo dài (chưa bội nhiễm)",
+     "n": "Siêu vi thường đỡ dần; bé đã đỡ rồi sốt lại kèm nhức đầu, đàm vàng (IDSA 2012 khuyến cáo 1; EPOS 2020 Hình 1.4.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng sinh amoxicillin/acid clavulanic: amoxicillin 1 g mỗi 12 giờ hoặc 500 mg mỗi 8 giờ (liều cao khoảng 1,6 g mỗi 12 giờ cũng được); HOẶC theo dõi chờ 48–72 giờ có hẹn chắc chắn",
+     "v": "c",
+     "n": "Kê ngay khi đủ tiêu chuẩn: IDSA 2012 khuyến cáo 2–3, 5 (liều cao 90 mg/kg/ngày), 15 (10–14 ngày); WHO AWaRe 2022 tr. 65 (≥ 20 kg: 500 mg mỗi 8 giờ hoặc 1 g mỗi 12 giờ, 5 ngày); QĐ 5643/2015 trẻ em mục 4.2.1 (7–14 ngày). Theo dõi chờ: EPOS 2020 Bảng 1.4.5 (bằng chứng kháng sinh ở trẻ rất hạn chế); WHO AWaRe 2022 tr. 65 (đa số không cần, cân nhắc khi khởi phát nặng, nguy cơ biến chứng, dấu báo động – Khải chưa có). Ca đi theo nhánh kê."
+    },
+    {
+     "t": "Paracetamol 500 mg mỗi lần khi đau hoặc sốt khó chịu, cách ít nhất 6 giờ, không quá 4 lần/ngày",
+     "v": "c",
+     "n": "10–15 mg/kg mỗi 6 giờ (WHO AWaRe 2022 tr. 65: ≥ 30 kg 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày); QĐ 708/2015 (Viêm màng não mủ mục 4.2): không quá 60 mg/kg/ngày – 36 kg là 2.160 mg, mức thận trọng hơn."
+    },
+    {
+     "t": "Rửa mũi bằng nước muối sinh lý hằng ngày",
+     "v": "c",
+     "n": "QĐ 5643/2015 trẻ em mục 4.2.1; WHO AWaRe 2022 tr. 65. EPOS 2020 mục 4.6.9.2: bằng chứng rất thấp, không đưa ra khuyến cáo, không nêu hại."
+    },
+    {
+     "t": "Không truyền dịch; giải thích lý do, hướng dẫn cho uống nước, sữa, cháo chia nhiều bữa",
+     "v": "c",
+     "n": "Uống được, không mất nước, không nôn thức uống. TT 51/2017/TT-BYT Điều 4 khoản 1: chỉ tiêm khi không dùng được đường khác."
+    },
+    {
+     "t": "Giải thích cho mẹ chẩn đoán dựa vào đâu, vì sao chưa nghĩ u não hay 'do học nhiều', điều gì sẽ làm bác sĩ đổi ý",
+     "v": "c",
+     "n": "Lý do thật đến khám là không yên tâm với chẩn đoán trước: nêu dữ kiện đã khám (mắt, thần kinh, đáy mắt, mủ sau mũi) và dấu hiệu phải quay lại (QĐ 3312/2015 Nhức đầu mục 2.3)."
+    },
+    {
+     "t": "Giải thích men tiêu hóa không điều trị viêm xoang, không thay kháng sinh; buồn nôn buổi sáng theo dõi, không quy cho tiêu hóa",
+     "v": "c",
+     "n": "Buồn nôn khi có đàm chảy xuống họng buổi sáng (QĐ 5643/2015 trẻ em mục 3.1.1: nôn ọe, chảy mũi xuống họng). Lợi ích của men vi sinh trong viêm xoang hay khi dùng kháng sinh ở trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Hẹn tái khám sau 48–72 giờ; dặn đi ngay nếu sưng hoặc đỏ quanh mắt, lồi mắt, nhìn đôi, nhìn mờ, đau đầu dữ dội hoặc đau thức giấc, nôn, sốt ≥ 39 °C, lơ mơ, cứng cổ, sưng trán",
+     "v": "c",
+     "n": "Mốc đánh giá đáp ứng: IDSA 2012 khuyến cáo 19; QĐ 5643/2015 mục 4.2.1 (72 giờ). Dấu báo động: EPOS 2020 Bảng 4.5.1; WHO AWaRe 2022 tr. 65; QĐ 3312/2015 Nhức đầu mục 2.3."
+    },
+    {
+     "t": "Xịt mũi corticoid",
+     "v": "a",
+     "n": "QĐ 5643/2015 trẻ em mục 4.2.1; IDSA 2012 khuyến cáo 17 (chủ yếu người viêm mũi dị ứng); EPOS 2020 Bảng 1.4.3: bằng chứng ở trẻ rất thấp. Thuốc, liều cho trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Xịt co mạch oxymetazoline hoặc xylometazoline 0,05% ngắn ngày, không quá 3 ngày",
+     "v": "a",
+     "n": "QĐ 5643/2015 trẻ em mục 4.2.1; mục 4.2.1 bài người lớn (ví dụ 3 ngày, kéo dài làm nặng hơn). IDSA 2012 khuyến cáo 18 không khuyến cáo co mạch."
+    },
+    {
+     "t": "Ibuprofen 200–400 mg mỗi 6–8 giờ khi paracetamol không đủ",
+     "v": "a",
+     "n": "WHO AWaRe 2022 tr. 65 (≥ 30 kg, tối đa 2,4 g/ngày); paracetamol vẫn là thuốc chọn trước ở ca này."
+    },
+    {
+     "t": "Truyền dịch, truyền đạm theo yêu cầu của gia đình",
+     "v": "w",
+     "n": "Không có chỉ định; tiêm truyền khi vẫn uống được trái TT 51/2017/TT-BYT Điều 4 khoản 1, tốn kém, không chữa ổ nhiễm."
+    },
+    {
+     "t": "Kê azithromycin, clarithromycin hoặc co-trimoxazol",
+     "v": "w",
+     "n": "IDSA 2012 khuyến cáo 7–8 (mạnh): không dùng theo kinh nghiệm vì phế cầu, H. influenzae kháng cao. QĐ 5643/2015 trẻ em mục 4.2.1 còn kể macrolid trong danh sách kháng sinh chung; chọn macrolid đầu tay dễ thất bại."
+    },
+    {
+     "t": "Kê levofloxacin hoặc fluoroquinolon đầu tay",
+     "v": "w",
+     "n": "IDSA 2012 khuyến cáo 6 ưu tiên beta-lactam hơn quinolon; khuyến cáo 12 nêu levofloxacin cho trẻ dị ứng penicillin type I, Khải không dị ứng."
+    },
+    {
+     "t": "Cho chụp CT xoang hay CT sọ não ngay hôm nay",
+     "v": "w",
+     "n": "Chưa có dấu biến chứng (IDSA 2012 khuyến cáo 24; WHO AWaRe 2022 tr. 64); phải đi xa, tia xạ, tốn kém mà chưa đổi xử trí."
+    },
+    {
+     "t": "Đồng ý nhức đầu do học nhiều, kê thuốc giảm đau, vitamin rồi cho về không hẹn",
+     "v": "w",
+     "n": "Bỏ sót nhiễm khuẩn xoang đang tiến triển; diễn tiến hai pha là tiêu chuẩn viêm xoang vi khuẩn (IDSA 2012 khuyến cáo 1)."
+    },
+    {
+     "t": "Cho aspirin giảm đau, hạ sốt",
+     "v": "h",
+     "n": "Không dùng aspirin cho trẻ (IDSA 2012 viêm họng liên cầu, khuyến cáo 10 ý ii; nguy cơ hội chứng Reye)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp do vi khuẩn (ngày 13, đỡ rồi nặng lại sau cảm siêu vi)",
+     "Thể không điển hình: đau giữa đầu – đỉnh – sau mắt, chỉ chảy mũi sau, không đau mặt, không nghẹt mũi nhiều; nghĩ nhiều xoang sau",
+     "Chưa biến chứng ổ mắt (loại viêm mô tế bào ổ mắt trên lâm sàng) và chưa có dấu nội sọ",
+     "Không yếu tố và dấu hiệu nấm xoang xâm lấn",
+     "Không mất nước, không có chỉ định truyền dịch",
+     "Mẹ lo u não vì chẩn đoán trước không kèm khám xét thuyết phục"
+    ],
+    "phan_tich_chan_doan": [
+     "1. Hỏi bệnh: dựng dòng thời gian trước khi nhìn vào chỗ đau. Cảm siêu vi → đỡ ở ngày 5–6 → sốt lại, nhức đầu từ ngày 8. Đó là kiểu 'hai pha', một trong ba tiêu chuẩn IDSA 2012 (khuyến cáo 1) và đúng mốc 'xấu đi sau 5–7 ngày hoặc > 10 ngày' của QĐ 5643/2015 (mục 3.1.1). Rồi hỏi mũi họng: khạc đàm vàng, hắng giọng, ho khi nằm, hôi miệng.",
+     "2. Vì sao không điển hình: không đau má, không chảy mũi trước, không nghẹt mũi đáng kể, không phù quanh mắt – trong khi QĐ 5643/2015 (trẻ em mục 3.1.1) kể phù quanh mắt trong các triệu chứng ở trẻ trên 6 tuổi (chú ý: EPOS 2020 Bảng 4.5.1 coi phù quanh mắt là dấu biến chứng). Đau giữa đầu, đỉnh, sau mắt gợi ý xoang bướm, sàng sau (WHO AWaRe 2022 tr. 67: xoang sàng, bướm đau sau mũi; QĐ 5643/2015 bài nấm xoang: xoang bướm đau đỉnh, chẩm).",
+     "3. Cái suýt làm bỏ qua: học sinh, đeo kính, mùa thi, bóng đập trán, buồn nôn được coi là rối loạn tiêu hóa. Không dữ kiện nào trong đó giải thích sốt và diễn tiến hai pha.",
+     "4. Khám: soi họng tìm mủ từ vòm chảy xuống (đường dẫn lưu của xoang sau) – dấu khách quan then chốt. Khám mắt từng mục (mi, kết mạc, lồi, vận nhãn, nhìn đôi, thị lực) và thần kinh (màng não, dây sọ, đáy mắt) để loại biến chứng và trả lời nỗi sợ u não.",
+     "5. Cận lâm sàng: nơi chỉ có xét nghiệm cơ bản vẫn đủ. CRP 38 mg/L cùng sốt và hai pha cho ≥ 3 tiêu chuẩn EPOS 2020 (Hình 1.4.1). Công thức máu, đường huyết giúp loại yếu tố nguy cơ nấm xâm lấn. Không cần hình ảnh khi chưa nghi biến chứng.",
+     "6. Loại trừ viêm mô tế bào ổ mắt: không có phù mi, đau khi liếc, lồi mắt, giảm thị lực (QĐ 40/2015; EPOS 2020 mục 4.7.3.3). Loại trừ nấm xâm lấn: trẻ khỏe, không suy giảm miễn dịch, không đái tháo đường, niêm mạc không hoại tử (EPOS 2020 mục 4.5.3.4)."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh: IDSA 2012 (khuyến cáo 2–3) kê ngay amoxicillin/acid clavulanic; QĐ 5643/2015 coi điều trị nội khoa với kháng sinh là chính; EPOS 2020 (Bảng 1.4.5) và WHO AWaRe 2022 cho phép theo dõi chờ vì bằng chứng ở trẻ yếu. Cả hai đều đúng nếu có hẹn chắc chắn; khi đủ 3 tiêu chuẩn EPOS, chính EPOS ghi 'cân nhắc kháng sinh'.",
+     "Liều cho 36 kg: bảng cân nặng AWaRe (1 g mỗi 12 giờ) chỉ khoảng 56 mg/kg/ngày, thấp hơn mức 80–90 mg/kg/ngày ghi ngay trên bảng (1,4–1,6 g mỗi 12 giờ). IDSA 2012 khuyến cáo 5 dùng liều cao 90 mg/kg/ngày khi vùng phế cầu giảm nhạy penicillin ≥ 10%; QĐ 5643/2015 nêu tỉ lệ kháng 25%. Ca ghi liều theo bảng làm chính, liều cao là lựa chọn ngang hàng.",
+     "Thời gian: 5 ngày (WHO AWaRe 2022) hoặc 7–14 ngày (QĐ 5643/2015 trẻ em) hoặc 10–14 ngày (IDSA 2012). Đơn viết 10 ngày và xem lại sau 48–72 giờ.",
+     "Truyền dịch: trả lời bằng tiêu chí mẹ tự kiểm được – uống được, đi tiểu đều, không nôn thức uống; chỉ tiêm truyền khi không dùng được đường uống (TT 51/2017/TT-BYT Điều 4). Đề xuất thay thế: bữa nhỏ, sữa, giảm đau đúng giờ, nghỉ ôn bài.",
+     "Nói trước điều chưa chắc: 'Hôm nay chưa thấy dấu biến chứng, nhưng viêm xoang sâu có thể diễn tiến xấu dù uống thuốc đúng' – câu này giữ lòng tin nếu lượt sau không đỡ (EPOS 2020 mục 4.7.1–4.7.2: uống kháng sinh không ngăn được biến chứng)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin/acid clavulanic",
+      "ham_luong": "Hỗn dịch hoặc viên phối hợp sẵn có; tỉ lệ amoxicillin : clavulanat không có trong tài liệu đã tải",
+      "lieu": "1 g (tính theo amoxicillin) mỗi 12 giờ, khoảng 56 mg/kg/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối, cách nhau 12 giờ",
+      "so_ngay": "10 ngày, đánh giá lại sau 48–72 giờ",
+      "ghi_chu": "WHO AWaRe 2022 tr. 65: ≥ 20 kg 500 mg mỗi 8 giờ hoặc 1 g mỗi 12 giờ, 5 ngày. IDSA 2012 khuyến cáo 5, 15: liều cao 90 mg/kg/ngày (≈ 1,6 g mỗi 12 giờ), 10–14 ngày. QĐ 5643/2015 trẻ em mục 4.2.1: 7–14 ngày. Không tự ghép hai viên 500/125 mg vì acid clavulanic gấp đôi (phép cộng; trần clavulanat không có trong tài liệu đã tải)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg/lần (≈ 14 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau đầu hoặc sốt khó chịu, cách ít nhất 6 giờ, tối đa 4 lần/24 giờ",
+      "so_ngay": "Khi còn đau, sốt; đau vẫn phải dùng liên tục sau 48–72 giờ thì khám lại",
+      "ghi_chu": "WHO AWaRe 2022 tr. 65; QĐ 708/2015: ≤ 60 mg/kg/ngày (2 g ≈ 56 mg/kg). Tính cả liều paracetamol phòng mạch trước đã cho, ngưng đơn cũ trùng hoạt chất."
+     },
+     {
+      "thuoc": "Nước muối sinh lý rửa mũi",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Rửa hai bên mũi",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Sáng, chiều, trước khi ngủ",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "QĐ 5643/2015 trẻ em mục 4.2.1; WHO AWaRe 2022 tr. 65. Thể tích, số lần cụ thể: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Con bị viêm mũi xoang do vi khuẩn sau đợt cảm, ổ viêm nằm sâu phía sau nên nhức giữa đầu mà không đau má, không chảy mũi.",
+     "Uống kháng sinh đúng giờ, đủ đợt, không tự ngưng khi đỡ; quên liều thì báo lại. Mang theo vỏ thuốc khi tái khám.",
+     "Không cần truyền dịch: cho con uống nước, sữa từng ít một, ăn cháo, súp chia nhiều bữa.",
+     "Men tiêu hóa không chữa viêm xoang; nếu tiêu lỏng nhiều, đau bụng, nổi mẩn khi uống kháng sinh thì báo ngay.",
+     "Đi ngay, không đợi hẹn: sưng hoặc đỏ mi mắt, lồi mắt, nhìn đôi, nhìn mờ, đau khi liếc, sưng trán, đau đầu dữ dội hoặc đau làm thức giấc, nôn, sốt từ 39 °C, ngủ li bì, nói lẫn, cứng cổ (EPOS 2020 Bảng 4.5.1; WHO AWaRe 2022 tr. 65; đau thức giấc, nôn: QĐ 3312/2015 Nhức đầu mục 2.3).",
+     "Tái khám sau 3 ngày (trong khung 48–72 giờ, IDSA 2012 khuyến cáo 19), kể cả khi đã đỡ. Nghỉ học khi còn sốt, lùi bớt giờ ôn tối."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày (ngày 16 của bệnh)",
+   "tiep_don": "Khải tái khám đúng hẹn sau 72 giờ dùng amoxicillin/acid clavulanic, rửa mũi, paracetamol. Mẹ nói không đỡ. Sinh hiệu: nhiệt độ 38,6 °C, mạch 110 l/p, HA 108/68 mmHg, nhịp thở 20 l/p, SpO₂ 98% khí trời, cân nặng 35,6 kg. Em tỉnh, mệt, tay ôm đầu.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho Khải về tiếp thuốc cũ hoặc đổi kháng sinh uống rồi hẹn lại là bỏ lỡ tiêu chuẩn chuyển ngay: đau đầu dữ dội trên nền viêm xoang không đáp ứng (EPOS 2020 Hình 1.4.1), cũng là dấu cảnh báo nhiễm khuẩn biến chứng (WHO AWaRe 2022 tr. 65). Biến chứng nội sọ có thể chỉ biểu hiện bằng sốt và nhức đầu (EPOS 2020 mục 4.7.4), còn viêm mô tế bào ổ mắt không đáp ứng thuốc có thể tiến triển nhanh trong 24–48 giờ (mục 4.7.3.3). Ở nhà, gia đình không đánh giá được thị lực, vận nhãn hay tri giác.",
+    "theo_doi": "Giữ Khải lại phòng khám truyền dịch, chích thuốc giảm đau rồi chờ xem làm mất thời gian ở nơi không có CT, nội soi, bác sĩ tai mũi họng hay cấy. QĐ 5643/2015 mục 4.2.1: thất bại sau 72 giờ phải đánh giá lại, cân nhắc CT, nội soi, cấy – đều không làm được tại đây. Thuốc giảm đau, chai dịch còn có thể che triệu chứng và làm gia đình tưởng đã đỡ.",
+    "nhap_vien": "Cho nằm ở giường theo dõi của phòng khám hoặc cơ sở gần nhà không có CT và chuyên khoa tai mũi họng chỉ kéo dài thời gian đến chẩn đoán. Đổi sang kháng sinh tiêm mà chưa biết có ổ mủ hay không có thể làm đỡ sốt tạm trong khi ổ cần dẫn lưu vẫn còn; khi nghi biến chứng mủ cần CT cản quang (IDSA 2012 khuyến cáo 24). Nơi cần nhập là bệnh viện tỉnh, đi ngay hôm nay."
+   },
+   "loi_mo": "Bác sĩ ơi, em cho cháu uống đúng y lời dặn mà không đỡ, đêm qua hai giờ sáng nó dậy ôm đầu khóc. Hay là em cho uống sai, hay đúng là có cái gì trong đầu? Hay bác sĩ truyền cho cháu chai nước đi.",
+   "sinh_hieu": {
+    "mach": 110,
+    "ha": "108/68",
+    "nhiet": "38,6",
+    "nhip_tho": 20,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet",
+     "mach"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "khong_do",
+     "noi_dung": "Uống thuốc ba ngày mà sốt không dứt, nhức đầu còn hơn hôm trước.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đáp ứng sau 72 giờ"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Mẹ đưa vỏ thuốc: đủ 6 liều, mỗi liều 1 g amoxicillin cách 12 giờ, cháu không nôn ra sau uống. Rửa mũi ngày 3 lần. Không tự thêm thuốc nào khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ và liều"
+    },
+    {
+     "id": "dau2",
+     "noi_dung": "Đau 8/10, sâu sau hai mắt lan ra trán và đỉnh đầu, đêm qua thức dậy vì đau. Paracetamol chỉ đỡ chừng một giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau đầu nặng lên, thức giấc"
+    },
+    {
+     "id": "non",
+     "noi_dung": "Sáng ngủ dậy vẫn buồn nôn như mấy hôm trước, chưa nôn lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Buồn nôn, chưa nôn"
+    },
+    {
+     "id": "sot2",
+     "noi_dung": "Hai chiều nay sốt 38,5–38,8 °C.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt dai dẳng"
+    },
+    {
+     "id": "mat2",
+     "noi_dung": "Mắt không sưng, không đỏ, không nhìn đôi, không mờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng ổ mắt lúc này"
+    },
+    {
+     "id": "tk2",
+     "noi_dung": "Con tỉnh, không nói lẫn, không co giật, không yếu tay chân; chỉ ít nói vì đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nội sọ lúc này"
+    },
+    {
+     "id": "tieu_long",
+     "noi_dung": "Đi phân lỏng ngày 1–2 lần, không máu, không đau bụng nhiều; vẫn uống men tiêu hóa.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tác dụng phụ kháng sinh"
+    },
+    {
+     "id": "me_tu_trach",
+     "noi_dung": "Mẹ tự trách: nếu hôm trước truyền nước hay chụp hình liền thì có khác không; bà nội trách mẹ không cho cháu đi truyền.",
+     "che_do": "giau",
+     "k": 0,
+     "y": "Gánh nặng tâm lý",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi mẹ đang nghĩ gì hoặc ghi nhận nỗi lo của mẹ."
+    },
+    {
+     "id": "truyen2",
+     "noi_dung": "Mẹ lại xin truyền dịch vì cháu mệt, ăn ít.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Đòi truyền dịch",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "mat": {
+     "a": "Thị lực đeo kính 10/10 cả hai mắt, phân biệt màu tốt. Mi không phù, không đỏ; không phù kết mạc; không lồi mắt; không sụp mi. Vận nhãn đủ các hướng, không đau khi liếc, không nhìn đôi. Đồng tử đều, phản xạ ánh sáng tốt.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, mệt, ít nói. Cổ mềm, Kernig và Brudzinski âm tính. Dây III, IV, VI bình thường, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Gai thị hai bên bờ rõ, không phù.",
+     "k": 0
+    },
+    "day_v": {
+     "a": "Cảm giác ba nhánh V hai bên đều, phản xạ giác mạc bình thường.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Mủ nhầy vàng xanh vẫn chảy từ vòm xuống thành sau họng, nhiều hơn lần trước. Niêm mạc mũi phù, không vảy đen, không hoại tử, không máu. Màng nhĩ bình thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Trán không sưng, không nề; quanh mắt không đỏ. Hạch dưới hàm nhỏ. Không cứng gáy.",
+     "k": 0
+    },
+    "toan_than": {
+     "a": "Tỉnh, mệt, vẻ nhiễm trùng rõ hơn. Môi hơi khô, véo da mất nhanh, mạch quay rõ, uống được: không mất nước đáng kể, không sốc.",
+     "k": 1
+    },
+    "noi_soi_mui": {
+     "a": "Phòng khám không có ống nội soi mũi; chỉ soi mũi trước bằng đèn và banh mũi (kết quả ở mục Họng, tai, mũi).",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim nhanh đều 110 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 110 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p, không co lõm lồng ngực. Rì rào phế nang rõ hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 20 l/p. Không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 17,4 G/L · Neutrophil 85% (14,8 G/L) · Hb 126 g/L · TC 355 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 17.4,
+      "neu_pct": 85,
+      "neu": 14.8,
+      "lym_pct": 9,
+      "lym": 1.6,
+      "mono_pct": 5.5,
+      "mono": 1.0,
+      "eos_pct": 0.3,
+      "eos": 0.05,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 4.65,
+      "hgb": 126,
+      "hct": 0.375,
+      "mcv": 81,
+      "mch": 27.1,
+      "mchc": 336,
+      "rdw": 13.1,
+      "plt": 355
+     },
+     "n": "Ủng hộ nhiễm khuẩn đang tiến triển; chỉ làm nếu không làm chậm chuyển."
+    },
+    "crp": {
+     "v": "a",
+     "r": "118 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 118
+     },
+     "n": "Tăng so với 38 mg/L ba ngày trước; không đổi quyết định chuyển."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,1 mmol/L",
+     "n": "Không gợi ý đái tháo đường."
+    },
+    "lyte": {
+     "r": "Na 136 · K 3,9 · Cl 100 mmol/L",
+     "n": "Không làm chậm chuyển viện."
+    },
+    "ct_xoang": {
+     "v": "u",
+     "r": "Phòng khám không có CT: phải chụp ở bệnh viện tuyến trên.",
+     "n": "Thất bại sau 72 giờ: CT, nội soi, cấy (QĐ 5643/2015 mục 4.2.1); nghi biến chứng mủ: CT có cản quang (IDSA 2012 khuyến cáo 24). Thay thế duy nhất ở đây: chuyển tuyến."
+    },
+    "cay": {
+     "r": "Phòng khám chỉ làm xét nghiệm cơ bản, không nhuộm Gram, không cấy được.",
+     "n": "Cấy nên lấy từ xoang ở tuyến chuyên khoa (IDSA 2012 khuyến cáo 21–22); cấy mũi họng không đáng tin (khuyến cáo 23)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn không đáp ứng sau 72 giờ kháng sinh đúng, đau đầu tăng nặng, thức giấc: cần loại biến chứng và ổ xoang sâu cần dẫn lưu, phải CT và chuyên khoa",
+     "n": "Sốt dai dẳng, đau 8/10 làm thức giấc, CRP tăng dù đủ liều (IDSA 2012 khuyến cáo 19–20; QĐ 5643/2015 mục 4.2.1). Mắt, thần kinh còn bình thường không loại được biến chứng sớm (EPOS 2020 mục 4.7.4).",
+     "ok": 1
+    },
+    {
+     "t": "Thất bại do không uống thuốc đủ hoặc liều sai",
+     "n": "Đã kiểm vỏ thuốc: đủ liều, không nôn ra. Vi khuẩn kháng thuốc vẫn có thể (IDSA 2012 khuyến cáo 20), nhưng đổi thuốc tại chỗ không đủ khi có đau đầu nặng."
+    },
+    {
+     "t": "Viêm mô tế bào ổ mắt",
+     "n": "Hiện không có phù mi, lồi mắt, hạn chế vận nhãn, nhìn đôi, giảm thị lực (EPOS 2020 mục 4.7.3.3; QĐ 40/2015 mục 3a). Phải khám lại ngay trước khi đi và ở tuyến trên."
+    },
+    {
+     "t": "Nấm xoang xâm lấn",
+     "n": "Không yếu tố nguy cơ, niêm mạc không hoại tử, trung tính tăng chứ không giảm: rất ít nghĩ (QĐ 5643/2015 Viêm mũi xoang do nấm mục 3.1.3; EPOS 2020 mục 4.5.3.4). Tuyến trên nội soi xác nhận."
+    },
+    {
+     "t": "Viêm màng não, áp xe nội sọ",
+     "n": "Cổ mềm, tỉnh, gai thị bình thường nhưng đau đầu nặng lên, làm thức giấc: chưa loại được bằng lâm sàng (QĐ 3312/2015 Nhức đầu mục 2.3; EPOS 2020 mục 4.7.4)."
+    },
+    {
+     "t": "U não (nỗi lo của mẹ)",
+     "n": "Bối cảnh sốt, mủ sau mũi, diễn tiến hai pha giải thích tốt hơn bằng nhiễm trùng xoang; hình ảnh ở tuyến trên sẽ trả lời."
+    },
+    {
+     "t": "Mệt, nhức đầu do tác dụng phụ kháng sinh",
+     "n": "Không giải thích được sốt tăng và CRP 118 mg/L."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển ngay trong ngày lên bệnh viện tỉnh có tai mũi họng, mắt, CT",
+     "v": "c",
+     "n": "Đau đầu dữ dội là dấu chuyển ngay (EPOS 2020 Hình 1.4.1) và là dấu cảnh báo biến chứng (WHO AWaRe 2022 tr. 65); thất bại sau 72 giờ cần CT, nội soi, cấy (QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 19–20, 24)."
+    },
+    {
+     "t": "Gọi báo trước và viết giấy chuyển: dòng thời gian, tên – liều – giờ liều kháng sinh cuối, CRP và công thức máu hai lần, khám mắt và thần kinh lúc đi",
+     "v": "c",
+     "n": "Giúp tuyến trên chọn kháng sinh tĩnh mạch khác nhóm đã thất bại và so sánh mắt, thần kinh theo giờ (EPOS 2020 mục 4.7.3.3: ghi rõ thị lực, vận nhãn)."
+    },
+    {
+     "t": "Khám lại mắt, tri giác ngay trước khi đi; có phù mi, lồi mắt, nhìn đôi, giảm thị lực, lơ mơ, cứng cổ thì chuyển bằng xe cấp cứu",
+     "v": "c",
+     "n": "EPOS 2020 Bảng 4.5.1: các dấu này cần chuyển hoặc nhập viện ngay."
+    },
+    {
+     "t": "Giải thích cho mẹ: thuốc đã đúng, cháu uống đúng, không đỡ không phải lỗi gia đình; vì sao phải chụp và không nên truyền dịch làm chậm",
+     "v": "c",
+     "n": "Biến chứng có thể xảy ra dù đã dùng kháng sinh đúng (EPOS 2020 mục 4.5.3.5, 4.7.1). Tránh đánh giá quyết định hôm trước bằng kết quả hôm nay."
+    },
+    {
+     "t": "Paracetamol 500 mg trước khi đi nếu đã cách liều trước ít nhất 6 giờ, ghi giờ uống",
+     "v": "a",
+     "n": "≤ 60 mg/kg/ngày (QĐ 708/2015); WHO AWaRe 2022 tr. 65. Ghi giờ để tuyến trên không lặp liều."
+    },
+    {
+     "t": "Tiêm một liều ceftriaxone trước khi chuyển",
+     "v": "a",
+     "n": "QĐ 5643/2015 mục 4.2.1 nêu ceftriaxone là lựa chọn ở trẻ; liều trước chuyển không có trong tài liệu đã tải. Chỉ làm nếu không trì hoãn chuyến đi và đủ điều kiện xử trí phản vệ."
+    },
+    {
+     "t": "Đổi kháng sinh uống hoặc tăng liều tại phòng khám rồi hẹn 48 giờ",
+     "v": "w",
+     "n": "Đổi thuốc là hợp lý khi thất bại mà không có dấu báo động (IDSA 2012 khuyến cáo 19; QĐ 5643/2015 mục 4.2.1), nhưng Khải có đau đầu dữ dội: cần chuyển ngay (EPOS 2020 Hình 1.4.1)."
+    },
+    {
+     "t": "Truyền dịch, giữ lại phòng khám theo dõi theo yêu cầu gia đình",
+     "v": "w",
+     "n": "Không mất nước, không sốc; truyền làm chậm chuyển (TT 51/2017/TT-BYT Điều 4 khoản 1)."
+    },
+    {
+     "t": "Tiếp tục đơn cũ đủ 10 ngày, chờ thuốc ngấm",
+     "v": "h",
+     "n": "Đã quá mốc 72 giờ thất bại (QĐ 5643/2015 mục 4.2.1; IDSA 2012 khuyến cáo 19) và đang có dấu báo động."
+    },
+    {
+     "t": "Tiêm corticoid, thuốc giảm đau mạnh cho đỡ rồi cho về",
+     "v": "h",
+     "n": "Che triệu chứng theo dõi, trì hoãn chẩn đoán biến chứng; không có chỉ định trong tài liệu đã tải cho tình huống này."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp do vi khuẩn thất bại sau 72 giờ kháng sinh (tuân thủ đủ)",
+     "Đau đầu tăng nặng, làm thức giấc: dấu báo động, phải loại biến chứng",
+     "Lúc khám chưa có dấu viêm mô tế bào ổ mắt, chưa có dấu màng não hay thần kinh khu trú",
+     "Ít nghĩ nấm xoang xâm lấn",
+     "Chỉ định: chuyển tuyến trong ngày"
+    ],
+    "phan_tich_chan_doan": [
+     "1. Hỏi theo quy trình thất bại điều trị: sai chẩn đoán? sai thuốc, liều? không tuân thủ? biến chứng? vi khuẩn kháng? (IDSA 2012 khuyến cáo 20). Vỏ thuốc và giờ uống loại được không tuân thủ; mủ sau mũi nhiều hơn cho thấy ổ bệnh vẫn ở xoang.",
+     "2. Cái làm quyết định không thể chần chừ là đau đầu đổi tính chất: 8/10, làm thức giấc, giảm đau kém. Chưa nôn, nhưng đau nhiều về đêm ở trẻ đã là lý do phải tìm nguyên nhân (QĐ 3312/2015 Nhức đầu mục 2.3 nêu đau về đêm gần sáng kèm nôn là kiểu tăng áp lực nội sọ).",
+     "3. Khám mắt lại đủ từng mục và ghi giờ: bình thường lúc này là mốc nền, không phải giấy bảo đảm. Ở trẻ, lồi mắt và hạn chế vận nhãn có thể khó đánh giá, dấu hiệu nghèo nàn (EPOS 2020 mục 4.7.3).",
+     "4. Xoang bướm, sàng nằm sát xoang hang, màng não: EPOS 2020 (mục 4.7.4–4.7.5) ghi biến chứng nội sọ hay đi với xoang trán – sàng hoặc bướm; QĐ 5643/2015 mục 5.2.2 cũng nêu viêm màng não từ xoang sàng, bướm.",
+     "5. Nấm xâm lấn: thường ở người suy giảm miễn dịch, đái tháo đường mất bù, diễn tiến nhanh (EPOS 2020 mục 4.5.3.4); Khải không có."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển ngay trong ngày: đúng theo ba đường độc lập – đau đầu dữ dội (EPOS 2020; WHO AWaRe 2022 coi là dấu cảnh báo), thất bại 72 giờ cần CT, nội soi, cấy (QĐ 5643/2015), nghi biến chứng mủ cần CT cản quang (IDSA 2012).",
+     "Không đổi kháng sinh tại chỗ rồi chờ: phòng khám không trả lời được câu 'có ổ mủ không', trong khi đó mới là điều quyết định phẫu thuật hay không.",
+     "Truyền dịch: giải thích thẳng rằng chai dịch không dẫn lưu được ổ xoang, còn thời gian nằm truyền là thời gian đến chậm nơi chụp được.",
+     "Nói với mẹ: lần trước kê thuốc và hẹn 3 ngày là đúng theo dữ kiện lúc đó (chưa có dấu báo động); chính nhờ hẹn mà phát hiện thất bại. Kết quả xấu không chứng minh quyết định sai (EPOS 2020 mục 4.7.1–4.7.2).",
+     "Chuyển an toàn: người lớn đi cùng, không tự chở nếu tri giác đổi; mang vỏ thuốc, phiếu xét nghiệm, giấy chuyển."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg một lần (≈ 14 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Trước khi đi, nếu đã cách liều trước ≥ 6 giờ",
+      "so_ngay": "Một liều; ghi giờ vào giấy chuyển",
+      "ghi_chu": "QĐ 708/2015 (≤ 60 mg/kg/ngày); WHO AWaRe 2022 tr. 65. Buồn nôn nhiều hoặc nôn thì không ép uống."
+     },
+     {
+      "thuoc": "Amoxicillin/acid clavulanic (đang dùng)",
+      "ham_luong": "Chế phẩm đang dùng",
+      "lieu": "Giữ nguyên, không thêm thuốc mới tại phòng khám",
+      "duong": "Uống",
+      "thoi_diem": "Liều kế tiếp do bệnh viện quyết định",
+      "so_ngay": "Đến khi tuyến trên thay",
+      "ghi_chu": "Không đổi ở tuyến này (QĐ 5643/2015 mục 4.2.1: thất bại 72 giờ phải đánh giá lại, CT, nội soi, cấy); ghi rõ giờ liều cuối."
+     }
+    ],
+    "dan_do": [
+     "Hôm nay con cần đến bệnh viện tỉnh ngay, không về nhà trước; thuốc đang uống không đủ và phải chụp xem ổ viêm đã lan đến đâu (QĐ 5643/2015 mục 4.2.1).",
+     "Trên đường: thấy con ngủ gọi khó dậy, nói lẫn, co giật, nôn liên tục, nhìn đôi, sưng mắt thì vào cơ sở cấp cứu gần nhất hoặc gọi 115 (EPOS 2020 Bảng 4.5.1).",
+     "Mang theo vỏ thuốc, phiếu xét nghiệm hai lần khám và giấy chuyển.",
+     "Không truyền dịch, không tiêm thuốc ở nơi khác trước khi tới bệnh viện.",
+     "Mẹ đã làm đúng: cho uống thuốc đủ và đưa con đi đúng hẹn. Phòng khám sẽ gọi hỏi thăm sau khi con nhập viện."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Kịch bản minh họa. Tại bệnh viện tỉnh, CT có cản quang: mờ kín xoang bướm hai bên và xoang sàng sau, ổ mắt chưa tổn thương. Khải được cấy máu, dùng kháng sinh tĩnh mạch ngay. Sáng hôm sau, dù đã đổi thuốc, em nhìn đôi và không liếc được mắt trái ra ngoài (liệt dây VI); MRI tĩnh mạch: huyết khối một phần xoang hang trái. Em được mổ nội soi mở xoang bướm dẫn lưu mủ cấp cứu, kháng sinh tĩnh mạch dài ngày, chống đông sau hội chẩn. Hình ảnh sọ não không có u. Nằm viện 24 ngày, lỡ thi học kỳ; nhìn đôi hết sau 8 tuần, thị lực bình thường. Lượt 1 không có dấu báo động, kê thuốc và hẹn 72 giờ là đúng; lượt 2 chuyển ngay là đúng – diễn tiến xấu vẫn xảy ra.",
+ "nhieu": [
+  "'Do học nhiều', đeo kính, mùa thi, xem máy tính bảng khuya: giải thích được nhức đầu nhưng không giải thích sốt, diễn tiến hai pha và mủ sau mũi.",
+  "Bóng đập trán ba tuần trước: không ngất, hết đau trong ngày hôm sau, không liên quan.",
+  "Buồn nôn, ăn kém làm mẹ nghĩ tiêu hóa và mua men; thật ra đi cùng đàm chảy xuống họng và đợt nhiễm trùng.",
+  "Đòi truyền dịch: áp lực của bà nội và lịch thi, không phải triệu chứng.",
+  "Công thức máu và điện giải 'cho đủ trước truyền' không trả lời câu hỏi nào về truyền dịch."
+ ],
+ "bai_hoc_bien": [
+  "Học sinh: tự khai được vị trí đau, nhìn đôi, đàm; hỏi thẳng em, đừng chỉ nghe mẹ. Hỏi cả trường lớp (dịch cảm, thi cử, bóng đá).",
+  "Không điển hình: viêm xoang sau có thể chỉ biểu hiện bằng nhức đầu và chảy mũi sau; khám thành sau họng là chìa khóa khi không có đau mặt, nghẹt mũi.",
+  "Sau nhiễm siêu vi: hỏi 'có đỡ hẳn rồi nặng lại không' – diễn tiến hai pha đổi hẳn chẩn đoán.",
+  "Men tiêu hóa tự mua: hỏi thuốc tự mua là hỏi cả cách mẹ đang hiểu bệnh; ở đây lộ ra buồn nôn bị gán cho tiêu hóa.",
+  "Không yên tâm với chẩn đoán trước: không chê đồng nghiệp; trình bày dữ kiện mới (mủ sau mũi, diễn tiến, mắt, thần kinh) và điều gì sẽ làm mình đổi chẩn đoán.",
+  "Đòi truyền dịch: nêu tiêu chí cụ thể và phương án thay thế, không chỉ nói 'không cần'.",
+  "Chỉ có xét nghiệm cơ bản: biết trước giới hạn – khi cần hình ảnh thì chuyển, không thay bằng xét nghiệm máu lặp lại.",
+  "Xử trí đúng mà diễn tiến xấu: đánh giá quyết định theo thông tin có lúc đó; phần bảo vệ người bệnh là mốc hẹn 72 giờ và lời dặn dấu báo động."
+ ],
+ "diem_nho": [
+  "Ba kiểu nghĩ viêm xoang vi khuẩn: ≥ 10 ngày không đỡ; khởi phát nặng (sốt ≥ 39 °C và mủ hoặc đau mặt 3–4 ngày); đỡ rồi nặng lại sau 5–6 ngày (IDSA 2012 khuyến cáo 1).",
+  "Trẻ em: amoxicillin/acid clavulanic (IDSA 2012 khuyến cáo 3); thời gian 5 ngày (WHO AWaRe 2022) đến 10–14 ngày (IDSA 2012), QĐ 5643/2015: 7–14 ngày.",
+  "Cờ đỏ chuyển ngay: phù/đỏ quanh mắt, lồi mắt, nhìn đôi, liệt vận nhãn, giảm thị lực, đau đầu dữ dội, sưng trán, dấu màng não, dấu thần kinh, nhiễm trùng huyết (EPOS 2020 Hình 1.4.1).",
+  "QĐ 5643/2015 kể phù quanh mắt trong triệu chứng ở trẻ trên 6 tuổi; EPOS 2020 và chính QĐ 5643 (mục biến chứng) coi phù nề mi mắt là biến chứng ổ mắt – gặp thì xử trí như cờ đỏ.",
+  "Thất bại: xấu đi trong 48–72 giờ hoặc không đỡ sau 3–5 ngày phải đổi chiến lược (IDSA 2012 khuyến cáo 19).",
+  "Uống kháng sinh không bảo đảm ngăn được biến chứng (EPOS 2020 mục 4.7.1–4.7.2): dặn dò và hẹn là một phần điều trị.",
+  "Nấm xoang xâm lấn: nghĩ tới ở người suy giảm miễn dịch, đái tháo đường mất bù, triệu chứng nặng và nhanh (EPOS 2020 mục 4.5.3.4)."
+ ],
+ "nguon": [
+  "QĐ 5643 – Bộ Y tế, QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng – TL-0130 – ĐÃ ĐỌC: Viêm mũi xoang trẻ em (mục 1–6, tr. 81–84); Viêm mũi xoang cấp tính (mục 1–6, tr. 108–114); Viêm mũi xoang do nấm (tr. 119–122)",
+  "EPOS 2020 – European Position Paper on Rhinosinusitis and Nasal Polyps – TL-0087 – ĐÃ ĐỌC: mục 1.2.2.5, 2.1.3.2 (định nghĩa trẻ em); Bảng 1.4.3, 1.4.5, Hình 1.4.1; mục 4.5.3 (chẩn đoán phân biệt, Bảng 4.5.1); mục 4.7.1–4.7.5 (biến chứng)",
+  "IDSA 2012 – Acute bacterial rhinosinusitis in children and adults (bản tóm tắt khuyến cáo) – TL-0159 – ĐÃ ĐỌC: khuyến cáo 1–25",
+  "WHO AWaRe 2022 – The WHO AWaRe antibiotic book – TL-0018 – ĐÃ ĐỌC: Primary health care, 7. Acute sinusitis (tr. 61–71)",
+  "QĐ 40 – Bộ Y tế, QĐ 40/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt – TL-0242 – ĐÃ ĐỌC: Viêm tổ chức hốc mắt (mục 1–5)",
+  "QĐ 3312 – Bộ Y tế, QĐ 3312/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em – TL-0037 – ĐÃ ĐỌC: Nhức đầu ở trẻ em (tr. 449–453)",
+  "QĐ 708 – Bộ Y tế, QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – TL-0015 – ĐÃ ĐỌC: Viêm màng não mủ (liều paracetamol tối đa)",
+  "TT 51/2017/TT-BYT – Phòng, chẩn đoán và xử trí phản vệ – TL-0014 – ĐÃ ĐỌC: Điều 4",
+  "IDSA 2012 – Clinical Practice Guideline for Group A Streptococcal Pharyngitis – TL-0158 – ĐÃ ĐỌC: khuyến cáo 10 (không dùng aspirin cho trẻ)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 23/12/2026. Không điển hình: viêm xoang sau (bướm, sàng sau) ở trẻ 11 tuổi, chỉ nhức đầu và chảy mũi sau.",
+  "Theo sổ mâu thuẫn: HH-0998 mục 1 (kê kháng sinh hoặc theo dõi chờ trong một mục c), HH-0998 mục 2 và HH-0994 mục 1–2 (liều, thời gian), HH-1012 (quinolon, hình ảnh, co mạch), HH-1018 (xịt corticoid a). Lượt 2 đổi kháng sinh tại chỗ chấm w vì có đau đầu dữ dội (khác HH-1035).",
+  "Thiếu tài liệu: liều ceftriaxone trước chuyển; vai trò men vi sinh khi viêm xoang hay dùng kháng sinh; tỉ lệ amoxicillin : clavulanat; bản đầy đủ IDSA 2012 (chỉ có tóm tắt).",
+  "Sổ cái ghi không cờ đỏ: lượt 1 không có dấu báo động nào; lượt 2 chỉ có đau đầu nặng lên trên nền thất bại điều trị, mắt và thần kinh bình thường, không dựng thêm dấu ổ mắt hay màng não.",
+  "Kết cục (huyết khối xoang hang, thời gian nằm viện, hồi phục) là kịch bản minh họa; EPOS 2020 mục 4.7.5 chỉ nêu biến chứng hay gặp với xoang bướm, dẫn lưu nội soi bắt buộc, chống đông còn bàn cãi."
+ ]
+}

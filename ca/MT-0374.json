@@ -1,0 +1,996 @@
+{
+ "ma_ca": "MT-0374",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_dtd_type2_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Đái tháo đường type 2 (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "ĐTĐ type 1/LADA",
+   "ĐTĐ thứ phát"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi dùng kéo dài",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Thị Tuyết Mai",
+  "tuoi": 66,
+  "gioi": "Nữ",
+  "nghe": "Hưu trí (nguyên kế toán bưu điện huyện)",
+  "can_nang": 56.8,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi người bệnh là 'cô' (cô Mai). Người bệnh xưng 'cô', gọi 'bác sĩ'.",
+  "tinh_cach": "Kỹ tính, có sổ ghi đường huyết, vui vẻ, sinh hoạt hội người cao tuổi phường. Hay nói giảm chuyện mệt vì sợ con lo và sợ nghe tin xấu.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi chung 'cô có mệt không' thì đáp 'cô khỏe re'. Chỉ kể khi bác sĩ hỏi con số, hỏi việc làm được hay không (tiểu đêm mấy lần, đi bộ được mấy vòng, đọc chữ có rõ không).",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#e3b08c",
+   "toc": "#5e5650",
+   "kieuToc": "bui",
+   "ao": "#8a6fa8",
+   "aoKieu": "baba",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "binh"
+  }
+ },
+ "ly_do_kham": "Tái khám lĩnh thuốc; đường huyết đo ở nhà cao sau chuyến đi xa",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 – tái khám sau chuyến đi",
+   "tiep_don": "Nữ 66 tuổi, hưu trí, đang quản lý đái tháo đường tại phòng khám, đến lĩnh thuốc theo hẹn. Vừa đi hành hương xa về; đường đo ở nhà cao hơn mọi khi. HA 134/80 mmHg, mạch 82 l/p, nhiệt 36,6 °C, SpO₂ 98%, cân 56,8 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cô Mai nằm viện dù tỉnh, ăn uống được, không ceton, áp lực thẩm thấu không tăng (QĐ 5481/2020 Phần 7). Tốn tiền, con phải nghỉ việc trông, và cô càng tin mình mắc bệnh nặng. Việc bỏ thuốc và lọ nhỏ mũi dễ bị bỏ qua khi chỉ tiêm theo đường máy.",
+    "cap_cuu": "Xe đưa cô đi cấp cứu vì một con số đường huyết. Ở đó không thấy toan ceton hay tăng áp lực thẩm thấu (tiêu chuẩn QĐ 5481/2020 Phần 7); hạ đường gấp bằng insulin ở người đang tỉnh, ổn định chỉ thêm nguy cơ hạ đường huyết. Cô hoảng, nghĩ chắc là ung thư."
+   },
+   "loi_mo": "Chào bác sĩ, cô tới lĩnh thuốc đúng hẹn. Đi chùa xa mới về, đo thấy đường lên hơi cao, chắc tại ăn đồ ngọt mấy bữa. Chứ người cô khỏe re.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "134/80",
+    "nhiet": 36.6,
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến tái khám lĩnh thuốc đúng hẹn. Đi hành hương mới về, đo đường ở nhà thấy cao hơn mọi khi, 'chắc tại ăn đồ chùa'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "duong_nha",
+     "noi_dung": "Mở sổ: trước chuyến đi đói 6–7 mmol/L. Từ khi về đói 10–12, có lần sau ăn đo được 16.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết tại nhà tăng rõ sau chuyến đi"
+    },
+    {
+     "id": "thuoc_dtd",
+     "noi_dung": "Đái tháo đường 9 năm. Metformin 850 mg sáng, tối; gliclazide MR 30 mg buổi sáng; atorvastatin 20 mg tối. Ba tháng trước HbA1c 6,8%, hai năm nay đều khoảng 6,7–7,0%. Chưa bao giờ tiêm insulin.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc nền và mức kiểm soát trước đây"
+    },
+    {
+     "id": "bo_thuoc",
+     "noi_dung": "Đi 7 ngày, túi thuốc để trong va li gửi gầm xe nên bỏ gần hết liều metformin buổi tối. Gliclazide hết từ ngày thứ tư, về cũng chưa mua, đợi hẹn lĩnh bảo hiểm (khoảng hai tuần không uống). Về nhà thì metformin uống lại đủ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'uống thuốc đều không' thì đáp 'đều chứ bác sĩ'. Chỉ kể khi hỏi riêng trong chuyến đi uống ra sao, từng thứ còn bao nhiêu viên, lần lĩnh trước uống hết ngày nào.",
+     "k": 1,
+     "y": "Gián đoạn thuốc trong và sau chuyến đi"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Trên đường và ở chùa toàn xôi, chè, bánh, mít sấy, nước mía, trà đường. Mang quà về ăn tiếp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn nhiều đường trong và sau chuyến đi"
+    },
+    {
+     "id": "van_dong",
+     "noi_dung": "Ngồi xe giường dựa mỗi chặng 12–14 giờ, ít đứng dậy, cố uống ít nước để khỏi phải xin dừng. Bỏ đi bộ buổi sáng từ hôm đi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngồi lâu, ít uống nước, bỏ vận động"
+    },
+    {
+     "id": "tieu_nhieu",
+     "noi_dung": "Đêm dậy đi tiểu 3–4 lần (trước chỉ 1 lần), ngày uống chừng 3 lít nước, miệng khô. Cô cho là do nghẹt mũi phải thở miệng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có mệt, có khát không' thì gạt đi 'bình thường'. Chỉ kể khi hỏi đêm dậy mấy lần, một ngày uống mấy chai nước.",
+     "k": 1,
+     "y": "Triệu chứng tăng đường huyết"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Trước đi bộ 3 vòng công viên, nay được 1 vòng là ngồi nghỉ. Đọc báo thấy nhòe.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi hỏi cụ thể đi bộ được mấy vòng, việc gì trước làm được nay không, đọc chữ có rõ không.",
+     "k": 1,
+     "y": "Giảm khả năng gắng sức, nhìn mờ"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Quần mặc rộng ra, cân ở nhà giảm chừng hơn một ký. Ăn vẫn ngon miệng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sụt cân nhẹ"
+    },
+    {
+     "id": "am_tinh_bung",
+     "noi_dung": "Không đau bụng, không đau lưng, không buồn nôn, đi cầu bình thường không váng mỡ, không vàng da vàng mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng gợi ý bệnh tụy"
+    },
+    {
+     "id": "am_tinh_cap",
+     "noi_dung": "Không nôn, không thở mệt, không lơ mơ, không sốt, không tiểu buốt, không đau ngực, không khó thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu cấp cứu hay nhiễm trùng"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Chưa bao giờ run tay, vã mồ hôi, đói cồn cào kiểu tụt đường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Không có tiền sử hạ đường huyết"
+    },
+    {
+     "id": "chan",
+     "noi_dung": "Ngồi xe lâu thì tê hai bàn chân, đứng dậy đi lại một lúc là hết. Bắp chân không sưng, không đau.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tê chân thoáng qua do ngồi, không có dấu huyết khối"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Viêm mũi dị ứng nhiều năm: hắt hơi, ngứa mũi, chảy nước trong, nghẹt, nặng khi trời lạnh hay ngồi xe máy lạnh.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bệnh mũi đi kèm"
+    },
+    {
+     "id": "nho_mui",
+     "noi_dung": "Khoảng 2 năm nay nhỏ một lọ pha sẵn của tiệm thuốc quen, nhãn ghi dexamethason và naphazolin, ngày 2–3 lần, trên xe lạnh nghẹt quá nhỏ 5–6 lần. Cô không coi đó là thuốc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'còn uống thuốc gì khác' thì đáp 'không, có ba thứ đó thôi'. Chỉ kể khi hỏi cụ thể thuốc nhỏ, xịt, bôi, hoặc hỏi nghẹt mũi thì làm gì. Người bệnh có mang lọ trong giỏ.",
+     "k": 1,
+     "y": "Thuốc nhỏ mũi có corticoid và co mạch dùng kéo dài"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Không tăng huyết áp, không bệnh tim, thận. Mẹ bị đái tháo đường. Trong nhà không ai ung thư tụy. Không hút thuốc, không rượu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử bản thân và gia đình"
+    },
+    {
+     "id": "tam_soat",
+     "noi_dung": "Ba năm nay chưa chụp nhũ ảnh, chưa tầm soát đại tràng lần nào, khám mắt hơn hai năm trước được bảo bình thường. Trước 60 tuổi làm Pap đều, bình thường.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tình trạng tầm soát theo tuổi"
+    },
+    {
+     "id": "so_ung_thu",
+     "noi_dung": "Trong hội có chị kể ông chồng bị ung thư tụy, lúc đầu cũng 'tự nhiên đường lên rồi sụt cân'. Cô mất ngủ mấy đêm, không dám nói với con.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều cô lo nhất, hoặc cô nghĩ vì sao đường lên, sụt cân.",
+     "k": 1,
+     "y": "Lý do thật sự: sợ ung thư tụy"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Môi hơi khô. Không thở nhanh sâu, hơi thở không mùi ceton. Không vàng da. Không kiểu hình Cushing: mặt không tròn, không rạn da tím, không bầm da. Cân 56,8 kg (3 tháng trước 58,2), cao 155 cm, BMI 23,6.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi nhợt, phù; cuốn mũi dưới sưng hai bên, dịch trong. Không polyp, không mủ. Họng không đỏ.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không sờ thấy hạch. Không đệm mỡ gáy bất thường.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/80, đứng 128/78 mmHg; không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều 82 l/p",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi"
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 17 l/p, lồng ngực di động đều",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu"
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, không sờ thấy khối, gan lách không to.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù. Bắp chân mềm, chu vi hai bên bằng nhau, ấn không đau. Bàn chân không loét, không chai; gót khô. Mạch mu chân, chày sau bắt rõ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Cảm giác monofilament 10 g hai bàn chân còn đủ. Sức cơ bình thường, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "da": {
+     "a": "Da hơi khô, không nhiễm nấm kẽ, không dấu gai đen.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc không vàng. Thị lực gần đọc chữ nhỏ còn nhòe.",
+     "k": 0
+    },
+    "noi_soi_mui": {
+     "a": "Niêm mạc hốc mũi nhợt, phù; cuốn dưới quá phát mức vừa; dịch trong; khe giữa không mủ, không polyp, không khối.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "e",
+     "r": "14,8 mmol/L (2 giờ sau ăn sáng: cháo, chè)",
+     "ab": 1,
+     "n": "Số đo ngay tại chỗ, cho biết có cần xử trí cấp không. Đây là máu sau ăn, không dùng thay đường huyết đói."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Glucose 3+; ceton âm; protein âm; bạch cầu, nitrit âm",
+     "ab": 1,
+     "n": "Glucose niệu nhiều mà ceton âm: tăng đường huyết không kèm nhiễm toan ceton."
+    },
+    "hba1c": {
+     "v": "e",
+     "r": "7,5% (3 tháng trước 6,8%)",
+     "ab": 1,
+     "n": "Mới làm 3 tháng trước, nay làm lại vì đã đổi tình trạng. HbA1c phản ánh khoảng 3 tháng (QĐ 5481/2020 Phần 3 mục 2.4), nên đợt tăng vài tuần chỉ đẩy lên một phần."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,6 mmol/L · Creatinin 72 µmol/L · eGFR 79 mL/ph/1,73m²",
+     "n": "Cần trước khi cấp lại metformin ở người cao tuổi đang tiểu nhiều: chống chỉ định khi eGFR < 30, giảm liều khi 30–45 (QĐ 5481/2020 Phụ lục 01 mục 2)."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 137 · K 4,3 · Cl 101 mmol/L",
+     "n": "Hợp lý khi đường cao và tiểu nhiều. Áp lực thẩm thấu hiệu dụng = 2 × Na + glucose (mmol/L) ≈ 289, dưới mức > 320 của tăng áp lực thẩm thấu (QĐ 5481/2020 Phần 7 mục 2.4)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "14,6 mmol/L (sau ăn sáng)",
+     "ab": 1,
+     "n": "Người bệnh đã ăn nên không đọc là đường đói."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Glucose 3+ · Ceton âm · Protein âm · Bạch cầu âm · Nitrit âm · Hồng cầu âm",
+     "ab": 1,
+     "n": "Làm thay que thử cũng được; QĐ 5481/2020 Bảng 2 ghi mỗi lần khám."
+    },
+    "uacr": {
+     "v": "a",
+     "r": "22 mg/g",
+     "n": "Đến kỳ thì làm được, nhưng đường đang cao có thể làm UACR tăng tạm (ADA 2026 mục 11); kết quả bất thường phải làm lại khi đường ổn."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol TP 4,4 · LDL-C 1,9 · HDL-C 1,3 · TG 2,6 mmol/L",
+     "n": "Đánh giá mỡ máu ít nhất mỗi năm (QĐ 5481/2020 Phần 4 mục 6.2); làm lúc đường ổn thì đọc đúng hơn."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 25 · ALT 30 U/L",
+     "n": "Theo QĐ 5481/2020 Bảng 2 (ALT, AST)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 128 g/L · BC 6,8 G/L · TC 265 G/L",
+     "n": "Không bắt buộc hôm nay."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 80 l/p, không biến đổi ST–T, không dày thất",
+     "n": "Hợp lý ở người cao tuổi đái tháo đường (QĐ 5481/2020 Bảng 2)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,6 mUI/L · FT4 15 pmol/L",
+     "n": "Chỉ để loại cường giáp khi còn nghi (QĐ 5481/2020 Phần 2 mục 2.4f); khám không gợi ý."
+    },
+    "b12": {
+     "v": "a",
+     "r": "B12 412 pg/mL (bình thường)",
+     "n": "Dùng metformin trên 5 năm thì nên kiểm B12 (ADA 2026 Bảng 4.1); không gấp hôm nay."
+    },
+    "cortisol_sang": {
+     "v": "a",
+     "r": "Cortisol 8 giờ sáng 12 µg/dL (≈ 330 nmol/L)",
+     "n": "Không bắt buộc: người bệnh chưa có triệu chứng và còn đang nhỏ dexamethason, kết quả khó đọc. ESE/ES 2024 (R 2.7, áp dụng cho người muốn biết trục đã hồi phục) coi > 10 µg/dL là hồi phục; QĐ 3879/2014 coi 3–20 µg/dL chưa đủ kết luận, cần nghiệm pháp kích thích hoặc theo dõi tiếp."
+    },
+    "chup_day_mat": {
+     "v": "a",
+     "r": "Đáy mắt hai bên chưa thấy tổn thương võng mạc",
+     "n": "Đã hơn 2 năm chưa khám mắt, làm hôm nay được; nhìn nhòe lúc đường cao nên chưa thay kính."
+    },
+    "gad_cpep": {
+     "v": "a",
+     "r": "Anti-GAD65 âm tính; C-peptid 1,9 ng/mL",
+     "n": "BYT liệt kê C-peptid trong đánh giá lần đầu (QĐ 5481/2020 Bảng 2); ADA 2026 (Hình 2.1) chỉ đặt ra khi đang dùng insulin và khuyên nghĩ nhiều đến típ 2 ở người lớn tuổi. Ca 9 năm uống thuốc đạt mục tiêu: không cần, làm cũng không trừ điểm."
+    },
+    "ogtt": {
+     "v": "n",
+     "r": "Glucose đói 10,8 mmol/L; sau 2 giờ 18,2 mmol/L",
+     "ab": 1,
+     "n": "Đã chẩn đoán đái tháo đường: nghiệm pháp không thêm thông tin, lại đẩy đường lên."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái tháo đường type 2 tăng đường huyết do gián đoạn thuốc, ăn nhiều đường, ít vận động khi đi xa; viêm mũi dị ứng đang nhỏ corticoid kèm co mạch kéo dài",
+     "ok": true,
+     "n": "Đái tháo đường 9 năm từng đạt mục tiêu; đường tăng đúng sau chuyến đi có bỏ thuốc, ăn ngọt, ngồi lâu; không ceton, không dấu cấp cứu. Lọ nhỏ mũi là yếu tố góp thêm và là vấn đề phải sửa."
+    },
+    {
+     "t": "Đái tháo đường type 1 hoặc LADA",
+     "n": "Tuổi 66, 9 năm chỉ cần thuốc uống vẫn đạt mục tiêu, ceton âm, sụt cân ít và giải thích được (QĐ 5481/2020 Bảng 1; ADA 2026 Hình 2.1). BMI 23,6 không đủ để đổi phân loại."
+    },
+    {
+     "t": "Đái tháo đường thứ phát do glucocorticoid (thuốc nhỏ mũi)",
+     "n": "Đái tháo đường có trước lọ thuốc khoảng 7 năm; trong lúc đang nhỏ HbA1c vẫn 6,8%; không kiểu hình Cushing. Corticoid là thuốc làm tăng đường huyết (QĐ 5481/2020 Phần 2 mục 2.4g) nên vẫn phải bỏ."
+    },
+    {
+     "t": "Đái tháo đường do bệnh tụy (ung thư tụy, viêm tụy mạn)",
+     "n": "Không đau bụng, đau lưng, vàng da, phân mỡ. Sụt 1,4 kg có lời giải thích là đường cao sau bỏ thuốc. ADA 2026 mục 4 cảnh báo đái tháo đường mới, không điển hình (gầy, không tiền sử gia đình) ở người trung niên, cao tuổi; ca này 9 năm, mẹ bị đái tháo đường. Phải kiểm lại cân và đường."
+    },
+    {
+     "t": "Đái tháo đường thứ phát do nội tiết (Cushing, cường giáp, to đầu chi)",
+     "n": "Khám không có dấu Cushing, tuyến giáp không to, mạch 82, không kiểu hình to đầu chi (QĐ 5481/2020 Phần 2 mục 2.4f)."
+    },
+    {
+     "t": "Nhiễm toan ceton hoặc tăng áp lực thẩm thấu",
+     "n": "Tỉnh, không nôn, không thở nhanh sâu, ceton âm, áp lực thẩm thấu hiệu dụng khoảng 289, dưới 320 (QĐ 5481/2020 Phần 7)."
+    },
+    {
+     "t": "Nhiễm trùng tiết niệu (tiểu nhiều)",
+     "n": "Không tiểu buốt, không sốt, bạch cầu và nitrit niệu âm; tiểu nhiều giải thích bằng glucose niệu."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sâu sau ngồi xe đường dài",
+     "n": "Có yếu tố nguy cơ (ngồi xe lâu, tuổi cao, đái tháo đường; QĐ 3908/2023 Bảng 37) nhưng bắp chân không sưng đau, chu vi đều; không cần D-dimer."
+    },
+    {
+     "t": "Suy thượng thận do glucocorticoid",
+     "n": "Hiện chưa có triệu chứng, nhưng là nguy cơ cần dặn khi bỏ lọ thuốc: dexamethason hiệu lực cao, dùng trên 3 tháng, dù đường mũi nguy cơ thấp (ESE/ES 2024 Bảng 3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Uống lại đủ thuốc nền ngay hôm nay, cấp đủ thuốc: metformin 850 mg 2 lần/ngày và gliclazide MR 30 mg buổi sáng",
+     "v": "c",
+     "n": "Phác đồ này đã giữ HbA1c 6,8%; sửa chỗ gián đoạn trước khi nghĩ tới tăng thuốc. eGFR 79 không cần giảm metformin (QĐ 5481/2020 Phụ lục 01)."
+    },
+    {
+     "t": "Ngưng hẳn lọ nhỏ mũi dexamethason + naphazolin; thay bằng rửa mũi nước muối và xịt corticoid tại chỗ (mometasone 200 mcg/ngày)",
+     "v": "c",
+     "n": "ARIA-EAACI 2024–2025: không dùng thuốc co mạch mũi ở người cao tuổi, không dùng quá 5 ngày (văn bản nêu oxymetazoline, xylometazoline, tramazoline; naphazolin cùng nhóm, áp dụng tương tự). QĐ 3942/2014: corticoid xịt dùng hằng ngày. Dừng ngay hay giảm dần lọ cũ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu suy thượng thận sau khi bỏ lọ thuốc (mệt nhiều, buồn nôn, đau cơ khớp, chóng mặt khi đứng): khám ngay và nói rõ đã dùng dexamethason",
+     "v": "c",
+     "n": "ESE/ES 2024 R 2.9, Bảng 5: người dùng glucocorticoid không đường uống mà có triệu chứng phải được nghĩ tới suy thượng thận."
+    },
+    {
+     "t": "Đo đường lúc đói và sau ăn, ghi sổ; hẹn lại 2 tuần xem sổ, HbA1c sau 3 tháng",
+     "v": "c",
+     "n": "Đang chỉnh lại điều trị: tái khám 0,5–1 tháng (QĐ 5481/2020 Phần 3); người dùng sulfonylurea cần tự đo (Phần 10 mục 2)."
+    },
+    {
+     "t": "Dặn nhận biết và xử trí hạ đường huyết khi uống lại gliclazide: 15–20 g glucose hoặc 10–15 g",
+     "v": "c",
+     "n": "Hai văn bản cho hai mức: 15–20 g, thử lại sau 15 phút (QĐ 5481/2020 Phần 6); 10–15 g nước đường (QĐ 5904/2019)."
+    },
+    {
+     "t": "Dặn đến ngay nếu nôn, đau bụng, thở nhanh sâu, lừ đừ, uống không được, hoặc đường đói trên 16,7 mmol/L",
+     "v": "c",
+     "n": "Nhiễm toan ceton và tăng áp lực thẩm thấu (QĐ 5481/2020 Phần 7); ngưỡng 16,7 là tiêu chí chuyển tuyến của QĐ 5904/2019."
+    },
+    {
+     "t": "Hỏi và trả lời thẳng nỗi sợ ung thư tụy: nguyên nhân đường lên đã rõ; hẹn kiểm lại cân và đường, nêu dấu hiệu phải quay lại",
+     "v": "c",
+     "n": "Không đau bụng, sụt cân nhẹ có lý do rõ. Nếu sụt tiếp, đau bụng hoặc đường không về dù uống đủ thuốc thì phải đánh giá tụy; không có triệu chứng thì ADA 2026 mục 4 không khuyến cáo tầm soát."
+    },
+    {
+     "t": "Kế hoạch đi xa: thuốc để túi xách tay, mang dư; cứ 20–30 phút ngồi thì cử động, đứng dậy khi xe cho phép; uống đủ nước; đi bộ lại khi người khỏe",
+     "v": "c",
+     "n": "QĐ 5481/2020 mục 5.1: tránh ngồi kéo dài, 20–30 phút đứng dậy; đi bộ 150 phút/tuần; không tập khi glucose > 14,0 mmol/L (mục 5.1a) – với típ 2 thấy khỏe, không ceton vẫn tập được, uống đủ nước (mục 5.1d)."
+    },
+    {
+     "t": "Tăng gliclazide MR lên 60 mg ngay",
+     "v": "a",
+     "n": "Dạng phóng thích chậm 30–60 mg, tối đa 120 mg (QĐ 5481/2020 Phụ lục 01). Chưa cần khi nguyên nhân là bỏ thuốc; dễ hạ đường khi ăn uống trở lại bình thường."
+    },
+    {
+     "t": "Thay gliclazide bằng ức chế DPP-4 để giảm nguy cơ hạ đường huyết",
+     "v": "a",
+     "n": "Lựa chọn hợp lý ở người cao tuổi nếu có nguy cơ hạ đường huyết (ADA 2026 KC 13.13; QĐ 5481/2020 mục 4.2e); người này chưa từng hạ đường."
+    },
+    {
+     "t": "Khởi insulin nền hôm nay",
+     "v": "a",
+     "n": "QĐ 5481/2020 mục 4.2f cân nhắc insulin khi có triệu chứng tăng đường, dị hóa, HbA1c ≥ 9% hoặc glucose ≥ 16,7; ADA 2026 KC 9.20: khi có triệu chứng, HbA1c > 10% hoặc ≥ 16,7. Có triệu chứng nhẹ và nguyên nhân sửa được: chưa cần."
+    },
+    {
+     "t": "Thêm kháng histamin uống không gây buồn ngủ cho mũi",
+     "v": "a",
+     "n": "QĐ 3942/2014 ưu tiên kháng histamin không gây buồn ngủ khi còn hắt hơi, ngứa."
+    },
+    {
+     "t": "Chuyển khám Nội tiết ngay hôm nay",
+     "v": "a",
+     "n": "Chưa cần: chuyển khi không đạt mục tiêu hoặc phác đồ phức tạp (QĐ 5481/2020 mục 9). Trạm y tế xã không đủ xét nghiệm thì theo tiêu chí chuyển của QĐ 5904/2019."
+    },
+    {
+     "t": "Giữ lọ nhỏ mũi, chỉ dặn nhỏ ít lại",
+     "v": "w",
+     "n": "Vẫn còn corticoid toàn thân một phần và co mạch kéo dài ở người cao tuổi (ARIA-EAACI 2024–2025)."
+    },
+    {
+     "t": "Gửi chụp CT bụng tìm ung thư tụy ngay",
+     "v": "w",
+     "n": "Chưa có chỉ định: không đau bụng, đường lên và sụt cân nhẹ đã có lý do; theo dõi đáp ứng trước."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường type 2, đang theo dõi (9 năm)",
+     "Tăng đường huyết hiện tại do gián đoạn thuốc, ăn nhiều đường, ít vận động khi đi xa; không nhiễm toan ceton, không tăng áp lực thẩm thấu",
+     "Viêm mũi dị ứng, đang tự nhỏ dexamethason + naphazolin kéo dài (nguy cơ viêm mũi do thuốc và ức chế thượng thận)",
+     "Lo sợ ung thư tụy"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nghĩ: có cấp cứu không → vì sao đường lên → còn đúng là típ 2 không → có nguyên nhân thứ phát không.",
+     "Không cấp cứu: tỉnh, ăn uống được, ceton niệu âm, áp lực thẩm thấu hiệu dụng khoảng 289 (ngưỡng > 320, QĐ 5481/2020 Phần 7 mục 2.4).",
+     "Vì sao đường lên: bỏ metformin buổi tối, đứt gliclazide khoảng hai tuần, ăn ngọt, ngồi lâu. Câu 'uống đều' chỉ sụp khi hỏi từng thuốc còn bao nhiêu viên.",
+     "Vì sao vẫn là típ 2: diễn tiến 9 năm, thuốc uống đạt mục tiêu, không ceton (QĐ 5481/2020 Bảng 1; ADA 2026 Hình 2.1).",
+     "Đái tháo đường thứ phát: phải hỏi thuốc nhỏ, xịt, bôi. Lọ nhỏ mũi có dexamethason nhưng không giải thích được bệnh có từ 9 năm trước; nó góp thêm và phải bỏ.",
+     "Tụy: sụt cân kèm đường lên khiến người bệnh sợ ung thư. ADA 2026 mục 4 nêu đái tháo đường mới, không điển hình ở người trung niên, cao tuổi có thể đi trước ung thư tụy; đây là bệnh đã 9 năm, có lý do rõ."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa nguyên nhân trước: uống lại đủ thuốc cũ, chỉnh ăn uống và vận động, đo đường rồi mới quyết định tăng thuốc (QĐ 5481/2020 mục 4.2i: đánh giá lại mỗi 3 tháng).",
+     "Mục tiêu người cao tuổi khỏe mạnh: HbA1c < 7,5% (QĐ 5481/2020 Bảng 5) hoặc < 7,0–7,5% (ADA 2026 KC 13.7a). HbA1c hôm nay 7,5% còn chịu ảnh hưởng đợt vừa qua.",
+     "HA 134/80: chưa kết luận tăng huyết áp, đo lại ngày khác và chỉnh lối sống (QĐ 5481/2020 Phần 4 mục 6.1.1, 6.1.3a); đích theo ADA 2026 KC 13.9 là < 130/80, theo QĐ 5481/2020 Bảng 5 là < 140/90.",
+     "Insulin: ngưỡng cân nhắc khác nhau giữa QĐ 5481/2020 (HbA1c ≥ 9%) và ADA 2026 (> 10%); cả hai cùng nêu triệu chứng tăng đường. Ở đây triệu chứng nhẹ, nguyên nhân sửa được.",
+     "Mũi: bỏ co mạch và corticoid pha trộn, chuyển sang xịt corticoid tại chỗ đúng liều; dặn triệu chứng suy thượng thận vì đã dùng dexamethason lâu (ESE/ES 2024)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "850 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng và tối",
+      "so_ngay": "Lâu dài; cấp đủ đến lần hẹn sau",
+      "ghi_chu": "Giữ nguyên liều đang dùng; liều thường 500–2000 mg/ngày (QĐ 5481/2020 Phụ lục 01 mục 2)."
+     },
+     {
+      "thuoc": "Gliclazide MR",
+      "ham_luong": "30 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, trước ăn 15 phút hoặc 30 phút",
+      "so_ngay": "Lâu dài; cấp đủ đến lần hẹn sau",
+      "ghi_chu": "15 phút (QĐ 5904/2019 Phụ lục 2.3) hoặc 30 phút (QĐ 5481/2020 Phụ lục 01). Không bỏ bữa sau uống."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Giữ nguyên; cường độ trung bình (ADA 2026 Bảng 10.1)."
+     },
+     {
+      "thuoc": "Mometasone furoate xịt mũi",
+      "ham_luong": "50 mcg/nhát",
+      "lieu": "2 nhát mỗi bên mũi × 1 lần/ngày (200 mcg/ngày)",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Hằng ngày, sau khi rửa mũi",
+      "so_ngay": "Đến khi hết triệu chứng ít nhất 1 tháng",
+      "ghi_chu": "Liều người lớn viêm mũi dị ứng theo nhãn FDA Nasonex mục 2.2 (nguồn bổ sung tự tìm); thời gian theo QĐ 3942/2014."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "Dung dịch 0,9%",
+      "lieu": "Rửa hai bên mũi",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Hằng ngày và khi nghẹt",
+      "so_ngay": "Theo triệu chứng",
+      "ghi_chu": "QĐ 5643/2015 nêu rửa mũi nước muối cho viêm mũi xoang cấp, áp dụng tương tự; số lần, thể tích không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Giao lại lọ nhỏ mũi để bỏ; không mua lại thuốc nhỏ pha sẵn. Mũi nghẹt vài ngày đầu thì rửa nước muối, xịt đều.",
+     "Đo đường lúc đói và 2 giờ sau ăn, ghi giờ và món ăn; mang sổ đến sau 2 tuần (QĐ 5481/2020 Phần 10 mục 2).",
+     "Run, vã mồ hôi, đói cồn cào: đo đường; dưới 3,9 mmol/L thì uống 15–20 g glucose (QĐ 5481/2020) hoặc 10–15 g (QĐ 5904/2019), đo lại sau 15 phút, rồi ăn nhẹ.",
+     "Khám ngay nếu nôn, đau bụng, thở mệt, lừ đừ; mệt lả, chóng mặt khi đứng; vàng da; sụt cân tiếp.",
+     "Bớt chè, bánh ngọt, nước mía; đi bộ lại, không ngồi một chỗ quá lâu; kiểm tra bàn chân mỗi ngày (QĐ 5904/2019)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – tái khám sau 12 tuần",
+   "tiep_don": "Cô Mai tái khám đúng hẹn sau 12 tuần, mang theo sổ đường huyết và hộp chia thuốc. HA 124/76 mmHg, mạch 74 l/p, nhiệt 36,5 °C, SpO₂ 98%, cân 58,1 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Cô được gửi đi chụp CT tìm ung thư dù không có triệu chứng chỉ điểm (ADA 2026 mục 4 không khuyến cáo tầm soát thường quy). Phải ngưng metformin 24 giờ trước khi chụp có cản quang (QĐ 5481/2020 Phụ lục 01), đi lại tốn kém, mất ngủ chờ kết quả; một nốt nhỏ tình cờ có thể kéo theo hàng loạt lần khám.",
+    "nhap_vien": "Nhập viện 'kiểm tra tổng quát' khi đường đã về đích: chi phí cho việc làm được ở ngoại trú, có nguy cơ bị đổi thuốc không cần thiết, và cô hiểu là bệnh đang nặng."
+   },
+   "loi_mo": "Bác sĩ ơi, kỳ này cô khỏe hẳn, đường đẹp lắm. Vậy là hết bệnh rồi, cô ngưng thuốc được chưa?",
+   "sinh_hieu": {
+    "mach": 74,
+    "ha": "124/76",
+    "nhiet": 36.5,
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Sắm hộp chia thuốc, uống đủ từng bữa. Sau 2 tuần ghé đo đường: 8,1 mmol/L lúc đói.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đã uống thuốc đều trở lại"
+    },
+    {
+     "id": "het_tc",
+     "noi_dung": "Đêm chỉ còn dậy đi tiểu 1 lần, uống chừng 1,5 lít, miệng hết khô, đi bộ lại đủ 3 vòng, đọc báo rõ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Triệu chứng đã hết"
+    },
+    {
+     "id": "duong_nha",
+     "noi_dung": "Sổ: đói 5,6–6,8; sau ăn 2 giờ 7,8–9,5 mmol/L.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đường huyết tại nhà"
+    },
+    {
+     "id": "ha_duong",
+     "noi_dung": "Không lần nào run, vã mồ hôi, đói cồn cào; không đo thấy số nào dưới 4.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không hạ đường huyết"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Bỏ hẳn lọ nhỏ. Tuần đầu nghẹt khó chịu, giờ xịt thuốc mới đều, thỉnh thoảng còn nghẹt nhẹ lúc trời lạnh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã ngưng thuốc nhỏ; mũi ổn"
+    },
+    {
+     "id": "thuong_than",
+     "noi_dung": "Không mệt lả, không buồn nôn, không đau cơ khớp, không chóng mặt khi đứng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng suy thượng thận"
+    },
+    {
+     "id": "can",
+     "noi_dung": "Cân lại được, quần vừa như cũ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Cân hồi phục"
+    },
+    {
+     "id": "muon_ngung",
+     "noi_dung": "Đường đẹp rồi, cô định bớt thuốc, vài bữa thì ngưng luôn cho khỏi hại thận, được không?",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ý định ngưng thuốc"
+    },
+    {
+     "id": "con_lo",
+     "noi_dung": "Vẫn muốn hỏi cho chắc: 'vậy là cô không bị ung thư hả bác sĩ, có cần chụp cái máy gì không?'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ hỏi ra khi bác sĩ hỏi cô còn băn khoăn gì, hoặc chủ động nhắc lại chuyện tụy.",
+     "k": 1,
+     "y": "Nỗi sợ ung thư còn lại"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Tháng sau hội lại đi một chuyến 5 ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sắp đi xa lần nữa"
+    },
+    {
+     "id": "tam_soat",
+     "noi_dung": "Chưa tiêm cúm năm nay, chưa tiêm phế cầu; không nhớ đã tiêm viêm gan B chưa. Nhũ ảnh, đại tràng vẫn chưa làm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Vắc xin và tầm soát còn thiếu"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, da niêm hồng, không vàng da. Cân 58,1 kg, BMI 24,2. Không dấu Cushing.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù. Bàn chân không loét, không chai nứt; móng bình thường. Mạch mu chân, chày sau rõ.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Monofilament 10 g còn đủ hai bên; rung âm thoa mắt cá còn.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi hơi nhợt, cuốn dưới gần bình thường, ít dịch trong. Không loét, không chảy máu vách ngăn.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 74 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều 74 l/p",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi"
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi trong.",
+     "k": 0,
+     "hien": "Nhịp thở 16 l/p",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu"
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, gan lách không to.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "vu": {
+     "a": "Không sờ thấy khối, không hạch nách. Khám tay bình thường không thay chụp nhũ ảnh.",
+     "k": 0
+    },
+    "rang_ham_mat": {
+     "a": "Lợi hồng, thiếu hai răng hàm, không áp xe.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "hba1c": {
+     "v": "e",
+     "r": "6,7%",
+     "n": "Đo sau 3 tháng đổi lại điều trị (QĐ 5481/2020 Phần 4)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose đói 6,1 mmol/L",
+     "n": "Đã có sổ đường và HbA1c; làm thêm cũng hợp lý."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 70 µmol/L · eGFR 82 mL/ph/1,73m²",
+     "n": "eGFR đọc cùng UACR (ADA 2026 KC 11.1a; QĐ 5481/2020 Phần 8 mục 1.2); vừa đo 12 tuần trước nên không bắt buộc làm lại."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "15 mg/g",
+     "n": "Đường đã ổn, đọc được đúng (ADA 2026 KC 11.1a; QĐ 5481/2020 Phần 8 mục 1.2)."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 4,0 · LDL-C 1,7 · HDL-C 1,35 · TG 1,8 mmol/L",
+     "n": "Đánh giá mỡ máu hằng năm để quyết liều statin (QĐ 5481/2020 Phần 4 mục 6.2)."
+    },
+    "b12": {
+     "v": "a",
+     "r": "B12 405 pg/mL (bình thường)",
+     "n": "Dùng metformin trên 5 năm thì kiểm B12 (ADA 2026 Bảng 4.1); làm lượt này là hợp lý nếu lượt trước chưa làm."
+    },
+    "chup_day_mat": {
+     "v": "e",
+     "r": "Đáy mắt hai bên không thấy tổn thương võng mạc đái tháo đường",
+     "n": "Đã quá 2 năm; đến hạn tầm soát võng mạc (ADA 2026 KC 12.5; QĐ 5481/2020 Phần 8 mục 1.1)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 24 · ALT 28 U/L",
+     "n": "Cùng tiểu cầu để tính FIB-4 tầm soát xơ gan (ADA 2026 KC 4.22a): kết quả này cho FIB-4 ≈ 1,1."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 130 g/L · BC 6,4 G/L · TC 262 G/L",
+     "n": "Dùng tính FIB-4 (ADA 2026 KC 4.22a)."
+    },
+    "fit": {
+     "v": "a",
+     "r": "FIT âm tính",
+     "n": "Một cách tầm soát đại trực tràng ở tuổi 45–75 (USPSTF 2021)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,4 mmol/L",
+     "n": "Đo tại chỗ cho vui lòng cũng được."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Glucose, ceton, protein, bạch cầu, nitrit đều âm",
+     "n": "Không bắt buộc."
+    },
+    "ua": {
+     "v": "a",
+     "r": "Không glucose · Không protein · Không bạch cầu",
+     "n": "QĐ 5481/2020 Bảng 2 ghi mỗi lần khám."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 72 l/p, không đổi so với lần trước",
+     "n": "Hợp lý theo dõi ở người cao tuổi."
+    },
+    "cortisol_sang": {
+     "v": "a",
+     "r": "Cortisol 8 giờ sáng 13 µg/dL (≈ 360 nmol/L)",
+     "n": "Không bắt buộc khi không có triệu chứng; làm cũng hợp lý vì đã nhỏ dexamethason trên 1 năm (ESE/ES 2024 R 2.9 nhắc lưu ý nhóm dùng đường bôi, hít trên 1 năm; R 2.7 xét nghiệm khi muốn xác nhận trục đã hồi phục)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái tháo đường type 2 đã đạt mục tiêu sau khi uống lại thuốc; viêm mũi dị ứng ổn định, đã ngưng thuốc nhỏ mũi chứa corticoid",
+     "ok": true,
+     "n": "HbA1c 6,7% (mục tiêu < 7,5% theo QĐ 5481/2020 Bảng 5 hoặc < 7,0–7,5% theo ADA 2026 KC 13.7a), hết triệu chứng, cân hồi."
+    },
+    {
+     "t": "Đái tháo đường đã khỏi hoặc đã thuyên giảm",
+     "n": "Thuyên giảm đòi HbA1c < 6,5% giữ ít nhất 3 tháng khi không dùng thuốc hạ đường huyết; người bệnh đang dùng 2 thuốc, và từ 'khỏi' nên tránh (đồng thuận ADA/EASD 2021, Riddle và cs.)."
+    },
+    {
+     "t": "Đái tháo đường type 1 hoặc LADA diễn tiến",
+     "n": "Uống lại thuốc cũ là đường về mục tiêu, không ceton."
+    },
+    {
+     "t": "Đái tháo đường thứ phát do bệnh tụy hay nội tiết",
+     "n": "Đường về mục tiêu, cân tăng lại, không đau bụng, không dấu nội tiết."
+    },
+    {
+     "t": "Suy thượng thận do ngưng glucocorticoid",
+     "n": "Không mệt lả, buồn nôn, đau cơ khớp, chóng mặt tư thế."
+    },
+    {
+     "t": "Bệnh thận do đái tháo đường",
+     "n": "UACR 15 mg/g, eGFR 82."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giữ metformin 850 mg 2 lần/ngày và gliclazide MR 30 mg; tiếp tục ăn uống, vận động",
+     "v": "c",
+     "n": "Đạt mục tiêu; metformin duy trì khi dung nạp (QĐ 5481/2020 mục 4.2d)."
+    },
+    {
+     "t": "Giải thích: hết triệu chứng, đạt mục tiêu là nhờ đang điều trị, không phải khỏi; không tự ngưng thuốc",
+     "v": "c",
+     "n": "Thuyên giảm chỉ tính khi đã ngưng thuốc hạ đường huyết ít nhất 3 tháng; tránh từ 'khỏi' (Riddle và cs. 2021). eGFR 82: metformin chưa phải giảm (QĐ 5481/2020 Phụ lục 01)."
+    },
+    {
+     "t": "Trả lời nỗi sợ ung thư: đường về đích, cân hồi, không đau bụng – không cần CT; dặn quay lại nếu sụt cân không rõ lý do, đau bụng lưng, vàng da, đường lên mà không giải thích được",
+     "v": "c",
+     "n": "Tầm soát ung thư tụy thường quy không khuyến cáo khi không triệu chứng (ADA 2026 mục 4)."
+    },
+    {
+     "t": "HbA1c mỗi 3 tháng hoặc ít nhất 2 lần/năm khi ổn định",
+     "v": "c",
+     "n": "Mỗi 3 tháng (QĐ 5481/2020 Phần 3 Bảng 2) hoặc ít nhất 2 lần/năm khi đạt mục tiêu (QĐ 5481/2020 Phần 4; ADA 2026 KC 6.2)."
+    },
+    {
+     "t": "Lịch tầm soát biến chứng: mắt, thận (eGFR, UACR), thần kinh, bàn chân, nhận thức",
+     "v": "c",
+     "n": "Mắt 1–2 năm nếu chưa có bệnh võng mạc (QĐ 5481/2020 Phần 8; ADA 2026 KC 12.5) hoặc 3–6 tháng (QĐ 2558/2022 Bảng 5). UACR 3–6 tháng (QĐ 5481 Bảng 2) hoặc ít nhất mỗi năm (ADA 11.1a). Thần kinh, bàn chân mỗi năm; nhìn bàn chân mỗi lần khám. Nhận thức từ 65 tuổi, hằng năm (ADA 2026 KC 13.3)."
+    },
+    {
+     "t": "Statin: giữ atorvastatin 20 mg (LDL 1,7) hoặc tăng lên 40 mg",
+     "v": "c",
+     "n": "Giữ cường độ trung bình cho người 40–75 tuổi (QĐ 5481/2020 Phần 4 mục 6.2; ADA 2026 KC 10.18), LDL 1,7 đạt mức < 2,6 khi chưa có bệnh tim mạch (QĐ 5481/2020 Bảng 4). Hoặc tăng cường độ cao khi có thêm yếu tố nguy cơ xơ vữa như tuổi cao, với đích LDL < 1,8 (ADA 2026 KC 10.20)."
+    },
+    {
+     "t": "Tiêm vắc xin cúm, phế cầu; rà viêm gan B",
+     "v": "c",
+     "n": "QĐ 5481/2020 mục 8; ADA 2026 KC 4.5."
+    },
+    {
+     "t": "Tầm soát ung thư đúng tuổi: đại trực tràng (FIT hoặc gửi nội soi), chụp nhũ ảnh",
+     "v": "c",
+     "n": "Đại trực tràng 45–75 tuổi (USPSTF 2021); nhũ ảnh ít nhất 2 năm/lần đến ít nhất 74 tuổi (WPSI 2024). Cổ tử cung: trên 65 đã tầm soát đủ thì ngừng (USPSTF 2018)."
+    },
+    {
+     "t": "Chuẩn bị chuyến đi tới: thuốc trong túi xách, mang dư, chia sẵn từng bữa; mang đồ ngọt phòng hạ đường; đứng dậy đi lại, uống đủ nước",
+     "v": "c",
+     "n": "Sửa đúng những chỗ đã hỏng lần trước (QĐ 5481/2020 mục 5.1e; QĐ 5904/2019 mang theo bánh kẹo)."
+    },
+    {
+     "t": "Giảm hoặc đổi gliclazide để tránh hạ đường",
+     "v": "a",
+     "n": "Nên làm nếu nguy cơ hạ đường cao (ADA 2026 KC 13.14a); hiện chưa có cơn hạ đường."
+    },
+    {
+     "t": "Khám Tai Mũi Họng nếu nghẹt kéo dài dù xịt đúng",
+     "v": "a",
+     "n": "Loại lệch vách ngăn, quá phát cuốn mũi (QĐ 3942/2014, chẩn đoán phân biệt)."
+    },
+    {
+     "t": "Ngưng thuốc hạ đường huyết vì đã đỡ",
+     "v": "h",
+     "n": "Đợt vừa rồi cho thấy gián đoạn thuốc là đường lên lại."
+    },
+    {
+     "t": "Gửi chụp CT bụng để cô yên tâm",
+     "v": "w",
+     "n": "Không chỉ định; tốn kém, có cản quang phải ngưng metformin 24 giờ (QĐ 5481/2020 Phụ lục 01), dễ ra hình ảnh ngẫu nhiên gây lo thêm."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường type 2, đạt mục tiêu (HbA1c 6,7%)",
+     "Viêm mũi dị ứng ổn định, đã ngưng thuốc nhỏ mũi chứa dexamethason + naphazolin",
+     "Chưa thấy biến chứng thận, mắt, bàn chân",
+     "Còn thiếu vắc xin và tầm soát ung thư theo tuổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Đỡ hoàn toàn nghĩa là hết triệu chứng và đạt mục tiêu khi đang điều trị; không phải thuyên giảm, càng không phải khỏi (Riddle và cs. 2021).",
+     "Diễn tiến này xác nhận lại chẩn đoán lượt trước: sửa gián đoạn thuốc, ăn uống là đường về đích, không cần tìm nguyên nhân khác.",
+     "Mục tiêu: HbA1c < 7,5%, HA < 140/90 (QĐ 5481/2020 Bảng 5) hoặc < 7,0–7,5% và HA < 130/80 (ADA 2026 KC 13.7a, 13.9). HA hôm nay 124/76 đạt cả hai."
+    ],
+    "phan_tich_xu_tri": [
+     "Lượt ổn định là lúc làm phần hay bị bỏ: mắt, thận, bàn chân, nhận thức, vắc xin, tầm soát ung thư.",
+     "Với người sợ ung thư, lịch tầm soát đúng tuổi có ích hơn một phim CT tụy không chỉ định.",
+     "Statin: hai cách đều đúng, giữ 20 mg vì LDL 1,7 đã đạt (QĐ 5481/2020 Bảng 4) hoặc tăng 40 mg (ADA 2026 KC 10.20)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "850 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng và tối",
+      "so_ngay": "Lâu dài, lĩnh theo hẹn",
+      "ghi_chu": "Giữ nguyên (QĐ 5481/2020 Phụ lục 01 mục 2)."
+     },
+     {
+      "thuoc": "Gliclazide MR",
+      "ham_luong": "30 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, trước ăn 15 phút hoặc 30 phút",
+      "so_ngay": "Lâu dài, lĩnh theo hẹn",
+      "ghi_chu": "15 phút (QĐ 5904/2019 Phụ lục 2.3) hoặc 30 phút (QĐ 5481/2020 Phụ lục 01)."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg hoặc 40 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "20 mg giữ nguyên, hoặc 40 mg là cường độ cao (ADA 2026 Bảng 10.1, KC 10.20)."
+     },
+     {
+      "thuoc": "Mometasone furoate xịt mũi",
+      "ham_luong": "50 mcg/nhát",
+      "lieu": "2 nhát mỗi bên mũi × 1 lần/ngày",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Hằng ngày",
+      "so_ngay": "Ngừng sau khi hết triệu chứng ít nhất 1 tháng",
+      "ghi_chu": "QĐ 3942/2014; liều theo nhãn FDA Nasonex mục 2.2 (nguồn bổ sung tự tìm)."
+     }
+    ],
+    "dan_do": [
+     "Không tự ngưng hay bớt thuốc; muốn đổi thì bàn với bác sĩ.",
+     "Hẹn 3 tháng, mang sổ đường; đo thêm khi ăn uống, vận động khác thường (như đi xa) hoặc thấy dấu hiệu hạ đường (QĐ 5481/2020 Phần 10 mục 2).",
+     "Trước chuyến đi: đếm thuốc đủ và dư vài ngày, để trong túi mang theo người.",
+     "Đi chụp nhũ ảnh, làm FIT, tiêm cúm và phế cầu; khám mắt theo lịch.",
+     "Quay lại sớm nếu sụt cân không rõ lý do, đau bụng, vàng da, khát và tiểu nhiều trở lại, vết thương ở chân."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau 12 tuần cô Mai hết tiểu đêm, đi bộ lại đủ, cân hồi, HbA1c 6,7%, không còn dùng thuốc nhỏ mũi pha trộn và không có triệu chứng suy thượng thận. Chuyến đi kế tiếp cô mang thuốc theo người, không bỏ liều; nhũ ảnh và FIT sau đó bình thường. Đái tháo đường ổn định và vẫn cần theo dõi, không gọi là khỏi.",
+ "nhieu": [
+  "Tê hai bàn chân lúc ngồi xe, đứng dậy là hết: khám monofilament bình thường, không phải bệnh thần kinh mới.",
+  "'Khô miệng do nghẹt mũi phải thở miệng': che mất triệu chứng khát do đường cao.",
+  "Đi xa ngồi lâu gợi ý huyết khối tĩnh mạch: bắp chân không sưng đau, là thông tin phải hỏi nhưng không phải chẩn đoán."
+ ],
+ "bai_hoc_bien": [
+  "Phủ nhận triệu chứng nặng: hỏi bằng con số và việc làm được (đêm tiểu mấy lần, đi bộ mấy vòng) thay cho 'có mệt không'.",
+  "Người bệnh 'uống đều' nhiều năm vẫn có thể đứt thuốc theo đợt: hỏi từng thuốc, còn mấy viên, sau sự kiện xa nhà.",
+  "Thuốc nhỏ mũi, xịt, bôi thường không được kể là thuốc. Dexamethason dùng lâu phải tính tới đường huyết (QĐ 5481/2020 Phần 2 mục 2.4g) và trục thượng thận (ESE/ES 2024 Bảng 3).",
+  "Nỗi sợ ung thư là lý do thật: không hỏi thì người bệnh ra về với đơn thuốc đúng mà vẫn mất ngủ.",
+  "Không có siêu âm: trong ca này không quyết định nào phụ thuộc siêu âm; tìm ung thư tụy 'cho chắc' không có chỉ định.",
+  "Đỡ hoàn toàn ở bệnh mạn tính là đạt mục tiêu, không phải lý do ngưng thuốc."
+ ],
+ "diem_nho": [
+  "Đường huyết tăng ở người đang ổn: tìm cấp cứu, rồi tuân thủ, ăn uống, vận động, nhiễm trùng, thuốc mới hay thuốc ẩn, sau đó mới tăng thuốc.",
+  "Người cao tuổi khỏe mạnh: HbA1c < 7,5% (QĐ 5481/2020 Bảng 5) hoặc < 7,0–7,5% (ADA 2026 KC 13.7a).",
+  "Thuyên giảm đái tháo đường típ 2: HbA1c < 6,5% ít nhất 3 tháng khi không dùng thuốc (Riddle và cs. 2021)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 5481/QĐ-BYT 2020, Chẩn đoán và điều trị đái tháo đường típ 2: Phần 2 mục 2.4–2.5 (Bảng 1); Phần 3 (Bảng 2, mục 2.4); Phần 4 (Bảng 4, Bảng 5; mục 4.2, 5.1, 6.1, 6.2, 8, 9); Phần 6; Phần 7; Phần 8; Phần 10; Phụ lục 01.",
+  "Bộ Y tế – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã: Bước 4 (chuyển tuyến), hạ đường huyết, giáo dục người bệnh, Phụ lục 2.3.",
+  "Bộ Y tế – QĐ 2558/QĐ-BYT 2022, Bệnh võng mạc đái tháo đường, Bảng 5.",
+  "Bộ Y tế – QĐ 3879/QĐ-BYT 2014, Bệnh nội tiết – chuyển hóa, bài suy thượng thận do dùng corticoid.",
+  "Bộ Y tế – QĐ 3942/QĐ-BYT 2014, Bệnh dị ứng – miễn dịch lâm sàng, bài viêm mũi dị ứng.",
+  "Bộ Y tế – QĐ 5643/QĐ-BYT 2015, Bệnh về tai mũi họng, mục viêm mũi xoang.",
+  "Bộ Y tế – QĐ 3908/QĐ-BYT 2023, Dự phòng thuyên tắc huyết khối tĩnh mạch, Bảng 37.",
+  "ADA – Standards of Care in Diabetes 2026: mục 2, 4, 6, 9, 10, 11, 12, 13.",
+  "ESE/Endocrine Society 2024 – Suy thượng thận do glucocorticoid: R 2.7, R 2.9, Bảng 3, Bảng 5.",
+  "ARIA-EAACI 2024–2025 – khuyến cáo thuốc co mạch và corticoid mũi.",
+  "Riddle MC và cs. Consensus report: definition and interpretation of remission in type 2 diabetes. Diabetes Care 2021;44:2438-2444. https://doi.org/10.2337/dci21-0034 (nguồn bổ sung tự tìm).",
+  "FDA – Nhãn Nasonex (mometasone furoate) 2020, mục 2.2: https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020762s055lbl.pdf (nguồn bổ sung tự tìm).",
+  "USPSTF 2021 (đại trực tràng); USPSTF 2018 (cổ tử cung); Women's Preventive Services Initiative 2024 (vú)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 24/12/2026. Tài liệu: TL-0031 (QĐ 5481), TL-0284 (QĐ 5904), TL-0296 (ADA 2026), TL-0543 (QĐ 2558), TL-0039 (QĐ 3879), QĐ 3942/2014 (kho cũ), TL-0130 (QĐ 5643), TL-0126 (QĐ 3908), TL-0063 (ESE/ES 2024), TL-0546 (ARIA 2024–2025), TL-0221, TL-0618, TL-0641; web: Riddle 2021 (PubMed Central PMC8929179), nhãn FDA Nasonex.",
+  "Mâu thuẫn áp dụng theo sổ: mục tiêu HbA1c người cao tuổi, ngưỡng insulin, khoảng cách khám đáy mắt và UACR, statin, thời điểm uống gliclazide, glucose khi hạ đường huyết, ngưỡng cortisol, anti-GAD/C-peptid.",
+  "Không có trong tài liệu đã tải: cách ngưng lọ nhỏ pha trộn (dừng ngay hay giảm dần); số lần và thể tích rửa mũi; lịch cụ thể vắc xin phế cầu cho người này. Số liệu xét nghiệm, đường tại nhà là tình huống giả định."
+ ]
+}

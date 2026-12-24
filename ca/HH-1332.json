@@ -1,0 +1,846 @@
+{
+ "ma_ca": "HH-1332",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 (2026-12-24)",
+ "benh": "HH_lao_phoi",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Lao phổi",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi cộng đồng",
+   "Ung thư phổi"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Bảo vệ",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Thị Sen",
+  "tuoi": 76,
+  "gioi": "Nữ",
+  "nghe": "Bảo vệ điểm trường mầm non tư (trực đêm, mở cổng đón trẻ)",
+  "can_nang": 42,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi là 'bà'. Bà xưng 'tui', gọi 'bác sĩ'. Cháu Vy gọi 'ngoại', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Lanh lẹ, tự lập, còn đi làm để khỏi phiền con. Hay coi clip sức khỏe trên điện thoại và tin mình hiểu bệnh. Ngại tốn tiền, sợ bệnh viện. Thương đám trẻ ở trường. Tỉnh táo, minh mẫn.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: mở đầu bằng 'viêm phế quản mạn', đòi đúng loại thuốc, gạt triệu chứng là 'tại trời lạnh', viện clip để từ chối xét nghiệm. Bị chê hoặc cắt lời thì khép lại; được hỏi 'bà đọc thấy sao, bà lo nhất gì' và được giải thích cụ thể thì chịu nghe.",
+  "nguoi_nha": "Cháu ngoại Vy, 21 tuổi, sinh viên, chở bà đi. Biết: đêm bà thay áo, quần rộng, bà uống thuốc gói, có bữa đo 38,3 °C. Không biết đờm có máu. Muốn bà được khám kỹ nhưng ngại cãi ngoại.",
+  "ten_nguoi_nha": "Vy (cháu ngoại)",
+  "ngoai_hinh": {
+   "da": "#d3a27c",
+   "toc": "#cfccc6",
+   "kieuToc": "bui",
+   "ao": "#4f6272",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e6b791",
+    "toc": "#241a15",
+    "kieuToc": "buoc",
+    "ao": "#d98c6a",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho hơn một tháng sau đợt trời lạnh; xin kháng sinh theo bệnh đã tự tra trên mạng",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Huỳnh Thị Sen, 76 tuổi, bảo vệ một điểm trường mầm non tư, được cháu ngoại chở đến vì ho hơn một tháng từ sau đợt trời trở lạnh. Bà nói đã coi trên mạng, biết mình bị gì, chỉ xin thuốc. Sinh hiệu: nhiệt độ 38,0 °C, mạch 96 l/p, HA 122/70 mmHg, nhịp thở 22 l/p, SpO₂ 95% khí trời, cân nặng 42 kg, cao 150 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ép bà Sen lên bệnh viện hay đơn vị chống lao ngay trong lúc bà còn sợ xét nghiệm và sợ mất việc thì nhiều khả năng bà bỏ về, mua tiếp thuốc gói và không quay lại. Lúc khám bà chưa có suy hô hấp hay ho ra máu lượng nhiều nên còn thời gian để thuyết phục, miễn là có kháng sinh, phòng lây và hẹn sát sau 5–7 ngày (suy luận; mốc đánh giá lấy từ QĐ 162/2024 Phần II, Sơ đồ 1, chú thích *). Người nghi lao mà mất dấu thì tiếp tục lây, nhất là cho trẻ ở điểm trường.",
+    "nhap_vien": "Giữ bà nhập viện 'cho chắc' là quá tay: CURB-65/CRB-65 chỉ 1 điểm do tuổi, tỉnh táo, SpO₂ 95%, uống được, có cháu theo dõi (QĐ 2147/2026 mục 3.2.1; NICE NG250 2025 khuyến cáo 1.2.3). CRB-65 1–2 yếu tố thì được cân nhắc nhập viện nên không phải việc gây hại, nhưng bà đang từ chối cả xét nghiệm; ép nằm viện dễ làm bà mất lòng tin, trốn về và không tái khám.",
+    "cap_cuu": "Chuyển cấp cứu không có chỉ định: mạch 96 l/p, HA 122/70 mmHg, nhịp thở 22 l/p, SpO₂ 95%, không lú lẫn (QĐ 2147/2026 mục 3.2.1). Bà tốn một đêm ở cấp cứu đông người, có thể lây cho người khác khi chưa được đeo khẩu trang, rồi về với một đơn thuốc ho mà câu hỏi lao vẫn chưa được trả lời."
+   },
+   "loi_mo": "Chào bác sĩ. Tui coi trên mạng rồi, người già ho gặp lạnh là viêm phế quản mạn đó. Bác sĩ cho tui thuốc kháng sinh mạnh với thuốc long đờm là được, khỏi thử gì hết nghen.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "122/70",
+    "nhiet": "38,0",
+    "nhip_tho": 22,
+    "spo2": 95,
+    "canh_bao": [
+     "nhiet"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho hơn một tháng nay, từ sau đợt không khí lạnh. Mấy bữa nay mệt hơn, cháu bắt đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ho kéo dài trên 2 tuần"
+    },
+    {
+     "id": "tu_tra",
+     "noi_dung": "Coi mấy clip trên điện thoại: 'người già ho mùa lạnh là viêm phế quản mạn, uống kháng sinh với long đờm là khỏi, chụp phim nhiều nhiễm tia, thử đờm là phòng khám vẽ chuyện'.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Khoảng 5 tuần trước trời trở lạnh: sổ mũi, rát họng 3–4 ngày rồi hết, còn ho hoài tới giờ. Mấy mùa đông trước không ho kiểu này, xưa giờ không ho khạc đờm quanh năm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi ho bắt đầu từ lúc nào, trước đó có hay ho không.",
+     "k": 1,
+     "y": "Đợt ho mới, khoảng 5 tuần; không có tiền sử ho khạc mạn tính"
+    },
+    {
+     "id": "dom",
+     "noi_dung": "Lúc đầu ho khan, rồi có đờm trắng. Năm ngày nay đờm vàng đặc, khạc nhiều về sáng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có đờm không, đờm màu gì, gần đây có đổi không.",
+     "k": 1,
+     "y": "Đờm đổi vàng đặc 5 ngày (nghi bội nhiễm)"
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Tuần này hai lần khạc đờm có sợi máu đỏ, chừng vài sợi chỉ. Bà nghĩ ho nhiều quá rách cổ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng trong đờm có máu không, có ho ra máu không. Hỏi chung 'còn gì nữa không' thì nói 'hết rồi'.",
+     "k": 1,
+     "y": "Đờm lẫn máu"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Chiều tối người âm ấm, ớn lạnh, phải mặc thêm áo, cả tháng nay. Năm ngày nay nóng hơn, có bữa cháu đo 38,3 °C.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có sốt không' thì nói 'không, tại trời lạnh'. Hỏi chiều tối có ớn lạnh, nóng mặt, hâm hấp không thì kể.",
+     "k": 1,
+     "y": "Sốt về chiều"
+    },
+    {
+     "id": "mo_hoi",
+     "noi_dung": "Đêm nào ngủ dậy lưng áo cũng ướt, phải thay, mà trời đang lạnh.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ra mồ hôi đêm, đêm ngủ có phải thay áo không.",
+     "k": 1,
+     "y": "Ra mồ hôi đêm"
+    },
+    {
+     "id": "sut_can",
+     "noi_dung": "Quần bảo vệ rộng phải gài kim băng. Cháu nói ba tháng trước ở hiệu thuốc cân được 45 kg.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có sụt ký không' thì nói 'già thì vậy'. Hỏi quần áo có rộng ra không, lần cân gần nhất bao nhiêu thì kể; cháu Vy xác nhận.",
+     "k": 1,
+     "y": "Sụt cân (45 → 42 kg trong 3 tháng)"
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Đi một vòng quanh sân trường phải đứng lại thở. Ho mạnh thì tức ngực trên bên phải. Đêm nằm được, không phải ngồi dậy thở, không phù chân.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi theo việc làm (đi tuần, leo tam cấp) hoặc hỏi đau ngực, khó thở, phù chân.",
+     "k": 1,
+     "y": "Mệt khi gắng sức, tức ngực phải khi ho; không có dấu suy tim"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn lưng chén cơm mỗi bữa, ngán; uống nước được, không nuốt sặc, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ăn uống.",
+     "k": 0
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Hai tuần nay mua 'liều' ở tiệm đầu hẻm, mỗi gói giấy 4 viên đủ màu, ngày 2 gói, không có vỏ, không biết tên. Không được bác sĩ kê thuốc gì thường xuyên, không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đang uống thuốc gì, thuốc tự mua, thuốc liều.",
+     "k": 1,
+     "y": "Thuốc gói không rõ loại (phải mang đến xem)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa từng mắc lao. Không biết có đái tháo đường, huyết áp hay bệnh thận vì nhiều năm không khám. Không hút thuốc, không rượu; hồi trẻ nấu bếp củi hơn hai chục năm. Trong họ không ai bị ung thư phổi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bệnh cũ, hút thuốc, gia đình.",
+     "k": 1,
+     "y": "Bệnh nền chưa biết, không hút thuốc, khói bếp củi"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Bảo vệ điểm trường mầm non tư. Từ bữa trở lạnh, đêm ngủ trong phòng trực nhỏ đóng kín cửa. Sáng sớm phụ huynh gửi con sớm, bà giữ mấy cháu trong phòng trực, có cháu khóc thì bế, đến khi cô giáo tới.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi làm bảo vệ ở đâu, làm việc gì, có tiếp xúc trẻ con không.",
+     "k": 1,
+     "y": "Tiếp xúc gần, hằng ngày với trẻ nhỏ trong phòng kín"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Phòng trực đó bà dùng chung với bà Bảy, bảo vệ ca ngày, hai bà hay ngồi ăn cơm với nhau. Bà Bảy ho mấy tháng, ra giêng năm nay thì nghỉ. Ở nhà con gái và cháu không ai ho.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi quanh mình (nhà, chỗ làm) có ai ho lâu, mắc lao, mắc bệnh phổi không.",
+     "k": 1,
+     "y": "Từng ở chung phòng với người ho kéo dài chưa rõ bệnh"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Ở với con gái và cháu ngoại Vy. Trong nhà không có trẻ nhỏ. Có thẻ bảo hiểm y tế.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi sống với ai, ai chăm sóc.",
+     "k": 0
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Khi bác sĩ đề nghị: không chịu rút máu, không chụp phim, hôm nay cũng chưa chịu khạc đờm làm xét nghiệm. Lý do nói ra: tốn tiền, nhiễm tia, 'ho do lạnh thì thử chi'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ đề nghị xét nghiệm. Được giải thích nhẹ nhàng thì chịu nhận lọ đờm mang về 'để tính', chịu uống thuốc và chịu quay lại.",
+     "k": 1,
+     "y": "Từ chối xét nghiệm (bà tỉnh táo, tự quyết)"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Bà Bảy ho y như bà. Đi bệnh viện 'chụp ra cái bóng trong phổi, người ta đòi chọc kim', rồi nghỉ luôn, nghe đồn u phổi, về quê, giờ gọi không được. Bà sợ mình cũng vậy: xét nghiệm ra là bị đụng dao kéo rồi chết, mà trường biết thì cho nghỉ việc. Nên vừa muốn có thuốc, vừa không dám thử.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà lo điều gì nhất, sao hôm nay đi khám, sao sợ xét nghiệm, hoặc có người quen nào bị giống vậy không.",
+     "k": 1,
+     "y": "Lý do thật: bạn cùng ca bị bệnh giống mình, sợ ung thư, sợ mất việc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời mạch lạc, đúng ngày giờ, nơi ở. Gầy: 42 kg, 150 cm (BMI 18,7). Da niêm hơi nhạt, môi hơi khô. Không tím, không vàng da.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p. Đỉnh phổi phải: rung thanh hơi tăng, gõ hơi đục, rì rào phế nang giảm nhẹ, ran nổ nhỏ hạt, rõ hơn sau khi ho. Phần còn lại hai phổi không ran; không có hội chứng ba giảm ở đáy.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Lồng ngực cân đối, không co kéo. Đỉnh phổi phải: rung thanh hơi tăng, gõ hơi đục. Hai đáy phổi gõ trong, rung thanh bình thường.",
+     "media": [
+      {
+       "vi_tri": "Đỉnh phổi phải (phía sau, trên xương bả vai)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt ở đỉnh phổi phải, rõ hơn sau ho."
+      },
+      {
+       "vi_tri": "Đỉnh phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 96 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 96 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ, hạch thượng đòn. Tĩnh mạch cổ không nổi.",
+     "k": 1
+    },
+    "da_dau_mong": {
+     "a": "Không có ngón tay dùi trống. Móng hơi nhạt.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, không mủ, khe mũi sạch.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Bắp chân mềm, không đau, hai bên bằng nhau.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không sờ thấy.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi chậm 30 m: SpO₂ 95% → 93%, mạch 108 l/p, nhịp thở 26. Ngồi nghỉ 2 phút SpO₂ về 95%.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT: 0 điểm, không sảng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "xpert": {
+     "v": "e",
+     "r": "(Bà Sen chưa chịu khạc đờm làm xét nghiệm hôm nay: 'Ho do lạnh mà thử chi. Thử ra cái gì ghê gớm tui không dám nghe đâu.' Đã giải thích; bà nói để về suy nghĩ.)",
+     "n": "Việc cần làm ở người ho trên 2 tuần (QĐ 162/2024 Phần II mục 1.1 Bảng 1): xét nghiệm sinh học phân tử, ưu tiên hơn soi AFB (mục 2.1a; WHO Module 3 2024 khuyến cáo 1). Đề nghị là đúng dù hôm nay bà chưa đồng ý: ghi nhận, đưa lọ, hẹn lại."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "(Bà Sen từ chối chụp phim: 'Trên mạng nói chụp nhiều nhiễm tia. Tui không chụp.' Đã giải thích lợi ích; bà vẫn từ chối.)",
+     "n": "Chẩn đoán lao phổi đi cùng X-quang ngực và vi sinh (QĐ 162/2024 Phần II Sơ đồ 1); phim còn cần để nhìn ung thư phổi, viêm phổi (QĐ 2147/2026 mục 3.4.3). Ghi nhận từ chối, đề nghị lại ở lần sau."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Bà Sen không đồng ý lấy máu: 'Già rồi, có bao nhiêu máu đâu mà rút.')",
+     "n": "Nên đề nghị; không bắt buộc để bắt đầu xử trí hôm nay."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Bà Sen không đồng ý lấy máu.)",
+     "n": "Cần cho liều thuốc ở người 76 tuổi và trước điều trị lao (QĐ 162/2024 Phần III mục 5.1.1). Chưa có thì chọn liều thận trọng, hỏi kỹ tiểu ít."
+    },
+    "liver": {
+     "v": "u",
+     "r": "(Bà Sen không đồng ý lấy máu.)",
+     "n": "Bắt buộc đề nghị lại trước khi dùng thuốc lao (QĐ 162/2024 Phần III mục 5.1.1); tuổi càng lớn nguy cơ độc gan càng cao (mục 3.1.3b)."
+    },
+    "virus_mau": {
+     "v": "a",
+     "r": "(Bà Sen không đồng ý lấy máu.)",
+     "n": "HIV, viêm gan B, C làm trước điều trị lao (QĐ 162/2024 Phần III mục 5.1.1); để khi đã có chẩn đoán."
+    },
+    "cay": {
+     "v": "a",
+     "r": "(Bà Sen không đồng ý lấy máu, lấy đờm hôm nay.)",
+     "n": "QĐ 2147/2026 mục 5.2 yêu cầu lấy đờm, cấy máu trước kháng sinh ở người nhập viện; bà điều trị ngoại trú."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 96 l/p, QTc 440 ms, không biến đổi ST–T. (Bà chịu vì không đau, không tốn máu.)",
+     "n": "Có ích nếu định phối hợp macrolid ở người cao tuổi."
+    },
+    "ct_nguc": {
+     "n": "Chưa cần: chưa làm cả vi sinh lẫn X-quang."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Theo dõi lao phổi (người nghi mắc lao, chưa có bằng chứng vi khuẩn vì từ chối xét nghiệm), nghi bội nhiễm đường hô hấp dưới; nguy cơ lây cho trẻ ở điểm trường",
+     "ok": 1,
+     "n": "Ho khoảng 5 tuần, sốt chiều, mồ hôi đêm, sụt cân, đờm máu, ran nổ đỉnh phổi phải (QĐ 162/2024 Phần II mục 1.1 Bảng 1; mục 3.2.1a). Chưa gọi là lao phổi xác định khi chưa có vi khuẩn hoặc các bước thay thế (mục 3.1)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng đơn thuần",
+     "n": "Không loại trừ được phần bội nhiễm (sốt tăng, đờm vàng đặc 5 ngày, ran nổ). Nhưng không giải thích được ho 5 tuần, mồ hôi đêm, sụt cân; QĐ 2147/2026 mục 3.4.1 yêu cầu phân biệt với lao. CURB-65 (thiếu ure)/CRB-65 = 1."
+    },
+    {
+     "t": "Ung thư phổi",
+     "n": "76 tuổi, ho máu, sụt cân, khói bếp củi: phải giữ trong danh sách vì chưa có phim (QĐ 2147/2026 mục 3.4.3). Không hút thuốc, không hạch thượng đòn không loại trừ được."
+    },
+    {
+     "t": "Viêm phế quản mạn (bà tự tra)",
+     "n": "Không đúng: viêm phế quản mạn là ho khạc ít nhất 3 tháng mỗi năm trong hai năm liền, không do bệnh khác (GOLD 2026). Bà mới ho 5 tuần."
+    },
+    {
+     "t": "Ho sau nhiễm virus mùa lạnh",
+     "n": "Đợt lạnh có thể khởi đầu cơn ho, nhưng ho máu, sốt chiều, sụt cân là dấu báo động, không được dừng ở đây."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Không khó thở khi nằm, không phù, tĩnh mạch cổ không nổi, không T3."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi bà đã đọc gì, công nhận trời lạnh có thể làm ho, rồi chỉ ra từng điểm không khớp (ho hơn 2 tuần, máu, sốt chiều, sụt cân) và nói rõ cần thử đờm để tìm lao",
+     "v": "c",
+     "n": "Người ho trên 2 tuần là người nghi mắc lao (QĐ 162/2024 Phần II mục 1.1 Bảng 1). Không chê 'bác sĩ mạng': bà đúng ở chỗ trời lạnh khởi phát ho."
+    },
+    {
+     "t": "Tìm nỗi sợ thật (bà Bảy, sợ u phổi, sợ dao kéo, sợ mất việc), giải thích thử đờm không đau, không kim, không tia; lao chữa được; không dọa, không ép",
+     "v": "c",
+     "n": "Xét nghiệm đờm là bước đầu (QĐ 162/2024 Phần II mục 2.1a; WHO Module 3 2024 khuyến cáo 1). Gỡ đúng nỗi sợ thì mới làm được xét nghiệm (kỹ năng giao tiếp, suy luận)."
+    },
+    {
+     "t": "Tôn trọng việc từ chối và ghi vào hồ sơ: đã đề nghị gì, đã giải thích nguy cơ nào (kể cả lây cho trẻ), bà hiểu và chưa đồng ý, có cháu chứng kiến; hẹn đề nghị lại",
+     "v": "c",
+     "n": "Biểu mẫu, chữ ký khi từ chối xét nghiệm: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kháng sinh phổ rộng không phải fluoroquinolon cho bội nhiễm, 7 ngày: amoxicillin/acid clavulanic 875/125 mg mỗi 12 giờ, kèm doxycyclin 100 mg mỗi 12 giờ hoặc azithromycin",
+     "v": "c",
+     "n": "QĐ 162/2024 Phần II Sơ đồ 1: kháng sinh ngoài lao 1–2 tuần, trừ fluoroquinolon, đánh giá mỗi 5–7 ngày. QĐ 2147/2026 mục 5.3.1 (> 65 tuổi: beta-lactam/ức chế beta-lactamase hoặc cephalosporin + macrolid/doxycyclin); Bảng 4.4, bảng chuyển tĩnh mạch sang uống (875/125 mg mỗi 8–12 giờ); mục 5.2 (viêm phổi không biến chứng điều trị trung bình 7–10 ngày); Phụ lục 1 (doxycyclin 100 mg mỗi 12 giờ). Đây không phải bằng chứng loại trừ lao."
+    },
+    {
+     "t": "Phòng lây ngay: đeo khẩu trang, che miệng khi ho, mở cửa thông khí, ngủ riêng; tạm không giữ, bế trẻ và không trực trong phòng kín cho tới khi loại trừ được lao (viết giấy nghỉ nếu bà cần)",
+     "v": "c",
+     "n": "QĐ 162/2024 Phần V mục 4.1–4.2 (khẩu trang, hạn chế giao tiếp trực tiếp, đặc biệt với trẻ em); Phần V mục 2.1.1. Mục 4.1 viết cho người bệnh còn lây; áp dụng sớm cho người nghi lao đang giữ trẻ là thận trọng (suy luận)."
+    },
+    {
+     "t": "Đưa hai lọ đờm, dặn cách lấy lúc sáng sớm ở chỗ thoáng và mang đến lần hẹn; đề nghị lại chụp phim, lấy máu khi bà sẵn sàng",
+     "v": "c",
+     "n": "Phương án B. Người bệnh ngoại trú cần 2 mẫu cách nhau ít nhất 2 giờ khi soi AFB (QĐ 162/2024 Phần II mục 3.2.2); lấy đờm nơi thông thoáng, không trong phòng kín (Phần V mục 2.1.1)."
+    },
+    {
+     "t": "Ngưng thuốc gói không nhãn; mang toàn bộ gói còn lại đến",
+     "v": "c",
+     "n": "Không biết thành phần thì không đánh giá được tương tác, độc tính; tự ý dùng thuốc làm tăng biến cố khi điều trị lao (QĐ 162/2024 Phần III mục 5.3.1). Thuốc gói có thể lẫn corticoid (suy luận), mà dùng corticoid kéo dài làm tăng nguy cơ mắc lao (Phần II mục 1.3)."
+    },
+    {
+     "t": "Cho về, hẹn lại sau 5–7 ngày (chốt ngày, số điện thoại cháu); dặn đi cấp cứu khi ho ra máu nhiều, khó thở, tím môi, lơ mơ, không ăn uống được",
+     "v": "c",
+     "n": "QĐ 162/2024 Sơ đồ 1 (đánh giá sau 5–7 ngày); QĐ 2147/2026 mục 5.2 (đánh giá điều trị sau 48–72 giờ: cháu gọi báo nếu không đỡ). CURB-65/CRB-65 = 1: được điều trị ngoại trú (mục 3.2.1; NICE NG250 khuyến cáo 1.2.3)."
+    },
+    {
+     "t": "Paracetamol 0,5 g khi sốt trên 38,5 °C; ăn nhiều bữa nhỏ, đủ đạm, uống đủ nước",
+     "v": "a",
+     "n": "QĐ 4235/2012 (bài Viêm phổi mắc phải ở bệnh viện mục 3.4: không quá 4 viên/ngày); người cao tuổi gầy yếu dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID)."
+    },
+    {
+     "t": "Đề nghị nhập viện ngay hôm nay",
+     "v": "a",
+     "n": "QĐ 2147/2026 mục 3.2.1: CRB-65 1–2 yếu tố thì cân nhắc nhập viện; NICE NG250 khuyến cáo 1.2.3 cho phép điều trị ở tuyến đầu. Đề nghị được, không ép."
+    },
+    {
+     "t": "Kê levofloxacin hoặc moxifloxacin 'cho mạnh' theo yêu cầu",
+     "v": "w",
+     "n": "Còn nghi lao thì không dùng fluoroquinolon làm kháng sinh thử (QĐ 162/2024 Phần II Sơ đồ 1, chú thích *)."
+    },
+    {
+     "t": "Kê thuốc chống lao uống thử ngay hôm nay",
+     "v": "w",
+     "n": "Chưa có bằng chứng vi khuẩn, chưa chụp phim, chưa làm kháng sinh thử (QĐ 162/2024 Phần II mục 3.1, 3.2.2); 76 tuổi, chưa biết gan thận (Phần III mục 3.1.3b)."
+    },
+    {
+     "t": "Cho thuốc ho có codein hoặc thuốc ức chế ho",
+     "v": "w",
+     "n": "QĐ 4235/2012 bài Ho kéo dài mục 3.2: không nên dùng thuốc giảm ho khi đang nhiễm trùng đường hô hấp dưới vì cần khạc đờm. Cùng mục cho dùng khi ho máu; bà chỉ có vài sợi máu nên ca ưu tiên khạc đờm (lựa chọn của ca)."
+    },
+    {
+     "t": "Cho đúng 'kháng sinh với long đờm' như bà muốn, không nói đến lao, không hẹn ngày",
+     "v": "w",
+     "n": "Bỏ qua người nghi lao (QĐ 162/2024 Phần II mục 1.1); bà tin chẩn đoán trên mạng đã được xác nhận."
+    },
+    {
+     "t": "Cho corticoid uống để bớt ho, ăn được",
+     "v": "h",
+     "n": "Corticoid làm giảm miễn dịch, là yếu tố nguy cơ mắc lao (QĐ 162/2024 Phần II mục 1.3; Phần V mục 4.1); che triệu chứng và làm lao nặng lên (suy luận)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Theo dõi lao phổi: người nghi mắc lao, chưa có bằng chứng vi khuẩn (từ chối xét nghiệm)",
+     "Nghi bội nhiễm đường hô hấp dưới (viêm phổi cộng đồng chồng lấp), CRB-65 = 1 do tuổi",
+     "Chưa loại trừ được ung thư phổi",
+     "Cờ đỏ: đờm lẫn máu, sụt cân, sốt chiều, mồ hôi đêm ở người 76 tuổi",
+     "Bối cảnh: đang giữ trẻ mầm non trong phòng kín; từng ở chung phòng với người ho kéo dài"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh trước hết theo trục 'ho bao lâu rồi': khoảng 5 tuần, vượt mốc 2 tuần nên là người nghi lao (QĐ 162/2024 Phần II mục 1.1 Bảng 1). Sau đó hỏi từng triệu chứng kèm bằng việc làm cụ thể, vì bà gạt đi 'tại trời lạnh': ướt áo đêm, quần rộng, chiều phải mặc thêm áo, sợi máu trong đờm.",
+     "Khám: ran nổ khu trú đỉnh phổi phải cùng gõ hơi đục. Lao hay tổn thương 1/3 trên phổi, phân thùy đỉnh sau (QĐ 162/2024 Phần II mục 1.2 Bảng 2).",
+     "Bệnh cảnh điển hình; cái khó không ở nhận ra lao mà ở việc chưa có gì để xác định. Chẩn đoán lao cần bằng chứng vi khuẩn hoặc mô bệnh học; khi chưa có thì phải qua phân tích lâm sàng, hình ảnh, không đáp ứng điều trị căn nguyên khác (QĐ 162/2024 Phần II mục 3.1). Vì thế hôm nay ghi 'theo dõi'.",
+     "Diagnostic timeout: ung thư phổi (tuổi, ho máu, sụt cân) và viêm phổi (sốt tăng, đờm vàng) đều còn mở (QĐ 2147/2026 mục 3.4.1, 3.4.3). Một người có thể mắc hơn một bệnh.",
+     "'Viêm phế quản mạn' bà tra được không đúng định nghĩa: cần ho khạc ít nhất 3 tháng mỗi năm trong hai năm liền (GOLD 2026).",
+     "Lưu ý áp dụng ở người ≥ 75 tuổi: biểu hiện nhiễm trùng hô hấp có thể không rầm rộ (QĐ 2147/2026 mục 3.1.1); 4AT, khả năng ăn uống và người theo dõi cũng quyết định nơi điều trị (suy luận). Các thang điểm chỉ hỗ trợ."
+    ],
+    "phan_tich_xu_tri": [
+     "Trình tự: nghe bà nói hết điều đã đọc → hỏi nỗi sợ → nói rõ vì sao nghĩ tới lao và nguy cơ cho trẻ → đề nghị xét nghiệm ít xâm lấn nhất (đờm) → nếu vẫn từ chối thì ghi nhận và lập phương án B.",
+     "Phương án B không phải 'cho thuốc rồi thôi': kháng sinh ngoài nhóm fluoroquinolon 1–2 tuần, đánh giá mỗi 5–7 ngày (QĐ 162/2024 Sơ đồ 1, chú thích *), phòng lây, đưa sẵn lọ đờm, hẹn ngày cụ thể. Sơ đồ 1 vốn đặt kháng sinh sau khi đã chụp phim và thử vi sinh; dùng khi chưa có hai bước đó là thích nghi vì bà từ chối (suy luận), nên đỡ cũng không được coi là loại trừ lao.",
+     "Điều trị ngoại trú được: CURB-65 (chưa có ure)/CRB-65 = 1 chỉ do tuổi, tỉnh, SpO₂ 95%, uống được, có cháu (QĐ 2147/2026 mục 3.2.1; NICE NG250 khuyến cáo 1.2.3). Cùng mục 3.2.1 cho cân nhắc nhập viện khi CRB-65 1–2, nên đề nghị nhập viện cũng chấp nhận.",
+     "Chưa dùng thuốc lao 'thử': không có bằng chứng, người 76 tuổi chưa biết gan thận (QĐ 162/2024 Phần III mục 3.1.3b), và điều trị lao phải đăng ký, giám sát (mục 7.2.1, 7.2.3).",
+     "Chấm quyết định theo dữ kiện lúc này: bà tỉnh táo, có quyền chưa đồng ý; việc của bác sĩ là không để mất bà."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin/acid clavulanic",
+      "ham_luong": "875 mg/125 mg",
+      "lieu": "1 viên mỗi 12 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "7 ngày; đánh giá lại ngày 5–7",
+      "ghi_chu": "QĐ 2147/2026 mục 5.3.1, Bảng 4.4; 7 ngày: trong khoảng 7–10 ngày của QĐ 2147/2026 mục 5.2 và mốc 1–2 tuần của QĐ 162/2024 Sơ đồ 1. Phụ lục 1 QĐ 2147: chỉnh liều khi độ thanh thải thấp (10–30: 500 mg mỗi 12 giờ) – bà chưa có creatinin, hỏi tiểu ít, bệnh thận."
+     },
+     {
+      "thuoc": "Doxycyclin (hoặc azithromycin)",
+      "ham_luong": "Viên 100 mg",
+      "lieu": "100 mg mỗi 12 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn, uống với nhiều nước",
+      "so_ngay": "7 ngày",
+      "ghi_chu": "QĐ 2147/2026 mục 5.3.1, Phụ lục 1 (không chỉnh theo thận). Cách thay: azithromycin 500 mg ngày đầu rồi 250 mg/ngày (mục 5.3.1, liều ghi ở nhóm dưới 65 tuổi), cân nhắc QT. 'Sau ăn, nhiều nước' là lời dặn thực hành (suy luận)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên mỗi lần, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt trên 38,5 °C",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 4235/2012 bài Viêm phổi mắc phải ở bệnh viện mục 3.4; người cao tuổi gầy yếu dưới 3 g/ngày (QĐ 361/2014 Phụ lục NSAID)."
+     }
+    ],
+    "dan_do": [
+     "Uống đủ 7 ngày kháng sinh, mai mốt đỡ cũng quay lại đúng hẹn: đỡ sốt chưa có nghĩa là không phải lao (QĐ 162/2024 Sơ đồ 1).",
+     "Bỏ thuốc gói; mang hết các gói còn lại đến.",
+     "Đeo khẩu trang khi gần người khác, che miệng khi ho, nhổ vào khăn giấy rồi bỏ kín, mở cửa phòng, ngủ riêng; tạm chưa bế, giữ các cháu (QĐ 162/2024 Phần V mục 4.1–4.2).",
+     "Sáng dậy khạc đờm sâu vào lọ ở chỗ thoáng, đậy kín, mang đến ngay (chi tiết bảo quản lọ đờm tại nhà: không có trong tài liệu đã tải).",
+     "Đi cấp cứu ngay nếu ho ra máu nhiều, khó thở tăng, tím môi, lơ mơ, không ăn uống được; không đỡ sau 2–3 ngày thì gọi lại (QĐ 2147/2026 mục 5.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 – tái khám sau 6 ngày",
+   "tiep_don": "Bà Sen đến đúng hẹn cùng cháu Vy, sau 6 ngày uống kháng sinh, đeo khẩu trang, mang theo hai lọ đờm còn trống. Cháu nói bà bớt sốt, ăn được hơn nhưng vẫn ho. Sinh hiệu: nhiệt độ 37,5 °C, mạch 86 l/p, HA 118/68 mmHg, nhịp thở 20 l/p, SpO₂ 96% khí trời, cân nặng 41,5 kg.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Cho bà Sen về vì 'đã đỡ', đổi thêm một đợt kháng sinh rồi hẹn lại là nhầm đỡ phần bội nhiễm thành khỏi bệnh. Ho, sốt chiều, mồ hôi đêm còn, cân tiếp tục giảm: lao chưa điều trị sẽ tiến triển, ho máu nhiều hơn và lây cho con cháu, trẻ ở điểm trường (QĐ 162/2024 Phần V mục 4.1). Đăng ký điều trị phải làm ngay sau chẩn đoán, tối đa 3 ngày (Phần III mục 7.2.1).",
+    "nhap_vien": "Nội trú dành cho thể nặng, có biến chứng như suy hô hấp, ho ra máu, người suy kiệt, hoặc theo đánh giá của bác sĩ (QĐ 162/2024 Phần III mục 7.2.2). Bà mới khạc đờm lẫn máu lượng ít, SpO₂ 96%, ăn được hơn, có người chăm: nằm viện không gây hại nhưng thêm chi phí, xa nhà, mà việc cần là đăng ký và uống thuốc có giám sát mỗi ngày.",
+    "cap_cuu": "Chuyển cấp cứu là quá mức vì sinh hiệu ổn, không khó thở, không ho ra máu lượng nhiều (QĐ 162/2024 Phần III mục 7.2.2). Khoa cấp cứu không đăng ký và quản lý điều trị lao; bà có thể phơi nhiễm người khác, mất niềm tin vừa gây dựng được và bỏ về.",
+    "theo_doi": "Giữ bà theo dõi vài giờ tại phòng khám không giải quyết được gì: cần đăng ký ở đơn vị chống lao tuyến huyện và bắt đầu thuốc có giám sát (QĐ 162/2024 Phần III mục 7.1, 7.2.1). Mỗi ngày trì hoãn là thêm một ngày lây ở nhà."
+   },
+   "loi_mo": "Bác sĩ ơi, tui đỡ nóng rồi, ăn được hơn. Mà ho chưa dứt. Chắc trên mạng nói đúng hén, uống thêm một đợt nữa là hết?",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "118/68",
+    "nhiet": "37,5",
+    "nhip_tho": 20,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dap_ung",
+     "noi_dung": "Sốt cao hơn mấy bữa trước đã hết, đờm bớt vàng, ăn được gần một chén.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần: phần bội nhiễm"
+    },
+    {
+     "id": "con_lai",
+     "noi_dung": "Chiều vẫn âm ấm (cháu đo 37,8 °C), đêm vẫn ướt áo, ho gần như cũ, quần vẫn rộng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi từng triệu chứng: sốt chiều, mồ hôi đêm, ho, cân.",
+     "k": 1,
+     "y": "Triệu chứng kiểu lao không đỡ"
+    },
+    {
+     "id": "mau2",
+     "noi_dung": "Đêm qua khạc một bãi đờm lẫn máu đỏ, nhiều hơn mấy lần trước, chừng đầu ngón tay út, rồi thôi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi hỏi lại về máu trong đờm.",
+     "k": 1,
+     "y": "Đờm máu còn và tăng nhẹ"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Uống đều, còn đúng hai viên mỗi loại cho ngày mai; không đau bụng, không nổi mẩn. Đã ngưng thuốc gói, mang theo ba gói còn lại: viên rời nhiều màu, không nhận ra được.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi uống thuốc ra sao, còn mấy viên, thuốc gói đâu.",
+     "k": 1,
+     "y": "Tuân thủ kháng sinh; thuốc gói không xác định"
+    },
+    {
+     "id": "ba_bay",
+     "noi_dung": "Hôm kia con gái bà Bảy gọi lại: má nó không phải u mà bị lao phổi, phát hiện trễ, uống thuốc mấy tháng nay đã ngồi dậy đi lại được. Nghe vậy bà vừa mừng vừa lo mình lây cho mấy đứa nhỏ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi thăm bà Bảy, hỏi có tin gì mới, hoặc hỏi bà đã nghĩ lại chuyện thử đờm chưa.",
+     "k": 1,
+     "y": "Người ở chung phòng trực bị lao phổi: nguồn lây có khả năng"
+    },
+    {
+     "id": "dong_y",
+     "noi_dung": "Bà chịu khạc đờm ngay tại phòng khám và chịu chụp một tấm phim. Máu thì chưa: 'để lên huyện rồi tính'.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ đề nghị lại xét nghiệm, giải thích từng cái.",
+     "k": 1,
+     "y": "Đồng ý một phần xét nghiệm"
+    },
+    {
+     "id": "so_thuoc",
+     "noi_dung": "Lại coi mạng: 'thuốc lao uống nát gan, người già uống là đi luôn'. Sợ uống không nổi, sợ trường cho nghỉ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi còn lo gì, đã đọc thêm gì.",
+     "k": 0
+    },
+    {
+     "id": "co_do_am",
+     "noi_dung": "Không khó thở tăng, không đau ngực dữ dội, không lơ mơ, không té.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi dấu hiệu nặng.",
+     "k": 1,
+     "y": "Chưa có dấu hiệu cần cấp cứu"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Gầy: 41,5 kg (giảm 0,5 kg so lần trước). Da niêm hơi nhạt. Không vàng da, không vàng mắt, không tím.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 20 l/p. Đỉnh phổi phải vẫn gõ hơi đục, còn ran nổ nhỏ hạt, thưa hơn lần trước. Đáy hai bên bình thường.",
+     "k": 1,
+     "hien": "Nhịp thở 20 l/p. Đỉnh phổi phải gõ hơi đục. Hai đáy gõ trong, rung thanh bình thường.",
+     "media": [
+      {
+       "vi_tri": "Đỉnh phổi phải (phía sau, trên xương bả vai)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt còn ở đỉnh phổi phải."
+      },
+      {
+       "vi_tri": "Đỉnh phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi hai bên (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 86 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, thượng đòn.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Mềm, gan không to, không đau hạ sườn phải.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "xpert": {
+     "v": "e",
+     "ab": 1,
+     "r": "Xpert MTB/RIF đờm: phát hiện MTB, mức trung bình; không phát hiện kháng rifampicin. Soi AFB 2 mẫu cách 2 giờ: dương tính 1+.",
+     "n": "MTB (+) không kháng R: bằng chứng vi khuẩn, điều trị phác đồ hàng 1 (QĐ 162/2024 Phần II mục 3.2.2; Sơ đồ 2 nhánh B). Xpert là xét nghiệm ban đầu (WHO Module 3 2024 khuyến cáo 1); soi AFB làm mốc theo dõi (bảng theo dõi phác đồ 6 tháng)."
+    },
+    "cxr": {
+     "v": "e",
+     "ab": 1,
+     "r": "Đám mờ không đồng nhất và vài nốt ở phân thùy 1–2 thùy trên phải, có một hang khoảng 1,5 cm; tổn thương chưa tới 1/3 trường phổi. Phổi trái sáng. Không thấy khối u, rốn phổi không to, không tràn dịch.",
+     "n": "Hình ảnh nghi lao (QĐ 162/2024 Phần II mục 1.2 Bảng 2); không thuộc thể nặng (mục 3.2.4: trên 1/3 trường phổi hoặc hang hai bên). Không thấy khối chưa loại trừ hẳn ung thư: so phim tháng 2, 6 (bảng theo dõi phác đồ 6 tháng); tổn thương không cải thiện thì tìm tiếp (QĐ 2147/2026 mục 3.4.3)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "(Bà chưa đồng ý lấy máu: 'Để lên huyện rồi tính.')",
+     "n": "Đề nghị lại và ghi vào giấy chuyển: cần trước khi uống thuốc lao (QĐ 162/2024 Phần III mục 5.1.1)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "(Bà chưa đồng ý lấy máu: 'Để lên huyện rồi tính.')",
+     "n": "Nền men gan rất cần ở người 76 tuổi (QĐ 162/2024 Phần III mục 5.1.1, 5.3.4a). Giải thích rõ: lấy máu chính là để uống thuốc an toàn."
+    },
+    "creat": {
+     "v": "u",
+     "r": "(Bà chưa đồng ý lấy máu.)",
+     "n": "QĐ 162/2024 Phần III mục 5.1.1; bảng theo dõi phác đồ 6 tháng."
+    },
+    "virus_mau": {
+     "v": "a",
+     "r": "(Bà chưa đồng ý lấy máu.)",
+     "n": "HIV, viêm gan B, C làm ở đơn vị chống lao trước điều trị (QĐ 162/2024 Phần III mục 5.1.1)."
+    },
+    "ct_nguc": {
+     "n": "Chưa cần: đã có vi khuẩn; CLVT khi nghi biến chứng hoặc cần chẩn đoán phân biệt (QĐ 162/2024, bảng theo dõi phác đồ 6 tháng)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Lao phổi thùy trên phải có bằng chứng vi khuẩn (Xpert MTB (+) không kháng rifampicin, AFB 1+), người bệnh mới, có hang một bên, không thuộc thể nặng trên phim; bội nhiễm đã đỡ",
+     "ok": 1,
+     "n": "QĐ 162/2024 Phần II mục 3.1, 3.2.2, 3.2.4. ICD-10 A15.0 (TT 06/2026)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng không đáp ứng",
+     "n": "Phần sốt, đờm vàng đã đỡ sau kháng sinh; phần còn lại do lao đã có vi khuẩn."
+    },
+    {
+     "t": "Ung thư phổi đi kèm",
+     "n": "Phim không thấy khối; vẫn theo dõi đến khi tổn thương thoái triển (QĐ 2147/2026 mục 3.4.3)."
+    },
+    {
+     "t": "Lao kháng rifampicin",
+     "n": "Xpert không phát hiện kháng R; nghĩ lại khi AFB còn dương hoặc lâm sàng không cải thiện (QĐ 162/2024, bảng theo dõi; Phần III mục 5.1.2)."
+    },
+    {
+     "t": "Viêm phế quản mạn (bà tự tra)",
+     "n": "Đã có chẩn đoán vi sinh giải thích bệnh cảnh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Báo tin rõ ràng: lao phổi, chữa được; phim không thấy khối u; hỏi bà còn đọc, còn sợ gì rồi trả lời từng ý (gan, tuổi, việc làm)",
+     "v": "c",
+     "n": "Cần tư vấn đầy đủ trước, trong, sau điều trị và hỗ trợ tâm lý để tăng tuân thủ (QĐ 162/2024 Phần III mục 7.1, 4.4)."
+    },
+    {
+     "t": "Chuyển đến đơn vị chống lao tuyến huyện để đăng ký và điều trị ngoại trú, ngay hoặc tối đa 3 ngày; giấy chuyển ghi Xpert, AFB, phim, đợt kháng sinh, ba gói thuốc, chưa có xét nghiệm máu",
+     "v": "c",
+     "n": "QĐ 162/2024 Phần III mục 7.2.1 (đăng ký tại tuyến huyện ngay sau chẩn đoán hoặc tối đa 03 ngày); mục 7.2.3."
+    },
+    {
+     "t": "Phác đồ do đơn vị chống lao chỉ định: 2HRZE/4RHE hoặc 2HRZE/4HR, uống mỗi ngày, có người giám sát (cháu Vy hoặc nhân viên trạm y tế)",
+     "v": "c",
+     "n": "QĐ 162/2024 Phần III mục 2.1.2 (A1: 2HRZE/4RHE), mục 1.3, 7.2.3; WHO Module 4 2025 khuyến cáo 1.1 (2HRZE/4HR). Hai nguồn khác ở ethambutol giai đoạn duy trì: QĐ 162 giữ cho người lớn, WHO khuyến cáo chung 4HR."
+    },
+    {
+     "t": "Thuyết phục làm xét nghiệm máu trước khi uống thuốc (công thức máu, gan, thận, HIV, viêm gan B, C): để chọn thuốc an toàn cho bà",
+     "v": "c",
+     "n": "QĐ 162/2024 Phần III mục 5.1.1, 3.1.3b."
+    },
+    {
+     "t": "Khám người tiếp xúc: con gái, cháu Vy, trẻ và cô giáo ở điểm trường; bàn với bà cách báo cho trường và phụ huynh",
+     "v": "c",
+     "n": "Người tiếp xúc trực tiếp nguồn lây, đặc biệt trẻ em, là người nghi mắc lao (QĐ 162/2024 Phần II mục 1.3); người sống cùng nhà, làm việc cùng phòng là nhóm cần tìm lao tiềm ẩn (Phần IV mục 1.1.1). Thủ tục thông báo cho nhà trường: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Đeo khẩu trang, không giữ trẻ, không đi chỗ đông cho tới khi đơn vị chống lao xác nhận hết lây; phòng ngủ riêng, thoáng",
+     "v": "c",
+     "n": "QĐ 162/2024 Phần V mục 4.1–4.2."
+    },
+    {
+     "t": "Dặn biến cố thuốc và dấu nguy hiểm: chán ăn, nôn, đau hạ sườn phải, vàng da mắt, nhìn mờ; ho ra máu nhiều, khó thở thì gọi cấp cứu ngay",
+     "v": "c",
+     "n": "QĐ 162/2024 Phần III mục 5.3.4a (triệu chứng độc gan; trên 35 tuổi theo dõi men gan mỗi 4–6 tuần), mục 5.3.3 (giảm thị lực do ethambutol, isoniazid: ngừng thuốc nghi ngờ, khám chuyên khoa, có thể giảm vĩnh viễn); mục 7.2.2 (ho ra máu là biến chứng)."
+    },
+    {
+     "t": "Uống nốt ngày kháng sinh cuối, không thêm đợt mới; ăn nhiều bữa nhỏ, đủ đạm, cân mỗi tháng",
+     "v": "a",
+     "n": "QĐ 162/2024 Phần III mục 4.3 (dinh dưỡng; BMI dưới 18,5 và sút cân tăng nguy cơ tử vong, tái phát)."
+    },
+    {
+     "t": "Phác đồ 4 tháng 2HPMZ/2HPM",
+     "v": "a",
+     "n": "QĐ 162/2024 Phần III mục 2.1.2 (A1a: từ 12 tuổi, từ 40 kg) và WHO Module 4 2025 khuyến cáo 2.1; bà 41,5 kg, tuổi cao, chưa có men gan: để đơn vị chống lao quyết."
+    },
+    {
+     "t": "Gửi nhập viện nội trú vì tuổi cao, gầy",
+     "v": "a",
+     "n": "QĐ 162/2024 Phần III mục 7.2.2: ngoài thể nặng, biến chứng, suy kiệt còn tùy bác sĩ; bà hiện chưa thuộc các nhóm đó."
+    },
+    {
+     "t": "Kê thêm đợt kháng sinh khác (có fluoroquinolon) rồi hẹn lại",
+     "v": "w",
+     "n": "Đã có MTB (+): kháng sinh thử chỉ dành cho khi chưa có bằng chứng vi khuẩn; fluoroquinolon bị loại khỏi thử kháng sinh (QĐ 162/2024 Sơ đồ 1)."
+    },
+    {
+     "t": "Tự kê thuốc lao tại phòng khám cho bà mang về uống",
+     "v": "w",
+     "n": "Phải đăng ký, điều trị có kiểm soát trực tiếp (QĐ 162/2024 Phần III mục 7.1, 7.2.3)."
+    },
+    {
+     "t": "Cho về vì 'đã đỡ', hẹn một tháng",
+     "v": "h",
+     "n": "Lao phổi có vi khuẩn không được điều trị: nặng lên và lây (QĐ 162/2024 Phần III mục 7.2.1; Phần V mục 4.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Lao phổi thùy trên phải, có bằng chứng vi khuẩn: Xpert MTB (+) không kháng rifampicin, AFB 1+ (ICD-10 A15.0)",
+     "Người bệnh mới, hang một bên, chưa thuộc thể nặng trên phim",
+     "Bội nhiễm đường hô hấp dưới đã đỡ",
+     "Nguồn lây có khả năng: người ở chung phòng trực; người tiếp xúc cần khám: gia đình và trẻ, giáo viên điểm trường",
+     "Còn thiếu xét nghiệm máu trước điều trị; thuốc gói không xác định"
+    ],
+    "phan_tich_chan_doan": [
+     "'Đỡ một phần' phải tách ra: cái gì đỡ (sốt cao, đờm vàng) là phần kháng sinh thường tác động được (suy luận); cái gì không đỡ (ho, sốt chiều, mồ hôi đêm, sụt cân, đờm máu) chỉ về bệnh nền. Đây không phải hồi phục chậm của viêm phổi mà là còn một bệnh chưa được điều trị.",
+     "Cửa mở lại xét nghiệm đến từ chính động cơ của bà: hỏi thăm bà Bảy. Một tin đổi từ 'u phổi' sang 'lao đã đỡ' làm bà vừa bớt sợ, vừa thấy trách nhiệm với các cháu.",
+     "Lao phổi xác định khi có bằng chứng vi khuẩn phù hợp lâm sàng (QĐ 162/2024 Phần II mục 3.1). Phim thùy trên phải có hang phù hợp; không có tổn thương trên 1/3 trường phổi hay hang hai bên nên không xếp thể nặng (mục 3.2.4).",
+     "Lưu ý áp dụng ở người ≥ 75 tuổi: phần điều trị trường hợp đặc biệt của QĐ 162 (mục 3.1) không có phác đồ riêng theo tuổi, nhưng tuổi cao tăng nguy cơ tổn thương gan, thận (mục 5.3.1) nên theo dõi sát hơn."
+    ],
+    "phan_tich_xu_tri": [
+     "Đúng tuyến: phòng khám chẩn đoán, chuyển đăng ký ở đơn vị chống lao trong tối đa 3 ngày, không tự cấp thuốc (QĐ 162/2024 Phần III mục 7.2.1, 7.2.3).",
+     "Phác đồ 6 tháng: QĐ 162 (2HRZE/4RHE) và WHO 2025 (2HRZE/4HR) khác nhau ở ethambutol giai đoạn duy trì; cả hai đều dùng được. Liều theo cân nặng 40–54 kg (QĐ 162/2024 Phụ lục 6); bà 41,5 kg, sát mốc 40 kg nên cân mỗi tháng.",
+     "AFB còn dương cuối tháng 2 thì xét nghiệm lại cuối tháng 3 (bảng theo dõi phác đồ 6 tháng), không tự kéo dài giai đoạn tấn công (WHO Module 4 2025 khuyến cáo 1.5).",
+     "Điểm chốt an toàn: lấy được xét nghiệm máu trước liều đầu, mang thuốc gói đến để soát, dặn triệu chứng gan và mắt, người giám sát nhìn bà uống mỗi ngày.",
+     "Trách nhiệm cộng đồng đi cùng quyền riêng tư: giải thích để bà đồng ý báo cho trường và đưa trẻ đi khám; làm cùng đơn vị chống lao."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Isoniazid + rifampicin + pyrazinamide + ethambutol (HRZE, viên phối hợp)",
+      "ham_luong": "75/150/400/275 mg",
+      "lieu": "3 viên/ngày (nhóm 40–54 kg)",
+      "duong": "Uống một lần",
+      "thoi_diem": "Cùng giờ mỗi ngày, xa bữa ăn, có người giám sát",
+      "so_ngay": "2 tháng tấn công",
+      "ghi_chu": "Do đơn vị chống lao cấp, không kê tại phòng khám. QĐ 162/2024 Phần III mục 1.3, 2.1.2, Phụ lục 6 Bảng 3."
+     },
+     {
+      "thuoc": "Isoniazid + rifampicin (HR) kèm ethambutol theo QĐ 162, hoặc HR đơn theo WHO",
+      "ham_luong": "HR 75/150 mg; E 400 mg",
+      "lieu": "HR 3 viên/ngày; E 2 viên/ngày nếu dùng (nhóm 40–54 kg)",
+      "duong": "Uống một lần",
+      "thoi_diem": "Cùng giờ mỗi ngày, có người giám sát",
+      "so_ngay": "4 tháng duy trì",
+      "ghi_chu": "QĐ 162/2024 Phụ lục 6 Bảng 2, 3 (4RHE); WHO Module 4 2025 khuyến cáo 1.1 (4HR)."
+     }
+    ],
+    "dan_do": [
+     "Mang giấy chuyển, phim, kết quả đờm và ba gói thuốc đến đơn vị chống lao ngay, chậm nhất trong 3 ngày (QĐ 162/2024 Phần III mục 7.2.1).",
+     "Uống thuốc mỗi ngày đủ 6 tháng, đỡ cũng không tự ngưng; tái khám hằng tháng (QĐ 162/2024 Phần III mục 1.4, 7.2.3).",
+     "Chán ăn, buồn nôn, đau hạ sườn phải, vàng da mắt, nhìn mờ: báo ngay (QĐ 162/2024 Phần III mục 5.3.3, 5.3.4a).",
+     "Ho ra máu nhiều, khó thở, tím, lơ mơ: gọi cấp cứu ngay (QĐ 162/2024 Phần III mục 7.2.2 coi ho ra máu, suy hô hấp là biến chứng cần nội trú).",
+     "Đeo khẩu trang, ở phòng thoáng, chưa giữ trẻ đến khi hết lây; đưa con, cháu đi khám và cùng báo cho trường (QĐ 162/2024 Phần V mục 4.1–4.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Hai ngày sau bà đăng ký ở đơn vị chống lao huyện, chịu lấy máu (men gan, thận trong giới hạn, HIV âm tính) và uống 2HRZE dưới sự giám sát của cháu Vy. Con gái, cháu và các cô giáo không mắc lao hoạt động; hai trẻ ở điểm trường được điều trị lao tiềm ẩn. Sau 2 tuần bà hết sốt chiều, ăn được. Ngày thứ 19, giữa đêm, bà ho ra máu lượng nhiều: gọi cấp cứu, chuyển bệnh viện tỉnh, chụp mạch và nút động mạch phế quản, thêm viêm phổi do hít phải máu, nằm viện ba tuần. Bà giữ được mạng, tiếp tục thuốc lao, nhưng còn 38 kg, đi phải vịn và không trở lại làm bảo vệ. Các quyết định ở phòng khám đều đúng với dữ kiện lúc đó; ho ra máu là biến chứng của chính lao phổi có hang (QĐ 162/2024 Phần III mục 7.2.2 xếp ho ra máu là biến chứng cần điều trị nội trú). Đừng chấm quyết định theo kết cục.",
+ "nhieu": [
+  "Chẩn đoán tự tra 'viêm phế quản mạn, trời lạnh tái lại': đợt lạnh chỉ là lúc khởi ho; bà mới ho 5 tuần, không đủ định nghĩa ho khạc 3 tháng mỗi năm trong hai năm (GOLD 2026), lại có máu, sốt chiều, sụt cân.",
+  "Đỡ sau kháng sinh: phần bội nhiễm đỡ làm bà (và bác sĩ) dễ tin là viêm phế quản. Đỡ một phần không loại trừ lao (QĐ 162/2024 Sơ đồ 1).",
+  "Thuốc gói không nhãn: không biết thành phần, không đoán; ngưng và soát.",
+  "Sợ u phổi vì bà Bảy: tin đồn về người bạn kéo cả hai phía, ban đầu làm bà trốn xét nghiệm, sau đó lại mở cửa cho chẩn đoán."
+ ],
+ "bai_hoc_bien": [
+  "Từ chối xét nghiệm không kết thúc cuộc khám: tìm lý do, đề nghị bước ít xâm lấn nhất, ghi hồ sơ, có phương án B kèm ngày hẹn và phòng lây.",
+  "Người mang chẩn đoán trên mạng: công nhận phần đúng, chỉ ra từng dữ kiện không khớp, không tranh thắng thua.",
+  "Người ≥ 75 tuổi: chưa biết gan thận thì càng phải giải thích vì sao cần lấy máu; thuốc gói là ẩn số về tương tác.",
+  "Nghề bảo vệ ở trường mầm non biến một ca ho thành việc y tế công cộng: luôn hỏi người bệnh ngồi với ai, giữ ai.",
+  "Xử trí đúng vẫn có thể ra kết cục xấu: xem lại quyết định bằng dữ kiện lúc quyết, không bằng kết cục."
+ ],
+ "diem_nho": [
+  "Ho trên 2 tuần = người nghi lao, dù có đợt lạnh, dù người bệnh đã 'tự chẩn đoán' (QĐ 162/2024 Phần II mục 1.1).",
+  "Còn nghi lao thì kháng sinh thử không dùng fluoroquinolon; đánh giá mỗi 5–7 ngày (QĐ 162/2024 Sơ đồ 1).",
+  "Xét nghiệm phân tử đờm là xét nghiệm đầu tay (QĐ 162/2024 mục 2.1a; WHO Module 3 2024).",
+  "Lao có chẩn đoán: đăng ký đơn vị chống lao trong tối đa 3 ngày, điều trị có giám sát (QĐ 162/2024 mục 7.2.1, 7.2.3).",
+  "Cờ đỏ ở người già ho kéo dài: ho máu, sụt cân – nghĩ cả lao và ung thư."
+ ],
+ "nguon": [
+  "TL-0123 · QĐ 162/QĐ-BYT 2024, Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao – Phần II mục 1.1–1.3, 2.1, 3.1–3.2, Sơ đồ 1, 2; Phần III mục 1, 2.1.2, 3.1, 4.3, 4.4, 5.1, 5.3, 7; Phần IV mục 1.1; Phần V mục 2.1, 4; Phụ lục 6",
+  "TL-0132 · WHO 2025, consolidated guidelines on tuberculosis, module 4 – khuyến cáo 1.1, 1.5, 2.1",
+  "TL-0134 · WHO 2024, module 3 (diagnosis) – khuyến cáo 1 về Xpert",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026, Viêm phổi mắc phải cộng đồng – mục 3.1.1, 3.2.1, 3.4, 5.2, 5.3.1; Bảng 4.4; Phụ lục 1",
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012, Bệnh hô hấp – Ho kéo dài mục 3.2; Viêm phổi mắc phải ở bệnh viện mục 3.4",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – Phụ lục thuốc chống viêm không steroid",
+  "NICE NG250 2025, Pneumonia: diagnosis and management – khuyến cáo 1.2.3",
+  "GOLD 2026 Report – định nghĩa viêm phế quản mạn",
+  "TL-0001 · TT 06/2026/TT-BYT, phụ lục ICD-10 – A15.0"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-24: soạn ca 2 lượt. Lượt 1 theo dõi nghi lao, từ chối xét nghiệm, kháng sinh ngoài lao, hẹn 5–7 ngày; lượt 2 Xpert (+), chuyển đơn vị chống lao. Phân biệt với HH-1300, HH-1312, HH-1328 bằng tình huống giữ trẻ, bạn cùng ca và kết cục ho ra máu.",
+  "Không có trong tài liệu đã tải: thủ tục ghi nhận từ chối xét nghiệm; cách bảo quản lọ đờm lấy tại nhà; thủ tục thông báo cho nhà trường; xử trí người nghi lao từ chối toàn bộ xét nghiệm (ca dùng Sơ đồ 1 theo hướng thích nghi, ghi rõ là suy luận).",
+  "Mâu thuẫn đã có trong sổ: HH-1338 (4HR hay 4RHE), HH-0886/HH-0907 (CRB-65 = 1: ngoại trú hay nhập viện). Số liệu phụ (cân nặng, nhiệt độ, kích thước hang, ngày ho ra máu, tên người) là chi tiết thiết kế."
+ ]
+}

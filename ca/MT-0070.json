@@ -1,0 +1,625 @@
+{
+ "ma_ca": "MT-0070",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Kể lể lộn xộn",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Bộ đội",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Chu Thị Thuận",
+  "tuoi": 48,
+  "gioi": "Nữ",
+  "nghe": "Quân nhân chuyên nghiệp, nhân viên tổng đài thông tin đơn vị bộ đội, trực ca đêm",
+  "can_nang": 60,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi 'chị'. Chị tự xưng 'tôi' hoặc 'chị', gọi 'bác sĩ'; thỉnh thoảng quen miệng 'báo cáo bác sĩ'.",
+  "tinh_cach": "Nhanh nhẹn, thẳng, quen chịu đựng, tự tỏ ra cứng rắn. Đang rất lo nhưng giấu sau chuyện công việc. Gọi huyết áp là 'huyết áp', ít biết thuật ngữ.",
+  "kieu_nhieu": "Kể lể lộn xộn: trả lời một câu thì kéo sang chuyện trực, kiểm tra cuối năm, con cái, chị gái, trộn lẫn mốc thời gian. Khi bác sĩ tóm lại và hỏi từng việc một, theo thứ tự thời gian, chị trả lời gọn và đúng.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#dfae88",
+   "toc": "#1f1714",
+   "kieuToc": "bui",
+   "ao": "#5f6f45",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Nhức đầu, nặng gáy; đơn vị đo huyết áp cao",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nữ 48 tuổi, quân nhân chuyên nghiệp, trực tổng đài, vừa hết ca đêm. Đến vì nhức đầu, nặng gáy; quân y đơn vị đo huyết áp cao, bảo đi khám. Sinh hiệu: HA 158/98 mmHg, mạch 82 l/p, nhiệt 36,6 °C, SpO₂ 98%. Điều dưỡng Linh: chị nói nhiều, xin khám nhanh để về ngủ.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Chị Thuận bị chuyển cấp cứu vì 'huyết áp cao, đau đầu' dù không đau đầu dữ dội, không nhìn mờ, không dấu thần kinh; chưa đủ tiêu chuẩn cấp cứu (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1). Nếu còn bị hạ áp nhanh, chị có nguy cơ tụt áp và giảm tưới máu cơ quan (AHA/ACC 2025 mục 6.2). Chị bỏ ca trực, tốn kém và càng tin mình mắc bệnh nguy hiểm.",
+    "nhap_vien": "Chị nằm viện để 'hạ áp và làm cho hết xét nghiệm' trong khi THA độ 1 không biến chứng quản lý được ngoại trú (QĐ 5904 Phần 1). Đơn vị biết và phải bố trí người trực thay, đúng điều chị sợ. Chị dễ từ chối tiếp, xin về sớm và không quay lại.",
+    "chuyen_tuyen": "Chị được chuyển tuyến chuyên khoa dù không thuộc tiêu chí chuyển: không dưới 40 tuổi, chưa nghi THA thứ phát, không biến chứng, không kháng trị (QĐ 5904 Phần 1 Bước 4). Lên tuyến trên lại đối diện lấy máu, chụp chiếu chị đang né; khả năng cao chị bỏ đi, tiếp tục uống viên không tên khi nhức đầu.",
+    "theo_doi": "Chị bị giữ lại phòng khám vài giờ chờ huyết áp xuống sau một đêm thức trắng. THA không có tổn thương cơ quan đích cấp được chỉnh bằng thuốc uống ngoại trú, không cần hạ nhanh (AHA/ACC 2025 mục 6.2). Chị mệt, sốt ruột, và việc cần làm (đơn thuốc rõ tên, lịch đo, lịch hẹn) vẫn chưa có."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi vừa hết ca, mắt díp lại đây này. Mấy hôm nhức đầu nặng cả gáy, quân y đo bảo cao, mà năm ngoái khám sức khỏe cũng kêu rồi, à mà đơn vị đang sắp kiểm tra cuối năm, thiếu người, bác sĩ cho thuốc gì uống cho nhẹ đầu để còn trực.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "158/98",
+    "nhiet": "36,6",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy hôm nay nhức đầu, nặng gáy. Quân y đơn vị đo huyết áp cao, bảo đi khám bên ngoài cho chắc. Muốn xin thuốc để còn lo đợt kiểm tra cuối năm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "kiem_tra",
+     "noi_dung": "Đơn vị đang chuẩn bị kiểm tra cuối năm, tổng đài thiếu người, chị phải trực thay; kể luôn chuyện thủ trưởng mới, chuyện bếp đơn vị.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "con_trai",
+     "noi_dung": "Con trai lớn đang chờ khám nghĩa vụ, con gái học lớp 10; chồng làm công trình ở xa.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "tien_su_ha",
+     "noi_dung": "Huyết áp cao không phải mới đây. Khám sức khỏe định kỳ đơn vị tháng 10 năm ngoái được 148/92, dặn theo dõi. Tháng 6 năm nay quân y đo ba hôm: 150/94, 152/96, 146/92; tháng 10 là 156/98; tuần trước, giữa đợt rét, 166/102. Có chụp lại trang sổ quân y trong điện thoại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết áp cao nhiều lần, nhiều thời điểm trong hơn một năm"
+    },
+    {
+     "id": "lanh",
+     "noi_dung": "Tuần trước gió mùa về, đêm trực trong phòng máy lạnh buốt, 5 giờ sáng đạp xe về không mặc đủ ấm. Sáng đó gáy nặng hẳn, quân y đo 166/102. Mấy hôm nay trời ấm lại thì đỡ dần, đau vẫn đúng kiểu cũ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố khởi phát: đợt không khí lạnh"
+    },
+    {
+     "id": "dau_dau",
+     "noi_dung": "Đau cả hai bên, siết như đội mũ chật, lan xuống gáy vai, vừa phải, vẫn làm được việc. Hay bị cuối ca trực sau nhiều giờ đội tai nghe, ngủ một giấc thì đỡ. Không buồn nôn, không sợ ánh sáng, leo cầu thang không đau thêm. Kiểu này có từ nửa năm nay, không tăng dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau đầu: hai bên, kiểu siết, không tiến triển"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Chưa lần nào đau đầu đột ngột dữ dội, nôn vọt, nhìn mờ, nhìn đôi, yếu tê tay chân, méo miệng, nói khó, co giật. Đau không tăng khi ho, rặn hay nằm xuống. Không sốt, không sút cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu cờ đỏ, không tổn thương thần kinh cấp"
+    },
+    {
+     "id": "tim_than",
+     "noi_dung": "Không đau ngực, không khó thở, không phù chân, không ngất. Tiểu bình thường, không ít đi. Chỉ hơi hồi hộp mấy hôm uống thuốc cảm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc tổn thương cơ quan đích cấp"
+    },
+    {
+     "id": "thuoc_ha",
+     "noi_dung": "Có uống 'thuốc huyết áp': viên trắng nhỏ, chị gái cũng bị huyết áp cắt cho một khúc vỉ, phần chữ bị cắt mất. Không nhớ tên. Khi nào nặng đầu mới uống, chừng hai ba lần một tuần; từ đợt rét thì gần như ngày nào cũng một viên, sáng nay không uống. Gọi chị gái thì chị ấy đang đi làm, không nghe máy.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' thì đáp 'có uống thuốc huyết áp chứ'. Chỉ kể chi tiết khi bác sĩ hỏi tên thuốc, hộp hay vỉ, ai kê, mua ở đâu, uống đều không.",
+     "k": 1,
+     "y": "Thuốc đang dùng không rõ loại, uống ngắt quãng"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Đợt rét bị sổ mũi, ra quầy thuốc cổng đơn vị mua gói bóc sẵn mấy viên đủ màu, không hộp không tên, uống bốn ngày. Hôm quân y đo 166/102 là đang uống gói đó. Trong ba lô còn một gói, đưa ra xem: bốn viên không nhãn.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chị không coi đây là 'thuốc đang dùng'. Chỉ nói khi bác sĩ hỏi có uống thêm thuốc cảm, thuốc giảm đau, thuốc mua lẻ không nhãn, hoặc đợt rét vừa rồi có uống gì.",
+     "k": 1,
+     "y": "Thuốc cảm không nhãn, có thể làm tăng huyết áp"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc nam, cam thảo, corticoid, thuốc tránh thai; tránh thai bằng vòng đã mười năm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Nửa năm nay kinh thưa, hai ba tháng mới có một lần. Đêm hay bốc hỏa, vã mồ hôi phải dậy thay áo, ngủ chập chờn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền mãn kinh: giải thích bốc hỏa, vã mồ hôi đêm"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Không có cơn đau đầu kèm vã mồ hôi, tái mặt, tim đập thình thịch từng đợt ban ngày. Không yếu cơ, chuột rút, khát nhiều hay tiểu đêm. Chưa từng bệnh thận, tiểu máu. Chồng (những đợt về nhà) và đồng đội ngủ cùng phòng trực chưa ai kêu chị ngáy to hay ngưng thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có chỉ điểm tăng huyết áp thứ phát"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ bị cao huyết áp từ ngoài sáu mươi, chị gái từ năm bốn mươi bảy tuổi. Trong nhà không ai đột quỵ sớm, không ai bị bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "tien_su_khac",
+     "noi_dung": "Chưa biết bệnh tim, đái tháo đường, mỡ máu vì hơn một năm nay chưa xét nghiệm lại. Sinh hai con thường, không tăng huyết áp khi mang thai.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Trực đêm ba bốn ca một tuần, giữa ca ăn mì gói, húp cả nước; cơm nhà có dưa cà, mắm tép mẹ gửi. Mỗi đêm trực hai ba ly cà phê hòa tan. Không thuốc lá, không rượu. Hơn một năm nay bỏ chạy bộ, ngồi tổng đài là chính.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn mặn, cà phê, ít vận động, ca đêm"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chị Tâm nuôi quân, bạn thân trong đơn vị, đau đầu gần một năm cứ tưởng do huyết áp, tháng 10 đi chụp ra u não. Từ đó chị Thuận đau đầu là không ngủ được, sợ mình cũng bị ung thư trong đầu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều gì làm chị lo nhất, chị nghĩ mình bị bệnh gì, hoặc vì sao đợt này mới đi khám. Hỏi đúng thì chị ngừng kể lan man, nói nhỏ lại.",
+     "k": 1,
+     "y": "Lý do thật: sợ mắc ung thư (u não)"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Không muốn lấy máu: 'thử máu ra cái gì lạ thì sao, thà không biết', thêm nữa sợ hồ sơ xấu đến tai đơn vị. Nước tiểu, điện tim, chích đầu ngón tay thì chịu. Được giải thích xét nghiệm máu lần này để xem thận, kali, đường, mỡ chứ không phải tìm ung thư thì bớt căng, vẫn xin để lần sau.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói lý do khi bác sĩ đề nghị xét nghiệm rồi hỏi vì sao chị ngại, hoặc hỏi chị sợ điều gì ở kết quả. Nếu bác sĩ ép thì chị im lặng, đòi về.",
+     "k": 1,
+     "y": "Từ chối xét nghiệm máu và lý do"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Đo lại sau khi ngồi nghỉ 5 phút: tay phải 156/96, tay trái 152/94 mmHg. Hai tay chênh không quá 10 mmHg.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói nhiều, vẻ mệt sau ca đêm. Cao 156 cm, nặng 60 kg, BMI 24,7; vòng eo 82 cm. Không mặt tròn, không rạn da tím, không phù mặt.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng. 12 đôi dây thần kinh sọ không bất thường. Sức cơ 5/5 hai bên, phản xạ gân xương đều, Babinski âm, thất điều không, dáng đi bình thường. Không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Gai thị bờ rõ, không phù gai. Động mạch võng mạc co nhỏ nhẹ; không xuất huyết, không xuất tiết.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Đồng tử đều 3 mm, phản xạ tốt. Vận nhãn bình thường. Thị lực hai mắt 10/10 (nhìn gần cần kính lão nhẹ).",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái. T1, T2 rõ, không âm thổi, không T3/T4.",
+     "k": 1,
+     "hien": "Tim đều, tần số 82 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái, diện đập không rộng.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3/T4."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 16 lần/phút, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, bẹn, mu chân đều rõ hai bên, không chậm pha quay – bẹn. Không âm thổi động mạch cảnh, không âm thổi vùng cạnh rốn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, không sờ thấy thận to, không âm thổi.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch cổ. Cơ thang và cơ cạnh cổ hai bên căng, ấn đau nhẹ. Cổ mềm.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cột sống cổ vận động đủ tầm, mỏi khi cúi lâu; không đau chói đốt sống, không lan xuống tay.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "HA đứng sau 1 và 3 phút không giảm quá 20/10 mmHg, không chóng mặt.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không rạn da tím, không bầm tự nhiên, không đốm cà phê sữa hay u dưới da.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 82 l/p, trục trung gian, PR 160 ms, QRS 86 ms. Sokolow-Lyon 24 mm. Không ST chênh, không sóng Q, không T đảo.",
+     "n": "Không dày thất trái (ngưỡng Sokolow-Lyon > 35 mm, VSH/VNHA 2024 Bảng 11). Điện tim cho mọi người THA (ESC 2024, bảng khuyến cáo đánh giá ban đầu, I, B). Chị đồng ý làm."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Protein âm tính · Glucose âm tính · Hồng cầu âm tính · Bạch cầu âm tính · Nitrit âm tính · Tỉ trọng 1,018",
+     "n": "Chị đồng ý lấy nước tiểu. QĐ 5904 Phần 1 Bước 2."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "12 mg/g (bình thường dưới 30 mg/g)",
+     "ab": 0,
+     "n": "UACR cho mọi người THA (ESC 2024, I, A); ngưỡng 30 mg/g (VSH/VNHA 2024 Bảng 11)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (Ure, creatinin, eGFR)",
+     "n": "Cần cho mọi người THA (ESC 2024, I, A; QĐ 5904 Phần 1 Bước 2). Chỉ định đúng dù chị chưa đồng ý: giải thích, ghi nhận từ chối, hẹn làm."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (Na, K, Cl)",
+     "n": "Kali giúp tìm cường aldosteron (AHA/ACC 2025 mục 5.2.8)."
+    },
+    "glu": {
+     "v": "e",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (Glucose máu đói)"
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (Bộ mỡ máu)"
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (HbA1c)"
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (Công thức máu)",
+     "n": "QĐ 5904 Phần 1 Bước 2 có Hb/hematocrit."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (TSH, FT4)",
+     "n": "ESC 2024 Bảng 8 và AHA/ACC 2025 Bảng 6 xếp TSH vào xét nghiệm thường quy; QĐ 5904 không liệt kê."
+    },
+    "acid_uric": {
+     "v": "a",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (Acid uric)",
+     "n": "QĐ 5904 Phần 1 Bước 2."
+    },
+    "liver": {
+     "v": "a",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (AST, ALT)",
+     "n": "QĐ 5904 Phần 1 Bước 2."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đầu ngón tay: 5,8 mmol/L (ăn sáng khoảng 3 giờ trước).",
+     "n": "Phương án tạm khi từ chối lấy máu tĩnh mạch; không thay được đường máu đói hay HbA1c."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Que thử: protein, glucose, hồng cầu, bạch cầu, nitrit đều âm tính."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "hCG nước tiểu âm tính.",
+     "n": "Cần trước nếu định dùng ức chế men chuyển hay chẹn thụ thể ở người còn kinh: chống chỉ định khi có thai (QĐ 5904 Phần 3 mục G)."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "Chưa làm hôm nay; có thể đặt máy lần hẹn nếu số đo ở nhà và phòng khám không khớp.",
+     "n": "Đã có nhiều lần đo cao ở đơn vị; lúc này theo dõi bằng HA tại nhà (VSH/VNHA 2024 Đ1.2.2) là đủ (suy luận)."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Chị lắc đầu, không cho lấy máu hôm nay. Đã được nghe giải thích, chị xin hẹn lần sau; chưa có kết quả. (Aldosteron, renin)",
+     "n": "Không bắt buộc: chưa kháng trị, chưa biết có hạ kali; AHA/ACC 2025 mục 3.2.3.1 chỉ ghi 'có thể cân nhắc' ở THA giai đoạn 2 (2b), ESC 2024 xếp 'nên cân nhắc' cho mọi người THA đã xác nhận (IIa). Xét lại nếu kali thấp hoặc kháng trị."
+    },
+    "metanephrin": {
+     "v": "n",
+     "n": "Bốc hỏa đêm hợp tiền mãn kinh; không có cơn kịch phát kèm đau đầu, tái mặt."
+    },
+    "echo": {
+     "v": "n",
+     "n": "ECG bình thường, không âm thổi, không triệu chứng tim (ESC 2024: siêu âm tim khi ECG bất thường hoặc có dấu hiệu bệnh tim, I, B)."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Không có cờ đỏ đau đầu (danh sách SNNOOP10); khám thần kinh và đáy mắt bình thường. Chụp 'cho yên tâm' không thay được giải thích."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "n": "Như CT sọ: không có chỉ định."
+    },
+    "cea": {
+     "v": "n",
+     "n": "Không có triệu chứng gợi ý ung thư; không dùng dấu ấn ung thư để trấn an (suy luận)."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Không có triệu chứng hô hấp hay suy tim."
+    },
+    "abdus": {
+     "v": "n",
+     "n": "Không có chỉ điểm bệnh thận hay thượng thận."
+    },
+    "doppler_than": {
+     "v": "n",
+     "n": "Không có gợi ý hẹp động mạch thận."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 1, đang theo dõi, chưa kiểm soát (uống ngắt quãng thuốc không rõ loại), tăng thêm trong đợt rét",
+     "ok": 1,
+     "n": "HA 140–159/90–99 mmHg là độ 1 (QĐ 5904 Phần 1 Bước 3A; VSH/VNHA 2024 Bảng 1), đo cao nhiều lần hơn một năm; người lớn tuổi trung niên, mẹ và chị gái THA, không có chỉ điểm thứ phát."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Chưa có chỉ điểm: khởi phát sau 40 tuổi, không kháng trị, không cơn kịch phát, không ngáy – ngưng thở, mạch hai bên đều, không âm thổi bụng, nước tiểu và UACR bình thường (VSH/VNHA 2024 Bảng 9). Kali, creatinin chưa có nên chưa loại hết; làm khi chị đồng ý."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 156/96 dưới 180/110 và không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Tăng huyết áp chỉ do thuốc cảm không nhãn",
+     "n": "Gói thuốc có thể góp phần vào đỉnh 166/102 (suy luận, không biết thành phần), nhưng HA đã 146–156/92–98 từ trước đợt rét và hôm nay đã ngưng vẫn cao."
+    },
+    {
+     "t": "Tăng huyết áp áo choàng trắng",
+     "n": "HA cao nhiều lần tại đơn vị, ngoài phòng khám của bác sĩ. Vẫn cần đo tại nhà để theo dõi."
+    },
+    {
+     "t": "Đau đầu do tăng huyết áp (cách chị và đơn vị đang hiểu)",
+     "n": "THA mạn độ nhẹ – vừa dường như không gây đau đầu (ICHD-3 mục 10.3). Đau hai bên, kiểu siết, không tăng khi vận động, sau nhiều giờ đội tai nghe hợp đau đầu kiểu căng thẳng (ICHD-3 mục 2)."
+    },
+    {
+     "t": "U não hoặc ung thư (điều chị đang lo)",
+     "n": "Không có cờ đỏ: không đau đột ngột, không tiến triển, không đau theo tư thế hay khi ho, không dấu thần kinh, không phù gai, không tiền sử ung thư (SNNOOP10)."
+    },
+    {
+     "t": "U tủy thượng thận (vì bốc hỏa, vã mồ hôi)",
+     "n": "Vã mồ hôi về đêm đi kèm kinh thưa hợp tiền mãn kinh (Hướng dẫn quốc gia chăm sóc sức khỏe sinh sản 2016); không có các đợt đau đầu – vã mồ hôi – tái mặt lặp lại (VSH/VNHA 2024 Bảng 9)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bắt đầu ngay một phác đồ có tên rõ: amlodipin 5 mg ngày 1 viên, hoặc phối hợp đôi liều thấp; thêm ức chế men chuyển/chẹn thụ thể khi đã có creatinin, kali",
+     "v": "c",
+     "n": "Hai cách đều đúng. QĐ 5904 (2019) Phần 1 Bước 5 mục B.2: phối hợp sớm, trừ THA độ I nguy cơ thấp, nên đơn trị được. VSH/VNHA 2024 Bảng 4 (I, A), ESC 2024 Bảng khuyến cáo 16 (I, B), AHA/ACC 2025 mục 5.2.4 (xếp 156/96 là giai đoạn 2): phối hợp đôi từ đầu. Đơn trị được chọn ở đây vì chưa có kali, creatinin."
+    },
+    {
+     "t": "Ngưng hết viên và gói thuốc không rõ tên (viên của chị gái, gói thuốc cảm); mang tất cả thuốc, vỏ, hoặc ảnh vỏ hộp của chị gái đến lần hẹn",
+     "v": "c",
+     "n": "Không biết hoạt chất thì không biết liều, trùng thuốc hay tương tác (suy luận). Thuốc thông mũi co mạch và NSAID, hay có trong thuốc cảm, làm tăng HA (AHA/ACC 2025 Bảng 11); gói của chị chứa gì thì không biết. Hỏi thuốc đã và đang dùng là một phần đánh giá (VSH/VNHA 2024 Bảng 9)."
+    },
+    {
+     "t": "Tôn trọng việc chị chưa lấy máu: giải thích từng xét nghiệm để xem thận, kali, đường, mỡ (không phải tìm ung thư), ghi nhận từ chối vào hồ sơ, làm ngay phần chị đồng ý (điện tim, nước tiểu), hẹn ngày lấy máu",
+     "v": "c",
+     "n": "Người bệnh được chọn cách khám chữa sau khi được giải thích đủ; từ chối thì có cam kết bằng văn bản sau khi đã tư vấn (Luật Khám bệnh, chữa bệnh 2023 Điều 11, 13). Xét nghiệm cơ bản lần đầu có thể hoàn thành trong 3 tháng (QĐ 5904 Phần 1 Bước 2). Ưu tiên nếu chị chỉ chịu làm ít: creatinin và kali (suy luận: cần cho an toàn thuốc và tìm nguyên nhân)."
+    },
+    {
+     "t": "Trả lời nỗi lo ung thư: khám thần kinh và soi đáy mắt không có gì gợi ý u, không có cờ đỏ nên chưa cần chụp; nói rõ dấu hiệu nào phải quay lại ngay",
+     "v": "c",
+     "n": "Không có cờ đỏ theo SNNOOP10. Đau đầu hợp kiểu căng thẳng; THA nhẹ – vừa thường không gây đau đầu (ICHD-3 mục 10.3). Không nói được lý do thật thì chị còn sợ, còn né xét nghiệm."
+    },
+    {
+     "t": "Đo HA tại nhà hoặc ở quân y đúng cách: sáng và tối, mỗi lần 2 số, 3–7 ngày trước hẹn, ghi sổ; thống nhất đích dưới 130/80 nếu dung nạp",
+     "v": "c",
+     "n": "Cách '3,7-2-2' (VSH/VNHA 2024 Đ1.2.2). Đích: dưới 130/80 (VSH/VNHA 2024 Bảng 4; AHA/ACC 2025 mục 5.2.7), tâm thu 120 đến dưới 130 (QĐ 5904 Bước 5 mục A.2, người dưới 65 tuổi), 120–129 (ESC 2024 Bảng khuyến cáo 18)."
+    },
+    {
+     "t": "Giảm muối dưới 5 g/ngày (bỏ nước mì gói, bớt dưa cà, mắm tép), vận động lại ít nhất 150 phút/tuần, giảm vòng eo xuống dưới 80 cm (cân nặng: xem hai ngưỡng BMI), bớt cà phê ca đêm",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 mục D.1, Phụ lục 3.2; ESC 2024 Bảng khuyến cáo 15. BMI 24,7: QĐ 5904 (2019) đặt 18,5–22,9 nên khuyên giảm ít cân; VSH/VNHA 2024 Đ3.7 và ESC 2024 đặt 20–25 nên cân nặng đã trong đích, chỉ cần giữ. Cả hai đều đồng ý vòng eo nữ dưới 80 cm. Lối sống đi cùng thuốc, không thay thuốc."
+    },
+    {
+     "t": "Giữ ấm, tránh bị lạnh đột ngột khi trực đêm và đi về sáng sớm",
+     "v": "c",
+     "n": "QĐ 5904 Phần 1 mục D.1f. HA mùa đông thường cao hơn mùa hè vài mmHg (ESH 2023 mục 21.1)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2–4 tuần, mang sổ HA và thuốc, lấy máu; dặn dấu hiệu phải đi cấp cứu",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Đ4.1: 2–4 tuần một lần trong 2–3 tháng đầu; QĐ 5904 Phần 1: theo dõi sát tháng đầu khi khởi trị."
+    },
+    {
+     "t": "Paracetamol khi đau đầu, không uống hằng ngày",
+     "v": "a",
+     "n": "Thay cho thuốc giảm đau NSAID (AHA/ACC 2025 Bảng 11). Tổng liều dưới 3 g/ngày (QĐ 361/2014, người THA) hoặc dưới 4 g/ngày (AHA/ACC 2025); uống từ 15 ngày/tháng trở lên kéo dài hơn 3 tháng là ngưỡng đau đầu do lạm dụng (ICHD-3 mục 8.2.3.1)."
+    },
+    {
+     "t": "Chưa kê thuốc hôm nay, đo HA tại nhà 1–2 tuần rồi quyết định",
+     "v": "a",
+     "n": "ESC 2024 (bảng khuyến cáo 6) ưu tiên xác nhận HA 140–159/90–99 bằng đo ngoài phòng khám, hoặc đo phòng khám nhiều lần nếu không làm được. Ở đây đã có nhiều lần đo ở đơn vị nên khởi trị ngay hợp lý hơn; chờ ngắn không bị coi là gây hại."
+    },
+    {
+     "t": "Phối hợp quân y đơn vị đo HA hằng tuần, nếu chị đồng ý",
+     "v": "a",
+     "n": "Tự đo và theo dõi liên tục giúp tuân thủ (VSH/VNHA 2024 Đ1.7); nhờ quân y là cách làm thực tế ở đơn vị (suy luận), chỉ khi chị cho phép vì chị ngại hồ sơ."
+    },
+    {
+     "t": "Tư vấn thêm một buổi về sàng lọc ung thư phụ khoa và chăm sóc tuổi tiền mãn kinh",
+     "v": "a",
+     "n": "Hướng dẫn quốc gia chăm sóc sức khỏe sinh sản 2016 (tiền mãn kinh – mãn kinh). Làm riêng, không biến lần khám này thành 'tầm soát ung thư toàn thân'."
+    },
+    {
+     "t": "Chỉ dặn thay đổi lối sống 3 tháng, chưa dùng thuốc",
+     "v": "w",
+     "n": "HA đã xác nhận ≥ 140/90 nhiều lần: khởi trị (QĐ 5904 Bước 5 mục A.5; VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 17)."
+    },
+    {
+     "t": "Cho tiếp tục viên của chị gái khi nặng đầu",
+     "v": "w",
+     "n": "Không rõ hoạt chất, liều; uống ngắt quãng theo triệu chứng trái nguyên tắc dùng đều hằng ngày (QĐ 5904 Bước 5 mục A.1)."
+    },
+    {
+     "t": "Chụp CT sọ để chị yên tâm",
+     "v": "w",
+     "n": "Không có cờ đỏ (SNNOOP10); tốn kém, nhiễm xạ, không thay được lời giải thích (suy luận)."
+    },
+    {
+     "t": "Không kê thuốc hay không nhận theo dõi cho đến khi chị chịu lấy máu",
+     "v": "w",
+     "n": "Từ chối xét nghiệm không phải lý do bỏ điều trị (suy luận): người bệnh được chọn cách khám chữa sau khi được giải thích (Luật Khám bệnh, chữa bệnh 2023 Điều 11), xét nghiệm lần đầu làm được trong 3 tháng (QĐ 5904 Bước 2), amlodipin không đòi xét nghiệm trước."
+    },
+    {
+     "t": "Chẹn beta làm thuốc đầu tay vì hay hồi hộp",
+     "v": "w",
+     "n": "Chỉ khi có chỉ định bắt buộc (ESC 2024 Bảng khuyến cáo 16, I, A). Hồi hộp của chị đi kèm mấy hôm uống thuốc cảm."
+    },
+    {
+     "t": "Chuyển cấp cứu vì huyết áp cao kèm đau đầu",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn cấp cứu (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1)."
+    },
+    {
+     "t": "Ngậm nifedipin tác dụng nhanh để hạ áp ngay tại phòng khám",
+     "v": "h",
+     "n": "Hạ HA mạnh, khó kiểm soát (QĐ 5904 Phần 3 mục D.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 1 (HA khoảng 156/96), đang theo dõi",
+     "Chưa kiểm soát: dùng thuốc không rõ loại, không đều",
+     "Yếu tố làm tăng gần đây: đợt không khí lạnh, gói thuốc cảm không nhãn; nền ăn mặn, cà phê, ít vận động, ca đêm",
+     "Chưa thấy tổn thương cơ quan đích (ECG, UACR, đáy mắt, khám tim – thần kinh); chưa đánh giá được thận, kali, đường, mỡ máu",
+     "Không phải cơn THA cấp cứu; chưa có chỉ điểm THA thứ phát",
+     "Kèm: đau đầu kiểu căng thẳng, tiền mãn kinh, lo sợ u não; từ chối xét nghiệm máu"
+    ],
+    "phan_tich_chan_doan": [
+     "Cách gỡ lời kể lộn xộn: tóm lại điều vừa nghe, rồi đi theo thứ tự thời gian (huyết áp cao lần đầu khi nào, các lần đo), từng triệu chứng, từng loại thuốc, cuối cùng hỏi điều chị lo nhất. Chuyện đơn vị, con cái để chị nói một lượt rồi kéo về.",
+     "Vì sao là THA và độ 1: đo cao nhiều lần hơn một năm (146–156/92–98 trước đợt rét), hôm nay 156/96 sau nghỉ. Độ 1 là 140–159/90–99 (QĐ 5904 Phần 1 Bước 3A; VSH/VNHA 2024 Bảng 1). Số 166/102 đo đúng lúc rét và đang uống thuốc cảm nên không dùng để phân độ.",
+     "Loại THA thứ phát ở mức lâm sàng: khởi phát sau 40 tuổi, không kháng trị, không cơn đau đầu – vã mồ hôi – tái mặt, không yếu cơ, không ngáy – ngưng thở, mạch quay – bẹn đều, không âm thổi bụng, nước tiểu và UACR bình thường (VSH/VNHA 2024 Bảng 9, Đ2.4). Còn thiếu kali, creatinin vì chị chưa đồng ý: ghi rõ 'chưa loại hết', không ghi 'đã loại'.",
+     "Loại cơn THA cấp cứu: HA dưới 180/110, không đau ngực, khó thở, nhìn mờ, dấu thần kinh, không phù gai (ESC 2024 mục 10.1.1; AHA/ACC 2025 mục 6.2; QĐ 5904 Phần 3 mục D.1).",
+     "Đau đầu không nên đổ hết cho huyết áp: THA mạn độ nhẹ – vừa dường như không gây đau đầu (ICHD-3 mục 10.3). Đau hai bên, siết, không tăng khi vận động, không buồn nôn hợp đau đầu kiểu căng thẳng (ICHD-3 mục 2). Hạ được HA chưa chắc hết đau.",
+     "U não: không có mục cờ đỏ nào của SNNOOP10 (không đột ngột, không tiến triển, không theo tư thế, không khi gắng sức – ho, không dấu thần kinh, không phù gai, không tiền sử ung thư, không khởi phát sau 65 tuổi). Chuyện chị Tâm là lý do chị lo, không phải bằng chứng ở chị.",
+     "Bốc hỏa, vã mồ hôi đêm cùng kinh thưa hợp tiền mãn kinh (Hướng dẫn quốc gia chăm sóc sức khỏe sinh sản 2016)."
+    ],
+    "phan_tich_xu_tri": [
+     "Khởi trị hôm nay: HA đã xác nhận ≥ 140/90 ở người dưới 80 tuổi (QĐ 5904 Bước 5 mục A.5). Chọn một thuốc có tên, uống mỗi ngày, thay cho các viên không rõ.",
+     "Đơn trị hay phối hợp: QĐ 5904 (2019, tuyến xã) cho đơn trị ở THA độ I nguy cơ thấp (mục B.2); VSH/VNHA 2024, ESC 2024, AHA/ACC 2025 khuyên phối hợp đôi liều thấp vì hạ HA hiệu quả hơn đơn trị. Cả hai đều đúng. Amlodipin đơn trị hợp ca này vì ức chế men chuyển nên kiểm tra creatinin, kali trước khi dùng (QĐ 5904 Phần 3 mục G) mà chị chưa cho lấy máu.",
+     "Nguy cơ tim mạch chưa xếp đầy đủ vì thiếu mỡ máu, đường máu, creatinin (QĐ 5904 Bước 3B). Chưa kê statin hay aspirin khi chưa đánh giá (suy luận).",
+     "Từ chối xét nghiệm: hỏi lý do trước khi thuyết phục; nói rõ xét nghiệm nào để làm gì, không làm thì thiếu gì (chưa biết thận, kali, đường, mỡ); làm phần chị chịu (điện tim, nước tiểu, chích đầu ngón tay); ghi vào hồ sơ, có cam kết theo Luật Khám bệnh, chữa bệnh 2023 Điều 13; đặt ngày hẹn cụ thể.",
+     "Lý do thật: nói kết quả khám đáy mắt, thần kinh bằng lời thường; không hứa 'chắc chắn không có u'; dặn dấu hiệu quay lại. Giải thích xét nghiệm máu lần sau không phải tìm ung thư.",
+     "Đích dưới 130/80, đạt trong khoảng 1–3 tháng (QĐ 5904 Bước 5 mục A.2, A.3; VSH/VNHA 2024 Bảng 4; ESC 2024 Bảng khuyến cáo 18). Nếu lần hẹn chưa đạt: kiểm uống đều, đo đúng, muối rồi mới nâng bậc (thêm ức chế RAS khi có kali, creatinin)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "5 mg (1 viên) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định, dễ nhớ (ví dụ lúc giao ca buổi sáng), kể cả ngày nghỉ",
+      "so_ngay": "Cấp đủ đến lần hẹn (28 ngày); dùng lâu dài",
+      "ghi_chu": "Khởi đầu 5 mg, duy trì 5–10 mg; có thể gây phù mắt cá, đỏ mặt, hồi hộp (QĐ 5904 Phần 3 mục G). Giờ uống chọn theo lúc thuận tiện để thành thói quen (ESC 2024 Bảng khuyến cáo 16, I, B). Phương án phối hợp đôi (VSH/VNHA 2024, ESC 2024, AHA/ACC 2025): thêm ức chế men chuyển hoặc chẹn thụ thể liều thấp; ức chế men chuyển nên có creatinin, kali trước, cả hai nhóm không dùng khi có thai (QĐ 5904 Phần 3 mục G)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500–1.000 mg mỗi lần khi đau, cách nhau ít nhất 6 giờ, không quá 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi đau đầu",
+      "so_ngay": "Phát 10 viên; dưới 15 ngày/tháng",
+      "ghi_chu": "Liều mỗi lần 500–1.000 mg, cách 6–8 giờ; người THA dùng dưới 3 g/ngày (QĐ 361/2014) hoặc dưới 4 g/ngày (AHA/ACC 2025 Bảng 11), chọn mức thận trọng. Hỏi bệnh gan trước khi phát. Tránh gói giảm đau – cảm không nhãn."
+     }
+    ],
+    "dan_do": [
+     "Từ hôm nay uống amlodipin mỗi ngày một viên, kể cả khi không nhức đầu. Ngoài thuốc trong đơn không uống thêm viên nào: ngưng viên của chị gái và gói thuốc cảm, mang đến để bác sĩ xem (tránh uống chồng hai thuốc huyết áp).",
+     "Đo HA 3–7 ngày trước hẹn: ngồi nghỉ 5–10 phút, sáng và tối, mỗi lần đo 2 lần cách 1–2 phút, ghi sổ (VSH/VNHA 2024 Đ1.2.1, Đ1.2.2). Trước đo tránh cà phê, trà, thuốc lá, vận động mạnh ít nhất 30 phút (VSH/VNHA 2024 Đ1.2.1); riêng cà phê, thuốc lá, rượu bia QĐ 5904 Phụ lục 1.1 dặn tránh 2 giờ, thận trọng hơn.",
+     "Muối dưới 5 g/ngày: không húp nước mì gói, bớt dưa cà, mắm tép; một suất cơm trưa văn phòng đã khoảng 5 g muối (QĐ 5904 Phụ lục 3.2).",
+     "Đi bộ nhanh hoặc chạy lại, cộng ít nhất 150 phút mỗi tuần (QĐ 5904 Phần 1 mục D.1e); vòng eo dưới 80 cm (mục D.1b). Cân nặng: BMI đích 18,5–22,9 (QĐ 5904 mục D.1b) hoặc 20–25 (VSH/VNHA 2024 Đ3.7; ESC 2024); chị đang 24,7, giảm vài cân càng tốt.",
+     "Cà phê ca đêm: giảm còn không quá 2 ly và không uống sát giờ về ngủ (suy luận; VSH/VNHA 2024 Hình 14 cho 2–3 cốc, AHA/ACC 2025 Bảng 11 giới hạn caffeine dưới 300 mg/ngày).",
+     "Mặc ấm khi trực đêm, đi về sáng rét; tránh bị lạnh đột ngột (QĐ 5904 Phần 1 mục D.1f).",
+     "Đến cấp cứu ngay (gọi 115) nếu đau đầu dữ dội đột ngột, nhìn mờ, nôn, lơ mơ, co giật, yếu tê nửa người, méo miệng, nói khó, đau ngực, khó thở, tiểu ít; hoặc HA ≥ 180/110 kèm triệu chứng, hay ≥ 200/120 (QĐ 5904 Phần 3 mục D.1).",
+     "Tái khám sau 2–4 tuần (VSH/VNHA 2024 Đ4.1) mang sổ HA, thuốc, ảnh vỏ hộp; lấy máu buổi sáng nhịn đói. Đến sớm hơn nếu phù chân, choáng, đau đầu đổi kiểu hoặc tăng dần."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị uống amlodipin đều, tái khám sau 3 tuần: HA ở nhà trung bình 126/78 mmHg. Ảnh vỏ hộp chị gái gửi cho thấy viên trắng cũng là amlodipin 5 mg, nên nếu cứ uống cả hai chị đã dùng chồng liều. Chị đồng ý lấy máu: creatinin, kali, đường máu bình thường, mỡ máu tăng nhẹ, được tư vấn ăn uống. Đau đầu thưa hẳn sau khi đổi tai nghe, ngủ bù đủ; chị bớt lo chuyện u não.",
+ "nhieu": [
+  "Chuyện kiểm tra cuối năm, thiếu người trực, bếp đơn vị, con trai chờ khám nghĩa vụ: phần nền, nên nghe một lượt rồi kéo về.",
+  "Bốc hỏa, vã mồ hôi đêm: hợp tiền mãn kinh, dễ bị kéo sang tìm u tủy thượng thận.",
+  "Mỏi gáy vai do đội tai nghe nhiều giờ: góp vào đau đầu, không phải dấu hiệu huyết áp nguy kịch."
+ ],
+ "bai_hoc_bien": [
+  "Kể lể lộn xộn: tóm lại, hỏi từng việc theo thứ tự thời gian; nhờ vậy mới thấy huyết áp cao đã hơn một năm chứ không phải từ đợt rét.",
+  "Thuốc không rõ loại: hỏi riêng viên 'huyết áp', gói thuốc cảm, thuốc giảm đau; xem tận tay; ngưng thứ không biết và đưa một đơn có tên.",
+  "Từ chối xét nghiệm: tìm lý do, giải thích, ưu tiên, làm phần được đồng ý, ghi hồ sơ, hẹn ngày; không ép và không bỏ điều trị.",
+  "Sợ ung thư: câu 'điều gì làm chị lo nhất' giải được cả việc vì sao chị né lấy máu."
+ ],
+ "diem_nho": [
+  "THA độ 1: 140–159/90–99 mmHg (QĐ 5904 Phần 1 Bước 3A). Cấp cứu THA: ESC 2024 mục 10.1.1 đòi ≥ 180/110 kèm tổn thương cơ quan đích cấp; QĐ 5904 Phần 3 mục D.1 gồm ≥ 200/120, hoặc ≥ 180/110 kèm triệu chứng.",
+  "Đã xác nhận ≥ 140/90 ở người dưới 80 tuổi thì dùng thuốc cùng lối sống; đích dưới 130/80 nếu dung nạp (QĐ 5904 Bước 5; VSH/VNHA 2024 Bảng 4).",
+  "Đánh giá ban đầu: điện tim, nước tiểu, UACR, creatinin, điện giải, đường, mỡ máu (QĐ 5904 Bước 2; ESC 2024 Bảng 8); người bệnh từ chối phần nào thì ghi rõ còn thiếu gì.",
+  "THA nhẹ – vừa thường không gây đau đầu; đau đầu phải được đánh giá riêng, tìm cờ đỏ (ICHD-3; SNNOOP10)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 5904/QĐ-BYT 2019, quản lý bệnh không lây nhiễm tại trạm y tế xã: Phần 1 (Bước 1–5, Phụ lục 1.1); Phần 3 mục D.1, G; Phụ lục 3.2.",
+  "Phân hội Tăng huyết áp Việt Nam / Hội Tim mạch học Việt Nam (VSH/VNHA) 2024: Bảng 1, 4, 9, 11; Hình 14; Đ1.2.1, Đ1.2.2, Đ1.7, Đ2.4, Đ3.7, Đ4.1.",
+  "ESC 2024 – Guidelines for the management of elevated blood pressure and hypertension: Bảng 8; bảng khuyến cáo 6, 15, 16, 17, 18 và đánh giá ban đầu; mục 10.1.1.",
+  "AHA/ACC 2025 – Guideline for high blood pressure in adults: Bảng 6, 11; mục 3.2.3.1, 5.2.4, 5.2.7, 5.2.8, 6.2.",
+  "ESH 2023 – Guidelines for arterial hypertension: mục 21.1.",
+  "Luật Khám bệnh, chữa bệnh 2023 (15/2023/QH15): Điều 11, 13.",
+  "ICHD-3 (International Headache Society 2018): mục 2, 8.2.3.1, 10.3.",
+  "SNNOOP10 – Do TP và cộng sự, Red and orange flags for secondary headaches (Neurology 2019).",
+  "Bộ Y tế – QĐ 361/QĐ-BYT 2014, bệnh cơ xương khớp: phụ lục thuốc chống viêm không steroid và thuốc giảm đau.",
+  "Bộ Y tế – Hướng dẫn quốc gia về các dịch vụ chăm sóc sức khỏe sinh sản 2016: tiền mãn kinh, mãn kinh."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 24/12/2026. Đọc bản chữ: TL-0284 (QĐ 5904 Phần 1, Phần 3 mục D.1, G, Phụ lục 3.2), TL-0288 (VSH/VNHA 2024), TL-0305 (ESC 2024), TL-0297 (AHA/ACC 2025), TL-0312 (ESH 2023 mục 21.1), TL-0007 (Luật KBCB Điều 11, 13), TL-0480 (ICHD-3), TL-0476 (SNNOOP10), TL-0286 (QĐ 361/2014), TL-0609 (SKSS 2016).",
+  "Theo sổ mâu thuẫn: đơn trị/phối hợp khi thiếu xét nghiệm nền (mục MT-0166, ghi 'A hoặc B'); xác nhận ngoài phòng khám hay khởi ngay (mục MT-0181); tiêu chuẩn cấp cứu THA (mục MT-0058); tầm soát aldosteron (mục MT-0058); đích BMI (mục đề xuất mới); paracetamol 3 g/4 g; thời gian tránh cà phê trước đo (MT-0148); cà phê (MT-1226); TSH a; chẹn beta đầu tay w; nifedipin nhanh h.",
+  "Thiếu trong tài liệu đã tải: hàm lượng muối mì gói; cách nhận dạng viên thuốc không nhãn; cờ đỏ đột quỵ theo văn bản riêng. Từ chối xét nghiệm mô hình bằng kết quả 'từ chối' (khoa_cls null)."
+ ]
+}

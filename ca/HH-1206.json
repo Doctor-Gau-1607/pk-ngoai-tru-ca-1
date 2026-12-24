@@ -1,0 +1,774 @@
+{
+ "ma_ca": "HH-1206",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "HH_copd_dot_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "COPD đợt cấp",
+  "chan_doan_phai_loai_tru": [
+   "Suy tim",
+   "Thuyên tắc phổi",
+   "Viêm phổi"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Ở xa, khó tái khám",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Hoàng Thị Ngàn",
+  "tuoi": 68,
+  "gioi": "Nữ",
+  "nghe": "Công nhân đóng bao nhà máy xi măng, đã nghỉ hưu",
+  "can_nang": 48,
+  "chieu_cao": 152,
+  "xung_ho": "Bác sĩ gọi bà là 'bác' hoặc 'bà'. Bà xưng 'tôi', gọi bác sĩ là 'bác sĩ'. Con trai gọi bà là 'má', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Chịu khó, tiết kiệm, ngại phiền con. Nói ít hơi, câu ngắn, hay chốt 'cho thuốc tôi về'. Thương cháu nội, ngại nói chuyện lây bệnh.",
+  "kieu_nhieu": "Ở xa, khó tái khám: hỏi gì cũng kéo về đường xa, chuyến xe 3 giờ chiều, xin thuốc cả tháng. Nghe đến nằm viện thì lắc đầu 'ai trông cháu'. Chỉ nhượng khi được giải thích rõ và được thu xếp việc nhà.",
+  "nguoi_nha": "Con trai, anh Vĩnh, 38 tuổi, phụ hồ, chở mẹ đi và muốn về trong ngày. Tin mẹ bệnh tim vì thấy chân sưng. Biết má mới đổi ống hít, soạn hộp thuốc cho má nên chắc má không quên thuốc loãng máu. Thấy má ra ngủ võng ba đêm nay nhưng không hiểu vì sao.",
+  "ten_nguoi_nha": "Anh Vĩnh (con trai)",
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#bdb8b0",
+   "kieuToc": "bui",
+   "ao": "#6d6a8c",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#b9855f",
+    "toc": "#1f1712",
+    "kieuToc": "ngan",
+    "ao": "#4f6b55",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho, khó thở tăng mấy ngày; nhà xa nên muốn xin thuốc về uống",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Cơ sở không có máy CT (kể cả CT động mạch phổi); muốn chụp phải chuyển bệnh viện tỉnh cách hơn 80 km. Có X-quang, siêu âm, điện tim, khí máu, xét nghiệm máu, Xpert."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Hoàng Thị Ngàn, 68 tuổi, công nhân nghỉ hưu, nhà ở xã miền núi cách 45 km, con trai chở đến vì ho và khó thở tăng. Mang theo sổ khám và túi thuốc. Sinh hiệu: nhiệt độ 37,6 °C, mạch 94 l/p không đều, HA 136/78 mmHg, nhịp thở 24 l/p, SpO₂ 87% khí trời, cân nặng 48 kg, cao 152 cm.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Bà Ngàn đang đợt cấp trung bình, SpO₂ 87%, có rung nhĩ và ban ngày chỉ ở với cháu nhỏ: đây là các lý do nhập viện (QĐ 2131/2026 mục 3.4.1, 3.4.2; GOLD 2026 Hình 4.4). Nhà cách 45 km đường đèo, hết chuyến xe là không tới được cơ sở y tế nếu đêm khó thở tăng, có thể tiến tới suy hô hấp. Thuốc duy trì dùng sai và liều chống đông quá cao theo thận vẫn tiếp diễn, câu hỏi về lây cho cháu không được trả lời.",
+    "theo_doi": "Phun khí dung vài giờ rồi cho về khi thấy dễ thở chỉ cắt được cơn tạm thời; triệu chứng đợt cấp thường kéo dài 7–10 ngày (QĐ 2131/2026 mục 3.1). Bà còn thiếu người chăm và có rối loạn nhịp, là tiêu chuẩn nhập viện dù vừa đỡ (mục 3.4.2). Nếu nặng lại trong đêm thì không còn xe, còn lần quay lại sau sẽ tốn thêm một buổi công của con trai.",
+    "chuyen_tuyen": "Chuyển bệnh viện tỉnh cách hơn 80 km chủ yếu để chụp CT là chưa cần: Wells 0, đang chống đông đều, đã có chẩn đoán giải thích đủ (AHA/ACC 2026 Bảng 3). Đợt cấp trung bình chưa suy hô hấp điều trị được tại khoa Nội (QĐ 2131/2026 mục 3.4.1, Bảng 3.3). Đi xa làm chậm oxy, thuốc, tốn kém, gia đình khó theo chăm, và bà có thể từ chối luôn việc nằm viện.",
+    "cap_cuu": "Xử trí như suy hô hấp đe dọa tính mạng (oxy lưu lượng cao, chuyển hồi sức) là quá mức: bà tỉnh, không co kéo, pH 7,40, PaCO₂ 43, chưa đạt tiêu chuẩn hồi sức hay thở máy (QĐ 2131/2026 Bảng 3.3, mục 3.4.4f). Oxy không kiểm soát có thể làm tăng CO₂ và toan máu. Bà hoảng và càng tin mình mắc bệnh nặng lây được."
+   },
+   "loi_mo": "Bác sĩ cho tôi thuốc nào mạnh mạnh cho mau dứt ho. Nhà xa lắm, đi một chuyến mất cả ngày, cho luôn cả tháng để tôi về kịp xe chiều.",
+   "sinh_hieu": {
+    "mach": 94,
+    "ha": "136/78",
+    "nhiet": "37,6",
+    "nhip_tho": 24,
+    "spo2": 87,
+    "canh_bao": [
+     "spo2",
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho và khó thở nặng lên mấy ngày nay. Muốn xin thuốc mạnh, đủ dùng lâu, để về luôn trong ngày.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "ke_le",
+     "noi_dung": "Kể chen vào: đi mất hơn hai tiếng, đường đèo, con trai phải bỏ một buổi công; chiều còn chuyến xe 3 giờ. Con trai nói chắc bệnh tim vì hai cổ chân sưng.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "5 ngày trước cháu nội 7 tháng sổ mũi, ho nhẹ; hôm sau bà đau rát họng, sổ mũi, rồi ho tăng dần.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bệnh bắt đầu thế nào, có ai trong nhà bị cảm, ho không.",
+     "k": 1,
+     "y": "Nhiễm trùng hô hấp trên trước đợt nặng"
+    },
+    {
+     "id": "dom",
+     "noi_dung": "3 ngày nay ho nhiều hơn hẳn; đờm nhiều gấp đôi ngày thường, đặc, màu vàng xanh. Không lẫn máu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi về ho, lượng đờm, màu đờm.",
+     "k": 1,
+     "y": "Đờm tăng và hóa mủ (tiêu chuẩn Anthonisen)"
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Ngày thường đi chợ xóm chừng 300 m phải đứng nghỉ một lần. 3 ngày nay đi từ giường ra sân đã phải dừng, khò khè, đêm thức vì ho và ngộp, phải kê hai gối (thường một gối).",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi khó thở so với ngày thường, đi được bao xa, ngủ thế nào.",
+     "k": 1,
+     "y": "Khó thở tăng so với nền"
+    },
+    {
+     "id": "vas",
+     "noi_dung": "Nếu 10 là ngộp nhất từng bị thì bây giờ chừng 7.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ cho chấm độ khó thở theo thang điểm.",
+     "k": 1,
+     "y": "Điểm khó thở 0–10 (Rome)"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Người hâm hấp; tối qua cô y sĩ trạm đo 37,8 °C. Không rét run.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi sốt, ớn lạnh.",
+     "k": 1,
+     "y": "Sốt nhẹ"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Không đau ngực, hít sâu không nhói, không ho ra máu, không ngất, không thấy tim đập dồn hơn mọi khi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau ngực, ho ra máu, ngất, hồi hộp.",
+     "k": 1,
+     "y": "Không đau kiểu màng phổi, không ho máu, không ngất"
+    },
+    {
+     "id": "chan",
+     "noi_dung": "Hai cổ chân sưng nhẹ đã mấy tháng nay, đều hai bên, chiều sưng, sáng ngủ dậy bớt nhiều. Đợt này không sưng thêm. Bắp chân không đau.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi phù chân, sưng đau bắp chân, từ bao giờ.",
+     "k": 1,
+     "y": "Phù cổ chân mạn, đối xứng, không đổi"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Không lần nào đang ngủ phải bật dậy vì ngộp; kê cao gối chỉ vì ho, khạc. Đi tiểu đêm một lần như cũ. Tuần trước cân ở trạm vẫn 48 kg.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi khó thở về đêm, tiểu đêm, cân nặng.",
+     "k": 1,
+     "y": "Không khó thở kịch phát về đêm, không tăng cân"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Bệnh phổi tắc nghẽn 5 năm: đo hô hấp ở bệnh viện huyện FEV1/FVC 0,60, FEV1 52%. Rung nhĩ phát hiện 2 năm ở bệnh viện tỉnh. Tăng huyết áp 6 năm. 8 tháng trước trở nặng một lần, uống kháng sinh và prednisolon 5 ngày ở huyện; chưa từng nằm viện.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bệnh nền, đã đo hô hấp chưa, những lần trở nặng trước.",
+     "k": 1,
+     "y": "BPTNMT đã đo hô hấp ký, 1 đợt cấp/năm; rung nhĩ; THA"
+    },
+    {
+     "id": "so_kham",
+     "noi_dung": "Sổ khám lần ổn định 2 tháng trước: SpO₂ 95% khí trời, bạch cầu ái toan 90/µL, creatinin 86 µmol/L.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi xin sổ khám, giấy tờ, kết quả lần trước.",
+     "k": 1,
+     "y": "Mốc nền SpO₂, BCAT, creatinin"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Rivaroxaban 20 mg mỗi tối sau cơm (con trai soạn sẵn hộp, chưa quên liều nào, tối qua có uống); bisoprolol 2,5 mg và amlodipine 5 mg buổi sáng; bình xịt salbutamol; một ống hít hằng ngày. Không dùng thuốc giảm đau, thuốc nam.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đang uống, xịt, hít những thuốc gì; con trai đưa túi thuốc.",
+     "k": 1,
+     "y": "Đang chống đông đều (rivaroxaban 20 mg), bisoprolol, amlodipine"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Không đi cầu đen, không tiểu đỏ, không chảy máu chân răng kéo dài, không bầm tím lạ. Chưa từng loét dạ dày.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chảy máu, đi cầu phân đen, tiền sử dạ dày.",
+     "k": 1,
+     "y": "Không chảy máu khi đang chống đông"
+    },
+    {
+     "id": "doi_thuoc",
+     "noi_dung": "3 tuần trước đi lấy thuốc bảo hiểm ở huyện thì hết loại ống hít viên nang vẫn dùng (indacaterol/glycopyrronium), được đổi sang ống vặn màu đỏ (budesonide/formoterol 160/4,5), ghi ngày 2 lần, mỗi lần 2 hít. Không ai chỉ cách dùng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi gần đây có đổi thuốc, đổi ống hít không, hoặc hỏi kỹ ống hít hằng ngày.",
+     "k": 1,
+     "y": "Đổi thuốc hít 3 tuần: mất LAMA, dụng cụ mới"
+    },
+    {
+     "id": "hit_sai",
+     "noi_dung": "Ống mới hít không thấy vị, không thấy hơi phụt, bà tưởng ống rỗng nên hít bữa có bữa không. Mấy ngày nay xịt salbutamol 6–8 lần một ngày, không có buồng đệm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi dùng ống mới ra sao, có đều không, một ngày xịt cắt cơn mấy lần.",
+     "k": 1,
+     "y": "Dùng sai, bỏ liều thuốc duy trì; lạm dụng cắt cơn"
+    },
+    {
+     "id": "phoi_nhiem",
+     "noi_dung": "Không hút thuốc; chồng (đã mất) hút thuốc trong nhà. Đóng bao xi măng 22 năm, nghỉ hưu 13 năm. Vẫn nấu bếp củi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi hút thuốc, nghề cũ, khói bếp.",
+     "k": 1,
+     "y": "Phơi nhiễm bụi nghề, khói bếp, khói thuốc thụ động"
+    },
+    {
+     "id": "huyet_khoi",
+     "noi_dung": "Chưa từng bị cục máu đông, không mổ, không bó bột, không nằm lâu, không ung thư. Sáng nay ngồi xe hơn hai tiếng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi tiền sử huyết khối, phẫu thuật, bất động, ung thư.",
+     "k": 1,
+     "y": "Không yếu tố nguy cơ huyết khối mới"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc hay thức ăn. Ba tháng nay không uống kháng sinh, chưa nhập viện lần nào.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi dị ứng, kháng sinh gần đây.",
+     "k": 1,
+     "y": "Dị ứng, kháng sinh 3 tháng gần đây"
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Tiêm cúm năm ngoái, năm nay chưa; chưa tiêm phế cầu hay loại nào khác.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi tiêm phòng.",
+     "k": 0
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Ở với con trai (phụ hồ, đi từ sáng sớm), con dâu (bán hàng ở chợ huyện) và cháu nội 7 tháng; ban ngày chỉ có bà với cháu. Trạm y tế xã cách 3 km; bà không có điện thoại, gọi qua máy con trai.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi sống với ai, ai chăm sóc, nhà xa gần, điện thoại.",
+     "k": 1,
+     "y": "Không có người chăm ban ngày; đường liên lạc"
+    },
+    {
+     "id": "lao_nha",
+     "noi_dung": "Chị ruột bị lao phổi hơn 30 năm trước, đã chữa khỏi; hai chị em không ở chung. Bản thân chưa điều trị lao, không sụt cân, không đổ mồ hôi đêm. Ho khạc đờm ít buổi sáng đã nhiều năm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi tiền sử lao bản thân, gia đình; sụt cân, mồ hôi đêm, ho kéo dài.",
+     "k": 1,
+     "y": "Sàng lọc lao"
+    },
+    {
+     "id": "so_lay",
+     "noi_dung": "Con dâu nói 'mẹ ho vậy đừng bồng cháu, lây đó'. Năm xưa chị bà bị lao, cả xóm tránh. Ba đêm nay bà ra ngủ võng ngoài hiên, không dám bồng cháu. Điều bà muốn biết nhất: bệnh này có lây cho thằng nhỏ không, có phải lao không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi bà lo nhất điều gì, sợ gì, hoặc vì sao đường xa vẫn đi hôm nay; hay hỏi về việc chăm cháu.",
+     "k": 1,
+     "y": "Lý do thật: sợ lây bệnh cho cháu"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói từng câu ngắn rồi dừng lấy hơi. Ngồi hơi chồm ra trước, không co kéo cơ hô hấp phụ. Không tím, chi ấm. Gầy vừa (48 kg, 152 cm, BMI 20,8). Không vàng da, niêm hồng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p. Lồng ngực hơi hình thùng, gõ vang đều hai bên. Rì rào phế nang giảm, ran rít và ran ngáy rải rác hai phổi, thì thở ra kéo dài. Không ran nổ, ran ẩm ở đáy; không hội chứng đông đặc, không hội chứng ba giảm.",
+     "k": 1,
+     "hien": "Nhịp thở 24 l/p, thì thở ra kéo dài. Lồng ngực hơi hình thùng, gõ vang đều hai bên, rung thanh không tăng.",
+     "media": [
+      {
+       "vi_tri": "Phế trường phải (phía sau)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít, chủ yếu thì thở ra."
+      },
+      {
+       "vi_tri": "Phế trường trái (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Loạn nhịp hoàn toàn, tần số khoảng 94 l/p. T1 mạnh yếu không đều, không âm thổi, không nghe tiếng T3. Mỏm tim không lệch.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Ngồi 45°: tĩnh mạch cổ không nổi; phản hồi gan – tĩnh mạch cổ âm tính. Không sờ thấy hạch cổ, hạch thượng đòn.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Phù nhẹ ấn lõm (1+) quanh mắt cá hai bên, đối xứng. Bắp chân mềm, không đau khi ép, không nóng đỏ; chu vi hai bên đều 31 cm. Mu chân ấm, bắt mạch được.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không to, không đau hạ sườn phải, không cổ trướng.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, không giả mạc; mũi còn dịch nhầy trong. Niêm mạc miệng không có giả mạc trắng.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, không lơ mơ, không run vẫy, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "ky_thuat_hit": {
+     "a": "Ống vặn (bột khô): cầm nằm ngang khi vặn đế, vặn một chiều nên không nghe tiếng 'cách'; thở ra thẳng vào ống; hít nhẹ, ngắn; không nín thở. Bình xịt salbutamol: không lắc, xịt và hít lệch nhau, không dùng buồng đệm. Còn nhớ đúng thao tác với ống viên nang cũ.",
+     "k": 1
+    },
+    "di_bo_spo2": {
+     "a": "Đang giảm oxy máu lúc nghỉ, không làm nghiệm pháp đi bộ lúc này. Đi từ ghế sang giường khám đã phải dừng lấy hơi, SpO₂ tụt còn 84%.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "e",
+     "ab": 1,
+     "r": "Điều dưỡng Linh mô tả phim X-quang ngực thẳng: hai phế trường tăng sáng, cơ hoành dẹt, khoang liên sườn rộng, nét phế quản đậm hai đáy. Không đám mờ đông đặc, không tràn dịch, không tràn khí, không tổn thương đỉnh phổi, không hình ảnh ứ huyết phổi. Bóng tim ở giới hạn trên (chỉ số tim – ngực 0,50).",
+     "n": "X-quang giúp phát hiện viêm phổi, tràn khí, tràn dịch màng phổi (QĐ 2131/2026 Bảng 3.1). Không đông đặc: không ủng hộ viêm phổi; không ứ huyết: không ủng hộ suy tim cấp."
+    },
+    "ecg": {
+     "v": "e",
+     "ab": 1,
+     "r": "Rung nhĩ, đáp ứng thất khoảng 94 l/p, trục trung gian, QRS hẹp. Không ST chênh, không S1Q3T3, không block nhánh phải mới. QTc khoảng 440 ms.",
+     "n": "Điện tim tìm rối loạn nhịp, thiếu máu cơ tim, dấu suy tim (QĐ 2131/2026 Bảng 3.1; GOLD 2026 Hình 4.3, tr. 97). Rung nhĩ đã biết, tần số dưới đích kiểm soát nới lỏng < 110 l/p (ESC 2024 rung nhĩ, mục 7.1.1)."
+    },
+    "ctm": {
+     "v": "u",
+     "ab": 1,
+     "r": "BC 10,8 G/L · Neutrophil 76% · Bạch cầu ái toan 0,09 G/L · Hb 130 g/L · TC 232 G/L",
+     "n": "Bạch cầu tăng nhẹ, ưu thế trung tính; không thiếu máu, không đa hồng cầu (QĐ 2131/2026 Bảng 3.1). Bạch cầu ái toan thấp, giống mốc ổn định 90/µL.",
+     "bang": {
+      "wbc": 10.8,
+      "neu_pct": 76.0,
+      "neu": 8.21,
+      "lym_pct": 15.0,
+      "lym": 1.62,
+      "mono_pct": 8.0,
+      "mono": 0.86,
+      "eos_pct": 0.8,
+      "eos": 0.09,
+      "baso_pct": 0.2,
+      "baso": 0.02,
+      "rbc": 4.4,
+      "hgb": 130,
+      "hct": 0.39,
+      "mcv": 88.6,
+      "mch": 29.5,
+      "mchc": 333,
+      "rdw": 13.5,
+      "plt": 232
+     }
+    },
+    "crp": {
+     "v": "u",
+     "ab": 1,
+     "r": "CRP 28 mg/L",
+     "bang": {
+      "crp": 28
+     },
+     "n": "CRP ≥ 10 mg/L là một tiêu chí Rome mức trung bình (QĐ 2131/2026 Bảng 3.2; GOLD 2026 Hình 4.2, tr. 96)."
+    },
+    "creat": {
+     "v": "e",
+     "ab": 1,
+     "r": "Ure 6,8 mmol/L · Creatinin 92 µmol/L · eGFR 58 mL/ph/1,73m²",
+     "bang": {
+      "ure": 6.8,
+      "creat": 92,
+      "egfr": 58
+     },
+     "n": "Phải tự tính Cockcroft–Gault (QĐ 2131/2026 Phụ lục 10): (140 − 68) × 48 × 0,85 / (0,815 × 92) ≈ 39 mL/ph, thấp hơn eGFR nhiều. ClCr 15–49: rivaroxaban 15 mg/ngày (ESC 2024 rung nhĩ, Bảng 11)."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 137 · K 3,7 · Cl 100 mmol/L",
+     "bang": {
+      "na": 137,
+      "k": 3.7,
+      "cl": 100
+     },
+     "n": "Nền cho salbutamol, corticoid; rối loạn điện giải là một điều cần tìm (QĐ 2131/2026 Bảng 3.1)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "6,4 mmol/L",
+     "bang": {
+      "glu": 6.4
+     },
+     "ghi_chu_mau": "Lấy lúc khám, không nhịn đói.",
+     "n": "Mốc trước corticoid (QĐ 2131/2026 Bảng 3.1: tìm tăng, hạ đường huyết)."
+    },
+    "abg": {
+     "v": "u",
+     "ab": 1,
+     "r": "pH 7,40 · PaCO₂ 43 · PaO₂ 54 mmHg · HCO₃⁻ 26 · SaO₂ 88% (khí trời)",
+     "bang": {
+      "fio2": "0,21 (khí trời)",
+      "ph": 7.4,
+      "paco2": 43,
+      "pao2": 54,
+      "hco3": 26,
+      "be": 1.4,
+      "sao2": 88
+     },
+     "n": "Giảm oxy máu, chưa tăng CO₂, chưa toan: chưa đạt mức nặng theo Rome và chưa có chỉ định thở máy (QĐ 2131/2026 Bảng 3.2, mục 3.4.4f). Làm lại sau 30–60 phút thở oxy (mục 3.4.4f)."
+    },
+    "nt_probnp": {
+     "v": "u",
+     "ab": 1,
+     "r": "NT-proBNP 640 pg/mL",
+     "n": "Vùng giữa: trên ngưỡng loại trừ suy tim mất bù 300 pg/mL, dưới ngưỡng nhiều khả năng 900 pg/mL ở tuổi 50–74 (ESC 2026 suy tim, Hình 11; QĐ 1857/2022 Hình 6 ghi > 900 cho 55–75 tuổi). Rung nhĩ, tuổi cao, BPTNMT cũng làm tăng peptid lợi niệu (ESC 2021 suy tim, Bảng 7). Đọc cùng siêu âm tim."
+    },
+    "echo": {
+     "v": "u",
+     "ab": 1,
+     "r": "EF thất trái 62%, không rối loạn vận động vùng. Nhĩ trái giãn, thất phải giãn nhẹ, PAPs 40 mmHg. Tĩnh mạch chủ dưới 17 mm, xẹp trên 50% khi hít vào. Van tim không tổn thương đáng kể, không tràn dịch màng tim.",
+     "n": "Cần vì NT-proBNP vùng giữa (ESC 2026 suy tim, mục 7.2: siêu âm khi peptid cao hoặc còn nghi; GOLD 2026 Hình 4.3). Không dấu sung huyết; thất phải giãn nhẹ, tăng áp phổi nhẹ hợp với bệnh phổi mạn (suy luận)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Trượt màng phổi tốt hai bên, đường A, không có đường B lan tỏa, không đông đặc, không tràn dịch.",
+     "n": "Công cụ thêm để tìm viêm phổi, tràn khí (GOLD 2026 Hình 4.3, tr. 97) và sung huyết phổi (ESC 2026 suy tim, mục 7.2)."
+    },
+    "ddimer": {
+     "v": "a",
+     "r": "D-dimer 420 µg/L FEU (ngưỡng theo tuổi: 680).",
+     "n": "Wells 0, Geneva hiệu chỉnh bản gốc 4 điểm (tuổi > 65, mạch 75–94): xác suất không cao (AHA/ACC 2026 Bảng 3; ESC 2019 Bảng 5). Bà đang chống đông: dữ liệu về giá trị D-dimer ở người đang dùng thuốc chống đông còn hạn chế (ASH 2018), kết quả thấp không nên dùng một mình để trấn an. Làm hay không đều được."
+    },
+    "trop": {
+     "v": "a",
+     "r": "Troponin T hs 11 ng/L",
+     "n": "GOLD 2026 (tr. 116) khuyên đo khi triệu chứng đổi mà chưa giải thích được; ở đây không đau ngực, điện tim không thiếu máu."
+    },
+    "xpert": {
+     "v": "u",
+     "r": "Xpert MTB/RIF đờm: không phát hiện MTB. Soi AFB: âm tính.",
+     "n": "Ho kéo dài trên 2 tuần (ho nền nhiều năm) là triệu chứng nghi lao (QĐ 162/2024 Phần II mục 1.1, Bảng 1); xét nghiệm đờm trả lời đúng nỗi lo lây cho cháu và cần trước khi nghĩ tới fluoroquinolon."
+    },
+    "flu": {
+     "v": "u",
+     "r": "Test nhanh cúm A/B, SARS-CoV-2: âm tính.",
+     "n": "Tìm virus kích phát, liên quan cách ly và trẻ nhỏ trong nhà (GOLD 2026 Hình 4.3). Oseltamivir nếu nghi cúm kích phát, trong 3 ngày đầu (QĐ 2131/2026 mục 3.4.4d)."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Nhuộm Gram đờm: nhiều bạch cầu đa nhân, cầu trực khuẩn Gram âm; cấy đang chờ.",
+     "n": "QĐ 2131/2026 Biểu đồ 3.2 đưa nhuộm Gram, cấy đờm vào lưu đồ nội trú; GOLD 2026 (tr. 105) chỉ khuyến cáo ở người đợt cấp thường xuyên, tắc nghẽn nặng hoặc thở máy. Không làm chậm kháng sinh."
+    },
+    "pct": {
+     "v": "n",
+     "n": "Không cần: GOLD 2026 (tr. 104) chưa khuyến cáo dùng procalcitonin để quyết định kháng sinh trong đợt cấp; đờm mủ đã đủ chỉ định."
+    },
+    "inr": {
+     "v": "n",
+     "r": "PT/INR 1,3.",
+     "n": "Không dùng INR để theo dõi rivaroxaban; thuốc chống đông đường uống trực tiếp không cần theo dõi đông máu thường quy (ESC 2024 rung nhĩ, mục 6.2)."
+    },
+    "doppler_tm_chi": {
+     "v": "n",
+     "r": "Tĩnh mạch đùi, khoeo hai bên ép xẹp hoàn toàn, không huyết khối.",
+     "n": "Không cần: không dấu huyết khối, đang chống đông."
+    },
+    "ho_hap_ky": {
+     "v": "n",
+     "n": "Không đo trong đợt cấp; đo lại khi ổn định (QĐ 2131/2026 Bảng 3.1). Đã có kết quả FEV1 52%."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đợt cấp bệnh phổi tắc nghẽn mạn tính mức độ trung bình (Rome), Anthonisen đủ 3 triệu chứng, do nhiễm trùng hô hấp trên nền đổi thuốc hít và dùng sai dụng cụ; BPTNMT GOLD 2, nhóm E; kèm rung nhĩ đang dùng rivaroxaban (ClCr 39) và tăng huyết áp",
+     "ok": 1,
+     "n": "Khó thở, đờm tăng và hóa mủ sau cảm (QĐ 2131/2026 mục 3.3.3, 3.3.4b). Rome 4/5, mạch 94 chưa tới 95 (Bảng 3.2). Một đợt cấp trong năm trước: nhóm E (mục 1.4.4). Kích phát: nhiễm trùng, hít sai, ngưng thuốc duy trì (mục 3.2). ICD-10 J44.1."
+    },
+    {
+     "t": "Suy tim cấp hoặc mất bù",
+     "n": "Có rung nhĩ, THA, phù cổ chân, kê hai gối nên phải nghĩ. Nhưng phù mạn, đối xứng, không tăng; không khó thở kịch phát về đêm; tĩnh mạch cổ không nổi, không ran ẩm, không T3; X-quang không ứ huyết; EF 62%, tĩnh mạch chủ dưới xẹp. NT-proBNP 640 ở vùng giữa, giải thích được bằng rung nhĩ, tuổi, BPTNMT (ESC 2021 suy tim, Bảng 7). Phù cổ chân hợp với amlodipine (ESH 2023 mục 15.4.6; suy luận)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "BPTNMT đợt cấp có nguy cơ (GOLD 2026 tr. 97, 105). Nhưng Wells 0 (AHA/ACC 2026 Bảng 3), uống rivaroxaban đều, không dấu huyết khối tĩnh mạch sâu, không đau ngực kiểu màng phổi, không ho máu, có chẩn đoán thay thế rõ. Không có CT: không chuyển chỉ để chụp; nghĩ lại nếu diễn biến không khớp."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Sốt nhẹ, đờm mủ, CRP 28, nhưng không hội chứng đông đặc, không ran nổ, X-quang không đông đặc (GOLD 2026 Hình 4.3; QĐ 2131/2026 Biểu đồ 3.2: nghi viêm phổi thì xử trí theo viêm phổi)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Điều bà sợ. X-quang không tổn thương đỉnh, không sụt cân, Xpert và AFB âm (QĐ 162/2024 Phần II mục 1)."
+    },
+    {
+     "t": "Tràn khí màng phổi",
+     "n": "Gõ vang đều hai bên, X-quang không tràn khí (GOLD 2026 Hình 4.3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện khoa Nội; giải thích vì sao chưa về được và cùng con trai thu xếp người trông cháu",
+     "v": "c",
+     "n": "Đợt cấp trung bình điều trị tại khoa Nội; nhập viện khi có bệnh đồng mắc nặng như rối loạn nhịp, tuổi cao không có người chăm sóc tại nhà; khoảng cách xa là yếu tố phải tính (QĐ 2131/2026 mục 3.4.1, 3.4.2). GOLD 2026 Hình 4.4 (tr. 98) cùng hướng: bệnh đồng mắc nghiêm trọng, thiếu hỗ trợ tại nhà. Chưa suy hô hấp (QĐ Bảng 3.3): chưa cần ICU."
+    },
+    {
+     "t": "Thở oxy gọng mũi có kiểm soát 1–2 L/phút, đích SpO₂ 88–92%; làm lại khí máu sau 30–60 phút",
+     "v": "c",
+     "n": "SpO₂ 87%, PaO₂ 54: dưới đích (QĐ 2131/2026 mục 3.4.4f). Bắt đầu lưu lượng thấp (≤ 2 L/phút, mục 2.5.3), không nâng SpO₂ lên gần 100%."
+    },
+    {
+     "t": "Giãn phế quản tác dụng ngắn: khí dung salbutamol/ipratropium 2,5/0,5 mg 3–4 lần/ngày và khi cần, bằng khí nén; hoặc salbutamol xịt qua buồng đệm 2–4 nhát (QĐ) hay 1–2 nhát (GOLD) mỗi giờ 2–3 lần rồi giãn dần",
+     "v": "c",
+     "n": "QĐ 2131/2026 mục 3.4.3a, 3.4.4a; GOLD 2026 tr. 103 (MDI 1–2 nhát, không dùng liều SABA cao). Hai nguồn khác số nhát; có rung nhĩ nên nghiêng về liều thấp và theo dõi tần số tim (suy luận)."
+    },
+    {
+     "t": "Prednisolon 40 mg (30–40 mg) uống một lần buổi sáng × 5 ngày",
+     "v": "c",
+     "n": "QĐ 2131/2026 mục 3.4.3c (30–40 mg × 5 ngày), 3.4.4c; GOLD 2026 tr. 103 (40 mg × 5 ngày, uống hiệu quả như tiêm). BCAT thấp: QĐ ưu tiên người BCAT ≥ 300, GOLD nêu thử nghiệm tuyến cơ sở có thể tránh ở BCAT thấp nhưng cần nghiên cứu thêm ở người nhập viện; đợt trung bình nhập viện vẫn dùng. ESC 2024 rung nhĩ (Hình 10): hạn chế corticoid nếu được vì nguy cơ chảy máu, nên không kéo quá 5 ngày."
+    },
+    {
+     "t": "Kháng sinh: ceftriaxon 1–2 g truyền tĩnh mạch mỗi 24 giờ (QĐ) hoặc amoxicillin/acid clavulanic 875/125 mg uống mỗi 12 giờ (GOLD); 7–10 ngày (QĐ) hoặc 5–7 ngày (GOLD)",
+     "v": "c",
+     "n": "Đủ ba triệu chứng chính, đờm mủ (QĐ 2131/2026 mục 3.4.4d; GOLD 2026 tr. 104). QĐ (mục 3.4.4d, Biểu đồ 3.2; nội trú, không nguy cơ Pseudomonas) và GOLD (tr. 104–105) khác nhau về thuốc đầu tay và số ngày. Cả hai không nằm trong các tương tác chính của rivaroxaban (ESC 2024 rung nhĩ, Hình 9); ClCr 39 không phải giảm liều (QĐ Phụ lục 10)."
+    },
+    {
+     "t": "Tiếp tục chống đông nhưng chỉnh rivaroxaban từ 20 mg xuống 15 mg/ngày theo ClCr 39 mL/ph; theo dõi chảy máu, kiểm lại creatinin trước ra viện, báo bác sĩ tim mạch",
+     "v": "c",
+     "n": "ClCr 15–49: 15 mg/ngày (ESC 2024 rung nhĩ, Bảng 11). Creatinin nền 86 cũng cho ClCr dưới 50 nên liều 20 mg đã cao từ trước đợt này (tính theo Cockcroft–Gault). CHA₂DS₂-VA = 2 (tuổi 65–74, THA): vẫn phải chống đông (cùng nguồn, Bảng khuyến cáo 6, Bảng 10)."
+    },
+    {
+     "t": "Dùng lại LABA+LAMA (indacaterol/glycopyrronium 110/50 µg, 1 nang mỗi sáng) ngay trong đợt nằm viện, thay ống budesonide/formoterol; dạy lại và cho bà làm mẫu đến khi đúng",
+     "v": "c",
+     "n": "Tiếp tục hoặc sớm khởi động thuốc giãn phế quản kéo dài trước ra viện (QĐ 2131/2026 mục 3.4.4b). Đang ICS+LABA mà không có chỉ định phù hợp thì chuyển LABA+LAMA (mục 2.4.2b); GOLD 2026 tr. 64: không khuyến khích LABA+ICS trong BPTNMT. BCAT 90/µL (< 100) không ủng hộ thêm ICS. Đổi dụng cụ mà không tập lại làm tăng nhu cầu corticoid và chi phí y tế (GOLD 2026 tr. 71–72)."
+    },
+    {
+     "t": "Hỏi và trả lời thẳng nỗi sợ lây cho cháu: BPTNMT không lây, nhưng cảm cúm kích phát có thể lây (khẩu trang, rửa tay, che miệng khi ho); xét nghiệm đờm tìm lao và báo kết quả cho cả nhà",
+     "v": "c",
+     "n": "Lý do thật của lần khám; không giải quyết thì bà dễ đòi về và tiếp tục xa cháu. Tìm lao ở người ho kéo dài (QĐ 162/2024 Phần II mục 1.1); tìm virus (GOLD 2026 Hình 4.3). Phần giải thích lây truyền là lời tư vấn."
+    },
+    {
+     "t": "Trước khi ra viện: kế hoạch hành động bằng văn bản có số điện thoại, đủ thuốc đến lần khám sau, hẹn tái khám trước 4 tuần (muộn nhất 12 tuần), gọi điện qua máy con trai, nói trước là hồi phục có thể mất nhiều tuần",
+     "v": "c",
+     "n": "QĐ 2131/2026 mục 3.4.4g, Phụ lục 6; GOLD 2026 tr. 110 (khám lại trong 1 tháng, rồi 3 tháng), tr. 100 (đến 8 tuần vẫn có tới 20% chưa về như trước). Lịch gọi điện là sắp xếp của ca (suy luận)."
+    },
+    {
+     "t": "Kê thêm thuốc ức chế bơm proton trong đợt dùng corticoid cùng thuốc chống đông",
+     "v": "a",
+     "n": "ESC 2024 rung nhĩ (Hình 10): dùng PPI khi nguy cơ chảy máu tiêu hóa cao. Bà chưa từng loét, không chảy máu: cân nhắc, không bắt buộc."
+    },
+    {
+     "t": "Kháng sinh levofloxacin hoặc moxifloxacin",
+     "v": "a",
+     "n": "QĐ 2131/2026 mục 3.4.4d cho phép, kèm cân nhắc tác dụng phụ ở người cao tuổi (gân, tim mạch, thần kinh, đường huyết). Chỉnh levofloxacin theo ClCr (Phụ lục 10). Còn nghi lao thì tránh fluoroquinolon (QĐ 162/2024 Sơ đồ 1)."
+    },
+    {
+     "t": "Tư vấn tiêm cúm hằng năm, phế cầu (PCV20/PCV21), RSV, Tdap khi đã ổn; tránh khói bếp củi; tập phục hồi chức năng hô hấp tại nhà",
+     "v": "a",
+     "n": "GOLD 2026 tr. 57–59 (vắc xin), tr. 162 (tập tại nhà cho người ở xa); QĐ 2131/2026 mục 2.2.1, 2.2.3, 5.1.3."
+    },
+    {
+     "t": "Cho bà về trong ngày với thuốc uống đủ một tháng cho kịp chuyến xe",
+     "v": "w",
+     "n": "Đợt cấp trung bình, rối loạn nhịp, không ai chăm ban ngày, nhà xa: thuộc diện nhập viện (QĐ 2131/2026 mục 3.4.1, 3.4.2; GOLD 2026 Hình 4.4)."
+    },
+    {
+     "t": "Chuyển bệnh viện tỉnh chỉ để chụp CT động mạch phổi loại trừ thuyên tắc",
+     "v": "w",
+     "n": "Wells 0, đang chống đông đều, đã có chẩn đoán giải thích đủ (AHA/ACC 2026 Bảng 3). Chuyển khi diễn biến không khớp hoặc không đáp ứng."
+    },
+    {
+     "t": "Kê clarithromycin làm kháng sinh",
+     "v": "w",
+     "n": "Clarithromycin phải thận trọng với rivaroxaban khi chức năng thận giảm (ESC 2024 rung nhĩ, Hình 9)."
+    },
+    {
+     "t": "Tiếp tục ống budesonide/formoterol đơn thuần như đơn đang dùng",
+     "v": "w",
+     "n": "GOLD 2026 tr. 64 không khuyến khích LABA+ICS trong BPTNMT; bà còn dùng sai ống này."
+    },
+    {
+     "t": "Truyền furosemid vì phù cổ chân, kê hai gối",
+     "v": "w",
+     "n": "Không có dấu sung huyết (lâm sàng, X-quang, siêu âm); lợi tiểu chỉ dùng khi có chỉ định lâm sàng (GOLD 2026 tr. 105)."
+    },
+    {
+     "t": "Truyền aminophylline cho đỡ khò khè",
+     "v": "w",
+     "n": "GOLD 2026 tr. 103 không khuyến cáo methylxanthin tĩnh mạch; QĐ 2131/2026 mục 3.4.4a xếp hàng thứ hai, nguy cơ loạn nhịp."
+    },
+    {
+     "t": "Ngưng rivaroxaban trong lúc dùng kháng sinh, corticoid cho an toàn",
+     "v": "h",
+     "n": "Bỏ chống đông ở người rung nhĩ CHA₂DS₂-VA 2 làm tăng nguy cơ đột quỵ (ESC 2024 rung nhĩ, Bảng khuyến cáo 6); việc cần làm là chỉnh đúng liều."
+    },
+    {
+     "t": "Tiêm thêm enoxaparin dự phòng huyết khối vì nhập viện",
+     "v": "h",
+     "n": "Người bệnh nội khoa đang dùng thuốc kháng đông không cần dự phòng thêm (QĐ 3908/2023 Bảng 11); chồng hai thuốc chống đông làm tăng chảy máu (suy luận)."
+    },
+    {
+     "t": "Thở oxy lưu lượng cao cho SpO₂ lên trên 96%",
+     "v": "h",
+     "n": "Đích 88–92% để tránh tăng CO₂, toan máu (QĐ 2131/2026 mục 3.4.4f)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đợt cấp bệnh phổi tắc nghẽn mạn tính (ICD-10 J44.1)",
+     "Mức độ trung bình theo Rome: 4/5 tiêu chí (VAS 7, thở 24, SpO₂ 87% giảm 8% so nền, CRP 28); chưa toan hô hấp",
+     "Anthonisen đủ 3 triệu chứng chính: khó thở tăng, đờm tăng, đờm mủ",
+     "Yếu tố kích phát: nhiễm trùng hô hấp sau tiếp xúc cháu; đổi ống hít 3 tuần (mất LAMA), dùng sai, bỏ liều",
+     "Bệnh nền: BPTNMT GOLD 2 (FEV1 52%), nhóm E",
+     "Đồng mắc: rung nhĩ đang chống đông, rivaroxaban 20 mg quá liều theo thận (ClCr 39); tăng huyết áp; phù cổ chân nghĩ do amlodipine",
+     "Đã loại: viêm phổi, suy tim mất bù, thuyên tắc phổi (xác suất thấp), lao (Xpert âm)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: diễn biến và yếu tố kích phát; khó thở, lượng và màu đờm, điểm khó thở; các dấu chỉ bệnh khác (đau ngực, ho máu, khó thở đêm, phù, bắp chân); bệnh nền, mốc SpO₂ cũ; TOÀN BỘ thuốc, thuốc mới đổi, cách dùng; chống đông có đều, có chảy máu; ai chăm sóc; cuối cùng là điều bà lo.",
+     "Khám: sinh hiệu, gắng sức hô hấp, tri giác; phổi (ran rít, ran ngáy, không ran nổ); tim, tĩnh mạch cổ, chân; và xem bà thao tác ống hít. Quan sát kỹ thuật hít là bước phát hiện nguyên nhân mà hỏi miệng không thấy.",
+     "Cận lâm sàng: khí máu, X-quang, điện tim, công thức máu, CRP, creatinin; NT-proBNP, siêu âm tim; Xpert, test virus. Không CT: loại thuyên tắc phổi bằng xác suất lâm sàng, tuân thủ chống đông và chẩn đoán thay thế.",
+     "Vì sao là đợt cấp: người đã có BPTNMT, nặng lên trong 14 ngày, khó thở và đờm tăng, đờm mủ (QĐ 2131/2026 mục 3.1, 3.3.3). Rome: trung bình khi đạt ít nhất 3/5; nặng khi thêm PaCO₂ > 45 và pH < 7,35 (Bảng 3.2; GOLD 2026 Hình 4.2).",
+     "Dừng lại kiểm tra: dữ kiện nào đợt cấp chưa giải thích? Phù cổ chân mấy tháng (amlodipine hay gặp ở nữ; ESH 2023 mục 15.4.6 – suy luận cho ca này); NT-proBNP 640 (rung nhĩ, tuổi, BPTNMT); bóng tim giới hạn trên. Chẩn đoán giữ nguyên, suy tim vẫn cần theo dõi."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: khoa Nội. Không dựa riêng vào độ nặng mà cộng cả rung nhĩ, tuổi, không người chăm ban ngày, đường xa (QĐ 2131/2026 mục 3.4.1, 3.4.2; GOLD 2026 Hình 4.4). Giải quyết việc trông cháu rồi mới bàn thuốc.",
+     "Trình tự (QĐ 2131/2026 mục 3.4.4): oxy đích 88–92% và giãn phế quản ngay; prednisolon 5 ngày; kháng sinh; rà thuốc theo thận; đưa thuốc duy trì đúng trở lại; dạy hít; kế hoạch ra viện.",
+     "Kháng sinh – hai nguồn khác nhau: QĐ 2131/2026 (lưu đồ nội trú, Biểu đồ 3.2) nêu cephalosporin thế hệ 3 hoặc quinolon hô hấp, 7–10 ngày; GOLD 2026 (tr. 104–105) nêu aminopenicillin + clavulanat, macrolid hoặc tetracyclin, 5–7 ngày để hạn chế kháng thuốc. Cả hai đều được; đánh giá đáp ứng sau 48–72 giờ (QĐ Biểu đồ 3.2).",
+     "Chống đông, kháng sinh, corticoid, thận: ceftriaxon và amoxicillin/clavulanic không nằm trong các tương tác chính của rivaroxaban; clarithromycin, erythromycin phải thận trọng khi thận giảm (ESC 2024 rung nhĩ, Hình 9). Corticoid: ngắn nhất, để ý chảy máu dạ dày (Hình 10). Với thuốc kháng vitamin K thì khác: penicillin, macrolid, quinolon đều phải theo dõi sát INR (Hình 9).",
+     "Liều rivaroxaban: ClCr ≈ 39 (không lấy eGFR 58) nên 15 mg/ngày (ESC 2024 rung nhĩ, Bảng 11). Không ngưng.",
+     "Thuốc đang dùng khác: giữ bisoprolol – không có chống chỉ định chẹn beta vì BPTNMT (GOLD 2026 tr. 117); tần số dưới 110 chưa cần thêm thuốc (ESC 2024 rung nhĩ, mục 7.1.1). Giữ amlodipine, xem lại phù khi ổn.",
+     "Kết cục cần dự liệu: triệu chứng đợt cấp thường 7–10 ngày, có người kéo dài hơn (QĐ 2131/2026 mục 3.1); hồi phục có thể 4–6 tuần, một số không về lại như trước (GOLD 2026 tr. 92). Báo trước để gia đình không tự mua thêm thuốc và biết dấu nào phải đi ngay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Salbutamol/ipratropium khí dung",
+      "ham_luong": "Ống 2,5 ml: salbutamol 2,5 mg + ipratropium 0,5 mg",
+      "lieu": "1 ống mỗi lần, 3–4 lần/ngày và khi cần",
+      "duong": "Khí dung bằng máy nén khí",
+      "thoi_diem": "Ngay khi nhập viện rồi giãn theo đáp ứng",
+      "so_ngay": "Trong đợt cấp, giảm khi bớt khó thở",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.4a; không khí dung bằng oxy. Khi đã dùng lại LAMA thì xem lại nhu cầu ipratropium (suy luận). Theo dõi tần số tim."
+     },
+     {
+      "thuoc": "Prednisolon",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "40 mg (8 viên), một lần/ngày; khoảng chấp nhận 30–40 mg",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng sau ăn",
+      "so_ngay": "5 ngày",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.3c, Phụ lục 1; GOLD 2026 tr. 103. Không cần giảm dần với đợt 5 ngày (suy luận)."
+     },
+     {
+      "thuoc": "Ceftriaxon (hoặc amoxicillin/acid clavulanic)",
+      "ham_luong": "Lọ 1 g (viên 875/125 mg)",
+      "lieu": "1–2 g mỗi 24 giờ (hoặc 875/125 mg mỗi 12 giờ)",
+      "duong": "Truyền tĩnh mạch (hoặc uống)",
+      "thoi_diem": "Liều đầu ngay sau khi lấy đờm, không chờ kết quả",
+      "so_ngay": "7–10 ngày (QĐ 2131/2026) hoặc 5–7 ngày (GOLD 2026)",
+      "ghi_chu": "QĐ mục 3.4.4d, Biểu đồ 3.2, Phụ lục 10; GOLD tr. 104–105. Ceftriaxon không chỉnh theo thận, không truyền chung đường với calci (QĐ Phụ lục 11); amoxicillin/clavulanic ClCr > 30 không giảm liều. Chuyển uống khi uống được và đỡ."
+     },
+     {
+      "thuoc": "Rivaroxaban",
+      "ham_luong": "Viên 15 mg",
+      "lieu": "15 mg một lần/ngày (thay 20 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Buổi tối, ngay sau cơm như đang dùng; bắt đầu liều mới từ tối nay",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "ESC 2024 rung nhĩ, Bảng 11 (ClCr 15–49). Kiểm lại creatinin trước ra viện và khi tái khám; nếu ClCr trở lại ≥ 50 thì xét lại liều."
+     },
+     {
+      "thuoc": "Indacaterol/glycopyrronium",
+      "ham_luong": "Nang hít 110/50 µg",
+      "lieu": "1 nang/ngày",
+      "duong": "Hít bằng dụng cụ Breezhaler (không nuốt nang)",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "QĐ 2131/2026 Phụ lục 1, Phụ lục 4; mục 3.4.4b. Ngưng ống budesonide/formoterol. Nếu cơ sở hết thuốc: chọn LABA+LAMA khác và phải tập lại dụng cụ (GOLD 2026 tr. 71–72)."
+     },
+     {
+      "thuoc": "Salbutamol xịt định liều + buồng đệm",
+      "ham_luong": "100 µg/nhát",
+      "lieu": "2 nhát khi khó thở",
+      "duong": "Hít qua buồng đệm",
+      "thoi_diem": "Khi cần cắt cơn",
+      "so_ngay": "Mang về",
+      "ghi_chu": "QĐ 2131/2026 mục 2.4.1, Phụ lục 1 (2 nhát/lần, ngày 4 lần). Phải xịt nhiều hơn thường ngày là dấu đợt cấp, đi khám (Phụ lục 6)."
+     },
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "",
+      "lieu": "Bắt đầu 1–2 L/phút, chỉnh theo SpO₂ 88–92%",
+      "duong": "Gọng mũi",
+      "thoi_diem": "Ngay; khí máu lại sau 30–60 phút",
+      "so_ngay": "Đến khi giữ được SpO₂ ở khí trời",
+      "ghi_chu": "QĐ 2131/2026 mục 3.4.4f."
+     },
+     {
+      "thuoc": "Bisoprolol và amlodipine (đang dùng)",
+      "ham_luong": "2,5 mg; 5 mg",
+      "lieu": "Giữ nguyên, mỗi thứ 1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dài hạn",
+      "ghi_chu": "GOLD 2026 tr. 117: không chống chỉ định chẹn beta ở người BPTNMT có rung nhĩ."
+     }
+    ],
+    "dan_do": [
+     "Đợt này là bệnh phổi cũ trở nặng sau cảm và do ống hít mới dùng chưa đúng. BPTNMT không lây cho cháu; cảm cúm thì có thể lây, nên đeo khẩu trang, rửa tay, che miệng khi ho quanh cháu cho tới khi hết sốt, hết sổ mũi.",
+     "Mỗi sáng hít 1 nang, không nuốt, không tự ngưng dù đã khỏe (QĐ 2131/2026 Phụ lục 4). Mỗi lần khám mang theo ống hít để làm lại cho bác sĩ xem (mục 2.8).",
+     "Đến cơ sở y tế gần nhất hoặc gọi cấp cứu ngay khi: khó thở cả lúc nghỉ, ngủ li bì hoặc lú lẫn, môi tím, tức nặng ngực, ho ra máu, phù chân tăng (QĐ 2131/2026 Phụ lục 6).",
+     "Vì đang uống thuốc chống đông: đi ngay nếu đi cầu phân đen, nôn ra máu, tiểu đỏ, té đập đầu. Không tự mua thuốc giảm đau, không tự ngưng rivaroxaban; khám ở đâu cũng đưa đơn thuốc này.",
+     "Gọi trạm y tế hoặc khoa khi ho, đờm, khó thở tăng lại, đờm đổi vàng xanh, sốt, phải xịt salbutamol nhiều hơn (QĐ 2131/2026 Phụ lục 6).",
+     "Ho và mệt có thể còn nhiều tuần (GOLD 2026 tr. 92); đỡ dần là bình thường. Đã đỡ rồi nặng lại, hoặc cứ ì ra không khá thêm thì đi khám sớm, đừng chờ hẹn.",
+     "Tái khám trước 4 tuần, muộn nhất 12 tuần (QĐ 2131/2026 mục 3.4.4g); xin giấy hẹn và đủ thuốc để không phải đi thêm chuyến.",
+     "Nấu bếp thoáng, hạn chế khói củi (QĐ 2131/2026 mục 2.2.1); tập đi bộ tăng dần và thở chúm môi tại nhà (mục 5.1.3); tiêm cúm, phế cầu khi đã ổn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Được hỏi điều lo nhất, bà nói chuyện cháu và chuyện chị ruột bị lao. Nghe giải thích và hẹn xét nghiệm đờm, bà chịu nằm khoa Nội; con dâu nghỉ chợ mấy hôm trông cháu. Ngày thứ 2 bớt khò khè; Xpert âm; ngày thứ 3 ngưng được oxy. Ngày thứ 6 ra viện với SpO₂ 93%, ống hít viên nang, rivaroxaban 15 mg. Hai tuần sau con trai gọi: bà vẫn hụt hơi khi ra chợ, còn ho đờm trắng, muốn mua thêm kháng sinh. Không sốt, đờm không mủ, không phù thêm, trạm đo SpO₂ 93%: hẹn theo dõi, không thêm kháng sinh, đến trạm kiểm lại cách hít. Bốn tuần tái khám còn chưa về như trước; khoảng tuần thứ 7 mới đi chợ được như cũ và lại bồng cháu. Hồi phục chậm nhưng đi một chiều tốt dần; nếu nặng lại, sốt, đờm mủ, đau ngực hay phù tăng thì phải đánh giá lại từ đầu.",
+ "nhieu": [
+  "Phù cổ chân và kê hai gối làm con trai tin là bệnh tim: phù đã nhiều tháng, đối xứng, không tăng; kê gối vì ho.",
+  "NT-proBNP 640 pg/mL trông như 'cao': ở người rung nhĩ, cao tuổi, có BPTNMT cần đọc cùng lâm sàng và siêu âm tim (ESC 2021 suy tim, Bảng 7).",
+  "Đường xa, chuyến xe chiều, xin thuốc cả tháng: kéo bác sĩ về phía kê đơn nhanh rồi cho về."
+ ],
+ "bai_hoc_bien": [
+  "Ở xa, khó tái khám: ngưỡng nhập viện thấp hơn, khoảng cách là một yếu tố chính thức khi chọn nơi điều trị (QĐ 2131/2026 mục 3.4.1); ra về phải có giấy kế hoạch, số điện thoại, đủ thuốc.",
+  "Đổi thuốc hít do hết hàng: hỏi 'gần đây thuốc có gì khác không' và bắt làm mẫu; dụng cụ mới không được tập là một yếu tố kích phát (QĐ 2131/2026 mục 3.2; GOLD 2026 tr. 71–72).",
+  "Đang dùng kháng đông: mỗi thuốc thêm vào phải soi tương tác, và nhân dịp này tính lại ClCr – người già, gầy có ClCr thấp hơn eGFR nhiều (39 so với 58).",
+  "Đang chống đông đều làm giảm khả năng thuyên tắc phổi nhưng không loại trừ; không có CT thì dùng xác suất lâm sàng, dấu chân, đáp ứng điều trị; D-dimer ít tin cậy hơn (ASH 2018).",
+  "Điển hình vẫn phải loại trừ viêm phổi, suy tim, thuyên tắc phổi, tràn khí (GOLD 2026 Hình 4.3).",
+  "Lý do thật quyết định bà có chịu nằm viện: hỏi 'bà lo nhất điều gì'.",
+  "Hưu trí không có nghĩa là hết phơi nhiễm: 22 năm bụi xi măng, bếp củi mỗi ngày, khói thuốc thụ động ở người không hút thuốc.",
+  "Khỏi chậm: báo trước quỹ đạo hồi phục nhiều tuần, kèm mốc và dấu hiệu phải quay lại."
+ ],
+ "diem_nho": [
+  "Rome trung bình: ≥ 3/5 gồm VAS ≥ 5 (QĐ ghi > 5), thở ≥ 24, mạch ≥ 95, SpO₂ < 92% hoặc giảm > 3%, CRP ≥ 10 (QĐ 2131/2026 Bảng 3.2; GOLD 2026 Hình 4.2).",
+  "Rivaroxaban rung nhĩ: ClCr 15–49 dùng 15 mg/ngày, tính bằng Cockcroft–Gault (ESC 2024 rung nhĩ, Bảng 11).",
+  "NT-proBNP cấp: < 300 pg/mL loại trừ suy tim mất bù; 50–74 tuổi > 900 mới nhiều khả năng (ESC 2026 suy tim, Hình 11).",
+  "Đang dùng kháng đông thì không thêm thuốc dự phòng huyết khối khi nhập viện (QĐ 3908/2023 Bảng 11)."
+ ],
+ "nguon": [
+  "Bộ Y tế 2026 – QĐ 2131/QĐ-BYT, Hướng dẫn chẩn đoán và điều trị BPTNMT – mục 1.4.4, 2.2, 2.4, 2.8, 3.1–3.4, 5.1.3; Bảng 3.1–3.3; Biểu đồ 3.2; Phụ lục 1, 4, 6, 10, 11",
+  "GOLD 2026 Report – tr. 57–59, 64, 71–72, 92, 96–98, 100, 103–105, 110, 116–117, 162; Hình 4.2, 4.3, 4.4",
+  "ESC 2024 – Atrial fibrillation – mục 6.2, 7.1.1; Hình 9, 10; Bảng 10, 11; Bảng khuyến cáo 6",
+  "ESC 2019 – Acute pulmonary embolism – Bảng 5, mục 4.4.1",
+  "AHA/ACC 2026 – Acute pulmonary embolism – Bảng 3",
+  "ASH 2018 – Diagnosis of venous thromboembolism",
+  "ESC 2026 – Heart failure – mục 7.2, Hình 11; ESC 2021 – Heart failure – Bảng 7",
+  "Bộ Y tế 2022 – QĐ 1857/QĐ-BYT, Suy tim cấp và mạn – Hình 6",
+  "Bộ Y tế 2024 – QĐ 162/QĐ-BYT, Bệnh lao – Phần II mục 1, Sơ đồ 1",
+  "Bộ Y tế 2023 – QĐ 3908/QĐ-BYT, Dự phòng thuyên tắc huyết khối tĩnh mạch – Bảng 11",
+  "ESH 2023 – Arterial hypertension – mục 15.4.6",
+  "Bộ Y tế 2026 – Thông tư 06/2026/TT-BYT, ICD-10 (J44.1)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 24/12/2026. Tài liệu và mục đã đọc: xem nguồn.",
+  "Mâu thuẫn ghi cả hai: số nhát salbutamol, kháng sinh nội trú (loại và số ngày). Ngưỡng NT-proBNP của hai nguồn trùng nhau ở 900.",
+  "Không có trong tài liệu đã tải: liều xử trí tương tác giữa corticoid đường toàn thân ngắn ngày và rivaroxaban (ESC 2024 Hình 9 không liệt kê); lịch gọi điện sau ra viện; thời gian đeo khẩu trang quanh trẻ nhỏ.",
+  "Âm thanh: ran rít và ran ngáy dùng bản ghi có sẵn. Tim rung nhĩ không gắn âm thanh vì kho chưa có tệp loạn nhịp hoàn toàn."
+ ]
+}

@@ -1,0 +1,959 @@
+{
+ "ma_ca": "MT-0047",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Tăng huyết áp nguyên phát (theo dõi)",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Xuất hiện triệu chứng mới",
+  "nhieu_benh_nhan": "Đòi truyền dịch",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Nội trợ",
+  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "thuoc_dang_dung": "Kháng sinh theo toa cũ",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Lã Văn Đỉnh",
+  "tuoi": 80,
+  "gioi": "Nam",
+  "nghe": "Nội trợ: ở nhà đi chợ, nấu cơm, giặt giũ và chăm vợ liệt nửa người",
+  "can_nang": 54,
+  "chieu_cao": 160,
+  "xung_ho": "Bác sĩ gọi là 'cụ'. Cụ tự xưng 'tôi', gọi bác sĩ là 'bác sĩ', gọi vợ là 'bà nhà tôi', gọi con gái là 'cái Xuyến'.",
+  "tinh_cach": "Cần kiệm, chịu khó, tự lo việc nhà, ít than. Tin 'truyền chai nước là khỏe'. Ngại nói điều mình sợ.",
+  "kieu_nhieu": "Đòi truyền dịch: nhắc lại nhiều lần xin truyền đạm, nước biển cho khỏe. Chỉ nguôi khi được giải thích cụ thể vì sao không cần và được đưa việc làm thay thế.",
+  "nguoi_nha": "Con gái, chị Lã Thị Xuyến, công nhân may ở khu công nghiệp tỉnh bên, về giỗ rồi ở thêm mấy ngày. Chị đo HA cho bố và giữ sổ. Chị xưng 'cháu', gọi bố là 'bố cháu'. Chị biết số đo tại nhà, việc bố đòi đi truyền; không biết bố tự mua kháng sinh.",
+  "ten_nguoi_nha": "Chị Xuyến",
+  "ngoai_hinh": {
+   "da": "#c49470",
+   "toc": "#dcdcd8",
+   "kieuToc": "ngan",
+   "ao": "#6b5b4b",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dcae88",
+    "toc": "#261a14",
+    "kieuToc": "buoc",
+    "ao": "#4f7f8f",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt bải hoải sau đám giỗ, xin truyền nước",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (cũng không CT, nội soi); cần chụp thì gửi bệnh viện huyện."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 80 tuổi, ở nhà lo cơm nước và chăm vợ nằm liệt, được con gái đưa đến vì người bải hoải mấy ngày sau đám giỗ; cụ xin truyền một chai nước cho lại sức. Sinh hiệu lúc tiếp đón: HA 182/90 mmHg, mạch 82 l/p, nhiệt 36,7 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Cụ Đỉnh bị đưa lên cấp cứu vì con số 182/90 lúc vừa vào, trong khi đo lại 172/86 và không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1). Người bị cao huyết áp lâu ngày không nên hạ mạnh hay tiêm thuốc khi không có tổn thương cấp (AHA/ACC 2025 mục 6.2). Cụ mất cả ngày, bà Tần nằm nhà không ai xoay trở, và cụ vẫn chưa có đơn dùng lâu dài.",
+    "theo_doi": "Cụ nằm lại phòng khám truyền chai nước biển rồi về: 500 ml NaCl 0,9% mang thêm khoảng 4,5 g muối, gần hết mức cả ngày dưới 5 g (QĐ 5904 Phụ lục 3.2), trong khi HA đang cao. Tiêm truyền khi vẫn uống được trái nguyên tắc dùng đường tiêm (TT 51/2017 Điều 4). Cụ tin truyền chai là khỏi, huyết áp vẫn không được điều trị, clarithromycin vẫn uống tiếp.",
+    "nhap_vien": "Cụ nhập viện huyện để hạ áp và 'bồi dưỡng', dù tỉnh táo, ăn uống được, không tổn thương cơ quan đích cấp; ngay cả THA nặng (trên 180/120) không tổn thương cấp cũng được chỉnh thuốc uống, ưu tiên ở ngoại trú (AHA/ACC 2025 mục 6.2). Người 80 tuổi nằm viện dễ mất ngủ, lú lẫn, ít vận động (suy luận), còn bà Tần liệt không có người chăm.",
+    "chuyen_tuyen": "Cụ bị gửi lên tỉnh 'tầm soát ung thư và tìm nguyên nhân huyết áp', trong khi không có chỉ điểm THA thứ phát (VSH/VNHA 2024 Đ2.4) và cụ không thuộc nhóm tầm soát ung thư gan (QĐ ung thư gan 2020 mục 3.1). Cụ tốn tiền, chờ đợi, càng tin mình bệnh nặng, còn việc khởi thuốc hạ áp bị lùi lại."
+   },
+   "loi_mo": "Chào bác sĩ. Mấy hôm nay tôi cứ bải hoải, người nó bần thần thế nào ấy. Bác sĩ cho tôi truyền chai đạm hay chai nước biển cho khỏe, về còn lo cơm nước cho bà nhà tôi.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "182/90",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy ngày nay bải hoải, người bần thần, đứng bếp một lúc đã nặng người, thỉnh thoảng lâng lâng. Muốn được truyền một chai cho lại sức.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mơ hồ, không có đau đầu: biểu hiện không điển hình ở người 80 tuổi"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Chủ nhật tuần trước làm giỗ, ngồi cả buổi uống chừng sáu bảy chén rượu nếp và một lon bia, ăn nhiều dưa cà, giò, nước mắm. Sáng thứ Hai ngủ dậy thì bắt đầu mệt, họng rát, khàn tiếng vì nói nhiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mệt khởi phát sau uống rượu bia; hỏi lượng và thời điểm"
+    },
+    {
+     "id": "ruou_thuong_ngay",
+     "noi_dung": "Ngày thường tối nào cũng hai chén nhỏ rượu nếp (chén chừng 30 ml) trước bữa cơm, đã hơn chục năm. Từ hôm giỗ đến nay chưa uống lại. Chưa bao giờ run tay hay vã mồ hôi khi không uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lượng rượu hằng ngày; không có hội chứng cai"
+    },
+    {
+     "id": "am_tinh_cap",
+     "noi_dung": "Không đau đầu, không nhìn mờ, không yếu tê tay chân, không méo miệng, không nói khó. Không đau tức ngực, không khó thở khi nằm, đi tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc tổn thương cơ quan đích cấp (loại trừ cơn THA cấp cứu)"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Bế bà nhà từ giường sang ghế thì hơi mệt, ngồi một lát là hết. Vẫn đi chợ bộ được. Không phù chân, ngủ một gối.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Không có cơn đau đầu kèm vã mồ hôi, hồi hộp. Không chuột rút, không yếu cơ, không khát nhiều. Vợ con chưa thấy ngáy to hay ngưng thở khi ngủ. Số đo cao từ từ mấy năm, không đột ngột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc THA thứ phát"
+    },
+    {
+     "id": "ha_cu",
+     "noi_dung": "Hai năm trước khám người cao tuổi ở trạm xã đo 152/84, cán bộ bảo 'tuổi cụ thế là được', không hẹn lại, cụ cũng không theo dõi. Chưa từng uống thuốc huyết áp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "HA đã cao từ trước, chưa từng theo dõi"
+    },
+    {
+     "id": "may_co_tay",
+     "noi_dung": "Hôm thứ Tư ghé quầy thuốc đầu chợ, ngồi nghỉ một lúc, đo máy đeo cổ tay được 132/80, nên cụ cho là máy ở nhà đo sai, huyết áp mình không sao.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi đã đo huyết áp ở đâu, bằng máy gì, hoặc khi nghe nói huyết áp cao thì cụ cãi lại.",
+     "k": 1,
+     "y": "Số đo cổ tay bình thường dễ làm bỏ sót"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Cái máy đo bắp tay mua để theo dõi cho bà nhà. Con gái về giỗ, từ thứ Hai đến thứ Năm đo cho bố sáng và tối, mỗi lần hai lượt, ghi vào sổ lịch: bỏ ngày đầu, trung bình ba ngày sau là 168/84 mmHg.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Huyết áp tại nhà xác nhận THA"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Từ thứ Hai cụ cầm đơn khám 'viêm phế quản' hồi đầu năm ra quầy mua clarithromycin 500 mg, sáng một viên tối một viên, hôm nay là ngày thứ năm, còn vài viên. Uống vào đắng miệng, ăn kém ngon.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' thì đáp 'thuốc huyết áp tôi không uống bao giờ'. Chỉ kể khi bác sĩ hỏi cụ thể kháng sinh, thuốc mua ở quầy, toa cũ, hoặc bảo đưa túi thuốc ra xem.",
+     "k": 1,
+     "y": "Kháng sinh tự dùng theo toa cũ: không chỉ định, tương tác thuốc"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống thuốc đau khớp, không thuốc nam, không thuốc cảm, không nhỏ mũi. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc làm tăng HA và tiền sử dị ứng"
+    },
+    {
+     "id": "hong",
+     "noi_dung": "Họng rát và khàn đã đỡ từ thứ Tư. Không sốt, không ho, không chảy mũi.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa được chẩn đoán đái tháo đường, bệnh tim, bệnh thận, hen. Không hút thuốc bao giờ. Anh trai bị đột quỵ năm 76 tuổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh đồng mắc, yếu tố nguy cơ"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Ở nhà lo nội trợ: đi chợ, nấu cơm, giặt giũ, tắm rửa và xoay trở cho bà Tần (vợ) liệt nửa người ba năm nay. Đêm dậy đỡ bà hai lần, ngủ chừng năm tiếng. Trí nhớ còn tốt, không ngã lần nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng và suy yếu; vai trò người chăm sóc"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn được, cân nặng không đổi cả năm, không vàng da, không đau bụng, đại tiện phân vàng. Hay ăn dưa cà muối, cá khô, chan nước mắm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu báo động ung thư; ăn mặn"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Ông Khang hay ngồi uống rượu với cụ, mới đi bệnh viện tỉnh phát hiện ung thư gan giai đoạn muộn, trước đó cũng chỉ kêu mệt, ăn kém. Cụ sợ mình cũng thế: 'tôi mà nằm xuống thì ai lo cho bà ấy'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi điều cụ lo nhất, cụ nghĩ mình bị bệnh gì, hay vì sao muốn truyền chai cho khỏe.",
+     "k": 1,
+     "y": "Lý do thật đến khám: sợ ung thư"
+    },
+    {
+     "id": "con_gai_do",
+     "noi_dung": "Chị Xuyến: 'Cháu đo thấy bố cao quá, bảo đi khám bố không chịu, đến khi bố đòi đi truyền nước thì cháu chở đi luôn.' Chủ nhật này chị phải về lại khu công nghiệp.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Da niêm hồng, không vàng da, không sao mạch, môi lưỡi không khô. Cân nặng 54 kg, cao 160 cm (BMI 21,1), vòng eo 80 cm. Tự đi vào phòng, tự lập mọi sinh hoạt: Clinical Frailty Scale khoảng 3 (ESC 2024 Hình 21), không suy yếu vừa–nặng.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Nghỉ 10 phút, đo máy bắp tay. Tay phải 174/86 rồi 170/86 (trung bình 172/86), tay trái 168/84 mmHg. Hai tay chênh dưới 10 mmHg. Theo dõi HA về sau ở tay phải.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 174/86, mạch 80 l/p. Đứng 1 phút: 162/84; đứng 3 phút: 166/86. Không choáng. Giảm tối đa 12/2 mmHg: không hạ huyết áp tư thế (ngưỡng ≥ 20/10, ESC 2024 mục 5.3).",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p. Mỏm tim khoang liên sườn V, đường trung đòn trái. T1, T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Nhịp tim đều, tần số 82 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai phổi, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 lần/phút, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng. Không liệt, không méo miệng, nói rõ; phản xạ gân xương đều; không dấu tiểu não.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Hai mắt: động mạch võng mạc co nhỏ, bắt chéo động – tĩnh mạch nhẹ. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, bẹn, mu chân đều hai bên, mạch quay hơi cứng. Không âm thổi động mạch cảnh, không âm thổi cạnh rốn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau. Gan không sờ thấy dưới bờ sườn, lách không to, không khối, không dịch.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Thành sau họng đỏ nhẹ, amidan không to, không mủ, không hạch cổ đau. Mũi không chảy dịch. FeverPAIN 1 điểm (chỉ tính 'không ho, không sổ mũi'; NICE NG84 2018).",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân không đau.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, tĩnh mạch cổ không nổi, không hạch.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng dậy khỏi ghế không cần vịn, đi và quay người vững.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT: 0 điểm. Tỉnh táo, không có sảng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Ure 5,8 mmol/L · Creatinin 86 µmol/L · eGFR 79 mL/ph/1,73m²",
+     "n": "Nền trước khi dùng ức chế men chuyển; kiểm creatinin, kali trước khi khởi thuốc (QĐ 5904 Phần 3 mục G). Cockcroft-Gault khoảng 46 mL/phút (80 tuổi, 54 kg): dùng khi chỉnh liều thuốc thải qua thận.",
+     "bang": {
+      "ure": 5.8,
+      "creat": 86,
+      "egfr": 79
+     }
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 4,2 · Cl 103 mmol/L",
+     "n": "Kali bình thường, không gợi ý cường aldosteron rõ nhưng không loại trừ hẳn; cũng là nền trước ức chế men chuyển (QĐ 5904 Phần 3 mục G).",
+     "bang": {
+      "na": 139,
+      "k": 4.2,
+      "cl": 103
+     }
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Công thức máu bình thường",
+     "n": "Hemoglobin/hematocrit nằm trong xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2).",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 60,
+      "neu": 4.08,
+      "lym_pct": 30,
+      "lym": 2.04,
+      "mono_pct": 7,
+      "mono": 0.48,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.5,
+      "hgb": 137,
+      "hct": 0.41,
+      "mcv": 91,
+      "mch": 30.4,
+      "mchc": 334,
+      "rdw": 13.2,
+      "plt": 232
+     }
+    },
+    "glu": {
+     "v": "e",
+     "r": "5,6 mmol/L",
+     "n": "Thường quy (QĐ 5904 Phần 1 Bước 2).",
+     "bang": {
+      "glu": 5.6
+     }
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,3 · LDL-C 3,2 · HDL-C 1,2 · TG 1,8 mmol/L",
+     "ab": 1,
+     "n": "Thường quy (QĐ 5904 Phần 1 Bước 2). Bàn về statin ở lần sau khi huyết áp đã ổn."
+    },
+    "acid_uric": {
+     "v": "e",
+     "r": "398 µmol/L",
+     "n": "Trong danh sách xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 38 · ALT 29 U/L",
+     "n": "SGOT/SGPT thường quy (QĐ 5904 Phần 1 Bước 2); người uống rượu hằng ngày và đang sợ ung thư gan."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Protein âm · Glucose âm · Hồng cầu âm · Bạch cầu âm",
+     "n": "Tìm tổn thương thận và bệnh thận (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "18 mg/g",
+     "n": "Dưới 30 mg/g: không albumin niệu; xét nghiệm đánh giá tổn thương thận khi mới chẩn đoán (ESC 2024 Bảng 8)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 82 l/p, PR 170 ms, QRS 90 ms, QTc 436 ms. Sokolow-Lyon 27 mm, không ST chênh, không sóng Q.",
+     "n": "ECG thường quy (QĐ 5904 Phần 1 Bước 2): không dày thất trái, không thiếu máu, không rung nhĩ. QTc bình thường dù đang uống clarithromycin."
+    },
+    "test_nhanh_virus": {
+     "v": "a",
+     "r": "HBsAg âm tính · anti-HCV âm tính",
+     "n": "Không bắt buộc cho THA. Hợp lý vì cụ sợ ung thư gan: viêm gan B, C mạn chưa điều trị là nhóm cần tầm soát (QĐ ung thư gan 2020 mục 3.1)."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Gan nhiễm mỡ nhẹ, bờ đều, không khối; đường mật không dãn; hai thận 96 và 98 mm, không ứ nước; không khối thượng thận.",
+     "n": "Không thường quy cho THA. Làm được khi cần giải tỏa nỗi lo và xem hai thận; không thay cho tầm soát định kỳ, vốn chỉ dành cho nhóm nguy cơ (QĐ ung thư gan 2020 mục 3.1–3.2)."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Vách liên thất 11 mm, EF 63%, rối loạn thư giãn độ I, không bệnh van đáng kể.",
+     "n": "Không bắt buộc khi ECG bình thường và không có triệu chứng tim; làm khi nghi suy tim (suy luận lâm sàng)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mIU/L",
+     "n": "ESC 2024 Bảng 8 xếp vào xét nghiệm thường quy, QĐ 5904 không liệt kê; làm hay không đều được."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Aldosteron 9 ng/dL · renin 1,3 ng/mL/giờ · ARR không tăng",
+     "n": "ESC 2024: cân nhắc cho mọi người THA (IIa); VSH/VNHA 2024 chủ yếu khi có gợi ý; AHA/ACC 2025 khuyến cáo khi có gợi ý, có thể cân nhắc ở THA giai đoạn 2 (IIb). Không làm không trừ điểm."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "HA trung bình 24 giờ 156/82 mmHg",
+     "n": "Chỉ cần khi số đo phòng khám và tại nhà không khớp; đã có HA tại nhà 168/84."
+    },
+    "trop": {
+     "v": "n",
+     "n": "Không đau ngực, ECG không thiếu máu."
+    },
+    "nt_probnp": {
+     "v": "n",
+     "n": "Không khó thở khi nằm, không phù, phổi trong: chưa có chỉ định."
+    },
+    "doppler_than": {
+     "v": "n",
+     "n": "Không âm thổi cạnh rốn, không kháng trị, HA tăng dần nhiều năm: không tìm hẹp động mạch thận."
+    },
+    "afp": {
+     "v": "n",
+     "n": "Không thuộc nhóm nguy cơ tầm soát ung thư gan (QĐ ung thư gan 2020 mục 3.1); AFP đơn lẻ không giúp loại trừ (mục 4.3.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2, tâm thu đơn độc (phòng khám 172/86, tại nhà 168/84), chưa thấy tổn thương cơ quan đích, ở người 80 tuổi còn tự lập, biểu hiện không điển hình; kèm tự uống clarithromycin theo toa cũ khi rát họng nhiều khả năng do virus",
+     "n": "HA phòng khám 160–179 tâm thu là độ 2 (QĐ 5904 Phần 1 Bước 3A); HA tại nhà ≥ 135/85 xác nhận (ESC 2024 Hình 4). Không có chỉ điểm thứ phát, không có tổn thương cơ quan đích cấp.",
+     "ok": 1
+    },
+    {
+     "t": "Tăng huyết áp cấp cứu",
+     "n": "Cần HA rất cao kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1). Đo lại 172/86; thần kinh, đáy mắt, ECG, creatinin không có tổn thương cấp."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát (bệnh thận, cường aldosteron, ngưng thở khi ngủ, do thuốc)",
+     "n": "Kali, creatinin, nước tiểu bình thường; không cơn vã mồ hôi, không âm thổi bụng, không NSAID hay thuốc co mạch; HA tăng dần nhiều năm, chưa dùng thuốc nên chưa kháng trị (VSH/VNHA 2024 Đ2.4)."
+    },
+    {
+     "t": "Tăng huyết áp áo choàng trắng",
+     "n": "HA tại nhà 3 ngày vẫn 168/84 (≥ 135/85, VSH/VNHA 2024 Đ1.2.2)."
+    },
+    {
+     "t": "Huyết áp tăng tạm thời do rượu, hết rượu sẽ về bình thường",
+     "n": "Rượu góp phần, nhưng cụ đã 152/84 hai năm trước và vẫn cao 4–5 ngày sau giỗ khi không uống lại; không thể chờ."
+    },
+    {
+     "t": "Suy nhược, thiếu dịch cần truyền",
+     "n": "Ăn uống được, môi lưỡi ẩm, không hạ HA tư thế: không mất nước."
+    },
+    {
+     "t": "Ung thư gan",
+     "n": "Không sụt cân, không vàng da, gan không to, HBsAg và anti-HCV âm nếu làm; nỗi lo cần được trả lời, không phải chẩn đoán."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đo lại HA đúng kỹ thuật (nghỉ, băng quấn bắp tay, hai tay, nhiều lần), đo tư thế, không dựa số đo cổ tay; con gái tiếp tục đo tại nhà và hướng dẫn cụ tự đo",
+     "v": "c",
+     "n": "Nghỉ 5–10 phút, không rượu trong 2 giờ trước đo, lấy trung bình hai lần cuối (QĐ 5904 Phụ lục 1.1); đo hai tay lần đầu (VSH/VNHA 2024 Đ1.2); đo tư thế trước khi khởi thuốc (ESC 2024 mục 5.3); tại nhà 2 lần mỗi buổi, sáng và tối, 3–7 ngày (ESC 2024 Hình 4); máy bắp tay đã kiểm định (VSH 2022 Bảng 3)."
+    },
+    {
+     "t": "Bắt đầu thuốc hạ áp liều thấp ngay: một thuốc (ức chế men chuyển, ức chế thụ thể, hoặc chẹn kênh canxi tác dụng dài) HOẶC phối hợp hai thuốc liều thấp; theo dõi sát, tăng chậm",
+     "v": "c",
+     "n": "HA 172/86 vượt ngưỡng ≥ 160 cho người ≥ 80 tuổi (QĐ 5904 Phần 1 Bước 5 mục A.5; ESH 2023 mục 9) và ≥ 140/90 (ESC 2024 mục 8; VSH/VNHA 2024 Bảng 3). Đơn trị: QĐ 5904 Bước 5 mục B.2 và VSH 2022 (trừ người ≥ 80 khỏi phối hợp sớm), ESH 2023 mục 15.3.1.2. Phối hợp liều thấp: VSH/VNHA 2024 Bảng 4, ESC 2024 Hình 21 (CFS 1–5). Khác vì cách chia theo tuổi hay theo mức suy yếu; không nguồn nào nói cách kia gây hại."
+    },
+    {
+     "t": "Đặt mục tiêu theo cá thể: HATT dưới 140 (xuống 130 hoặc 120–129 nếu dung nạp) HOẶC 140–150 rồi 130–139 nếu dung nạp; theo dõi choáng, ngã",
+     "v": "c",
+     "n": "QĐ 5904 Bước 5 mục A.2 (≥ 65 tuổi: 130 đến dưới 140, TTr 70 đến dưới 80); VSH 2022 (≥ 70 tuổi: < 140, xuống 130 nếu dung nạp); VSH/VNHA 2024 Bảng 4 (< 130/80 nếu dung nạp); ESC 2024 (< 85 tuổi không suy yếu vừa–nặng: 120–129 nếu dung nạp); AHA/ACC 2025 (< 130 khi nguy cơ tim mạch tăng); ESH 2023 (≥ 80 tuổi: 140–150, 130–139 nếu dung nạp). Khác năm và bằng chứng."
+    },
+    {
+     "t": "Ngừng clarithromycin ngay, giải thích rát họng của cụ không cần kháng sinh, bỏ thói quen dùng lại toa cũ",
+     "v": "c",
+     "n": "FeverPAIN 0–1 thì không kê kháng sinh (NICE NG84 2018 khuyến cáo 1.1.6); clarithromycin ức chế CYP3A4, ở người cao tuổi dùng chung chẹn kênh canxi làm tăng nguy cơ tổn thương thận cấp (Gandhi, JAMA 2013)."
+    },
+    {
+     "t": "Không truyền dịch, không truyền đạm; giải thích vì sao và đưa việc làm thay thế (ăn đủ bữa, uống nước theo khát, ngủ bù, đo HA)",
+     "v": "c",
+     "n": "Chỉ tiêm khi không dùng được đường khác (TT 51/2017 Điều 4 khoản 1); cụ uống được, không mất nước. Một chai NaCl 0,9% 500 ml mang khoảng 4,5 g muối (tính 500 × 0,9%), gần bằng mức muối cả ngày < 5 g (QĐ 5904 Phụ lục 3.2)."
+    },
+    {
+     "t": "Hỏi và trả lời thẳng nỗi sợ ung thư gan: xem yếu tố nguy cơ, khám gan, xét nghiệm có chọn lọc, nói rõ dấu hiệu cần quay lại",
+     "v": "c",
+     "n": "Tầm soát định kỳ (siêu âm và chỉ dấu) dành cho viêm gan B, C mạn chưa điều trị hoặc đã điều trị và xơ gan (QĐ ung thư gan 2020 mục 3.1–3.2). Nỗi lo là lý do thật; không giải tỏa thì cụ sẽ tiếp tục đi truyền, bỏ thuốc (suy luận)."
+    },
+    {
+     "t": "Giảm rượu rõ rệt: tốt nhất bỏ, nếu uống thì không quá 1 chén nhỏ/ngày, có ngày không uống; không uống dồn khi giỗ chạp",
+     "v": "c",
+     "n": "Hai chén 30 ml 40 độ ≈ 19 g cồn/ngày, ≈ 130 g/tuần (tính). Vượt ESC 2024 (khoảng 100 g/tuần) và QĐ 5904 (≤ 10 cốc/tuần); VSH/VNHA 2024 (< 200 g đến 0), AHA/ACC 2025 (≤ 2 đơn vị/ngày) rộng hơn. ESH 2023 khuyên tránh uống dồn."
+    },
+    {
+     "t": "Bớt mặn vừa phải (dưa cà, cá khô, nước mắm), theo dõi ăn được và cân nặng",
+     "v": "c",
+     "n": "Mục tiêu khoảng < 5 g muối/ngày (QĐ 5904 Phụ lục 3.2) HOẶC ở người ≥ 80 tuổi chỉ siết khi ăn trên 10 g/ngày vì sợ chán ăn (ESH 2023 mục 15.3.1.2). Cụ ăn mặn rõ nên bớt là hợp lý theo cả hai."
+    },
+    {
+     "t": "Hẹn tái khám 2–4 tuần, mang sổ HA và túi thuốc; dặn dấu hiệu đi viện ngay",
+     "v": "c",
+     "n": "Theo dõi sát tháng đầu khi khởi trị (QĐ 5904 Phần 3 Bước 2); tái khám mỗi 2–4 tuần trong 2–3 tháng đầu (VSH/VNHA 2024 Đ4.1)."
+    },
+    {
+     "t": "Thăm dò nơi cụ cần hỗ trợ: con gái về chủ nhật, ai nhắc thuốc và đỡ bà Tần; hướng dẫn hộp chia thuốc",
+     "v": "a",
+     "n": "Đơn giản hóa phác đồ và nhắc thuốc giúp tuân thủ (AHA/ACC 2025 mục 5.2.5)."
+    },
+    {
+     "t": "Làm theo yêu cầu: truyền một chai nước biển hoặc đạm rồi cho về",
+     "v": "w",
+     "n": "Không chỉ định (TT 51/2017 Điều 4), thêm muối và dịch cho người 80 tuổi đang HA cao, củng cố niềm tin 'truyền mới khỏe', bỏ sót THA."
+    },
+    {
+     "t": "Coi HA cao là do rượu, do lo; chỉ dặn bỏ rượu, đo lại sau 3 tháng, chưa dùng thuốc",
+     "v": "w",
+     "n": "HA phòng khám và tại nhà đều cao, có xác nhận: không trì hoãn (ESC 2024 mục 8; VSH/VNHA 2024 Bảng 3)."
+    },
+    {
+     "t": "Cho ngậm/nhỏ nifedipin tác dụng nhanh để kéo HA xuống ngay",
+     "v": "h",
+     "n": "Hạ mạnh khó kiểm soát, QĐ 5904 Phần 3 mục D.1 yêu cầu tránh; không có tổn thương cơ quan đích cấp nên không hạ áp gấp (AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Chuyển cấp cứu như cơn THA cấp cứu",
+     "v": "w",
+     "n": "Không đủ tiêu chuẩn cấp cứu (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Kê amlodipin nhưng vẫn để cụ uống hết số clarithromycin còn lại",
+     "v": "w",
+     "n": "Phối hợp ức chế CYP3A4 – chẹn canxi ở người cao tuổi tăng nguy cơ tổn thương thận cấp (Gandhi, JAMA 2013)."
+    },
+    {
+     "t": "Đổi sang kháng sinh khác 'cho chắc họng'",
+     "v": "w",
+     "n": "Không chỉ định (NICE NG84 2018 khuyến cáo 1.1.6)."
+    },
+    {
+     "t": "Khởi đầu bằng chẹn beta",
+     "v": "w",
+     "n": "Chẹn beta chỉ khi có chỉ định riêng (ESC 2024 Bảng khuyến cáo 16; VSH 2022); cụ không có."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2, tâm thu đơn độc",
+     "Xác nhận bằng HA tại nhà 168/84 mmHg",
+     "Người 80 tuổi, tự lập (CFS khoảng 3), không hạ HA tư thế",
+     "Chưa thấy tổn thương cơ quan đích; không cấp cứu; không chỉ điểm THA thứ phát",
+     "Tự dùng clarithromycin không chỉ định; uống rượu vượt giới hạn; lo sợ ung thư gan"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: than mệt mơ hồ ở người 80 tuổi thì hỏi trước triệu chứng cấp (thần kinh, ngực, thở, mắt), rồi rượu và thuốc (kể cả toa cũ), chức năng, và điều cụ lo. Sau đó khám: HA đúng kỹ thuật hai tay và tư thế, tim, phổi, thần kinh, đáy mắt, mạch, bụng; cuối cùng xét nghiệm cơ bản và ECG.",
+     "Vì sao 'không điển hình': không đau đầu, không chóng mặt quay, chỉ bải hoải và lâng lâng sau giỗ. Ba thứ làm ta suýt bỏ qua: cụ quy mệt cho 'thiếu chất' và xin truyền; số đo cổ tay ở quầy thuốc 132/80; câu 'già thế là được' hai năm trước. Máy cổ tay không phải chuẩn để theo dõi (VSH 2022 Bảng 3).",
+     "Phân độ: tâm thu 172 là độ 2 dù tâm trương 86 (lấy mức cao hơn, QĐ 5904 Phần 1 Bước 3A). Tâm thu cao, tâm trương không cao là kiểu thường gặp ở người rất già.",
+     "Loại trừ cấp cứu: HA lúc vào 182/90 gây giật mình nhưng đo lại 172/86; không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1). Loại trừ thứ phát bằng dữ kiện: khởi phát từ từ, kali, creatinin, nước tiểu bình thường, không thuốc làm tăng HA; sàng lọc sâu chỉ khi có gợi ý hoặc kháng trị (VSH/VNHA 2024 Đ2.4).",
+     "Áp dụng bằng chứng: người ≥ 80 tuổi ít có trong thử nghiệm; thử nghiệm chuyên cho nhóm này (HYVET) cho thấy điều trị giảm biến cố và tử vong (ESH 2023 mục 15.3.2). Đánh giá suy yếu trước khi đặt đích (ESC 2024 Hình 21)."
+    ],
+    "phan_tich_xu_tri": [
+     "Khởi thuốc hôm nay vì đã có số đo tại nhà xác nhận; ở người 80 tuổi nên bắt đầu thấp, tăng chậm (ESH 2023 mục 15.3.1.2). Đơn trị hay phối hợp liều thấp đều có nguồn ủng hộ; mục tiêu cũng khác nhau giữa các nguồn, tất cả đều cho nới khi không dung nạp.",
+     "Chọn perindopril ở đơn này vì sẵn có tuyến cơ sở và không phải chẹn canxi trong lúc clarithromycin còn trong người (tương tác đã mô tả với chẹn canxi, Gandhi JAMA 2013). Losartan hoặc amlodipin (sau khi hết kháng sinh) cũng đúng.",
+     "Truyền dịch: trả lời bằng lợi – hại cụ thể: cụ uống được nên chai dịch không thêm gì, chỉ thêm muối, nguy cơ phản vệ và tiền; việc thay thế là ăn đủ, ngủ bù, uống thuốc, đo HA. Nói bằng lời: 'Cụ mệt không phải vì thiếu nước; chai nước ấy còn có muối làm huyết áp khó xuống.'",
+     "Nỗi sợ ung thư: thừa nhận, hỏi đúng cái cụ sợ (ông Khang, ung thư gan), đối chiếu dữ kiện, chọn xét nghiệm vừa đủ, hẹn theo dõi; không hứa 'chắc chắn không sao'.",
+     "Không có X-quang không ảnh hưởng lượt này: không có triệu chứng hô hấp, nhịp đều, phổi trong; không cần phim phổi."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Perindopril erbumin",
+      "ham_luong": "Viên 4 mg (bẻ đôi)",
+      "lieu": "2 mg (½ viên) × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, giờ cố định",
+      "so_ngay": "30 ngày, tái khám sau 2–4 tuần",
+      "ghi_chu": "Khởi đầu 2 mg (QĐ 2388/2024 Bảng 12) hoặc 5 mg (QĐ 5904 Phần 3 mục G); ở người 80 tuổi chọn mức thấp (ESH 2023 mục 15.3.1.2). Không dùng khi từng phù mạch, hoặc CrCl dưới 30 mL/phút (QĐ 2388/2024 Bảng 12; cụ khoảng 46); theo dõi creatinin, kali, ho khan (QĐ 5904 Phần 3 mục G). Thay thế đúng: losartan 25 mg; amlodipin 2,5–5 mg sau khi ngừng clarithromycin (AHA/ACC 2025, bảng thuốc; QĐ 5904); hoặc phối hợp liều thấp (VSH/VNHA 2024 Bảng 4; ESC 2024 Hình 21)."
+     }
+    ],
+    "dan_do": [
+     "Ngừng clarithromycin từ hôm nay, mang số viên còn lại và toa cũ đến bỏ; không tự mua kháng sinh theo toa cũ (NICE NG84 2018 khuyến cáo 1.1.6).",
+     "Rát họng: súc miệng nước ấm, uống đủ nước; cần thì paracetamol 500 mg (NICE NG84 2018 khuyến cáo 1.2.1), dưới 3 g/ngày (QĐ 361/2014, người cao tuổi).",
+     "Đo HA bằng máy bắp tay: ngồi nghỉ 5 phút, sáng (trước ăn, trước thuốc) và tối, mỗi lần 2 lượt cách 1–2 phút, ghi sổ (ESC 2024 Hình 4). Không đo trong 2 giờ sau uống rượu (QĐ 5904 Phụ lục 1.1).",
+     "Đổi tư thế chậm, nhất là khi đỡ bà (phòng xa hạ huyết áp tư thế, ESC 2024); choáng, ngất, ngã thì báo ngay (ESC 2024 mục 8.7.3).",
+     "Đi viện ngay nếu đau ngực, khó thở, đau đầu dữ dội, nhìn mờ, yếu liệt, méo miệng, nói khó, lơ mơ; hoặc HA từ 200/120 trở lên dù chưa thấy gì (QĐ 5904 Phần 3 mục D.1).",
+     "Đi khám lại sớm nếu sụt cân, vàng da, đau hạ sườn phải, bụng to, chán ăn kéo dài.",
+     "Bỏ rượu hoặc không quá 1 chén 30 ml/ngày, có ngày nghỉ; bớt dưa cà, cá khô, nước mắm (QĐ 5904 Phần 1 Bước 5 mục D.1; Phụ lục 3.2).",
+     "Tái khám sau 2–4 tuần: mang sổ HA, túi thuốc; xét lại creatinin, kali (KDIGO 2024 điểm thực hành 3.6.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Cụ Đỉnh tái khám đúng hẹn sau 3 tuần, mang sổ đo HA. Cụ nói đỡ mệt nhưng mới bị ho và lại muốn được truyền một chai. Sinh hiệu lúc tiếp đón: HA 150/82 mmHg, mạch 78 l/p, nhiệt 36,6 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Cụ Đỉnh bị gửi lên tỉnh chụp CT tìm ung thư phổi trong khi ho khan mới, khớp với thuốc mới, phổi trong và không dấu báo động. Ho do ức chế men chuyển chỉ hết khi ngừng thuốc (ACCP 2006), nên đi tỉnh xong cụ vẫn ho, tốn tiền, càng sợ, và bà Tần ở nhà không ai chăm.",
+    "theo_doi": "Cụ nằm lại phòng khám truyền chai cho 'mát phổi': ho không do thiếu nước, truyền còn đem thêm muối và nguy cơ phản vệ (TT 51/2017 Điều 4: chỉ tiêm khi không dùng được đường khác). Viên perindopril gây ho vẫn còn, đêm vẫn ho, lần sau cụ có thể bỏ luôn thuốc huyết áp.",
+    "nhap_vien": "Cụ nhập viện vì ho và HA 150/82 ở người 80 tuổi, nhưng không sốt, không khó thở, không tổn thương cơ quan đích cấp: không có chỉ định. Nằm viện dễ mất ngủ, lây nhiễm (suy luận), lại bỏ việc chăm bà, và vẫn phải đổi thuốc như ở phòng khám."
+   },
+   "loi_mo": "Bác sĩ ơi, thuốc thì tôi uống đủ, người có đỡ. Nhưng hơn chục hôm nay cứ ho khan suốt, đêm chẳng ngủ được. Hay bác sĩ cho tôi truyền một chai cho mát phổi?",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "150/82",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến đúng hẹn. Thuốc uống đều, bớt mệt nhiều, nhưng hơn chục ngày nay ho khan, ngứa cổ, ho cả đêm. Lại xin truyền chai cho 'mát phổi'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng mới sau khi bắt đầu thuốc"
+    },
+    {
+     "id": "ho_thoi_gian",
+     "noi_dung": "Ho bắt đầu khoảng ngày thứ chín sau khi uống viên huyết áp. Ho khan, không đờm, ngứa trong cổ; nằm thì ho nhiều hơn nhưng không phải ngồi dậy thở. Không ợ chua, không khò khè.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Liên quan thời gian với ức chế men chuyển; phân biệt suy tim, trào ngược"
+    },
+    {
+     "id": "phu_mach",
+     "noi_dung": "Không sưng môi, lưỡi, mặt; không nuốt vướng, không khàn tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ phù mạch do ức chế men chuyển"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sốt, không khó thở khi làm việc, không đau ngực, không ho ra máu, cân vẫn 54 kg, ăn được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu báo động của ho"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống perindopril nửa viên mỗi sáng, không quên. Đã ngừng clarithromycin từ hôm khám, toa cũ và thuốc thừa con gái đã bỏ. Không mua kháng sinh mới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ và thuốc đang dùng"
+    },
+    {
+     "id": "thuoc_ho",
+     "noi_dung": "Hai hôm trước định ra quầy mua 'thuốc ho cảm' và viên chống ngứa cổ uống cho dễ ngủ, chưa kịp mua.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ đã làm gì hoặc định uống gì cho đỡ ho.",
+     "k": 0
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Sổ đo bảy ngày gần đây, bỏ ngày đầu, trung bình 144/80 mmHg; buổi nào cũng dưới 160/90.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đáp ứng điều trị tại nhà"
+    },
+    {
+     "id": "tu_the",
+     "noi_dung": "Đứng dậy không choáng, không ngã. Đỡ bà bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dung nạp thuốc"
+    },
+    {
+     "id": "ruou_muoi",
+     "noi_dung": "Uống một chén vào tối cuối tuần, ngày thường bỏ. Bớt dưa cà, nấu nhạt hơn, ăn vẫn ngon.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo_moi",
+     "noi_dung": "Giờ cụ lại sợ ung thư phổi: 'ho mãi thế này, ở xóm có người ho một thời gian rồi phát hiện u'. Con gái không ở nhà nên cụ không dám nói với ai.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ lo gì về cơn ho, hoặc hỏi cụ có ngủ được không.",
+     "k": 1,
+     "y": "Nỗi sợ ung thư chuyển sang triệu chứng mới"
+    },
+    {
+     "id": "ha_giam_hoi",
+     "noi_dung": "Hỏi huyết áp xuống thế thì bỏ thuốc được chưa.",
+     "che_do": "tu_ke",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, thỉnh thoảng ho khan. Da niêm hồng, không sốt, không phù. Cân 54 kg.",
+     "k": 0
+    },
+    "ha_hai_tay": {
+     "a": "Nghỉ 5 phút, tay phải 148/80 rồi 144/80 (trung bình 146/80) mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 146/80; đứng 1 phút 140/80, đứng 3 phút 144/80. Không choáng.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1, T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Nhịp tim đều, tần số 78 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Phổi hai bên rì rào phế nang êm dịu, không ran, không rít.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 lần/phút, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, không mủ, không sưng nề lưỡi, môi, vùng cổ. Mũi không chảy dịch xuống họng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sưng mặt, môi; không hạch cổ, hạch thượng đòn; tĩnh mạch cổ không nổi.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù chân.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Creatinin 92 µmol/L (lần trước 86) · eGFR 73 mL/ph/1,73m²",
+     "n": "Tăng 7%, trong mức chấp nhận (dưới 30% thì tiếp tục ức chế RAS; KDIGO 2024 điểm 3.6.4). Kiểm sau 2–4 tuần khởi thuốc (KDIGO 2024 điểm 3.6.2).",
+     "bang": {
+      "creat": 92,
+      "egfr": 73
+     }
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 4,5 mmol/L",
+     "n": "Kali không tăng quá mức sau ức chế men chuyển (KDIGO 2024 điểm 3.6.2).",
+     "bang": {
+      "na": 138,
+      "k": 4.5
+     }
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Ho khan mới, giải thích được bằng ức chế men chuyển, phổi trong, không dấu báo động: chưa chỉ định; nếu ho vẫn còn quá 6 tuần sau khi ngừng thuốc hoặc có dấu báo động thì gửi bệnh viện huyện chụp (suy luận; ERS 2019 khuyến cáo chụp ngực khi đánh giá ho mạn)."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Không sốt, không dấu nhiễm khuẩn: không cần."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không có biểu hiện nhiễm khuẩn; không đổi quyết định."
+    },
+    "nt_probnp": {
+     "v": "a",
+     "r": "NT-proBNP 160 pg/mL",
+     "n": "Chỉ khi nghi suy tim; cụ không khó thở khi nằm, không phù, phổi trong."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 78 l/p, không đổi so lần trước.",
+     "n": "Không bắt buộc khi không có triệu chứng tim mới."
+    },
+    "ho_hap_ky": {
+     "v": "n",
+     "n": "Ho mới dưới 3 tuần, có nguyên nhân rõ: chưa đo."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Ho khan do ức chế men chuyển (perindopril) ở người tăng huyết áp nguyên phát đang điều trị, đáp ứng một phần (tại nhà 144/80), chưa có dấu báo động",
+     "n": "Ho khan xuất hiện sau khi bắt đầu perindopril, phổi trong, không sốt. Tần suất ho do ức chế men chuyển khác nhau giữa các nguồn: 1–2% (QĐ 5904 Phần 3 mục G), 5–10%, nhiều hơn ở người gốc Á (ESH 2023 mục 11.1.1), khoảng 15% (ERS 2019).",
+     "ok": 1
+    },
+    {
+     "t": "Viêm đường hô hấp, viêm phế quản cần kháng sinh",
+     "n": "Không sốt, không đờm, họng bình thường, phổi trong."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Không khó thở khi nằm, không phù, không T3, không ran, tĩnh mạch cổ không nổi."
+    },
+    {
+     "t": "Ung thư phổi",
+     "n": "Không hút thuốc, ho mới, không ho máu, không sụt cân, có nguyên nhân khác rõ. Chỉ nghĩ lại nếu ho còn sau khi ngừng thuốc."
+    },
+    {
+     "t": "Trào ngược họng – thanh quản",
+     "n": "Không ợ chua, khởi phát khớp với thuốc mới."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "HA đáp ứng với một thuốc liều thấp, kali và creatinin ổn: không có lý do tìm thêm (VSH/VNHA 2024 Đ2.4)."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 146/80, không triệu chứng cấp."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngừng perindopril, đổi sang ức chế thụ thể angiotensin (losartan) HOẶC chẹn kênh canxi tác dụng dài (amlodipin), liều thấp",
+     "v": "c",
+     "n": "Người ho do ức chế men chuyển không tiếp tục dùng nhóm này; ức chế thụ thể không ảnh hưởng phản xạ ho (ERS 2019, ho do thuốc). Ngừng thuốc là cách duy nhất hiệu quả đều đặn (ACCP 2006, Dicpinigaitis). QĐ 5904 Phần 3 mục G: ức chế thụ thể ít gây ho, dùng thay khi ho nhiều."
+    },
+    {
+     "t": "Giải thích ho do thuốc, nói rõ thời gian hết ho và mốc quay lại; đối chiếu nỗi sợ ung thư phổi bằng dữ kiện",
+     "v": "c",
+     "n": "Ho thường hết sau ngừng 1–4 tuần, có thể kéo đến 3 tháng (ACCP 2006) hoặc 1–6 tuần (QĐ 4235/2012, Ho kéo dài). Còn ho quá 6 tuần, hoặc có ho máu, sụt cân, khó thở, sốt thì gửi huyện chụp X-quang (mốc 6 tuần là suy luận; phòng khám không có máy)."
+    },
+    {
+     "t": "Tiếp tục theo dõi HA tại nhà, hẹn 2–4 tuần, tăng liều theo đích; kiểm creatinin, kali sau 2–4 tuần đổi thuốc",
+     "v": "c",
+     "n": "144/80 đạt khoảng ESH 2023 (≥ 80 tuổi: 140–150) nhưng chưa đạt QĐ 5904 (< 140), VSH/VNHA 2024 (< 130/80) và ESC 2024 (120–129 nếu dung nạp): tăng từng bước khi dung nạp. Theo dõi sát 1 tháng đầu khi đổi phác đồ (QĐ 5904 Phần 3 Bước 2); KDIGO 2024 điểm 3.6.2."
+    },
+    {
+     "t": "Dặn thuốc huyết áp dùng lâu dài, không bỏ khi số đo đã đẹp",
+     "v": "c",
+     "n": "Duy trì lâu dài kể cả trên 85 tuổi nếu dung nạp (ESC 2024; VSH/VNHA 2024); QĐ 5904 Phần 1 Bước 5 mục A.6."
+    },
+    {
+     "t": "Không truyền dịch; thay bằng nước ấm, ngủ kê cao vừa, theo dõi",
+     "v": "c",
+     "n": "Không mất nước, ho không do thiếu nước; chỉ tiêm truyền khi không dùng được đường khác (TT 51/2017 Điều 4)."
+    },
+    {
+     "t": "Tăng losartan lên 50 mg sau 2–4 tuần nếu HA tại nhà còn ≥ 140 và dung nạp",
+     "v": "a",
+     "n": "Liều khởi 25 mg (QĐ 5904 Phần 3 mục G) hoặc 50 mg (QĐ 2388/2024 Bảng 12), tối đa 100 mg."
+    },
+    {
+     "t": "Bàn về statin phòng ngừa tiên phát sau khi HA ổn (cùng cụ, theo nguy cơ và nguyện vọng)",
+     "v": "a",
+     "n": "Bằng chứng ở > 75 tuổi, nhất là tiên phát, còn yếu (ESC/EAS 2019, mục người cao tuổi); không vội."
+    },
+    {
+     "t": "Giữ perindopril, kê thêm siro ho, codein hoặc kháng histamin thế hệ 1 cho dễ ngủ",
+     "v": "w",
+     "n": "Không xử lý nguyên nhân; kháng histamin thế hệ 1 cần tránh ở người cao tuổi (AGS Beers 2023)."
+    },
+    {
+     "t": "Kê lại kháng sinh cho ho (kể cả cho uống lại clarithromycin theo toa cũ)",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn; ho do thuốc, và clarithromycin tương tác với chẹn kênh canxi (Gandhi 2013)."
+    },
+    {
+     "t": "Dùng thêm ức chế thụ thể mà không ngừng perindopril",
+     "v": "h",
+     "n": "Không phối hợp hai thuốc ức chế RAS (ESC 2024 Bảng khuyến cáo 16, III)."
+    },
+    {
+     "t": "Chuyển tuyến tỉnh ngay chụp CT ngực tìm ung thư",
+     "v": "w",
+     "n": "Chưa thử ngừng nguyên nhân rõ nhất; không dấu báo động (ACCP 2006)."
+    },
+    {
+     "t": "Cho ngừng hẳn thuốc huyết áp để hết ho",
+     "v": "w",
+     "n": "Cụ cần thuốc; đổi nhóm, không bỏ điều trị (QĐ 5904 Phần 1 Bước 5 mục A.6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Ho khan do ức chế men chuyển (perindopril)",
+     "Tăng huyết áp nguyên phát đang điều trị, đáp ứng một phần (tại nhà 144/80)",
+     "Không phù mạch, không dấu báo động hô hấp, không hạ HA tư thế",
+     "Creatinin, kali ổn"
+    ],
+    "phan_tich_chan_doan": [
+     "Gặp triệu chứng mới sau kê đơn, câu hỏi đầu tiên là thuốc vừa kê: ho khan xuất hiện ngày thứ chín, phổi trong, không sốt. Ho do ức chế men chuyển có thể khởi phát từ vài giờ đến nhiều tháng (ACCP 2006).",
+     "Nhưng không dừng ở 'do thuốc': hỏi phù mạch, khó thở khi nằm, ho máu, sụt cân; nghe phổi, sờ hạch. Vì không có X-quang, kế hoạch phải có mốc thời gian và địa chỉ chụp.",
+     "Nỗi sợ ung thư đã chuyển từ gan sang phổi; hỏi lại ở mỗi lượt, không chờ cụ tự nói."
+    ],
+    "phan_tich_xu_tri": [
+     "Đổi nhóm, không thêm thuốc trị ho: ngừng perindopril, bắt đầu losartan ngay hôm nay; amlodipin cũng đúng vì clarithromycin đã ngừng 3 tuần. Không dùng chung hai thuốc ức chế RAS (ESC 2024 Bảng khuyến cáo 16).",
+     "Creatinin tăng 7% và kali 4,5 sau khởi ức chế men chuyển là chấp nhận được (KDIGO 2024 điểm 3.6.4); kiểm lại sau đổi thuốc.",
+     "Đích HA còn khác nhau giữa các nguồn: 144/80 đã vào khoảng ESH 2023 cho người ≥ 80, chưa đạt các nguồn khác; nâng từng bước khi không choáng, không ngã.",
+     "Lời nói thay cho chai truyền: 'Ho này do viên thuốc, không do thiếu nước. Đổi thuốc là hết dần, quá sáu tuần còn ho thì cụ lên huyện chụp phổi, cháu viết giấy.'"
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "25 mg",
+      "lieu": "25 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, thay viên perindopril",
+      "so_ngay": "30 ngày; tái khám sau 2–4 tuần",
+      "ghi_chu": "Ngừng perindopril từ hôm nay. Khởi đầu 25 mg (QĐ 5904 Phần 3 mục G) hoặc 50 mg (QĐ 2388/2024 Bảng 12; QĐ 5904 sơ đồ Phần 1 mục C); 25 mg thận trọng hơn. Tăng 50 mg nếu chưa đạt và dung nạp; creatinin, kali sau 2–4 tuần (KDIGO 2024 điểm 3.6.2). Thay thế đúng: amlodipin 2,5–5 mg/ngày (AHA/ACC 2025 bảng thuốc; QĐ 5904 Phần 3 mục G)."
+     }
+    ],
+    "dan_do": [
+     "Ngừng viên perindopril, không uống chung với losartan.",
+     "Ho sẽ hết dần trong 1–4 tuần, có khi đến 3 tháng (ACCP 2006) hoặc 1–6 tuần (QĐ 4235/2012). Quá 6 tuần vẫn ho thì quay lại để gửi chụp phổi.",
+     "Đi khám ngay nếu sưng môi, lưỡi, khó thở, ho ra máu, sốt, đau ngực (suy luận; phù mạch là tác dụng phụ của ức chế men chuyển, QĐ 5904 Phần 3 mục G).",
+     "Không mua thuốc ho cảm, thuốc chống dị ứng ngủ, kháng sinh; rát cổ thì uống nước ấm (AGS Beers 2023 về kháng histamin thế hệ 1).",
+     "Tiếp tục đo HA sáng, tối, ghi sổ; đứng dậy từ từ.",
+     "Tái khám sau 2–4 tuần, lấy máu creatinin, kali (KDIGO 2024 điểm 3.6.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Cụ đổi sang losartan, ho thưa dần và hết sau khoảng ba tuần. Con gái gọi điện nhắc thuốc hằng tối. Lần tái khám sau 4 tuần HA tại nhà 140/78, tăng losartan 50 mg; đến tháng thứ ba HA tại nhà 134/76, không choáng, creatinin và kali ổn. Cụ bỏ toa cũ, ngày thường không uống rượu, không còn đòi truyền; cụ bớt lo ung thư và vẫn tự chăm bà.",
+ "nhieu": [
+  "Đám giỗ: chỉ là yếu tố khởi phát và nguồn rượu, muối; không phải nguyên nhân duy nhất của HA cao.",
+  "Đắng miệng, ăn kém ngon khi uống clarithromycin dễ bị cụ coi là dấu hiệu 'bệnh gan' (suy luận).",
+  "Số đo cổ tay 132/80 ở quầy thuốc: không dùng để loại trừ THA."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi, không điển hình: mệt, bải hoải có thể là cách duy nhất THA 'kêu'; đo lại đúng kỹ thuật và xem chức năng, suy yếu.",
+  "Đòi truyền dịch: lợi – hại cụ thể (muối trong chai, phản vệ, tiền) và một câu nói thay thế, không chỉ từ chối.",
+  "Kháng sinh theo toa cũ: hỏi trực tiếp và xem túi thuốc; dùng lại toa cũ vừa vô ích vừa tương tác với thuốc mới.",
+  "Không có X-quang: ho mới sau đổi thuốc thì theo dõi có mốc và có nơi chụp, không chụp vội.",
+  "Sợ ung thư: hỏi thẳng, trả lời bằng dữ kiện ở cả hai lượt."
+ ],
+ "diem_nho": [
+  "Người ≥ 80 tuổi: ngưỡng khởi trị và đích khác nhau giữa các nguồn (QĐ 5904/ESH 2023: từ 160; ESC 2024/VSH 2024: từ 140); luôn đo tư thế trước khi khởi trị (ESC 2024 mục 5.3).",
+  "Đo HA tại nhà: 2 lần mỗi buổi sáng và tối, 3–7 ngày, ≥ 135/85 là THA (ESC 2024 Hình 4).",
+  "Cấp cứu THA cần tổn thương cơ quan đích cấp, không chỉ con số (ESC 2024 mục 10.1.1).",
+  "Triệu chứng mới sau khi kê: nghĩ đến thuốc trước; ho khan do ức chế men chuyển: đổi sang ức chế thụ thể (ACCP 2006)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019 (bệnh không lây nhiễm tại trạm y tế xã) – TL-0284 – Phần 1 (Bước 2, 3A, Bước 5 mục A, B, C, D; Phụ lục 1.1); Phần 3 (Bước 2, D.1, G); Phụ lục 3.2.",
+  "VSH/VNHA 2024 – TL-0288 – Đ1.2, Đ2.4, Bảng 3, 4, Đ4.1, Hình 15.",
+  "VSH 2022 (J Clin Hypertens) – TL-0289 – Bảng 3, 6, 7 và khuyến cáo chiến lược.",
+  "ESC 2024 Elevated BP and hypertension – TL-0305 – mục 5.2–5.3, 8, 8.7, 10.1.1; Bảng 8; Hình 4, 20, 21; Bảng khuyến cáo 16, 23.",
+  "ESH 2023 – TL-0312 – mục 10, 11.1.1, 15.3.",
+  "AHA/ACC 2025 – TL-0297 – mục 5.2.5, 6.2; bảng thuốc.",
+  "ERS 2019 Chronic cough – TL-0154 – ho do thuốc, đánh giá ban đầu.",
+  "BYT – QĐ 4235/QĐ-BYT 2012 (bệnh hô hấp) – TL-0131 – Ho kéo dài (ho do ức chế men chuyển).",
+  "BYT – TT 51/2017/TT-BYT – TL-0014 – Điều 4.",
+  "BYT – Hướng dẫn ung thư biểu mô tế bào gan 2020 – TL-0169 – mục 3.1–3.2, 4.3.1.",
+  "NICE NG84 2018 Sore throat (acute) – khuyến cáo 1.1.6, 1.2.1.",
+  "KDIGO 2024 CKD – điểm thực hành 3.6.2, 3.6.4.",
+  "ESC/EAS 2019 Dyslipidaemias – TL-0320 – người cao tuổi.",
+  "AGS Beers 2023 – TL-0022 – kháng histamin thế hệ 1.",
+  "BYT – QĐ 2388/QĐ-BYT 2024, Bảng 12; QĐ 361/QĐ-BYT 2014 (paracetamol người cao tuổi).",
+  "Nguồn bổ sung tự tìm: Gandhi S et al. JAMA 2013;310:2544-53, https://doi.org/10.1001/jama.2013.282426; Dicpinigaitis PV. Chest 2006;129(1 Suppl):169S-173S, https://doi.org/10.1378/chest.129.1_suppl.169S"
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-24): đã đọc TL-0284 (Phần 1, 3, Phụ lục), TL-0288 (Đ1–Đ4), TL-0289, TL-0297, TL-0305 (mục 5, 8, 9.3, 10), TL-0312 (mục 10, 11.1, 15.3), TL-0154, TL-0131, TL-0014, TL-0169 (mục 3–4), TL-0320, TL-0022, TL-0286 (paracetamol), NICE NG84, KDIGO 2024, QĐ 2388, abstract Gandhi 2013 và ACCP 2006.",
+  "Thiếu/không có trong tài liệu đã tải: mốc chụp X-quang sau ngừng ức chế men chuyển (đặt 6 tuần, suy từ giới hạn trên 1–6 tuần của QĐ 4235); đánh giá suy yếu chỉ theo CFS trong ESC 2024; tương tác clarithromycin – amlodipin chỉ từ nguồn bổ sung."
+ ]
+}

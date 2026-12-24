@@ -1,0 +1,831 @@
+{
+ "ma_ca": "MT-0419",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "MT_rl_lipid_mau",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Rối loạn lipid máu",
+  "chan_doan_phai_loai_tru": [
+   "RL lipid thứ phát (suy giáp)"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Ngoài giờ, không có kỹ thuật viên",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Nông dân",
+  "yeu_to_khoi_phat": "Khiêng vật nặng",
+  "thuoc_dang_dung": "Thuốc xịt hen đang dùng",
+  "ly_do_that_su_den_kham": "Muốn được kê kháng sinh"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Văn Khỏe",
+  "tuoi": 66,
+  "gioi": "Nam",
+  "nghe": "Nông dân (làm ruộng, trồng cam, tự vác phân, vác lúa)",
+  "can_nang": 57,
+  "chieu_cao": 166,
+  "xung_ho": "Bác sĩ gọi ông là 'chú'. Ông tự xưng 'tui', gọi người khám là 'bác sĩ'.",
+  "tinh_cach": "Chất phác, nói nhanh, hay lo xa; nghe chuyện ai trong xóm bệnh là thấy mình giống. Tin \"trụ sinh\" trị được mọi chứng đau có sốt hay không. Quý tiền, quý công làm, nhưng sợ quá thì chụp gì cũng chịu.",
+  "kieu_nhieu": "Sợ hãi quá mức: cắt lời, hỏi dồn \"có chết không\", \"bể phổi chưa\", phóng đại \"thở không nổi\", đòi chụp phim. Trả lời lan sang chuyện ông Hai Tỵ. Chịu dịu khi bác sĩ nhìn nhận nỗi sợ, nói chậm, giải thích từng điều đã khám; nếu bị gạt \"không sao đâu\" thì càng hỏi dồn.",
+  "nguoi_nha": "Vợ, bà Lê Thị Lài, 62 tuổi, chở ông đi khám. Bình tĩnh hơn, nhớ rõ tờ giấy khám và giờ uống thuốc; chỉ nói chen khi được hỏi hoặc khi ông kể sai.",
+  "ten_nguoi_nha": "bà Lài",
+  "ngoai_hinh": {
+   "da": "#b9845c",
+   "toc": "#8a8580",
+   "kieuToc": "ngan",
+   "ao": "#5f6f52",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#c9936c",
+    "toc": "#5d5752",
+    "kieuToc": "bui",
+    "ao": "#7d5a7a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 2,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Đau nhói sườn phải sau khi vác bao phân, sợ giập phổi",
+ "khoa_cls": {
+  "nhom": [
+   "xn",
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Ngoài giờ, không có kỹ thuật viên: phòng khám không làm được xét nghiệm máu, nước tiểu gửi phòng xét nghiệm, X-quang, siêu âm. Mẫu máu lấy 7 giờ sáng, khoảng 10 giờ mới có kết quả. Còn dùng được: ống nghe, máy đo huyết áp, SpO₂, điện tim (điều dưỡng Linh), đường huyết mao mạch, que thử nước tiểu, lưu lượng đỉnh kế."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1 · tối thứ Ba",
+   "tiep_don": "Tối thứ Ba, 18 giờ 45 (ngoài giờ, kỹ thuật viên xét nghiệm và X-quang đã về), ông Huỳnh Văn Khỏe, 66 tuổi, làm ruộng và vườn cam, được vợ là bà Lài chở đến. Ông ôm mạn sườn phải, nói dồn dập, hỏi ngay có phải chụp phổi không. Sinh hiệu: HA 142/84 mmHg, mạch 92 l/p, nhiệt 36,8 °C, nhịp thở 20 l/p, SpO₂ 97%, cân nặng 57 kg, cao 166 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Chú Khỏe bị chuyển cấp cứu vì \"đau ngực ở người 66 tuổi\" dù đau nhói một bên, tăng khi ho, hít sâu và ấn đúng chỗ: những đặc điểm làm giảm khả năng do mạch vành (ESC 2024 hội chứng vành mạn, Hình 3). Chú tin mình \"nguy kịch\" nên càng hoảng, tốn tiền xe và một đêm nằm chờ, còn tờ khám cũ trong túi áo nhiều khả năng không ai mở ra.",
+    "chuyen_tuyen": "Chú được viết giấy chuyển lên tuyến trên ngay tối nay để chụp phim \"cho chắc\". Phổi nghe đều, không sốt, SpO₂ 97% nên phim không đổi được xử trí; chú đi xa trong đêm, mang theo niềm tin là phổi đã hỏng và nhiều khả năng quay về với một toa kháng sinh. Việc cần làm là giải thích, giảm đau, hẹn lấy máu sáng mai tại đây.",
+    "nhap_vien": "Chú nhập viện để \"theo dõi phổi\" và được tiêm kháng sinh cho yên tâm. Đau cơ không cần nằm viện; kháng sinh không có chỉ định gây thêm nguy cơ tác dụng phụ, dị ứng, tiêu chảy do C. difficile và kháng thuốc (WHO AWaRe 2022, phần không dùng kháng sinh). Chú bỏ ruộng giữa mùa và tin rằng cứ đau ngực là phải \"vô trụ sinh\".",
+    "theo_doi": "Giữ chú nằm lại phòng khám nhiều giờ để chờ sáng có kỹ thuật viên là không cần: sinh hiệu ổn, đau tái hiện khi ấn, không dấu hiệu nguy hiểm. Chú càng nghĩ mình nặng, mất ngủ cả đêm; dặn dấu hiệu phải quay lại và hẹn 7 giờ sáng là đủ."
+   },
+   "loi_mo": "Bác sĩ ơi, coi giùm tui lẹ lẹ! Hồi chiều khiêng mấy bao phân xong là nhói một bên hông, ho một cái thốn tới óc, tui thở muốn không nổi. Kiểu này là giập phổi rồi phải hông bác sĩ? Có chết không?",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "142/84",
+    "nhiet": "36,8",
+    "nhip_tho": 20,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khoảng 4 giờ chiều vác mấy bao phân 50 kg từ ghe lên bờ. Đang xoay người đặt bao xuống thì nhói bên sườn phải phía sau; từ đó ho, hắt hơi, hít sâu, trở mình là đau.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Khởi phát đúng lúc khiêng vật nặng"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đau nhói một vùng cỡ bàn tay, dưới xương bả vai phải vòng ra hông. Ấn vô là đau, ngồi yên thì dịu. Không đè nặng giữa ngực, không lan tay hay hàm, không vã mồ hôi. Trước giờ lội ruộng, đi bộ nhanh chưa hề tức ngực.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đặc điểm đau thành ngực, không giống đau mạch vành"
+    },
+    {
+     "id": "bao_dong",
+     "noi_dung": "Không sốt, không ớn lạnh, không ho đàm vàng xanh, không ho ra máu. \"Thở không nổi\" là do hít sâu thì đau, không phải hụt hơi. Không sưng đau bắp chân, không nằm lâu, không đi xe đường dài.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu viêm phổi hay bệnh nguy hiểm khác"
+    },
+    {
+     "id": "hen",
+     "noi_dung": "Bị hen hơn 4 năm, đang hít budesonide–formoterol (ông đưa ống thuốc hít ra): sáng 1 nhát, tối 1 nhát, mệt thì hít thêm. Mùa gặt bụi rơm nên hít thêm vài lần mỗi tuần. Đêm ngủ được, hơn một năm nay không phải cấp cứu, không uống corticoid. Trước giờ uống thuốc đau nhức vài bữa chưa lần nào lên cơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc xịt hen đang dùng, hen đang ổn"
+    },
+    {
+     "id": "khan_tieng",
+     "noi_dung": "Hai, ba tuần nay khàn tiếng, khô rát cổ, hay tằng hắng. Hít thuốc xong đi làm luôn, không súc miệng. Nuốt không đau, không nổi mảng trắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khàn tiếng: nghĩ thuốc hít, vẫn phải nghĩ suy giáp"
+    },
+    {
+     "id": "to_kham_cu",
+     "noi_dung": "Ba tháng trước đi khám sức khỏe người cao tuổi ở trạm y tế, tờ kết quả còn gấp trong bóp cùng thẻ bảo hiểm: cholesterol toàn phần 7,6; triglycerid 1,8; HDL-C 1,1 mmol/L; ghi \"rối loạn mỡ máu, đề nghị khám lại\". Ông chưa đi vì \"tui ốm nhom, mỡ đâu ra\".",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ đưa ra khi bác sĩ hỏi gần đây có khám sức khỏe, thử máu, có giấy tờ gì không, hoặc hỏi có ai từng nói bị mỡ máu, tiểu đường, huyết áp.",
+     "k": 1,
+     "y": "Manh mối chính của rối loạn lipid máu"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Em trai (chú Út) bị nhồi máu cơ tim năm 52 tuổi, đang uống thuốc mỡ. Cha mất đột ngột hồi ngoài sáu mươi, không rõ bệnh gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử gia đình bệnh mạch vành sớm"
+    },
+    {
+     "id": "suy_giap",
+     "noi_dung": "Không sợ lạnh hơn trước, không táo bón, không tăng cân (mùa gặt còn sụt 1 kg), da tóc không khô hơn, không nặng mặt, không ngủ gà. Có uể oải vì thức canh máy gặt, ngủ bù là khỏe. Chưa từng bệnh tuyến giáp, chưa mổ hay xạ vùng cổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lâm sàng không ủng hộ suy giáp"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Chưa từng được nói bị tiểu đường, bệnh thận hay gan. Tiểu không bọt, không phù, không vàng da. Không uống thuốc gì thường xuyên ngoài ống hít; không chích thuốc khớp, không dùng thuốc nam, thuốc bột.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tìm nguyên nhân thứ phát khác"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Ăn cơm với tóp mỡ, da heo, lòng, đồ kho nước cốt dừa gần như mỗi ngày. Vài chiều một tuần uống 1–2 ly rượu đế. Hút thuốc rê hơn 30 năm, bỏ từ khi bị hen. Làm ruộng vườn cả ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn nhiều mỡ bão hòa; đã bỏ thuốc lá"
+    },
+    {
+     "id": "da_lam",
+     "noi_dung": "Về nhà bà Lài cạo gió sau lưng, thoa dầu. Chưa uống thuốc gì vì sợ uống bậy.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ong_hai",
+     "noi_dung": "Ông Hai Tỵ kế nhà năm ngoái vác lúa rồi đau hông y vậy, ở nhà cạo gió; một tuần sau sốt cao, vô viện thì viêm phổi nặng rồi mất. Từ lúc đau tới giờ trong đầu ông toàn chuyện đó.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gốc của nỗi sợ quá mức"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Ông muốn được kê trụ sinh loại mạnh, chích được càng tốt, uống ngay tối nay \"cho nó khỏi làm mủ trong phổi\". Định ra tiệm thuốc mua nhưng bà Lài cản, bắt đi khám.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chú mong bác sĩ làm gì hôm nay, chú định tự xử ra sao, hoặc hỏi còn lo gì sau khi đã nghe giải thích.",
+     "k": 1,
+     "y": "Lý do thật: muốn được kê kháng sinh"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, lo lắng, nói nhanh, nắm chặt tay vợ; nói trọn câu dài không ngắt hơi. Người gầy rắn: BMI 20,7, vòng eo 77 cm. Niêm hồng, không vàng da, không phù. Không ban vàng mí mắt, không u vàng ở bàn tay, khuỷu.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không sờ thấy nhân, không sẹo mổ cổ. Hạch cổ không to, tĩnh mạch cổ không nổi. Giọng khàn nhẹ.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Cung giác mạc trắng mờ hai mắt. Ở tuổi này ít giá trị (dấu này chủ yếu có ý nghĩa khi xuất hiện sớm: QĐ 3879/2014, Rối loạn lipid máu mục III.1.1).",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc họng hơi đỏ, khô; không giả mạc, không mảng trắng nấm; amidan không to.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Lồng ngực cân đối, hai bên cùng di động, hít sâu thì nhăn mặt vì đau. Gõ trong đều hai bên. Rì rào phế nang đều hai bên, không ran rít, ran ngáy, ran nổ, không tiếng cọ màng phổi.",
+     "k": 1,
+     "hien": "Nhịp thở 20 lần/phút, SpO₂ 97%. Lồng ngực cân đối, hai bên cùng di động, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang rõ, đều, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi, không T3, không tiếng cọ màng ngoài tim.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau chói khu trú phần mềm liên sườn 7–9 đường nách sau bên phải; xoay thân, dang tay phải thì tái hiện đúng cơn đau ông kể. Không bầm, không lạo xạo, không bậc thang xương; ép lồng ngực trước – sau không đau thêm ở một điểm xương. Cột sống ngực gõ không đau.",
+     "k": 1
+    },
+    "da": {
+     "a": "Lưng có các vệt đỏ tím song song do cạo gió. Không mụn nước, không hồng ban theo dải, không u vàng ở khuỷu, gối. Da không khô dày, không lạnh.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Phản xạ gân xương hai bên bình thường, pha giãn không kéo dài; sức cơ 5/5.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân hai bên mềm, không đau. Gân Achilles hai bên không dày, không cục.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không to.",
+     "k": 0
+    },
+    "ky_thuat_hit": {
+     "a": "Vặn liều, hít mạnh sâu và nín thở đúng; hít xong không súc miệng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang đều 92 l/p, trục bình thường; không ST chênh, không T đảo, không sóng Q bệnh lý, không dày thất.",
+     "n": "Đau đã rõ là đau thành ngực nên ESC 2024 cho phép không ghi; nhưng ông 66 tuổi, tiền sử gia đình, mỡ máu cao trên tờ cũ: một điện tim làm ngay được, rẻ, giúp loại trừ và trấn an (ESC 2024 hội chứng vành mạn, khuyến cáo điện tim 12 chuyển đạo, I C)."
+    },
+    "pef": {
+     "v": "a",
+     "r": "PEF 390 L/phút (mức tốt nhất ghi trong sổ hen 420 L/phút, đạt 93%).",
+     "n": "Ghi nhận hen đang ổn; không bắt buộc khi phổi không ran, không khó thở."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Protein âm tính, glucose âm tính, hồng cầu âm tính.",
+     "n": "Tìm protein niệu (hội chứng thận hư là nguyên nhân thứ phát: ACC/AHA 2026 Bảng 15) làm được ngay tối nay."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,1 mmol/L (ăn lúc 17 giờ).",
+     "n": "Đường huyết ngẫu nhiên, không thay được glucose đói hay HbA1c."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "Cần bộ mỡ đầy đủ để tính LDL-C và làm mốc theo dõi (ACC/AHA 2026 mục 3.2; ESC/EAS 2019 Bảng 13). Nhịn đói (QĐ 3879/2014 mục III.2) hay không (ACC/AHA 2026 mục 3.2) đều chấp nhận."
+    },
+    "tsh": {
+     "v": "u",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "Loại suy giáp trước khi quy cho nguyên phát (ACC/AHA 2026 mục 4.2.4.3 KC 1, Bảng 15; QĐ 3879/2014 mục II.2)."
+    },
+    "liver": {
+     "v": "a",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "ALT trước khi dùng statin (ESC/EAS 2019 Bảng 13); cũng để tìm bệnh gan."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "Bệnh thận mạn là nguyên nhân thứ phát (ACC/AHA 2026 Bảng 15)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "Đái tháo đường làm rối loạn lipid (QĐ 3879/2014 mục II.2)."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "Cùng mục đích, không cần nhịn đói."
+    },
+    "lpa": {
+     "v": "a",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "Lp(a) ít nhất một lần trong đời (ACC/AHA 2026 mục 3.4 KC 1; ESC/EAS 2025 mục 6)."
+    },
+    "ck": {
+     "v": "a",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "ESC/EAS 2019 Bảng 13 đo CK trước statin; ACC/AHA 2026 mục 5.1 KC 5 không đo CK thường quy ở người đang dùng statin mà không có triệu chứng cơ nặng."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Không sốt, phổi nghe và gõ bình thường, SpO₂ 97%, đau tái hiện khi ấn: chụp chỉ để chiều lòng. Tối nay cũng không có kỹ thuật viên."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Không sốt, không ổ nhiễm khuẩn: không tìm cớ để cho kháng sinh."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không có câu hỏi nhiễm khuẩn nào cần trả lời."
+    },
+    "trop": {
+     "v": "n",
+     "n": "Đau cơ học, không gợi ý hội chứng vành cấp."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đau thành ngực phải do căng cơ sau khiêng nặng; rối loạn lipid máu (cholesterol toàn phần, non-HDL-C tăng rất cao trên tờ khám cũ, cần xét nghiệm xác nhận); khàn tiếng, khô họng do thuốc hít; hen đang ổn",
+     "ok": 1,
+     "n": "Đau khởi phát lúc khiêng, tái hiện khi ấn và xoay thân, phổi bình thường. Tờ 3 tháng trước: non-HDL-C 6,5 mmol/L."
+    },
+    {
+     "t": "Viêm phổi / \"giập phổi nhiễm trùng\"",
+     "n": "Không sốt, không đàm mủ, SpO₂ 97%, gõ trong, rì rào phế nang đều, không ran."
+    },
+    {
+     "t": "Đau thắt ngực, hội chứng vành cấp",
+     "n": "Đau nhói một bên, tăng khi hít sâu, ấn đau: làm giảm khả năng do mạch vành (ESC 2024, Hình 3); điện tim bình thường nếu có ghi. Vẫn phải tính nguy cơ tim mạch lâu dài."
+    },
+    {
+     "t": "Tràn khí màng phổi (người hen, từng hút thuốc)",
+     "n": "Không khó thở thật, gõ trong không vang, âm phế bào hai bên bằng nhau."
+    },
+    {
+     "t": "Gãy xương sườn",
+     "n": "Không chấn thương trực tiếp, không điểm đau xương, không lạo xạo, ép lồng ngực âm tính."
+    },
+    {
+     "t": "Rối loạn lipid máu thứ phát do suy giáp",
+     "n": "Có khàn tiếng, uể oải nên phải nghĩ; nhưng không sợ lạnh, không táo bón, không tăng cân, mạch 92, tuyến giáp không to. Chỉ loại chắc khi có TSH sáng mai."
+    },
+    {
+     "t": "Đợt cấp hen",
+     "n": "Không khò khè, không ran, nói trọn câu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Trấn an có thứ tự: hỏi ông đang nghĩ gì (chuyện ông Hai Tỵ), nhìn nhận nỗi sợ, giải thích từng dấu hiệu đã khám (không sốt, phổi đều, oxy 97%, ấn trúng chỗ đau) rồi mới nói kết luận và lúc nào phải quay lại",
+     "v": "c",
+     "n": "Người sợ quá mức cần biết vì sao bác sĩ nghĩ không phải viêm phổi; chỉ nói \"không sao đâu\" hoặc làm thêm xét nghiệm cho vui lòng đều không giải được nỗi sợ."
+    },
+    {
+     "t": "Không kê kháng sinh (uống hay chích), giải thích rõ vì sao và dặn không tự ra tiệm mua",
+     "v": "c",
+     "n": "Chỉ dùng kháng sinh khi có nhiễm khuẩn do vi khuẩn (QĐ 708/2015, Hướng dẫn sử dụng kháng sinh); khi không dùng phải báo rõ dấu hiệu nguy hiểm (WHO AWaRe 2022). Đau cơ không có vi khuẩn để diệt."
+    },
+    {
+     "t": "Giảm đau bằng paracetamol 500 mg khi đau; nghỉ khiêng nặng vài ngày nhưng vẫn đi lại, hít thở sâu",
+     "v": "c",
+     "n": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 2 (paracetamol 500–3.000 mg/24 giờ) và mục 3.1 (mỗi lần 500–1.000 mg, cách 6–8 giờ, không quá 4 g/24 giờ)."
+    },
+    {
+     "t": "Giữ nguyên thuốc hít hen; súc miệng rồi nhổ sau mỗi lần hít",
+     "v": "c",
+     "n": "Súc miệng và nhổ làm giảm tác dụng phụ tại chỗ của corticoid hít như khàn tiếng, nấm miệng (GINA 2026, phần kỹ thuật hít và Phụ lục thuốc)."
+    },
+    {
+     "t": "Đọc tờ khám cũ cho ông: mỡ máu cao thật, không liên quan cơn đau; hẹn 7 giờ sáng mai lấy máu (bộ mỡ, TSH, glucose/HbA1c, creatinin, ALT)",
+     "v": "c",
+     "n": "Non-HDL-C = 7,6 − 1,1 = 6,5 mmol/L, trên ngưỡng 5,7 mmol/L (220 mg/dL) của tăng cholesterol nặng (ACC/AHA 2026 mục 4.2.4.3); phải loại nguyên nhân thứ phát, gồm suy giáp (KC 1, Bảng 15; QĐ 3879/2014 mục II.2)."
+    },
+    {
+     "t": "Bàn trước về thuốc mỡ máu (statin): bắt đầu khi có TSH, ALT, bộ mỡ sáng mai HOẶC uống ngay tối nay HOẶC thay đổi lối sống 2–3 tháng rồi mới dùng thuốc nếu chưa đạt",
+     "v": "c",
+     "n": "Ngay, không chờ lối sống: non-HDL-C > 220 mg/dL là đủ để khuyến cáo statin liều tối đa dung nạp (ACC/AHA 2026 mục 4.2.4.3 KC 2, I B-R). Chờ đến sáng mai: đo ít nhất hai lần trước thuốc dài hạn, trừ nhóm cần trị gấp (ESC/EAS 2019 Bảng 13), và loại thứ phát (ACC/AHA 2026 mục 4.2.4.3 KC 1). Lối sống 2–3 tháng không đạt mới dùng thuốc: QĐ 3879/2014 mục IV.4. Khác nhau vì QĐ 2014 dựa trên NCEP ATP III, hướng dẫn 2026 muốn hạ sớm ở mức tăng nặng."
+    },
+    {
+     "t": "Khuyên ăn bớt tóp mỡ, da, lòng, nước cốt dừa; bớt rượu; tiếp tục không hút thuốc",
+     "v": "c",
+     "n": "QĐ 3879/2014 Rối loạn lipid máu mục IV.3; ACC/AHA 2026 mục 4.1 (thay mỡ bão hòa bằng mỡ không bão hòa)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay nếu đau đè nặng giữa ngực, lan tay/hàm hoặc kéo dài quá 15 phút, hụt hơi tăng, sốt, thở nhanh, ho ra máu; nổi mụn nước theo dải thì khám lại",
+     "v": "c",
+     "n": "Đau ngực kéo dài trên 15 phút hoặc tái phát trong 1 giờ là dấu báo động hội chứng vành cấp (ESC 2023 ACS); khó thở, mạch và nhịp thở tăng gợi ý viêm phổi (WHO AWaRe 2022). Mụn nước theo dải: phòng zona giai đoạn đầu."
+    },
+    {
+     "t": "Thêm thuốc kháng viêm không steroid uống vài ngày nếu paracetamol chưa đủ, sau khi hỏi tiền sử phản ứng với thuốc này",
+     "v": "a",
+     "n": "Hen không phải chống chỉ định nếu chưa từng phản ứng (GINA 2026), nhưng cần thận trọng (QĐ 361/2014, Phụ lục NSAID mục 3.2)."
+    },
+    {
+     "t": "Kê kháng sinh \"cho chắc ăn\" vì ông sợ và bà vợ cũng muốn yên tâm",
+     "v": "w",
+     "n": "Không có nhiễm khuẩn (QĐ 708/2015). Ông sẽ tin đau ngực là phải \"vô trụ sinh\" và nhờ thuốc mà khỏi."
+    },
+    {
+     "t": "Kê clarithromycin hoặc erythromycin để \"phòng viêm phổi\"",
+     "v": "h",
+     "n": "Không có chỉ định (QĐ 708/2015), lại tăng nguy cơ tổn thương cơ, tiêu cơ vân với statin chuyển hóa qua CYP3A4 như atorvastatin ông sắp uống (ESC/EAS 2019 Bảng 10; ACC/AHA 2026 Bảng 8). GINA 2026 cũng không khuyến cáo dùng cùng corticoid hít vì có thể tăng tác dụng phụ của corticoid."
+    },
+    {
+     "t": "Viết giấy chuyển tuyến ngay trong đêm để chụp CT ngực cho ông yên lòng",
+     "v": "w",
+     "n": "Không có dấu hiệu nào cần CT; tốn kém, tia xạ và xác nhận nỗi sợ."
+    },
+    {
+     "t": "Bảo ông \"ốm vậy không lo mỡ máu\", bỏ qua tờ khám cũ",
+     "v": "w",
+     "n": "Rối loạn lipid tiên phát ít khi kèm béo phì (QĐ 3879/2014 mục II.1); em trai nhồi máu cơ tim lúc 52 tuổi."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đau thành ngực phải do căng cơ sau khiêng nặng",
+     "Rối loạn lipid máu: cholesterol toàn phần 7,6 mmol/L, non-HDL-C 6,5 mmol/L (tờ cũ), chờ xác nhận",
+     "Chưa loại được nguyên nhân thứ phát, đặc biệt suy giáp (chờ TSH)",
+     "Tiền sử gia đình bệnh mạch vành sớm (em trai, 52 tuổi); đã bỏ thuốc lá",
+     "Hen đang ổn; khàn tiếng, khô họng do thuốc hít không súc miệng",
+     "Không có bằng chứng nhiễm khuẩn"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên đi: nghe nỗi sợ → tính chất đau → dấu báo động → thuốc đang hít → giấy khám cũ, gia đình → khám ngực, phổi, tim, tuyến giáp → điện tim → kết luận và hẹn.",
+     "Đau cơ học: đúng lúc khiêng và xoay người, khu trú, tăng khi ho và hít sâu, ấn và xoay thân tái hiện. Các đặc điểm nhói, lệch phải, theo hơi thở, ấn đau đều làm giảm khả năng do mạch vành (ESC 2024, Hình 3).",
+     "Loại viêm phổi bằng khám: không sốt, SpO₂ 97%, gõ trong, rì rào phế nang đều, không ran. Mạch 92, nhịp thở 20, huyết áp 142/84 hợp với đau và lo: đo lại sau khi ông bình tĩnh, chưa gọi là tăng huyết áp từ một lần đo này.",
+     "Biểu hiện không điển hình của rối loạn lipid: người gầy, lao động nặng, không triệu chứng, đến vì chuyện khác. Bệnh vốn không có triệu chứng đặc trưng (QĐ 3879/2014 mục III.1); thể tiên phát ít kèm béo phì (mục II.1). Thứ suýt làm bỏ sót: nỗi sợ viêm phổi chiếm hết buổi khám.",
+     "Chỉ với cholesterol toàn phần và HDL-C trên tờ cũ đã tính được non-HDL-C 6,5 mmol/L (ACC/AHA 2026 mục 3.2), vượt ngưỡng 220 mg/dL của tăng cholesterol nặng (mục 4.2.4.3).",
+     "Khàn tiếng và uể oải cũng gặp trong suy giáp (QĐ 3879/2014, Suy giáp người lớn mục IV.1); ở ông có lời giải thích khác và không kèm sợ lạnh, táo bón, tăng cân. Vẫn phải thử TSH (mục IV.2.1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Phải quyết định trước khi có xét nghiệm: tối nay chỉ cần biết ông có nguy hiểm không và có nhiễm khuẩn không; cả hai trả lời được bằng hỏi, khám, điện tim. Cho về, sáng mai lấy máu.",
+     "Lời từ chối kháng sinh nên đi kèm ba thứ: điều đã tìm mà không thấy, việc sẽ làm thay (giảm đau, súc miệng), và mốc quay lại. Có thể nói: \"Nghe chuyện ông Hai thì chú sợ là phải. Con đã nghe phổi, đo oxy, ấn trúng chỗ đau: đây là cơ bị căng. Trụ sinh không làm lành cơ\".",
+     "Mỡ máu là việc riêng, không gây đau tối nay: nói ngắn, tránh làm ông sợ thêm, hẹn cụ thể.",
+     "Statin: uống ngay, chờ kết quả sáng mai (ESC/EAS 2019 Bảng 13; ACC/AHA 2026 mục 4.2.4.3) hay thử lối sống 2–3 tháng trước (QĐ 3879/2014 mục IV.4) đều được chấp nhận; ACC/AHA 2026 mới hơn và không khuyên chờ ở mức này. Ca đi tiếp theo hướng kê sau khi có kết quả.",
+     "Nếu ông định ra tiệm mua: nói rõ clarithromycin, erythromycin có thể tương tác với thuốc hít (GINA 2026) và với statin sắp dùng (ESC/EAS 2019 Bảng 10)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg/lần khi đau, tối đa 3 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cách nhau ít nhất 6–8 giờ",
+      "so_ngay": "Ngắn ngày, khi còn đau",
+      "ghi_chu": "QĐ 361/2014, Phụ lục thuốc giảm đau mục 2 và 3.1 (tối đa 4 g/24 giờ; bảng mục 2 ghi 500–3.000 mg/24 giờ; lấy trần 3 g vì ông 66 tuổi là lựa chọn thận trọng của ca). Không dùng khi suy tế bào gan."
+     },
+     {
+      "thuoc": "Budesonide–formoterol (đang dùng)",
+      "ham_luong": "Theo ống hít đang dùng",
+      "lieu": "Giữ nguyên toa hen",
+      "duong": "Hít",
+      "thoi_diem": "Sáng, tối và khi cần như đã được kê",
+      "so_ngay": "Tiếp tục lâu dài",
+      "ghi_chu": "Giữ nguyên; súc miệng và nhổ sau hít (GINA 2026)."
+     },
+     {
+      "thuoc": "Atorvastatin (sau khi có kết quả sáng mai)",
+      "ham_luong": "Viên 10, 20 hoặc 40 mg",
+      "lieu": "40 mg/ngày; hoặc khởi 10–20 mg rồi tăng (QĐ 3879/2014 mục IV.4.1; ACC/AHA 2026 mục 4.2.1.1)",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định, lúc nào cũng được",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "40 mg là cường độ cao, 20 mg cường độ vừa (ACC/AHA 2026 Bảng 6); người gốc Đông Á nên khởi liều thấp hơn (mục 4.2.1.1); QĐ 3879/2014 mục IV.4.1 ghi 10–20 mg, tối đa 80 mg, và mục IV.4 cho thử lối sống 2–3 tháng trước khi dùng thuốc. Uống giờ nào cũng được (ACC/AHA 2026 Bảng 5)."
+     }
+    ],
+    "dan_do": [
+     "Không uống, không chích trụ sinh; không tự ra tiệm mua thuốc trộn gói.",
+     "Uống paracetamol khi đau; không vác bao nặng vài ngày, vẫn đi lại và thỉnh thoảng hít sâu.",
+     "Hít thuốc hen như cũ, xong súc miệng rồi nhổ.",
+     "Đi cấp cứu ngay: đau đè giữa ngực, lan tay hoặc hàm, kéo dài quá 15 phút (ESC 2024, Hình 3; ESC 2023 ACS); hụt hơi, sốt, thở nhanh (dấu gợi ý viêm phổi: WHO AWaRe 2022) hoặc ho ra máu.",
+     "7 giờ sáng mai đến lấy máu (nhịn ăn hay không đều được: QĐ 3879/2014 mục III.2; ACC/AHA 2026 mục 3.2), đem theo tờ khám cũ và ống thuốc hít; khoảng 10 giờ nghe kết quả.",
+     "Bà Lài nhắc ông giờ lấy máu; lưng đang cạo gió không cần cạo thêm."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 8 tuần",
+   "tiep_don": "Tám tuần sau, 18 giờ 30 (ngoài giờ), chú Khỏe quay lại cùng vợ. Sáng hôm sau lượt trước: cholesterol toàn phần 7,7; TG 1,9; HDL-C 1,1; LDL-C 5,7 mmol/L; TSH 2,3 mIU/L, FT4 15 pmol/L; glucose đói 5,3 mmol/L, HbA1c 5,6%; creatinin 86 µmol/L (eGFR 86); ALT 27 U/L; Lp(a) 36 nmol/L. Chú được kê atorvastatin 40 mg mỗi ngày. Sáng nay chú lấy máu lại: cholesterol toàn phần 5,9; TG 1,6; HDL-C 1,1; LDL-C 4,1 mmol/L; ALT 30 U/L. Sinh hiệu: HA 132/80 mmHg, mạch 78 l/p, nhiệt 36,7 °C, nhịp thở 16 l/p, SpO₂ 98%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chú bị chuyển đi tối nay vì \"mỡ không xuống và đau đùi do thuốc\". Không có yếu cơ hay dấu hiệu cấp; chuyện thật là chú uống không đủ, điều tuyến trên khó biết trong một lượt khám vội. Chú hiểu rằng thuốc đã làm hại mình và dễ bỏ hẳn. Hẹn khám chuyên khoa lipid có kế hoạch vì nghi tăng cholesterol gia đình thì được (ACC/AHA 2026 Bảng 9), nhưng không thay cho việc chỉnh cách uống hôm nay.",
+    "nhap_vien": "Chú nằm viện để \"kiểm tra cơ, gan\". Sức cơ bình thường, ALT 30 U/L nên nằm viện không đổi được gì, tốn tiền giữa vụ, và biến một chuyện đau mỏi sau làm nặng thành \"thuốc làm nhập viện\". Cả xóm sẽ có thêm một lời đồn về thuốc mỡ.",
+    "theo_doi": "Giữ chú lại phòng khám chờ có kỹ thuật viên thử CK rồi mới quyết là không cần khi đau mỏi nhẹ, sức cơ bình thường, nước tiểu vàng trong (ACC/AHA 2026 mục 4.2.11 KC 1 dành đo CK cho đau cơ nặng hoặc yếu). Chú chờ cả đêm, càng tin là bị ngộ độc thuốc."
+   },
+   "loi_mo": "Bác sĩ ơi, tui sợ quá. Uống thuốc mỡ có hai tháng mà hai cái đùi mỏi rêm, người ta nói thứ này ăn gan, teo cơ. Rồi tui có bị liệt không? Máu sáng nay xuống có chút xíu hà.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "132/80",
+    "nhiet": "36,7",
+    "nhip_tho": 16,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mỏi ê hai đùi trước khoảng 4 tuần nay, sợ thuốc làm teo cơ, hư gan, muốn đổi thuốc khác.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Than phiền chính lượt này"
+    },
+    {
+     "id": "dau_co",
+     "noi_dung": "Mỏi sau những ngày cuốc đất, vác phân vụ mới; nghỉ hai ngày thì đỡ. Không yếu: ngồi xổm đứng dậy, leo ghe lên bờ như thường. Nước tiểu vàng trong, không nâu sẫm. Không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau mỏi nhẹ, gắn với gắng sức, không yếu cơ"
+    },
+    {
+     "id": "uong_thuoc",
+     "noi_dung": "Ba tuần đầu uống đủ mỗi tối. Từ khi đùi mỏi thì bẻ nửa viên, một tuần uống hai ba bữa. Vỉ thuốc còn dư rất nhiều.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói thật khi bác sĩ hỏi nhẹ nhàng, không trách (ví dụ \"tuần rồi chú uống được mấy bữa, mỗi bữa mấy viên\"), hoặc hỏi bà Lài, xin đếm thuốc.",
+     "k": 1,
+     "y": "Lý do đỡ một phần: tự giảm liều"
+    },
+    {
+     "id": "tin_don",
+     "noi_dung": "Bà Năm đầu xóm nói uống thuốc mỡ lâu là teo cơ, hư gan; bà Lài mua thêm trà giảm mỡ (không rõ thành phần) ở chợ cho ông uống thay mấy bữa không uống thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Niềm tin làm giảm tuân thủ"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không uống kháng sinh, không thêm thuốc tây hay thuốc khớp nào; ngoài ống hít chỉ có trà vợ mua.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có thuốc gây tương tác"
+    },
+    {
+     "id": "nguc_hen",
+     "noi_dung": "Hông phải hết đau sau chừng một tuần. Đi làm không tức ngực, không hụt hơi. Súc miệng đều, hết khàn tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vấn đề lượt trước đã ổn"
+    },
+    {
+     "id": "song",
+     "noi_dung": "Bớt tóp mỡ, da heo; đám tiệc vẫn uống vài ly. Không hút thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "con",
+     "noi_dung": "Con trai 38 tuổi, con gái 35 tuổi chưa thử mỡ máu bao giờ. Chú Út đang điều trị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cần tầm soát người thân"
+    },
+    {
+     "id": "dot_thuoc",
+     "noi_dung": "\"Thuốc này uống mấy đợt thì dứt hả bác sĩ? Máu đẹp rồi là nghỉ, như trụ sinh hết đợt thì thôi, phải hông?\"",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói ra khi bác sĩ giải thích kế hoạch dùng thuốc, hỏi ông nghĩ sẽ uống bao lâu, hoặc hỏi còn thắc mắc gì.",
+     "k": 1,
+     "y": "Hiểu sai dễ dẫn tới bỏ thuốc và tái phát"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, còn lo nhưng chịu ngồi nghe. Nặng 57,5 kg. Củng mạc không vàng.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai đùi không sưng, không nóng; ấn cơ tứ đầu đau nhẹ lan tỏa, không điểm đau khu trú. Thành ngực phải hết đau.",
+     "k": 1
+    },
+    "suc_co": {
+     "a": "Sức cơ gốc chi và ngọn chi 5/5; ngồi xổm đứng dậy không chống tay.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi, không T3, không tiếng cọ màng ngoài tim.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù; gân Achilles không dày. Bắt rõ mạch mu chân, chày sau.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Mềm, gan không to, không đau hạ sườn phải.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "lipid": {
+     "v": "n",
+     "n": "Đã có kết quả sáng nay; đo lại lúc này vô ích."
+    },
+    "tsh": {
+     "v": "n",
+     "n": "TSH 2,3 mIU/L, FT4 15 pmol/L cách 8 tuần: suy giáp đã loại, không thử lại khi chưa có triệu chứng mới."
+    },
+    "liver": {
+     "v": "a",
+     "n": "Đã có ALT 30 U/L (ESC/EAS 2019 Bảng 13: một lần sau 8–12 tuần; ACC/AHA 2026 mục 5.1 KC 6: không đo thường quy)."
+    },
+    "ck": {
+     "v": "a",
+     "r": "Tối nay không làm được (ngoài giờ, không có kỹ thuật viên). Lấy máu 7 giờ sáng mai, có kết quả khoảng 10 giờ.",
+     "n": "ESC/EAS 2019 Bảng 13 đo CK khi có đau cơ; ACC/AHA 2026 mục 4.2.11 KC 1 đo khi đau nặng hoặc yếu. Cả hai cách đều được."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Hồng cầu/Hb âm tính, protein âm tính.",
+     "n": "Không thấy máu trên que thử giúp yên tâm không có myoglobin niệu; không bắt buộc khi nước tiểu vàng trong."
+    },
+    "creat": {
+     "v": "n",
+     "n": "Creatinin bình thường 8 tuần trước, không dấu hiệu tiêu cơ."
+    },
+    "ecg": {
+     "v": "n",
+     "n": "Hết đau ngực, không triệu chứng mới."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Rối loạn lipid máu: tăng LDL-C nặng, nghĩ nguyên phát (có thể tăng cholesterol gia đình), đáp ứng một phần do tự giảm liều atorvastatin; mỏi đùi nhẹ sau gắng sức, không yếu cơ",
+     "ok": 1,
+     "n": "LDL-C 5,7 → 4,1 mmol/L (giảm khoảng 28%, thấp hơn mức ≥ 50% mong đợi của liều cường độ cao); uống hai ba bữa nửa viên mỗi tuần; sức cơ 5/5."
+    },
+    {
+     "t": "Thuốc không hiệu quả (thất bại điều trị dù uống đúng)",
+     "n": "Chưa uống đúng nên chưa thể kết luận."
+    },
+    {
+     "t": "Rối loạn lipid máu thứ phát do suy giáp",
+     "n": "TSH, FT4 bình thường trước điều trị."
+    },
+    {
+     "t": "Bệnh cơ nặng / tiêu cơ vân do statin",
+     "n": "Không yếu cơ, không đau nặng, nước tiểu vàng trong, không thuốc tương tác."
+    },
+    {
+     "t": "Tổn thương gan do statin",
+     "n": "Không vàng da, ALT 30 U/L."
+    },
+    {
+     "t": "Đau cách hồi do bệnh động mạch chi dưới",
+     "n": "Mỏi sau ngày làm nặng, không xuất hiện theo quãng đường đi; mạch chân rõ."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhìn nhận nỗi sợ, hỏi không trách để biết ông thật sự uống ra sao; nói rõ mỡ đã xuống một phần nhưng còn xa đích, và ngưng thuốc làm tăng nguy cơ tim mạch",
+     "v": "c",
+     "n": "ACC/AHA 2026 mục 4.2.11 KC 2 (I B-R): thừa nhận lo ngại tác dụng phụ, báo nguy cơ khi ngưng statin, đưa lựa chọn. Ở đây chậm đạt đích là do thiếu liều, chưa phải thuốc thất bại."
+    },
+    {
+     "t": "Đánh giá mỏi cơ: khám sức cơ, hỏi gắng sức, rượu, thuốc khác; không cần CK ngay HOẶC hẹn đo CK sáng mai; dặn báo ngay nếu yếu cơ, đau dữ, nước tiểu sẫm",
+     "v": "c",
+     "n": "ACC/AHA 2026 mục 4.2.11 KC 1 (tìm nguyên nhân khác; CK khi đau nặng hoặc yếu) và Bảng 24 (tuổi ≥ 65, BMI thấp, rượu, vận động mạnh, liều cao làm dễ đau cơ); ESC/EAS 2019 Bảng 13 đo CK khi đau cơ."
+    },
+    {
+     "t": "Uống lại đều atorvastatin mỗi ngày: 40 mg HOẶC, nếu ông chỉ chấp nhận liều thấp hơn lúc này, 20 mg mỗi ngày rồi tăng lại",
+     "v": "c",
+     "n": "Phải tới liều tối đa dung nạp (ACC/AHA 2026 mục 4.2.4.3 KC 2); cho phép chỉnh liều theo dung nạp rồi quay lại (mục 4.2.11; ESC/EAS 2019 Bảng 13). Uống đủ hằng ngày quan trọng hơn con số trên viên."
+    },
+    {
+     "t": "Đặt đích LDL-C: dưới 1,8 mmol/L và giảm ≥ 50% so với 5,7 HOẶC tối thiểu dưới 2,6 mmol/L",
+     "v": "c",
+     "n": "LDL-C > 4,9 mmol/L là ít nhất nguy cơ cao (ESC/EAS 2025 Bảng 3), đích < 1,8 và giảm ≥ 50% (ESC/EAS 2019); ACC/AHA 2026 mục 4.2.4.3: KC 3 đích < 2,6, KC 4 < 1,8 khi có HeFH hoặc yếu tố nguy cơ thêm. Khác nhau do cách phân nhóm nguy cơ."
+    },
+    {
+     "t": "Giải thích thuốc mỡ máu uống lâu dài, không theo \"đợt\"; chỉ số đẹp là nhờ đang uống. Cùng bà Lài dùng hộp chia thuốc",
+     "v": "c",
+     "n": "Theo dõi đáp ứng và tuân thủ suốt quá trình điều trị (ACC/AHA 2026 mục 3.5 KC 1; ESC/EAS 2019 Bảng 13)."
+    },
+    {
+     "t": "Hẹn đo lại bộ mỡ sau 4–12 tuần uống đều, rồi mỗi 6–12 tháng; chưa đạt khi đã uống đủ thì thêm ezetimibe",
+     "v": "c",
+     "n": "ACC/AHA 2026 mục 3.5 KC 1; ESC/EAS 2019 Bảng 13 (8 ± 4 tuần); thêm thuốc không statin sau statin tối đa dung nạp (ACC/AHA 2026 mục 4.2.4.3 KC 3–4)."
+    },
+    {
+     "t": "Khuyên con trai, con gái thử bộ mỡ máu",
+     "v": "c",
+     "n": "Thử một lần bộ mỡ cho người thân bậc 1, 2 của người tăng cholesterol nặng hoặc bệnh tim mạch sớm là hợp lý (ACC/AHA 2026 mục 3.1 KC 3, IIa)."
+    },
+    {
+     "t": "Ngưng trà giảm mỡ, không dùng thay thuốc; giữ ăn bớt mỡ bão hòa",
+     "v": "c",
+     "n": "Không khuyến cáo thực phẩm chức năng hạ lipid (ACC/AHA 2026 mục 4.1.5; ESC/EAS 2025 Bảng khuyến cáo 8)."
+    },
+    {
+     "t": "Kê thêm thuốc bảo vệ tế bào gan uống kèm statin",
+     "v": "a",
+     "n": "QĐ 3879/2014, Rối loạn lipid máu mục IV.4 (Chú ý) khuyên cho kèm; ESC/EAS 2019 mục 8.1.4.2 và Bảng 13 không nêu thuốc này, chỉ đo ALT trước và một lần sau 8–12 tuần. Không bắt buộc; thuốc cụ thể không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm ezetimibe 10 mg ngay hôm nay",
+     "v": "a",
+     "n": "Chấp nhận được, nhưng chưa biết statin uống đủ đạt tới đâu (ACC/AHA 2026 mục 4.2.4.3 KC 3–4)."
+    },
+    {
+     "t": "Hẹn có kế hoạch khám chuyên khoa lipid / xét nghiệm gen tăng cholesterol gia đình nếu có điều kiện",
+     "v": "a",
+     "n": "ACC/AHA 2026 Bảng 9 và mục 4.2.4.2 KC 1. Điểm Dutch Lipid Clinic 4 (LDL-C 5,0–6,4: 3 điểm; em trai bệnh sớm: 1 điểm) là \"có thể\" (ESC/EAS 2019 Bảng 12)."
+    },
+    {
+     "t": "Ngưng statin vì đau đùi, chuyển sang trà hoặc men gạo đỏ",
+     "v": "w",
+     "n": "Ngưng làm tăng nguy cơ tim mạch (ACC/AHA 2026 mục 4.2.11 KC 2); thực phẩm chức năng không được khuyến cáo (mục 4.1.5)."
+    },
+    {
+     "t": "Trách ông \"uống không đúng\" rồi tăng ngay atorvastatin lên 80 mg",
+     "v": "w",
+     "n": "Đang lo đau cơ, liều cao làm tăng triệu chứng cơ (ACC/AHA 2026 Bảng 24); 40 mg còn chưa uống đủ."
+    },
+    {
+     "t": "Thêm gemfibrozil để mỡ xuống nhanh",
+     "v": "h",
+     "n": "Tránh phối hợp gemfibrozil với statin vì tăng độc tính cơ (ACC/AHA 2026 Bảng 8; ESC/EAS 2019 mục 8.1.4.6)."
+    },
+    {
+     "t": "Kê coenzym Q10 trị mỏi đùi",
+     "v": "w",
+     "n": "Không khuyến cáo dùng thường quy để trị hay phòng triệu chứng cơ do statin (ACC/AHA 2026 mục 5.1 KC 4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng LDL-C nặng (5,7 mmol/L trước thuốc), đã loại suy giáp, đái tháo đường, bệnh thận, bệnh gan",
+     "Nghĩ nguyên phát; có thể tăng cholesterol gia đình (Dutch Lipid Clinic 4 điểm)",
+     "Đáp ứng một phần (LDL-C 4,1, giảm khoảng 28%) do tự giảm liều",
+     "Mỏi cơ đùi nhẹ sau gắng sức, không yếu cơ",
+     "Đau thành ngực đã khỏi, hen ổn, hết khàn tiếng"
+    ],
+    "phan_tich_chan_doan": [
+     "Atorvastatin 40 mg uống đều thường giảm LDL-C từ 50% trở lên (ACC/AHA 2026 Bảng 6). Giảm khoảng 28% thì câu hỏi đầu tiên là \"uống ra sao\", trước khi đổi hay thêm thuốc.",
+     "Phân biệt đỡ chậm với thất bại: lipid đánh giá được từ 4–12 tuần (ACC/AHA 2026 mục 3.5), nên 8 tuần đủ để đọc; nhưng phép thử chỉ có giá trị khi thuốc đã vào người.",
+     "Mỏi đùi: khởi phát trong vài tuần sau dùng statin nên không gạt đi; song đi kèm mùa làm nặng, đỡ khi nghỉ, sức cơ 5/5, không thuốc tương tác. Tuổi ≥ 65, người gầy, có rượu, lao động mạnh là yếu tố dễ đau cơ (ACC/AHA 2026 Bảng 24).",
+     "Suy giáp: TSH 2,3 và FT4 15 trước điều trị đã trả lời; cũng là một nguyên nhân gây triệu chứng cơ đã được loại (Bảng 24).",
+     "Chưa đủ để gọi là tăng cholesterol gia đình: 3–5 điểm chỉ là \"có thể\" (ESC/EAS 2019 Bảng 12). Cung giác mạc sau 45 tuổi không tính điểm."
+    ],
+    "phan_tich_xu_tri": [
+     "Trình tự: nghe → khám sức cơ → hỏi cách uống không trách → đặt con số cạnh nhau (5,7 → 4,1, đích 1,8 hoặc 2,6) → cùng chọn cách uống ông làm được.",
+     "Với người sợ: nói điều đã kiểm (sức cơ, ALT), điều cần báo ngay (yếu cơ, đau dữ, nước tiểu sẫm) và lịch xem lại; đừng hứa \"thuốc không bao giờ có tác dụng phụ\".",
+     "Gỡ quan niệm \"uống theo đợt\": đây là chỗ quyết định tái phát. Ví dụ dễ hiểu với người làm ruộng: thuốc như bờ bao, giữ được nước khi còn đắp; phá bờ thì nước vô lại.",
+     "Thêm ezetimibe nên để sau khi đã uống statin đủ 4–12 tuần mà chưa đạt (ACC/AHA 2026 mục 3.5, 4.2.4.3); thêm ngay cũng chấp nhận."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "Viên 40 mg (hoặc 20 mg)",
+      "lieu": "40 mg × 1 lần/ngày; nếu chỉ dung nạp liều thấp: 20 mg × 1 lần/ngày rồi tăng",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định, cạnh bữa cơm tối cho dễ nhớ",
+      "so_ngay": "Lâu dài, không theo đợt",
+      "ghi_chu": "ACC/AHA 2026 mục 4.2.4.3 KC 2, mục 4.2.11, Bảng 6; đo mỡ sau 4–12 tuần (mục 3.5)."
+     },
+     {
+      "thuoc": "Budesonide–formoterol (đang dùng)",
+      "ham_luong": "Theo ống hít đang dùng",
+      "lieu": "Giữ nguyên toa hen",
+      "duong": "Hít",
+      "thoi_diem": "Như đang dùng",
+      "so_ngay": "Tiếp tục",
+      "ghi_chu": "Giữ nguyên; súc miệng và nhổ sau hít (GINA 2026)."
+     }
+    ],
+    "dan_do": [
+     "Mỗi tối một viên, không bẻ, không bỏ bữa; lỡ thấy khó chịu thì gọi bác sĩ trước khi tự bớt.",
+     "Báo ngay nếu cơ yếu đi, đau nhiều, nước tiểu nâu sẫm, vàng mắt.",
+     "Ngưng trà giảm mỡ; không tự mua thêm thuốc, nhất là kháng sinh, mà chưa hỏi.",
+     "Ăn bớt mỡ, da, lòng, nước cốt dừa, thêm rau và cá; bớt rượu; không hút lại (QĐ 3879/2014 mục IV.3).",
+     "Thử lại mỡ máu sau 4–12 tuần, sau đó mỗi 6–12 tháng (ACC/AHA 2026 mục 3.5); đem theo vỉ thuốc còn lại.",
+     "Nhắc hai con đi thử mỡ máu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Uống đều atorvastatin 40 mg, sau 3 tháng LDL-C còn 2,4 mmol/L (giảm khoảng 58%), đã dưới mức tối thiểu 2,6 nhưng chưa tới 1,8 nên bác sĩ bàn thêm ezetimibe; chú xin để qua vụ. Đùi hết mỏi. Đến tháng thứ chín, thấy số đẹp và người khỏe, chú Khỏe ngưng thuốc \"như hết đợt\". Lần thử ở tháng thứ mười bốn LDL-C lên lại 5,4 mmol/L; lúc này chú chưa bị biến cố, chịu uống lại, con gái giữ sổ nhắc. Con trai thử máu cũng thấy LDL-C cao và được hẹn khám. (Diễn tiến do tác giả ca dựng.)",
+ "nhieu": [
+  "Cơn đau và chuyện ông Hai Tỵ kéo cả buổi khám về \"viêm phổi\"; manh mối mỡ máu chỉ là tờ giấy gấp trong bóp.",
+  "Vệt cạo gió đỏ tím sau lưng và giọng khàn: không phải bầm do chấn thương, khàn chủ yếu do thuốc hít.",
+  "Lượt 2: mỏi đùi trùng mùa làm nặng và lời đồn \"thuốc mỡ teo cơ\"; số LDL xuống ít dễ bị đọc là thuốc dở."
+ ],
+ "bai_hoc_bien": [
+  "Sợ hãi quá mức: trấn an bằng cấu trúc (hỏi điều sợ, nhìn nhận, giải thích dấu đã khám, mốc quay lại), không bằng thuốc hay phim chụp.",
+  "Muốn được kê kháng sinh thường giấu sau một triệu chứng khác; hỏi \"chú mong con làm gì hôm nay\" để lôi ra và trả lời thẳng.",
+  "Ngoài giờ: tách việc phải quyết tối nay (nguy hiểm, nhiễm khuẩn) khỏi việc đợi được (mỡ máu, TSH).",
+  "Thuốc hít hen: hỏi súc miệng, và nhớ tương tác với macrolid trước khi ai đó kê \"trụ sinh\".",
+  "Không điển hình: người gầy, lao động nặng vẫn có thể tăng cholesterol rất cao.",
+  "Tái phát: bệnh mạn tính bị hiểu như nhiễm trùng, uống theo đợt; phải hỏi ông nghĩ uống bao lâu ngay từ đầu."
+ ],
+ "diem_nho": [
+  "Non-HDL-C = cholesterol toàn phần − HDL-C, không cần nhịn đói (ACC/AHA 2026 mục 3.2).",
+  "LDL-C ≥ 4,9 mmol/L (hoặc non-HDL-C > 220 mg/dL): tìm nguyên nhân thứ phát, statin liều tối đa dung nạp (ACC/AHA 2026 mục 4.2.4.3).",
+  "Suy giáp làm tăng cholesterol: thử TSH (ACC/AHA 2026 Bảng 15; QĐ 3879/2014).",
+  "Đo mỡ 4–12 tuần sau khởi hoặc chỉnh thuốc (ACC/AHA 2026 mục 3.5).",
+  "Chưa đạt đích: hỏi tuân thủ trước khi thêm thuốc.",
+  "Trước khi ai đó kê \"trụ sinh\": clarithromycin, erythromycin tương tác với statin (ESC/EAS 2019 Bảng 10) và với corticoid hít (GINA 2026)."
+ ],
+ "nguon": [
+  "ACC/AHA 2026 Guideline on the Management of Dyslipidemia (TL-0292; J Am Coll Cardiol 2026;87(19):2624–2757): mục 3.1, 3.2, 3.4, 3.5, 4.1.5, 4.2.1.1, 4.2.4.2, 4.2.4.3, 4.2.11, 5.1; Bảng 5, 6, 8, 9, 15, 24. KC = khuyến cáo.",
+  "ESC/EAS 2019 Guidelines for the management of dyslipidaemias (TL-0320): mục 8.1.4.6, Bảng 10, 12, 13. ESC/EAS 2025 Focused Update (TL-0298): Bảng 3, mục 6 (Lp(a)), Bảng khuyến cáo 8.",
+  "Bộ Y tế QĐ 3879/QĐ-BYT 2014 (TL-0039): Rối loạn chuyển hóa lipid máu mục II, III, IV; Suy giáp ở người lớn mục IV.",
+  "Bộ Y tế QĐ 361/QĐ-BYT 2014 (TL-0286): Phụ lục thuốc giảm đau mục 2, 3.1; Phụ lục NSAID mục 3.2.",
+  "Bộ Y tế QĐ 708/QĐ-BYT 2015 (TL-0015): Hướng dẫn sử dụng kháng sinh. WHO AWaRe antibiotic book 2022 (TL-0018).",
+  "GINA 2026 (TL-0137). ESC 2024 hội chứng vành mạn (TL-0304): Hình 3, khuyến cáo điện tim. ESC 2023 hội chứng vành cấp (TL-0069)."
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-24: viết mới, 2 lượt, kho 0.3. Ngoài giờ cả hai lượt. Lượt 1 đau thành ngực sau vác nặng, giấu ý muốn xin kháng sinh, tờ khám cũ là manh mối lipid; lượt 2 đỡ một phần do tự giảm liều; kết cục tái phát do ngưng thuốc.",
+  "Số xét nghiệm, diễn tiến, nhân vật là dữ liệu dựng cho luyện tập. LDL-C tính theo Friedewald từ TC, HDL-C, TG.",
+  "Không có trong tài liệu đã tải: số ngày dùng paracetamol và thời gian nghỉ khiêng nặng cho căng cơ thành ngực; phác đồ riêng cho đau cơ thành ngực; ho ra máu như dấu báo động và nổi mụn nước theo dải (dặn theo thường quy, không dẫn nguồn)."
+ ]
+}

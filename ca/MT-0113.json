@@ -1,0 +1,992 @@
+{
+ "ma_ca": "MT-0113",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Hưu trí",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng",
+  "ly_do_that_su_den_kham": "Không yên tâm với chẩn đoán trước"
+ },
+ "benh_nhan": {
+  "ten": "Phan Đình Quảng",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Hưu trí (trước vận hành trạm bơm thủy lợi)",
+  "can_nang": 60,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi ông là 'bác'. Ông xưng 'tôi', gọi người khám là 'bác sĩ'.",
+  "tinh_cach": "Kỹ tính, hay ghi sổ, tin máy đo của mình. Tự lập, đi xe máy, không thích bị coi là già yếu. Nói thẳng, hỏi vặn.",
+  "kieu_nhieu": "Đòi kháng sinh: mở đầu là xin thuốc, cãi lại khi bị từ chối ('già rồi nó xuống phổi thì sao'). Chỉ nguôi khi được khám kỹ, nghe lý do cụ thể và biết lúc nào phải quay lại.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d8a47f",
+   "toc": "#bdbdbd",
+   "kieuToc": "hoi",
+   "ao": "#8a9a6a",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 2,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Ho, đau họng 3 ngày, xin thuốc kháng sinh",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1 · ngày đầu",
+   "tiep_don": "Nam 78 tuổi, đi xe máy đến một mình. Đăng ký khám vì ho, đau họng 3 ngày. Sinh hiệu lúc tiếp đón: HA 176/74 mmHg, mạch 76 l/p, nhiệt độ 36,6 °C, SpO2 96%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Ông Quảng bị chuyển vào phòng cấp cứu vì con số 176/74 và có thể bị hạ áp nhanh bằng thuốc tiêm hoặc ngậm. Tăng huyết áp nặng không có tổn thương cơ quan đích cấp thì không hạ áp dồn dập, không dùng đường tiêm; chỉ dùng lại hoặc tăng thuốc uống, tốt nhất ở ngoại trú (AHA/ACC 2025 mục 6.2). Hạ quá nhanh ở người tăng huyết áp lâu ngày có thể làm thiếu tưới máu cơ quan (cùng mục), và ông càng tin rằng bác sĩ chỉ dọa.",
+    "chuyen_tuyen": "Ông được viết giấy lên tuyến trên trong khi chưa có lý do chuyển: không nghi nguyên nhân thứ phát, chưa dùng đủ 3 thuốc, chưa có biến chứng nặng, và phòng khám làm được các xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 4A). Ông phải đi xa, tốn thêm tiền, có thể bỏ lượt. Trong lúc chờ, huyết áp vẫn chưa được điều trị."
+   },
+   "loi_mo": "Bác sĩ cho tôi mấy ngày kháng sinh. Ho với rát họng ba hôm nay rồi, để lâu nó xuống phổi thì khổ. Tuổi này tôi không dám coi thường đâu.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "176/74",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho khan, rát họng, chảy mũi trong và cay mắt 3 ngày nay.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Triệu chứng hô hấp trên, mới 3 ngày"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Năm ngoái bị ho thế này, tự mua amoxicillin uống 3 ngày thì khỏi. Lần này muốn uống sớm cho chắc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Vì sao đòi kháng sinh",
+     "nhieu": 1
+    },
+    {
+     "id": "hoa_chat",
+     "noi_dung": "Bốn hôm trước bắt đầu sơn lại cửa sắt, cửa gỗ đón Tết bằng sơn dầu pha xăng thơm. Trời lạnh nên đóng kín cửa mà làm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc hơi dung môi ngay trước khi ho"
+    },
+    {
+     "id": "tc_nang",
+     "noi_dung": "Không sốt, không khạc đờm đục, không đau ngực, không khó thở, không ho ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu viêm phổi"
+    },
+    {
+     "id": "tien_su_tha",
+     "noi_dung": "Hai tháng trước, phòng khám gần nhà đo một lần được 170/76, bảo cao huyết áp và cho amlodipin 5 mg. Uống được khoảng một tuần rồi thôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã được chẩn đoán, tự ngưng thuốc"
+    },
+    {
+     "id": "do_nha",
+     "noi_dung": "Ở nhà đo thấy 126–132/68–72, số dưới lúc nào cũng dưới 80, người không nhức đầu, nên nghĩ mình không bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Số đo tại nhà trông bình thường"
+    },
+    {
+     "id": "cach_do",
+     "noi_dung": "Máy đo cổ tay mua trên mạng. Ngồi chống khuỷu tay, giơ cổ tay lên ngang trán cho dễ đọc số.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ lộ khi bác sĩ hỏi đo bằng máy gì, đeo ở đâu, ngồi thế nào, hoặc bảo ông đo thử.",
+     "k": 1,
+     "y": "Đo sai dụng cụ và sai tư thế"
+    },
+    {
+     "id": "tpcn",
+     "noi_dung": "Đang uống một viên vitamin tổng hợp và một loại viên 'bổ tim mạch, ổn định huyết áp' con gái mua. Không nhớ thành phần. Không uống thuốc gì khác.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thực phẩm chức năng, tưởng thay được thuốc"
+    },
+    {
+     "id": "ly_do_that",
+     "noi_dung": "Thật ra lần này đến cũng muốn bác sĩ xem lại: 'Họ đo có một lần đã bảo tôi cao huyết áp, mà số dưới của tôi đẹp. Có đúng tôi bị không, hay uống vào lại hại người?'",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi còn lo gì, muốn hỏi thêm gì, hoặc khi nói rằng huyết áp hôm nay cao.",
+     "k": 1,
+     "y": "Không yên tâm với chẩn đoán trước"
+    },
+    {
+     "id": "tc_tha",
+     "noi_dung": "Không đau đầu dữ dội, không nhìn mờ, không yếu liệt, không nói khó, tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu tổn thương cơ quan đích cấp"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Không có cơn vã mồ hôi, hồi hộp, không chuột rút, yếu cơ; vợ không nói ông ngáy to hay ngưng thở khi ngủ. Chưa từng có bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có chỉ điểm thứ phát"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Ăn mặn: cá khô, dưa muối gần như bữa nào cũng có. Bỏ thuốc lá 25 năm (trước hút nửa gói một ngày, 20 năm). Rượu chỉ dịp giỗ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn mặn, từng hút thuốc"
+    },
+    {
+     "id": "tu_lap",
+     "noi_dung": "Vẫn đi xe máy, làm vườn, leo cầu thang không mệt, chưa té ngã, tự lo mọi việc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không suy yếu"
+    },
+    {
+     "id": "goi",
+     "noi_dung": "Trời lạnh thì hai đầu gối hơi mỏi, xoa dầu là đỡ. Không uống thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Nghỉ 5 phút, đo bằng máy bắp tay ngang mức tim. Tay phải 170/72 rồi 168/74 mmHg; tay trái 166/72 mmHg. Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Đứng 1 phút 164/72, đứng 3 phút 166/72 mmHg. Không choáng. Không hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, nhanh nhẹn, trả lời rõ. Cân 60 kg, cao 163 cm (BMI 22,6), vòng bụng 86 cm. Không mặt tròn, không rạn da tím. Không phù.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc hơi đỏ nhẹ hai bên, không ghèn.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ nhẹ, dịch trong. Thành sau họng đỏ nhẹ. Amidan không to, không mủ. Hạch cổ không to, không đau.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc co nhỏ lan tỏa, bắt chéo động – tĩnh mạch nhẹ. Không xuất huyết, không xuất tiết, không phù gai.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều 76 l/p. Mỏm tim khoang liên sườn V, hơi lệch ngoài đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran, không rít. Nhịp thở 18 l/p.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo, lồng ngực cân đối.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran, không rít."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mạch mu chân hai bên rõ, đều, không trễ. Không âm thổi động mạch cảnh.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối đập theo mạch, không âm thổi vùng động mạch thận.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù, da ấm.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Định hướng tốt, nhớ rõ ngày tháng, đi lại vững, không yếu liệt, không dấu thần kinh khu trú.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 76 l/p. SV1 + RV5 = 37 mm. Không sóng Q bệnh lý, không ST chênh.",
+     "ab": 1,
+     "n": "SV1 + RV5 > 35 mm là dày thất trái theo tiêu chuẩn Sokolow-Lyon (VSH/VNHA 2024 Đ2.3, Bảng 11)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,2 mmol/L · Creatinin 92 µmol/L · eGFR 73 mL/ph/1,73m² (CKD-EPI 2021)",
+     "n": "Cần trước khi dùng ức chế men chuyển, chẹn thụ thể (QĐ 5904 Phần 3 mục G)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 4,2 · Cl 102 mmol/L"
+    },
+    "glu": {
+     "v": "e",
+     "r": "Đường huyết đói 5,4 mmol/L"
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,4 · LDL-C 3,3 · HDL-C 1,2 · TG 1,4 mmol/L",
+     "ab": 1
+    },
+    "uacr": {
+     "v": "e",
+     "r": "Albumin/creatinin niệu 42 mg/g",
+     "ab": 1,
+     "n": "> 30 mg/g là tổn thương thận do tăng huyết áp (VSH/VNHA 2024 Bảng 11). Làm lại sau để xem có kéo dài."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Protein vết, hồng cầu âm, bạch cầu âm, nitrit âm.",
+     "ab": 1
+    },
+    "ctm": {
+     "v": "e",
+     "r": "BC 6,8 G/L · Neu 60% · Hb 142 g/L · TC 228 G/L",
+     "n": "Hemoglobin/hematocrit nằm trong bộ xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2). Không dùng để quyết định kháng sinh.",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 60.0,
+      "neu": 4.08,
+      "lym_pct": 30.0,
+      "lym": 2.04,
+      "mono_pct": 7.0,
+      "mono": 0.48,
+      "eos_pct": 2.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.03,
+      "rbc": 4.6,
+      "hgb": 142,
+      "hct": 0.42,
+      "mcv": 91.3,
+      "mch": 30.9,
+      "mchc": 338,
+      "rdw": 13.1,
+      "plt": 228
+     }
+    },
+    "acid_uric": {
+     "v": "u",
+     "r": "Acid uric 390 µmol/L",
+     "n": "Thuộc bộ cơ bản (QĐ 5904 Phần 1 Bước 2); có ích nếu sau này tính thêm lợi tiểu."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 28 · ALT 24 U/L",
+     "n": "Thuộc bộ cơ bản (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "5,6%",
+     "n": "Đánh giá nguy cơ kèm theo (VSH/VNHA 2024 Đ2.2, Bảng 10)."
+    },
+    "holter_ha": {
+     "v": "u",
+     "r": "Trả sau 24 giờ: trung bình 24 giờ 150/70; ban ngày 156/72; ban đêm 138/66 mmHg.",
+     "ab": 1,
+     "n": "HA 24 giờ ≥ 130/80 xác nhận tăng huyết áp, loại áo choàng trắng (VSH/VNHA 2024 Đ1.1). Có ích vì người già tâm thu đơn độc hay có hiệu ứng áo choàng trắng (ESH 2023 mục 14.6). Không có thì đo tại nhà đúng cách thay thế."
+    },
+    "echo": {
+     "v": "u",
+     "r": "Dày đồng tâm thất trái nhẹ (vách liên thất, thành sau 12 mm), EF 62%, rối loạn thư giãn độ I, van tim không bất thường đáng kể.",
+     "ab": 1,
+     "n": "Nên siêu âm tim khi người tăng huyết áp có ECG bất thường (ESC 2024 Bảng khuyến cáo 9, I, B)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mIU/L",
+     "n": "Không có triệu chứng tuyến giáp; làm cũng được nhưng không cần hôm nay."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Tỷ số aldosteron/renin trong giới hạn bình thường.",
+     "n": "K bình thường, không có chỉ điểm ở VSH/VNHA 2024 Bảng 9; chưa cần."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Không thâm nhiễm, bóng tim không to.",
+     "n": "Ho 3 ngày, không sốt, phổi trong: chưa cần X-quang."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 3 mg/L",
+     "n": "Không có gì gợi ý nhiễm khuẩn; kết quả không đổi quyết định."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "FeverPAIN tối đa 1 điểm, có ho và chảy mũi (NICE NG84 mục 1.1)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Test cúm A/B âm tính",
+     "n": "Không sốt, không đau cơ; chỉ làm khi đang có dịch và kết quả đổi xử trí."
+    },
+    "doppler_than": {
+     "v": "n",
+     "r": "Động mạch thận hai bên không hẹp đáng kể.",
+     "n": "Không âm thổi bụng, không kháng trị, eGFR không tụt."
+    },
+    "nt_probnp": {
+     "v": "n",
+     "r": "90 pg/mL",
+     "n": "Không triệu chứng hay dấu hiệu suy tim."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Troponin âm tính.",
+     "n": "Không đau ngực, ECG không thay đổi cấp."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không tổn thương cấp.",
+     "n": "Khám thần kinh bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát tâm thu đơn độc, độ 2 theo HA phòng khám, đã tự ngưng thuốc, có dày thất trái và albumin niệu",
+     "ok": 1,
+     "n": "HA tâm thu 166–170, tâm trương 72–74: tâm thu đơn độc (≥ 140 và < 90; ESC 2024 mục 9.4.1). Độ 2 (tâm thu 160–179; QĐ 5904 Phần 1 Bước 3A). ECG dày thất trái, albumin niệu 42 mg/g."
+    },
+    {
+     "t": "Viêm đường hô hấp kích ứng do hơi dung môi sơn, không phải nhiễm khuẩn",
+     "ok": 1,
+     "n": "Khởi phát sau 1 ngày sơn trong nhà kín; ho khan, chảy mũi trong, cay mắt; không sốt, phổi trong (QĐ 4235/2012: dung môi công nghiệp gây viêm phế quản cấp, Viêm phế quản cấp mục 2.3.3). Có thể kèm nhiễm virus; xử trí giống nhau: không kháng sinh."
+    },
+    {
+     "t": "Tăng huyết áp áo choàng trắng (HA ở nhà bình thường)",
+     "n": "Số đo ở nhà đo bằng máy cổ tay sai tư thế nên không tin được. HA đo đúng tại phòng khám vẫn cao, đã có tổn thương cơ quan đích (VSH/VNHA 2024 Hình 10)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Không có chỉ điểm ở VSH/VNHA 2024 Bảng 9: K bình thường, không âm thổi bụng, không cơn vã mồ hôi, không ngáy to; không khởi phát trước 40 tuổi (Đ2.4)."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA dưới 180/110, không đau ngực, khó thở, dấu thần kinh, đáy mắt không xuất huyết, không phù gai (QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Không sốt, không thở nhanh, SpO2 96%, phổi không ran."
+    },
+    {
+     "t": "Viêm họng do liên cầu",
+     "n": "Có ho, chảy mũi, không sốt, không mủ amidan; FeverPAIN tối đa 1 điểm (NICE NG84 mục 1.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đo lại HA đúng quy trình (nghỉ, ngồi, băng ngang tim, nhiều lần, hai tay, tư thế đứng); thay máy cổ tay bằng máy bắp tay đã thẩm định, đo tại nhà sáng – tối 3–7 ngày rồi ghi sổ",
+     "v": "c",
+     "n": "QĐ 5904 Phụ lục 1.1; VSH/VNHA 2024 Đ1.2.1–1.2.2; ESH 2023: máy cổ tay chỉ dùng khi không đo được ở cánh tay."
+    },
+    {
+     "t": "Trả lời đúng điều ông lo: cho xem số đo đúng, điện tim, albumin niệu; giải thích 'số dưới đẹp' không loại trừ tăng huyết áp",
+     "v": "c",
+     "n": "Tăng huyết áp tâm thu đơn độc là dạng hay gặp nhất ở người già (ESC 2024 mục 9.4)."
+    },
+    {
+     "t": "Bắt đầu thuốc hạ áp hôm nay: phối hợp đôi liều thấp (chẹn thụ thể hoặc ức chế men chuyển + chẹn kênh canxi, hoặc chẹn kênh canxi + lợi tiểu giống thiazide) HOẶC amlodipin đơn trị rồi nâng bậc sau 2–4 tuần",
+     "v": "c",
+     "n": "Phối hợp: ESC 2024 Bảng khuyến cáo 16 (I, B), VSH/VNHA 2024 Bảng 4 (I, A), QĐ 5904 Phần 1 Bước 5 mục B.2 (dưới 80 tuổi). Đơn trị rồi nâng cũng chấp nhận ở người già: ESH 2023 mục 15.3, AHA/ACC 2025 mục 5.2.4 (khởi đầu thận trọng)."
+    },
+    {
+     "t": "Đích điều trị, đạt trong khoảng 3 tháng nếu dung nạp; theo dõi để tâm trương không tụt dưới 70",
+     "v": "c",
+     "n": "QĐ 5904 (≥ 65 tuổi): 130 đến < 140 / 70 đến < 80 mmHg (Bước 5 mục A.2). VSH/VNHA 2024: < 130/80 nếu dung nạp (Bảng 4). ESC 2024: 120–129/70–79, nới khi suy yếu hoặc ≥ 85 tuổi. AHA/ACC 2025: < 130/80. ESH 2023 (65–79 tuổi, tâm thu đơn độc): tâm thu 140–150, xuống 130–139 nếu dung nạp, thận trọng khi tâm trương < 70. Khác nhau do thử nghiệm nền và mức ưu tiên dung nạp."
+    },
+    {
+     "t": "Không kê kháng sinh; nói rõ lý do và lúc nào cần quay lại",
+     "v": "c",
+     "n": "Ho cấp do nhiễm đường hô hấp trên ở người không mệt nặng: không kháng sinh (NICE NG120 mục 1.1.8); viêm phế quản cấp đơn thuần không cần kháng sinh (QĐ 4235/2012 mục 3); viêm họng FeverPAIN 0–1: không kháng sinh (NICE NG84 mục 1.1.6)."
+    },
+    {
+     "t": "Tạm ngừng sơn trong nhà kín, mở cửa thông gió, nhờ người khác làm nốt; rửa mũi nước muối, uống nước ấm, mật ong khi ho",
+     "v": "c",
+     "n": "Loại bỏ yếu tố kích thích (QĐ 4235/2012, Viêm phế quản cấp mục 4). Mật ong: NICE NG120 mục 1.2.1. Loại khẩu trang che được hơi sơn: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn không tự mua thuốc cảm, thuốc nhỏ mũi co mạch, thuốc giảm đau kháng viêm; mang hộp viên 'ổn định huyết áp' đến xem, không dùng thay thuốc",
+     "v": "c",
+     "n": "Thuốc co mạch tránh khi HA nặng hoặc chưa kiểm soát; NSAID làm tăng HA (AHA/ACC 2025 Bảng 11). Bằng chứng cho thấy thực phẩm chức năng thay được thuốc hạ áp: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Giảm muối còn khoảng 5 g/ngày: bớt cá khô, dưa muối",
+     "v": "c",
+     "n": "QĐ 5904 Phụ lục 3.2 (< 5 g muối/ngày); VSH/VNHA 2024 Đ3.7; ESC 2024 (natri khoảng 2 g/ngày)."
+    },
+    {
+     "t": "Hẹn lại sau 2–4 tuần, mang sổ HA, máy và vỉ thuốc; thử lại creatinin, kali",
+     "v": "c",
+     "n": "VSH/VNHA 2024 Đ4.1 (2–4 tuần trong 2–3 tháng đầu); AHA/ACC 2025 mục 5.2.8 (điện giải, creatinin 2–4 tuần sau khi thêm ức chế RAS, lợi tiểu)."
+    },
+    {
+     "t": "Bàn thêm statin theo nguy cơ tim mạch",
+     "v": "a",
+     "n": "Sau 75 tuổi có thể cân nhắc thuốc hạ LDL-C (ACC/AHA 2026, thông điệp 8). Không phải việc gấp hôm nay."
+    },
+    {
+     "t": "Kê kháng sinh 'phòng xuống phổi' cho ông yên tâm",
+     "v": "w",
+     "n": "Không có chỉ định (NICE NG120 mục 1.1.8); người 78 tuổi thêm nguy cơ tác dụng phụ."
+    },
+    {
+     "t": "Cho rằng huyết áp cao do 'áo choàng trắng' vì ở nhà đẹp, chỉ dặn theo dõi, không xử trí huyết áp",
+     "v": "w",
+     "n": "Đã có tổn thương cơ quan đích và HA đo đúng cách ≥ 140 (VSH/VNHA 2024 Hình 10)."
+    },
+    {
+     "t": "Chỉ dặn ăn lạt, tập thể dục, 3 tháng sau đo lại, chưa dùng thuốc",
+     "v": "w",
+     "n": "HA ≥ 140/90 ở người dưới 80 tuổi đã có chỉ định thuốc (QĐ 5904 Phần 1 Bước 5 mục A.5)."
+    },
+    {
+     "t": "Kê thuốc cảm phối hợp có phenylephrin, clorpheniramin để đỡ ho, chảy mũi",
+     "v": "w",
+     "n": "Co mạch làm tăng HA (AHA/ACC 2025 Bảng 11); clorpheniramin nên tránh ở người già (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Khởi đầu bằng chẹn beta",
+     "v": "w",
+     "n": "Không có chỉ định riêng (đau thắt ngực, suy tim, kiểm soát tần số); ESC 2024 Hình 18 chỉ thêm chẹn beta khi có chỉ định bắt buộc."
+    },
+    {
+     "t": "Hạ áp nhanh tại phòng khám bằng nifedipin tác dụng nhanh ngậm dưới lưỡi",
+     "v": "h",
+     "n": "Hạ HA mạnh, khó kiểm soát; phải tránh (QĐ 5904 Phần 3 mục D.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát, tâm thu đơn độc (HA phòng khám khoảng 169/73)",
+     "Độ 2 theo HA tâm thu 160–179 (QĐ 5904 Phần 1 Bước 3A)",
+     "Tổn thương cơ quan đích: dày thất trái (ECG, siêu âm), albumin niệu 42 mg/g; hiệu áp ≥ 60 mmHg (VSH/VNHA 2024 Bảng 11)",
+     "Nguy cơ tim mạch cao vì đã dày thất trái (QĐ 5904 Phần 1 Bước 3B)",
+     "Chưa được điều trị do tự ngưng thuốc; số đo tại nhà sai kỹ thuật",
+     "Không phải cơn tăng huyết áp cấp cứu; chưa thấy chỉ điểm thứ phát",
+     "Kèm: viêm đường hô hấp kích ứng do hơi dung môi, không viêm phổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Vì sao suýt bỏ qua: ông đến vì ho, không nhức đầu, số ở nhà đẹp và 'số dưới bình thường'. Đo đúng cách cho thấy tâm thu vẫn khoảng 170 trong khi tâm trương chỉ hơn 70.",
+     "Số đo ở nhà không dùng được: máy cổ tay, giơ lên ngang trán. Băng quấn phải ngang mức tim (QĐ 5904 Phụ lục 1.1); đo tại nhà nên dùng máy bắp tay đã thẩm định (ESC 2024 mục 5.1).",
+     "Tâm thu đơn độc ở người già hay có hiệu ứng áo choàng trắng (ESH 2023 mục 14.6), nên cần đo ngoài phòng khám. Nhưng dày thất trái và albumin niệu cho thấy đây là tăng huyết áp thật; HA 24 giờ, nếu làm, là 150/70 (≥ 130/80, VSH/VNHA 2024 Đ1.1).",
+     "Hiệu áp rộng (khoảng 95 mmHg) ở người trên 60 tuổi là dấu tổn thương mạch (VSH/VNHA 2024 Bảng 11).",
+     "Phần hô hấp: ho sau 1 ngày sơn nhà kín, kèm cay mắt, chảy mũi; không sốt, phổi trong. Nghĩ tới kích ứng do dung môi, có thể kèm virus; chưa cần X-quang hay xét nghiệm nhiễm khuẩn (dung môi công nghiệp gây viêm phế quản cấp: QĐ 4235/2012 mục 2.3.3).",
+     "Lưu ý tuổi 78: ông còn tự lập, không suy yếu. ESC 2024 khuyên người dưới 85 tuổi, không suy yếu vừa – nặng, được điều trị như người trẻ nếu dung nạp (Bảng khuyến cáo 23, I, A). Người suy yếu vừa – nặng thì bằng chứng kém chắc chắn hơn, không áp dụng máy móc."
+    ],
+    "phan_tich_xu_tri": [
+     "Thuốc ngay hôm nay: HA ≥ 140/90 ở người dưới 80 tuổi và đã có tổn thương cơ quan đích (QĐ 5904 Phần 1 Bước 5 mục A.5; VSH/VNHA 2024 Bảng 3).",
+     "Phối hợp đôi liều thấp hay amlodipin đơn trị rồi nâng đều đúng. ESC 2024 và VSH/VNHA 2024 ưu tiên phối hợp để đạt đích sớm; ESH 2023 và AHA/ACC 2025 nhấn mạnh dung nạp ở người lớn tuổi. Đơn dưới đây theo cách phối hợp.",
+     "Chọn chẹn thụ thể thay vì ức chế men chuyển vì ông đang ho: losartan ít gây ho hơn (QĐ 5904 Phần 3 mục G), tránh đổ lỗi nhầm cho thuốc. ESH 2023 (mục 14.6) ưu tiên chẹn kênh canxi và lợi tiểu giống thiazide cho tâm thu đơn độc, dùng ức chế RAS khi có chỉ định kèm; ông có albumin niệu nên ức chế RAS có lý do (ESC 2024: IIa, B).",
+     "Cách từ chối kháng sinh: 'Bác ho do hơi sơn kích vào họng, phổi nghe trong, không sốt. Kháng sinh không làm mau khỏi mà thêm nguy cơ tiêu chảy, dị ứng. Cháu không kê hôm nay. Nếu bác sốt, khạc đờm vàng xanh, khó thở hoặc ho ra máu thì quay lại ngay, lúc đó cháu khám lại và tính tiếp.'",
+     "Cách nói về chẩn đoán: 'Bác lo người ta đo một lần đã kết luận là đúng. Hôm nay cháu đo nhiều lần, hai tay, đều cao; điện tim cho thấy tim đã phải bóp gắng. Số dưới đẹp mà số trên cao vẫn là cao huyết áp, ở tuổi bác rất hay gặp.'"
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "25 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài; xem lại sau 2–4 tuần",
+      "ghi_chu": "Khởi đầu 25 mg, tối ưu 100 mg; ít gây ho hơn ức chế men chuyển (QĐ 5904 Phần 3 mục G). Sơ đồ Phần 1 mục C của cùng văn bản ghi 50 mg; khởi 50 mg cũng chấp nhận. Dùng lâu dài (VSH/VNHA 2024 Bảng 4)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài; xem lại sau 2–4 tuần",
+      "ghi_chu": "Khởi đầu 5 mg, duy trì 5–10 mg; tác dụng phụ: phù mắt cá, đỏ mặt (QĐ 5904 Phần 3 mục G). Dùng lâu dài (VSH/VNHA 2024 Bảng 4)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "dung dịch rửa mũi",
+      "lieu": "Rửa mỗi bên mũi ngày 2–4 lần",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Khi nghẹt, chảy mũi",
+      "so_ngay": "Đến khi hết triệu chứng",
+      "ghi_chu": "Số lần rửa theo QĐ 4235/2012, Ho kéo dài mục 3.1 (viết cho viêm mũi); dùng thay thuốc co mạch ở người tăng huyết áp (AHA/ACC 2025 Bảng 11)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên khi rát họng nhiều, tối đa 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "3–5 ngày",
+      "ghi_chu": "Người già hoặc tăng huyết áp: dưới 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3); AHA/ACC 2025 Bảng 11 cho dưới 4 g/ngày."
+     }
+    ],
+    "dan_do": [
+     "Uống thuốc huyết áp mỗi sáng, kể cả khi số đo đẹp; không tự ngưng (QĐ 5904 Phần 1 Bước 5 mục D.2).",
+     "Dùng máy đo bắp tay. Ngồi nghỉ ít nhất 5 phút, tay đặt trên bàn, băng quấn ngang tim. Đo sáng và tối, mỗi lần 2 số cách 1–2 phút, ghi sổ (QĐ 5904 Phụ lục 1.1; VSH/VNHA 2024 Đ1.2.2).",
+     "Không sơn trong phòng đóng kín. Mở cửa cho thoáng, nhờ con cháu làm nốt.",
+     "Không tự mua thuốc cảm, thuốc nghẹt mũi, thuốc đau nhức. Muốn mua gì thì nói 'tôi bị cao huyết áp' và cho xem đơn đang uống.",
+     "Ăn bớt mặn: ít cá khô, dưa cà muối, nước chấm; dưới 5 g muối mỗi ngày (QĐ 5904 Phụ lục 3.2).",
+     "Tái khám sau 2–4 tuần (VSH/VNHA 2024 Đ4.1).",
+     "Đi cấp cứu ngay khi đau ngực, đau đầu dữ dội, khó thở, nhìn mờ, yếu tay chân, nói khó, lơ mơ, tiểu ít, hoặc huyết áp từ 180/110 kèm các dấu này (QĐ 5904 Phần 3 mục D.1).",
+     "Quay lại sớm nếu sốt, đờm đục, khó thở, ho ra máu, hoặc sau 2 tuần ho vẫn nhiều, không đỡ dần (ho trên 2 tuần phải nghĩ tới lao: QĐ 162/2024 Phần II mục 1.1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 4 tuần",
+   "tiep_don": "Tái khám đúng hẹn, mang theo máy đo bắp tay, sổ ghi huyết áp và vỉ thuốc. Sinh hiệu lúc tiếp đón: HA 178/78 mmHg, mạch 84 l/p, nhiệt độ 36,7 °C, SpO2 96%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Ông bị đưa đi cấp cứu vì con số 178/78, trong khi không đau ngực, không khó thở, không dấu thần kinh, đáy mắt không phù gai. Hạ áp dồn dập bằng thuốc tiêm hay thuốc tác dụng nhanh ở người như vậy có thể làm tụt áp quá mức và thiếu máu cơ quan (AHA/ACC 2025 mục 6.2; QĐ 5904 Phần 3 mục D.1). Còn lý do làm huyết áp tăng thì vẫn chưa ai hỏi tới.",
+    "nhap_vien": "Ông nằm viện vài ngày, có thể bị thêm nhiều thuốc một lúc và làm xét nghiệm tìm bệnh hiếm. Về nhà, ông lại uống thuốc cảm, thuốc đau vai và sơn tiếp, huyết áp lại tăng, ho không dứt. Ibuprofen cùng chẹn thụ thể tiếp tục đe dọa thận (AHA/ACC 2025 Bảng 17)."
+   },
+   "loi_mo": "Thuốc bác sĩ cho tôi uống đủ, vậy mà mấy hôm nay số lại lên. Ho thì ho lại, đêm ngủ không yên. Lần này bác sĩ cho kháng sinh đi, tôi ho cả tháng rồi.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "178/78",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ho",
+     "noi_dung": "Hai tuần đầu ho đỡ nhiều nhưng chưa dứt. Khoảng 10 ngày nay ho tăng, nhiều về đêm, ít đờm trắng. Không sốt, không khó thở, không ho ra máu.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ho bán cấp, tăng trở lại"
+    },
+    {
+     "id": "so_do",
+     "noi_dung": "Sổ đo bắp tay: hai tuần đầu trung bình khoảng 154/72; từ khoảng ngày 19 tăng dần, ba ngày nay quanh 170/76.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giảm lúc đầu rồi tăng lại"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Ngày nào cũng uống đủ losartan và amlodipin; đếm vỉ khớp số ngày.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ tốt"
+    },
+    {
+     "id": "son",
+     "noi_dung": "Mười ngày nay sơn tiếp mấy cánh cửa còn lại cho kịp Tết, vẫn trong nhà, chỉ mở một cửa sổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc dung môi trở lại"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Một tuần nay ho, nghẹt mũi, ra nhà thuốc mua 'thuốc cảm' uống ngày 3 lần. Nhãn ghi paracetamol, phenylephrin, clorpheniramin.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi có uống thêm gì ngoài đơn, thuốc cảm, thuốc ho, thuốc nghẹt mũi, hoặc bảo mang thuốc ra xem.",
+     "k": 1,
+     "y": "Thuốc co mạch làm tăng HA"
+    },
+    {
+     "id": "thuoc_dau",
+     "noi_dung": "Vai phải mỏi vì giơ tay sơn, uống ibuprofen 400 mg ngày 2 lần khoảng 10 ngày. 'Thuốc đau vai thì liên quan gì huyết áp.'",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lộ khi bác sĩ hỏi về đau nhức, thuốc giảm đau, hoặc khi khám thấy ấn đau cơ vai.",
+     "k": 1,
+     "y": "NSAID làm tăng HA"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Không đau ngực, không đau đầu dữ dội, không nhìn mờ, không yếu liệt, tiểu bình thường; nằm đầu thấp ngủ được, không khó thở về đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu cấp cứu, không suy tim"
+    },
+    {
+     "id": "phu",
+     "noi_dung": "Mấy hôm nay chiều tối thấy vớ hằn vào cổ chân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phù nhẹ mới"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Không sụt cân, không sốt chiều, không ra mồ hôi đêm; nhà không ai bị lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lao"
+    },
+    {
+     "id": "tin",
+     "noi_dung": "Sau khi thấy điện tim lần trước thì tin mình bị cao huyết áp, nhưng đang ngờ viên thuốc huyết áp làm ho.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nghi thuốc gây ho"
+    },
+    {
+     "id": "hang_xom",
+     "noi_dung": "Hàng xóm bảo phải uống kháng sinh mạnh mới dứt. Chưa tự mua.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Nghỉ 5 phút: tay phải 174/76 rồi 170/76; tay trái 170/74 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Đứng 1 phút 168/76, đứng 3 phút 170/76 mmHg. Không hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, không khó thở, nằm đầu thấp được. Tĩnh mạch cổ không nổi. Cân 61 kg.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, có dịch nhầy chảy thành sau. Niêm mạc mũi đỏ nhẹ, không mủ.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Động mạch co nhỏ như lần trước; không xuất huyết, không phù gai.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều 84 l/p, mỏm tim như lần trước.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran, không rít. Nhịp thở 18 l/p.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo.",
+     "media": [
+      {
+       "vi_tri": "Hai đáy phổi",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran, không rít."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Phù mềm nhẹ hai cổ chân, ấn lõm nông, hai bên như nhau, không đau bắp chân.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau cơ vùng vai phải, đau khi giơ tay quá đầu; tầm vận động đủ, khớp không sưng nóng.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng tốt, không yếu liệt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Creatinin 104 µmol/L · eGFR 63 mL/ph/1,73m² (lần trước 92 và 73)",
+     "ab": 1,
+     "n": "eGFR giảm khoảng 14%. Khi mới dùng ức chế RAS, eGFR có thể tụt thoáng qua tới 30% (AHA/ACC 2025 mục 5.3.8), nhưng ông đang dùng thêm ibuprofen, phối hợp NSAID với chẹn thụ thể gây nguy cơ tổn thương thận cấp (Bảng 17). Ngừng NSAID, thử lại."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 137 · K 4,6 · Cl 101 mmol/L",
+     "n": "Theo dõi kali sau khi thêm ức chế RAS, đặc biệt khi dùng NSAID."
+    },
+    "cxr": {
+     "v": "e",
+     "r": "Không thâm nhiễm, không khối, không tràn dịch. Bóng tim không to. Quai động mạch chủ vồng.",
+     "n": "Ho trên 2 tuần là người nghi lao (QĐ 162/2024 Phần II mục 1); đồng thời loại viêm phổi, khối u ở người 78 tuổi từng hút thuốc."
+    },
+    "xpert": {
+     "v": "e",
+     "r": "Đờm: không phát hiện vi khuẩn lao (MTB âm tính).",
+     "n": "Người nghi lao lấy được đờm thì xét nghiệm, ưu tiên sinh học phân tử (QĐ 162/2024 Phần II mục 2.1)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 7,1 G/L · Neu 62% · Hb 139 g/L",
+     "n": "Không cần để quyết định: không sốt, phổi trong."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 4 mg/L",
+     "n": "Không dấu nhiễm khuẩn."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 84 l/p, dày thất trái như trước, không ST chênh mới."
+    },
+    "nt_probnp": {
+     "v": "a",
+     "r": "110 pg/mL",
+     "n": "Có thể làm vì có phù; không bắt buộc khi không khó thở, phổi trong, tĩnh mạch cổ không nổi."
+    },
+    "aldo": {
+     "v": "n",
+     "r": "Chưa làm.",
+     "n": "Huyết áp tăng lại có lý do thấy được (thuốc dùng thêm); K bình thường."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Không sốt, có ho, không mủ amidan."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát chưa đạt đích, tăng thêm do thuốc dùng kèm (phenylephrin, ibuprofen)",
+     "ok": 1,
+     "n": "Hai tuần đầu đã giảm còn 154/72, tăng lại đúng lúc uống ibuprofen rồi thuốc cảm co mạch (AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Ho bán cấp do kích ứng hơi dung môi, tiếp xúc lại; không viêm phổi, không lao",
+     "ok": 1,
+     "n": "Ho tăng đúng lúc sơn lại; không sốt, phổi trong, X-quang và đờm âm tính. Khỏi chậm hơn ho cấp thường gặp 3–4 tuần (NICE NG120 mục 1.1.1)."
+    },
+    {
+     "t": "Tăng huyết áp kháng trị",
+     "n": "Chưa đủ: mới 2 thuốc và đang có thuốc làm tăng HA; kháng trị là chưa đạt đích dù đủ ≥ 3 thuốc có lợi tiểu (QĐ 5904 Phần 1 Bước 4A.3)."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "Tâm thu 170–178 nhưng tâm trương 74–78, không triệu chứng, không tổn thương cơ quan đích cấp."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát do bệnh (thận, nội tiết, ngưng thở khi ngủ)",
+     "n": "Không có chỉ điểm mới. Phần tăng thêm do thuốc dùng kèm là yếu tố sửa được."
+    },
+    {
+     "t": "Viêm phổi hoặc lao phổi",
+     "n": "Không sốt, không sụt cân, phổi trong, X-quang không tổn thương, đờm âm tính."
+    },
+    {
+     "t": "Ho do thuốc hạ áp (losartan)",
+     "n": "Chẹn thụ thể không ảnh hưởng phản xạ ho (ERS 2019 về ho mạn); ho tăng theo việc sơn, không theo thuốc."
+    },
+    {
+     "t": "Suy tim",
+     "n": "Không khó thở, tĩnh mạch cổ không nổi, phổi trong. Phù nhẹ hợp với amlodipin (QĐ 5904 Phần 3 mục G) và ibuprofen giữ muối (AHA/ACC 2025 Bảng 17)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngừng ngay thuốc cảm và ibuprofen; đau vai thì dùng paracetamol, chườm ấm, nghỉ giơ tay",
+     "v": "c",
+     "n": "Thuốc co mạch, NSAID làm tăng HA (AHA/ACC 2025 Bảng 11); NSAID làm giảm tác dụng thuốc hạ áp, gây tổn thương thận khi dùng cùng chẹn thụ thể (Bảng 17). Clorpheniramin, ibuprofen nên tránh ở người già (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Cắt nguồn kích ứng: ngừng sơn trong nhà, để người khác làm nốt, làm nơi thoáng",
+     "v": "c",
+     "n": "QĐ 4235/2012, Viêm phế quản cấp mục 4."
+    },
+    {
+     "t": "Không kê kháng sinh cho ho kéo dài này; giải thích và hẹn dấu hiệu phải quay lại",
+     "v": "c",
+     "n": "Ho sau nhiễm 3–8 tuần, X-quang bình thường: kháng sinh không có vai trò (ACCP 2006 khuyến cáo 4a). Tiêu chuẩn 'ho trên 7 ngày' của QĐ 4235/2012 dành cho viêm phế quản cấp, không áp cho ho đã hơn 4 tuần do kích ứng."
+    },
+    {
+     "t": "Tăng thuốc hạ áp một nấc: losartan 50 mg HOẶC giữ losartan 25 mg và thêm indapamid phóng thích chậm 1,5 mg; giữ amlodipin 5 mg",
+     "v": "c",
+     "n": "Hai tuần đầu vẫn trên đích trước khi có thuốc làm tăng HA. Tăng liều: QĐ 5904 Phần 3 mục G (losartan tối ưu 100 mg). Thêm thuốc thứ ba: ESC 2024 Bảng khuyến cáo 16 (I, B), Hình 18."
+    },
+    {
+     "t": "Tiếp tục đo HA sáng – tối; tái khám sau 2 tuần; thử lại creatinin, kali",
+     "v": "c",
+     "n": "Theo dõi sát khi đổi phác đồ (QĐ 5904 Phần 1 Bước 2); 2–4 tuần/lần đến khi đạt đích (VSH/VNHA 2024 Đ4.1)."
+    },
+    {
+     "t": "Dặn dấu hiệu cấp cứu và việc làm khi HA từ 180/110",
+     "v": "c",
+     "n": "QĐ 5904 Phần 3 mục D.1; ESC 2024 Bảng khuyến cáo 6 (HA ≥ 180/110 phải loại cấp cứu)."
+    },
+    {
+     "t": "Giữ nguyên liều hạ áp, chỉ bỏ thuốc làm tăng HA rồi đo lại sau 2 tuần",
+     "v": "a",
+     "n": "Chấp nhận được vì đợt tăng gần đây có nguyên nhân rõ; nhưng HA hai tuần đầu 154/72 vẫn trên đích (VSH/VNHA 2024 Bảng 4)."
+    },
+    {
+     "t": "Thuốc giảm ho ngắn ngày khi ho làm mất ngủ (dextromethorphan) hoặc thử ipratropium hít",
+     "v": "a",
+     "n": "ACCP 2006 khuyến cáo 4b, 4e. Liều ipratropium hít định liều: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Kê kháng sinh vì ông ho đã một tháng và cứ đòi",
+     "v": "w",
+     "n": "ACCP 2006 khuyến cáo 4a."
+    },
+    {
+     "t": "Bỏ losartan vì nghĩ thuốc gây ho",
+     "v": "w",
+     "n": "Chẹn thụ thể không ảnh hưởng phản xạ ho (ERS 2019); mất thuốc bảo vệ thận đang có albumin niệu."
+    },
+    {
+     "t": "Tăng amlodipin lên 10 mg",
+     "v": "w",
+     "n": "Đang phù cổ chân; phù do amlodipin tăng theo liều (AHA/ACC 2025 Bảng 13)."
+    },
+    {
+     "t": "Cho thuốc ho có codein hoặc kháng histamin thế hệ 1 cho dễ ngủ",
+     "v": "w",
+     "n": "Không giúp ho (NICE NG120 mục 1.2.2); kháng histamin thế hệ 1 nên tránh ở người già (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Hạ áp cấp bằng nifedipin ngậm dưới lưỡi hoặc thuốc tiêm",
+     "v": "h",
+     "n": "Không phải cấp cứu; tránh nifedipin tác dụng nhanh (QĐ 5904 Phần 3 mục D.1) và thuốc tiêm (AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Thêm một thuốc ức chế men chuyển cùng với losartan",
+     "v": "h",
+     "n": "Phối hợp hai thuốc ức chế RAS gây tổn thương thận cấp, tăng kali (AHA/ACC 2025 Bảng 17)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát, tâm thu đơn độc, chưa đạt đích",
+     "Tăng thêm do ibuprofen và thuốc cảm có phenylephrin (yếu tố sửa được)",
+     "Tổn thương cơ quan đích đã biết: dày thất trái, albumin niệu; creatinin tăng nhẹ",
+     "Không phải cơn tăng huyết áp cấp cứu; chưa phải kháng trị",
+     "Ho bán cấp sau kích ứng hơi dung môi, tiếp xúc lại; không viêm phổi, chưa thấy lao",
+     "Phù cổ chân nhẹ nghĩ do amlodipin và ibuprofen, không có dấu suy tim"
+    ],
+    "phan_tich_chan_doan": [
+     "Nặng hơn thì đánh giá lại từ đầu, chưa vội tăng thuốc: đo đúng, xem sổ, đếm vỉ, hỏi thuốc mua ngoài. Đường biểu diễn trong sổ (giảm rồi tăng) chỉ ra thủ phạm mới xuất hiện.",
+     "Ông không coi ibuprofen là thuốc 'liên quan huyết áp', còn thuốc cảm nhà thuốc bán thì nghĩ là vô hại. Phải hỏi từng loại: thuốc cảm, thuốc nghẹt mũi, thuốc đau nhức, thuốc đông y (AHA/ACC 2025 Bảng 11).",
+     "Ho đã hơn 4 tuần, tăng lại khi sơn, X-quang và đờm âm tính. Khỏi chậm vì còn tiếp xúc. Nếu quá 8 tuần phải tìm nguyên nhân khác (ACCP 2006 khuyến cáo 3).",
+     "Không cần tìm nguyên nhân hiếm (aldosteron, Doppler thận) khi đã thấy nguyên nhân thường và K bình thường."
+    ],
+    "phan_tich_xu_tri": [
+     "Việc đầu tiên là bỏ hai thuốc làm tăng huyết áp. Sau đó mới xét tăng thuốc: hai tuần đầu HA vẫn khoảng 154/72, trên mọi đích đã nêu.",
+     "Tăng losartan lên 50 mg hay thêm indapamid đều hợp lý. ESC 2024 ưu tiên bộ ba liều thấp rồi mới tăng liều (Hình 18); còn losartan 25 mg mới là liều khởi đầu, còn chỗ nâng (QĐ 5904 Phần 3 mục G). Ở người già nên nâng từ từ (ESH 2023 mục 15.3).",
+     "Cách từ chối kháng sinh lần này: 'Cháu hiểu bác sốt ruột vì ho cả tháng. Phim phổi và đờm đều sạch, không sốt. Ho còn vì bác vừa sơn lại, họng chưa kịp lành. Kháng sinh không chữa được loại ho này. Bác dừng sơn, hai tuần nữa mình gặp lại; sốt, ho ra máu, khó thở hay sụt cân thì đến ngay.'",
+     "Cách nói về thuốc nhà thuốc: 'Hai vỉ này làm huyết áp bác lên: thuốc cảm có chất co mạch, thuốc đau vai giữ muối và hại thận khi uống cùng thuốc huyết áp. Lần sau bác cầm đơn đến hỏi trước khi mua.'"
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài; xem lại sau 2 tuần",
+      "ghi_chu": "Tăng từ 25 mg; khoảng liều thường 50–100 mg/ngày (AHA/ACC 2025 Bảng 13). Cách khác cũng đúng: giữ 25 mg, thêm indapamid SR 1,5 mg buổi sáng (QĐ 5904 Phần 3 mục G)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Giữ 5 mg, không tăng khi đang phù (QĐ 5904 Phần 3 mục G)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên × tối đa 3 lần/ngày khi đau vai",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "5–7 ngày",
+      "ghi_chu": "Thay ibuprofen; dưới 3 g/ngày ở người già, tăng huyết áp (QĐ 361/2014, Phụ lục NSAID mục 3.3); thuốc cảm cũ có paracetamol nên bỏ hẳn để khỏi trùng."
+     }
+    ],
+    "dan_do": [
+     "Bỏ hết thuốc cảm và thuốc đau vai đã mua. Không dùng thuốc nghẹt mũi có chất co mạch, không ibuprofen, diclofenac hay thuốc đau nhức tương tự (AHA/ACC 2025 Bảng 11).",
+     "Ngừng sơn trong nhà. Khi hết ho mà phải làm thì làm ngoài trời hoặc nơi rất thoáng.",
+     "Uống thuốc huyết áp theo đơn mới, đo sáng – tối, ghi sổ. Hai tuần nữa mang sổ đến, thử lại máu.",
+     "Đi cấp cứu ngay khi đau ngực, khó thở, đau đầu dữ dội, nhìn mờ, yếu tay chân, nói khó, lơ mơ, tiểu ít. Đo từ 180/110 thì nghỉ trên 5 phút đo lại (QĐ 5904 Phụ lục 1.1); vẫn cao thì đến khám ngay để loại cấp cứu (ESC 2024 Bảng khuyến cáo 6).",
+     "Ho quá 8 tuần, sốt, ho ra máu, sụt cân, khó thở: quay lại khám (ACCP 2006 khuyến cáo 3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông bỏ thuốc cảm và ibuprofen, để con sơn nốt. Sau 2 tuần huyết áp tại nhà còn khoảng 150/72 nên được thêm indapamid SR 1,5 mg; creatinin 96 µmol/L, K 4,2, phù cổ chân hết. Ho giảm dần nhưng đến khoảng 8 tuần kể từ ngày khởi phát mới dứt, chậm hơn mức 3–4 tuần thường gặp (NICE NG120 mục 1.1.1), không cần kháng sinh. Huyết áp tại nhà về khoảng 132/70 sau 4 tháng, chậm hơn mốc 1–3 tháng (QĐ 5904 Phần 1 Bước 5 mục A.3). Đạt đích của QĐ 5904 và ESH 2023, còn trên đích của VSH/VNHA, ESC, AHA/ACC nên tiếp tục theo dõi, chỉnh thêm nếu dung nạp. Không biến cố tim, não, thận.",
+ "nhieu": [
+  "Cay mắt, chảy mũi trong bắt đầu cùng lúc sơn nhà: do hơi dung môi, không phải bằng chứng nhiễm khuẩn.",
+  "Mỏi gối khi trời lạnh, xoa dầu đỡ: không liên quan, không phải lý do uống thuốc đau nhức.",
+  "Viên 'bổ tim mạch' và vitamin con mua: không rõ thành phần; điều đáng lo là ông coi nó như đã đủ.",
+  "Lời hàng xóm khuyên uống kháng sinh mạnh: không đổi chỉ định."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi nhưng không suy yếu: điều trị như người trẻ nếu dung nạp (ESC 2024 Bảng khuyến cáo 23), khởi liều thấp, kiểm hạ áp tư thế. Người suy yếu nhiều thì bằng chứng kém chắc, phải cá thể hóa.",
+  "Không điển hình: đến vì ho, không triệu chứng, số ở nhà đẹp, 'số dưới bình thường'. Đo HA đúng cách ở lần khám vì việc khác mới lộ ra.",
+  "Nặng hơn dù uống đủ thuốc: hỏi thuốc mua thêm (co mạch, NSAID) trước khi gọi là kháng trị hay đi tìm bệnh hiếm.",
+  "Đòi kháng sinh: từ chối bằng lý do thấy được (phổi trong, không sốt, liên quan sơn) và hẹn dấu hiệu quay lại, không nói chung chung 'virus'.",
+  "Đủ máy móc không có nghĩa phải làm hết: ho 3 ngày không cần X-quang, CRP; ho trên 2 tuần mới cần X-quang và đờm.",
+  "Không yên tâm với chẩn đoán trước: đưa bằng chứng cho ông xem (đo đúng, điện tim, nước tiểu) thay vì chỉ lặp lại chẩn đoán.",
+  "Khỏi chậm: ho 8 tuần và HA 4 tháng vẫn chấp nhận được vì tìm ra lý do (tiếp xúc lại, thuốc dùng kèm, liều khởi đầu thấp) và không có dấu hiệu nặng."
+ ],
+ "diem_nho": [
+  "Tâm thu ≥ 140 và tâm trương < 90 là tâm thu đơn độc, hay gặp nhất ở người già (ESC 2024 mục 9.4).",
+  "HA tại nhà ≥ 135/85 hoặc HA 24 giờ ≥ 130/80 là ngưỡng chẩn đoán (VSH/VNHA 2024 Đ1.1).",
+  "Người già tăng huyết áp: đo cả khi đứng 1 và 3 phút; giảm ≥ 20/10 là hạ áp tư thế (VSH/VNHA 2024 Đ1.2.1).",
+  "Thuốc co mạch mũi, NSAID, cam thảo làm tăng HA (AHA/ACC 2025 Bảng 11).",
+  "Ho sau nhiễm hoặc kích ứng 3–8 tuần, X-quang bình thường: không kháng sinh (ACCP 2006)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, quản lý bệnh không lây tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, 3, 4, 5); Phần 3 mục D.1, G; Phụ lục 1.1, 3.2.",
+  "VSH/VNHA 2024 – Chiến lược quản lý THA – TL-0288 – Đ1.1, Đ1.2, Hình 10, Bảng 3, 4, 9, 10, 11; Đ2.4; Đ3.7; Đ4.1.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – mục 5.1, 5.2.3, 8.3 (Hình 18), 9.4; Bảng khuyến cáo 6, 9, 16, 23.",
+  "ESH 2023 Guidelines for arterial hypertension – TL-0312 – mục 14.6, 15.3; bảng điều trị người cao tuổi.",
+  "2025 AHA/ACC High Blood Pressure Guideline – TL-0297 – mục 5.2.4, 5.2.8, 5.3.8, 6.2; Bảng 11, 13, 17.",
+  "ACC/AHA 2026 Dyslipidemia Guideline – TL-0292 – thông điệp chính 8.",
+  "BYT – QĐ 4235/QĐ-BYT 2012, bệnh hô hấp – Viêm phế quản cấp mục 2.3.3, 3, 4.",
+  "BYT – QĐ 162/QĐ-BYT 2024, bệnh lao – TL-0123 – Phần II mục 1, 2.1.",
+  "BYT – QĐ 361/QĐ-BYT 2014, cơ xương khớp – TL-0286 – Phụ lục NSAID mục 3.3.",
+  "NICE NG120 (2019), ho cấp – mục 1.1.1, 1.1.8, 1.2; NICE NG84 (2018), đau họng cấp – mục 1.1.",
+  "ACCP 2006, ho sau nhiễm – TL-0160 – khuyến cáo 3, 4a–4e.",
+  "ERS 2019, ho mạn – TL-0154 – phần thuốc ức chế men chuyển và ho.",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2."
+ ],
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-24)",
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-24. Tài liệu đã đọc: TL-0284, TL-0288, TL-0305, TL-0312, TL-0297, TL-0292, TL-0123, TL-0286, TL-0160, TL-0154, TL-0022; QĐ 4235/2012, NICE NG120, NG84 (kho tltk-10000-ca).",
+  "Thiếu trong tài liệu đã tải: bằng chứng thực phẩm chức năng thay được thuốc hạ áp; loại khẩu trang che hơi dung môi; liều ipratropium hít cho ho sau nhiễm.",
+  "Mâu thuẫn ghi theo sổ: mục tiêu HA người ≥ 65 tuổi; khởi trị đơn trị/phối hợp (MT-0166, MT-0050); paracetamol người cao tuổi; thuốc cảm phối hợp ở người già (HH-0223).",
+  "Số liệu thiết kế (HA, xét nghiệm, ECG, siêu âm) là hư cấu để dạy học."
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "ma_ca": "HH-0644",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết theo tài liệu đã tải (2026-12-24)",
+ "benh": "HH_viem_phe_quan_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phế quản cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi cộng đồng",
+   "Ho gà"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Ca bẫy",
+  "loai_bay": "Hai chẩn đoán cùng lúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Nhân viên văn phòng",
+  "yeu_to_khoi_phat": "Sau gắng sức nặng",
+  "thuoc_dang_dung": "Thuốc ho thảo dược",
+  "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Lưu Tố Uyên",
+  "tuoi": 27,
+  "gioi": "Nữ",
+  "nghe": "Nhân viên văn phòng: kế toán ở một công ty may thị xã, ngồi máy tính cả ngày, cuối năm kiêm dọn kho chứng từ",
+  "can_nang": 52,
+  "chieu_cao": 158,
+  "xung_ho": "Bác sĩ gọi 'chị Uyên' hoặc 'em'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Nhanh nhẹn, lịch sự, hay cười xòa 'không sao đâu', luôn nhìn đồng hồ vì còn về làm. Trả lời ngắn; được hỏi cụ thể thì kể rõ ràng, chính xác giờ giấc.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: nói 'không khó thở', 'không mệt', 'ngủ cũng được'. Chỉ lộ khi hỏi theo việc làm (leo tầng, buổi tập, cười nói) và giờ thức giấc.",
+  "nguoi_nha": "Không có (đến một mình)",
+  "ten_nguoi_nha": "",
+  "ngoai_hinh": {
+   "da": "#e3b896",
+   "toc": "#241a15",
+   "kieuToc": "dai",
+   "ao": "#8fb0c9",
+   "aoKieu": "so_mi",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Ho 6 ngày sau đợt cảm, chưa hết",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám đa khoa ở thị xã: có công thức máu, CRP, test nhanh, X-quang, siêu âm, điện tim và máy hô hấp ký. Không có máy CT; muốn chụp phải lên bệnh viện đa khoa tỉnh cách khoảng 40 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Lưu Tố Uyên, 27 tuổi, nhân viên kế toán, đến một mình vì ho 6 ngày chưa hết. Sinh hiệu: nhiệt độ 37,0 °C, mạch 84 l/p, HA 112/70 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời. Cân nặng 52 kg, cao 158 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Cho chị Uyên nằm viện là quá tay: nói trọn câu, SpO₂ 98%, mạch 84, không có dấu hiệu viêm phổi hay đợt hen nặng (QĐ 1851/2020, xử trí đợt cấp; QĐ 708/2015 mục 2). Đúng điều chị sợ xảy ra: bỏ việc giữa mùa chốt sổ, tốn tiền, nhiều khả năng xin về sớm và lần sau càng khai nhẹ đi. Vào viện vì 'theo dõi viêm phổi' cũng dễ chỉ được truyền kháng sinh mà hen vẫn không ai tìm.",
+    "chuyen_tuyen": "Chuyển lên tỉnh chụp CT 'vì phòng khám không có' là thừa: không có dấu hiệu gợi ý bệnh nặng cần CT (NICE NG120 1.1.4; CHEST 2020 khuyến cáo 1). Chị mất một ngày công, đi 40 km, chịu tia xạ, mà phim bình thường không trả lời được vì sao chị ho sau gắng sức. Trong khi hô hấp ký ngay tại đây mới là thứ cần làm."
+   },
+   "loi_mo": "Em ho cả tuần nay rồi, chắc bị cảm thôi bác sĩ, em không mệt gì đâu. Bác sĩ cho em thuốc ho nào mạnh mạnh để em đi làm, cuối năm bận lắm.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "112/70",
+    "nhiet": "37,0",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Em ho 6 ngày nay, sau đợt rát họng, sổ mũi. Mấy bữa nay ho nhiều hơn, chưa thấy bớt.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ho cấp 6 ngày sau nhiễm hô hấp trên"
+    },
+    {
+     "id": "cam",
+     "noi_dung": "Cách đây 7 ngày rát họng, sổ mũi, một buổi tối đo được 37,8 °C. Hôm sau bắt đầu ho khan. Giờ hết rát họng, còn nghẹt mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi bệnh bắt đầu ra sao, trước khi ho có gì.",
+     "y": "Viêm long đường hô hấp trên mở đầu"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Thứ Sáu, ngày thứ tư của đợt này, em khiêng gần chục thùng chứng từ lên kho tầng 4 (không có thang máy, kho bụi). Khiêng xong ngồi xuống được vài phút thì ho sặc sụa, tức ngực, thở khò khè chừng nửa tiếng mới dịu. Từ đó ho nhiều hẳn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi ho nặng lên từ lúc nào, hôm đó làm gì, ho đến trong lúc làm hay sau khi nghỉ.",
+     "y": "Nặng lên sau gắng sức; triệu chứng đến SAU khi ngừng"
+    },
+    {
+     "id": "dem",
+     "noi_dung": "Ba đêm nay chừng 2–4 giờ sáng em bị ho dựng dậy, ngực bó lại, phải kê gối ngồi một lúc mới nằm được.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi chung 'ngủ được không' thì nói 'cũng được'. Chỉ kể khi hỏi cụ thể đêm có thức giấc vì ho không, mấy giờ, có phải ngồi dậy không.",
+     "y": "Thức giấc về đêm"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Phòng em ở tầng 3, mấy hôm nay leo tới chiếu nghỉ tầng 2 là phải đứng lại. Trưa cười giỡn với đồng nghiệp thì ho một tràng. Tối thứ Hai em bỏ buổi nhảy zumba.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'có khó thở, mệt không' thì nói 'không, bình thường'. Chỉ thừa nhận khi hỏi theo việc làm: leo cầu thang có phải dừng không, có bỏ việc gì đang làm thường ngày không, cười nói có ho không.",
+     "y": "Giới hạn hoạt động (bệnh nhân phủ nhận khó thở)"
+    },
+    {
+     "id": "dom",
+     "noi_dung": "Đờm rất ít, trắng trong, sáng dậy hơi đục. Không có máu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "am_viem_phoi",
+     "noi_dung": "Từ hôm sau cái tối 37,8 °C là không sốt nữa, không rét run. Không đau nhói ngực khi hít sâu, chỉ tức tức khi ho. Ăn uống được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc viêm phổi"
+    },
+    {
+     "id": "tai_dien",
+     "noi_dung": "Từ hồi đại học, chạy môn thể dục xong đứng lại là ho, nặng ngực cả 20–30 phút. Đi làm rồi, chạy theo xe buýt hay leo cầu thang nhanh cũng vậy, chừng tuần một lần. Em tưởng mình yếu phổi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi trước đợt này có bao giờ ho, nặng ngực, khò khè khi chạy, leo thang chưa.",
+     "y": "Triệu chứng tái diễn sau gắng sức nhiều năm – viêm phế quản không giải thích được"
+    },
+    {
+     "id": "mua_lanh",
+     "noi_dung": "Năm nào trời lạnh em cũng 'viêm phế quản' 2–3 đợt, mỗi đợt ho 3–4 tuần, ra nhà thuốc mua kháng sinh. Mùa lạnh thỉnh thoảng ho thức giấc, chừng 1–2 lần một tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi mỗi năm bị ho mấy đợt, kéo dài bao lâu, ngoài đợt ốm đêm có thức vì ho không.",
+     "y": "Đợt ho tái diễn, kéo dài; thức đêm trước đợt này"
+    },
+    {
+     "id": "co_dia",
+     "noi_dung": "Sáng nào ngủ dậy em cũng hắt hơi, ngứa mũi, chảy nước mũi trong. Hồi nhỏ bị chàm, 3–4 tuổi hay khò khè phải xông ở trạm y tế. Chưa ai nói em bị hen, chưa dùng ống xịt bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi viêm mũi, chàm, dị ứng, hồi nhỏ có khò khè không.",
+     "y": "Cơ địa dị ứng"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ em bị suyễn, trong túi lúc nào cũng có ống xịt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi trong nhà có ai bị hen (suyễn), dị ứng không.",
+     "y": "Tiền sử gia đình hen"
+    },
+    {
+     "id": "moi_truong",
+     "noi_dung": "Em không hút thuốc, phòng trọ không ai hút, không nuôi chó mèo. Ở công ty đang dọn kho giấy cũ, bụi mù. Sáng đi làm trời se lạnh.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "am_ho_ga",
+     "noi_dung": "Cơn ho không kéo thành tràng rồi rít lên khi hít vào, ho xong không ói. Không biết ai quanh mình bị ho gà. Chỗ trọ không có em bé. Hồi nhỏ mẹ nói em tiêm đủ, không còn giữ sổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc ho gà"
+    },
+    {
+     "id": "am_lao",
+     "noi_dung": "Không sụt cân, không đổ mồ hôi đêm, không sốt về chiều. Mấy đợt ho mùa lạnh rồi cũng hết, giữa các đợt không ho khạc đờm. Nhà không ai bị lao.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Em đang uống siro ho thảo dược (lá thường xuân) mua ở nhà thuốc từ hôm thứ ba của đợt ho, ngậm thêm kẹo thảo dược, uống mật ong gừng. Đợt này chưa uống kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "di_ung_thuoc",
+     "noi_dung": "Không dị ứng thuốc nào. Đau bụng kinh em vẫn uống ibuprofen, không thấy khò khè. Không uống thuốc tim hay huyết áp gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng thuốc, NSAID, chẹn beta"
+    },
+    {
+     "id": "thai",
+     "noi_dung": "Kinh cuối cách đây 12 ngày, đều. Em độc thân, không có khả năng đang có thai. Không uống thuốc tránh thai. Chân không sưng đau.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ban_than",
+     "noi_dung": "Chị Đoan ngồi bàn bên, chơi thân với em, cũng ho y vậy, để hơn một tuần thì đi khám ra viêm phổi, nằm viện 5 ngày. Chị ấy bảo em đi xin kháng sinh liền. Chị sốt 39 độ, đau ngực.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi vì sao hôm nay đi khám, em lo nhất điều gì, quanh em có ai ho giống vậy không.",
+     "y": "Lý do thật: bạn thân ho tương tự rồi bị viêm phổi"
+    },
+    {
+     "id": "giau_nhe",
+     "noi_dung": "Em sợ khai nặng thì bị cho nằm viện như chị Đoan. Đang chốt sổ cuối năm, em nghỉ là người khác phải gánh.",
+     "che_do": "giau",
+     "k": 0,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi nhẹ nhàng em ngại điều gì, hoặc trấn an rằng kể đủ không có nghĩa là phải nằm viện."
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói trọn câu, thỉnh thoảng ho khan giữa chừng. Môi hồng, không tím, không co kéo cơ hô hấp phụ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không to, không mủ. Niêm mạc mũi nhợt, cuốn mũi dưới phù, dịch trong. Ấn các xoang không đau. Màng nhĩ bình thường.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Gõ trong, rung thanh đều hai bên. Ran rít, ran ngáy rải rác hai phổi, chủ yếu thì thở ra, rõ hơn khi bảo thở ra mạnh. Không ran ẩm, ran nổ, không hội chứng đông đặc.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Lồng ngực di động đều, không co kéo. Gõ trong, rung thanh đều hai bên. Nói trọn câu.",
+     "media": [
+      {
+       "vi_tri": "Phía sau hai đáy phổi (bảo thở ra mạnh)",
+       "id": "AT-PHOI-RAN-RIT-01",
+       "chu": "Ran rít thì thở ra, nghe được cả hai bên."
+      },
+      {
+       "vi_tri": "Phía trước phần trên hai phổi",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy rải rác hai bên."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, 84 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ. Tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, hai bắp chân mềm, không đau.",
+     "k": 0
+    },
+    "ky_thuat_hit": {
+     "a": "Chị chưa từng dùng ống hít. Lần làm mẫu đầu: không thở ra trước, hít ngắn và nông, không nín thở. Được hướng dẫn lại thì làm đúng ở lần thứ ba.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ho_hap_ky": {
+     "v": "e",
+     "r": "Trước thuốc: FVC 3,14 L (95% dự đoán) · FEV1 2,21 L (77%) · FEV1/FVC 0,70. Sau salbutamol 400 µg 15 phút: FVC 3,25 L · FEV1 2,60 L (tăng 390 mL, 17,6%) · FEV1/FVC 0,80.",
+     "ab": 1,
+     "n": "Tắc nghẽn hồi phục: FEV1 tăng > 12% và > 200 mL (QĐ 1851/2020 Bảng 1; GINA 2026 Box 1-2). Đo trước khi bắt đầu thuốc có corticoid hít vì sau đó khó chứng minh hơn (GINA 2026 mục 1). Đang nhiễm virus mà âm tính thì chưa loại được hen, phải đo lại (Box 1-2)."
+    },
+    "pef": {
+     "v": "a",
+     "r": "PEF 330 L/phút; sau salbutamol 400 µg: 405 L/phút (tăng 23%).",
+     "ab": 1,
+     "n": "Dùng khi không đo được hô hấp ký: PEF tăng ≥ 20% (GINA 2026 Box 1-2) hoặc > 15% (QĐ 1851/2020 mục 2.2). Kém tin cậy hơn hô hấp ký."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 7,4 G/L · Neutrophil 55% · Eosinophil 8% (0,59 G/L) · Hb 132 g/L · TC 268 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 55.0,
+      "neu": 4.07,
+      "lym_pct": 30.0,
+      "lym": 2.22,
+      "mono_pct": 6.0,
+      "mono": 0.44,
+      "eos_pct": 8.0,
+      "eos": 0.59,
+      "baso_pct": 1.0,
+      "baso": 0.07,
+      "rbc": 4.5,
+      "hgb": 132,
+      "hct": 0.4,
+      "mcv": 88.9,
+      "mch": 29.3,
+      "mchc": 330,
+      "rdw": 13.0,
+      "plt": 268
+     },
+     "n": "Viêm phế quản cấp không cần làm thường quy (CHEST 2020 khuyến cáo 1). Khi nghĩ hen: eosinophil máu trên ngưỡng phòng xét nghiệm ủng hộ chẩn đoán (NG245 2024 khuyến cáo 1.2.1; GINA 2026 mục 1: ủng hộ hen típ 2 nhưng có thể do nguyên nhân khác)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Hai phổi không đám mờ, không đông đặc, không tràn dịch. Bóng tim không to.",
+     "n": "Không bắt buộc: không có mạch > 100, thở > 24, nhiệt > 38 °C, ran ẩm, ran nổ hay đông đặc (QĐ 708/2015, Viêm phế quản cấp mục 2); CHEST 2020 khuyến cáo 1. Chụp để trấn an và phân biệt khi mới nghĩ hen vẫn chấp nhận được."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 4 mg/L",
+     "bang": {
+      "crp": 4
+     },
+     "n": "Chỉ cần khi khám xong vẫn chưa rõ có cần kháng sinh; dưới 20 mg/L không kê thường quy (NICE NG237 2024 khuyến cáo 1.3.4)."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính",
+     "n": "Chấp nhận trước khi chụp phim hay kê thuốc nếu không chắc kinh cuối; ca này kinh đều, mới 12 ngày. Tài liệu đã tải không nêu phải thử thai thường quy."
+    },
+    "pcr_ho_ga": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Không cần: ho 6 ngày, không cơn rít, không nôn sau ho, không nguồn lây (ACCP 2006, ho do ho gà, khuyến cáo 5: nghĩ khi ho > 2 tuần kèm các dấu đó)."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Cúm A/B âm tính · SARS-CoV-2 âm tính",
+     "n": "Không dùng test nhanh để quyết định kháng sinh (NICE NG237 2024 khuyến cáo 1.3.3)."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Không làm. Nếu làm: hệ vi khuẩn hầu họng, không mọc vi khuẩn gây bệnh.",
+     "n": "Không cấy đờm thường quy (CHEST 2020 khuyến cáo 1)."
+    },
+    "pct": {
+     "v": "n",
+     "r": "0,05 ng/mL",
+     "n": "Không làm thường quy (CHEST 2020 khuyến cáo 1)."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 84 l/p, không biến đổi ST–T.",
+     "n": "Không có dấu hiệu tim mạch."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "320 µg/L FEU",
+     "n": "Không nghĩ thuyên tắc phổi: khó thở theo gắng sức nhiều năm, ran rít hai bên, mạch 84, SpO₂ 98%, chân không sưng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phế quản cấp (nhiều khả năng do virus) kèm hen phế quản chưa được chẩn đoán, đang trở nặng mức nhẹ sau nhiễm virus và gắng sức; có viêm mũi dị ứng; chưa có viêm phổi",
+     "ok": 1,
+     "n": "Đợt này: viêm long rồi ho 6 ngày, đờm trắng, sinh hiệu bình thường (QĐ 4235/2012, Viêm phế quản cấp mục 2). Hen: triệu chứng nhiều năm sau gắng sức, mùa lạnh, ban đêm, cơ địa dị ứng, mẹ hen, FEV1 tăng 390 mL sau giãn phế quản (QĐ 1851/2020 mục 2.3; GINA 2026 Box 1-2). Định nghĩa khác nhau: CHEST và QĐ 4235 dành chữ viêm phế quản cấp cho người không bị đợt cấp hen / không có tổn thương từ trước, nên gọi 'hen trở nặng do nhiễm virus' cũng đúng, miễn ghi đủ hai việc."
+    },
+    {
+     "t": "Viêm phế quản cấp đơn thuần có co thắt phế quản do virus",
+     "n": "Đóng hồ sơ quá sớm. Không giải thích được: ho, nặng ngực sau khi ngừng vận động từ hồi đại học, 2–3 đợt ho kéo dài mỗi năm, thức đêm trước đợt này, viêm mũi dị ứng, mẹ hen (CHEST 2020, phần Background: nhiều người được gọi là viêm phế quản tái diễn thực ra bị hen nhẹ)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Không sốt từ ngày thứ hai, mạch 84, thở 18, SpO₂ 98%, không ran nổ, không đông đặc (ACP/CDC 2016: người dưới 70 tuổi khỏe mạnh không có mạch > 100, thở > 24, nhiệt > 38 °C và khám phổi kiểu viêm phổi thì ít khả năng – tài liệu này viết cho người không bệnh phổi mạn; QĐ 2147/2026 mục 3.1.1). Chị Đoan bị viêm phổi không làm chị Uyên bị."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Ho mới 6 ngày, không cơn kịch phát, không rít khi hít vào, không nôn sau ho, không nguồn lây (ACCP 2006 khuyến cáo 5). Giai đoạn đầu khó loại hẳn: ho quá 2 tuần hoặc thành cơn thì xét lại."
+    },
+    {
+     "t": "Tắc nghẽn thanh quản do gắng sức hoặc kém thể lực",
+     "n": "Khó thở do kém thể lực giảm ngay khi nghỉ, còn hen nặng lên sau khi ngừng; tiếng rít ở thì hít vào làm giảm khả năng hen (GINA 2026, mục 1). Ở chị tiếng rít thì thở ra và luồng khí hồi phục với salbutamol."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Không ho quá 2 tuần, không sốt, sụt cân, mồ hôi đêm (QĐ 162/2024, nghi lao khi ho kéo dài trên 2 tuần)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Bắt đầu thuốc hít kiểm soát có corticoid: budesonide–formoterol 160/4,5 vừa duy trì vừa cắt cơn (1 hoặc 2 nhát × 2 lần/ngày, thêm 1 nhát khi cần), hoặc ICS/LABA hằng ngày kèm thuốc cắt cơn riêng",
+     "v": "c",
+     "n": "Đang thức đêm: liều thấp (1 nhát × 2) theo NG245 2024 khuyến cáo 1.7.2, GINA 2026 Box 4-4 (thức ≥ 1 lần/tuần), QĐ 1851/2020 Bảng 5; liều trung bình (2 nhát × 2) nếu coi là đến khám lần đầu trong đợt trở nặng (GINA Box 4-4; QĐ 1851 Bảng 5). Khác nhau do xếp mức nặng; cả hai đúng."
+    },
+    {
+     "t": "Dạy và cho làm lại kỹ thuật hít, súc miệng nhổ ra sau khi hít; phát bản kế hoạch hành động hen bằng giấy, ghi trần liều và khi nào đi cấp cứu",
+     "v": "c",
+     "n": "Kiểm kỹ thuật mỗi lần khám (QĐ 1851/2020 mục 3.3); súc và nhổ để giảm nấm miệng (GINA 2026, mục kỹ thuật hít). Tổng formoterol tối đa 72 µg/ngày (QĐ 1851 Hình 74) hay 12 nhát/24 giờ (GINA Box 4-7)."
+    },
+    {
+     "t": "Nói rõ có hai việc: viêm phế quản do virus sẽ tự hết, còn hen là bệnh lâu dài; hết ho vẫn không tự ngưng thuốc; đáp lại nỗi lo từ chuyện chị Đoan và chỉ dấu hiệu viêm phổi",
+     "v": "c",
+     "n": "Không dừng hoàn toàn ICS khi đã chẩn đoán hen (QĐ 1851/2020 mục 3.2.3b). Sốt > 38 °C, mạch > 100, thở > 24 thì khám lại và chụp phim (QĐ 708/2015 mục 2)."
+    },
+    {
+     "t": "Kháng sinh: hôm nay không kê, hẹn xem lại (GINA, QĐ 1851, CHEST); hoặc amoxicillin + acid clavulanic 7–10 ngày vì có hen kèm theo (QĐ 708)",
+     "v": "c",
+     "n": "GINA 2026 Box 9-4 và QĐ 1851/2020 mục đợt cấp: chỉ dùng khi có bằng chứng nhiễm khuẩn; CHEST 2020 khuyến cáo 3 không kê thường quy. QĐ 708/2015 mục 4.1a(3) kể bệnh phổi kèm theo là chỉ định. QĐ 708 liệt kê mọi bệnh phổi, tài liệu hen chỉ tính nhiễm khuẩn thật; cả hai cách đều chấm đúng."
+    },
+    {
+     "t": "Điều trị viêm mũi dị ứng: rửa mũi nước muối, corticoid xịt mũi",
+     "v": "c",
+     "n": "Hen kèm viêm mũi dị ứng nên điều trị cả mũi (QĐ 1851/2020 mục 3.4.1); budesonide hoặc fluticasone 1–2 xịt mỗi bên × 2 lần/ngày (QĐ 4235/2012, Ho kéo dài mục 3.1)."
+    },
+    {
+     "t": "Dặn chuyện gắng sức và bụi: vẫn tập, khởi động kỹ, hít 1 nhát trước khi vận động nếu cần; đeo khẩu trang khi dọn kho; tiêm cúm hằng năm",
+     "v": "c",
+     "n": "GINA 2026 (co thắt do gắng sức): ICS–formoterol liều thấp trước vận động, khởi động; QĐ 1851/2020 mục 3.4.2 và 3.2.4 (tiêm cúm mỗi năm)."
+    },
+    {
+     "t": "Hẹn tái khám trong 1–2 tuần (sớm hơn nếu 2–3 ngày không đỡ), rồi sau 2–3 tháng đánh giá kiểm soát hen, đo lại chức năng hô hấp",
+     "v": "c",
+     "n": "Sau đợt trở nặng xem lại trong 1–2 tuần (GINA 2026 mục 9); đánh giá đáp ứng sau 2–3 tháng (GINA Box 4-4); đo FEV1 lúc bắt đầu và sau 3–6 tháng (QĐ 1851/2020 Bảng 3)."
+    },
+    {
+     "t": "Thêm prednisolone 40–50 mg mỗi ngày, 5–7 ngày",
+     "v": "a",
+     "n": "QĐ 1851/2020 Bảng 5 cho người đến khám lần đầu vì đợt cấp; GINA 2026 Box 4-4 và kế hoạch hành động QĐ 1851 chỉ dùng khi nặng (PEF/FEV1 < 60%) hoặc không đáp ứng. Chị FEV1 77%: được, không bắt buộc."
+    },
+    {
+     "t": "Siro ho thảo dược đang dùng, hoặc dextromethorphan ngắn ngày khi ho mất ngủ",
+     "v": "a",
+     "n": "QĐ 4235/2012 (Viêm phế quản cấp mục 3) cho dextromethorphan 10–20 mg/24 giờ; QĐ 708/2015 mục 4.3, CHEST 2020 khuyến cáo 3: không thường quy. Không thay được thuốc hít."
+    },
+    {
+     "t": "Chỉ cho ICS–formoterol khi cần, không có liều duy trì",
+     "v": "w",
+     "n": "Phác đồ này cho người triệu chứng thưa (GINA 2026 Box 4-4; NG245 1.7.1). Chị đang thức đêm liên tiếp nên cần MART (NG245 1.7.2; QĐ 1851/2020 Bảng 5)."
+    },
+    {
+     "t": "Chỉ kê salbutamol (xịt hoặc uống) rồi cho về",
+     "v": "h",
+     "n": "SABA đơn thuần không còn được khuyến cáo cho hen (QĐ 1851/2020 Bảng 5; NG245 2024 khuyến cáo 1.6.3)."
+    },
+    {
+     "t": "Tiêm ceftriaxon 'cho mau khỏi, khỏi viêm phổi'",
+     "v": "w",
+     "n": "Không có viêm phổi (QĐ 708/2015 mục 2); không nguồn nào ở trên chỉ định kháng sinh tiêm cho viêm phế quản ở người ổn định như chị."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT ngực hoặc cho nhập viện để loại viêm phổi",
+     "v": "w",
+     "n": "Không có dấu hiệu bệnh nặng hay chẩn đoán cần CT (NICE NG120 1.1.4; CHEST 2020 khuyến cáo 1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phế quản cấp, nhiều khả năng do virus (ICD-10 J20.9)",
+     "Hen phế quản mới được chẩn đoán, khẳng định bằng hô hấp ký hồi phục",
+     "Đang trở nặng mức nhẹ: khởi phát do nhiễm virus và gắng sức; thức giấc về đêm",
+     "Viêm mũi dị ứng kèm theo",
+     "Đã loại trừ lâm sàng: viêm phổi cộng đồng, ho gà"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự nên làm: hỏi đợt này (mở đầu, diễn tiến, lúc nào nặng) → hỏi theo việc làm và giấc ngủ → hỏi trước đợt này → cơ địa, gia đình, thuốc → hỏi lý do thật → khám họng mũi, nghe phổi khi thở ra mạnh → đo hô hấp ký có test giãn phế quản → mới kết luận.",
+     "Chẩn đoán thứ nhất đến rất nhanh: cảm rồi ho 6 ngày, ran rít ngáy, không sốt, là viêm phế quản cấp (QĐ 4235/2012 mục 2; QĐ 708/2015 mục 2). Dừng ở đây là sai.",
+     "Dữ kiện mà viêm phế quản cấp KHÔNG giải thích được: (1) ho, nặng ngực xuất hiện sau khi ngừng chạy, ngừng khiêng, đã nhiều năm – GINA 2026 coi đây là dấu gần như đặc trưng cho hen; (2) 2–3 đợt ho kéo dài mỗi mùa lạnh; (3) thức giấc vì ho từ trước khi ốm; (4) viêm mũi dị ứng, chàm, khò khè lúc nhỏ, mẹ hen (QĐ 1851/2020 mục 2.1, 2.3).",
+     "Khẳng định hen cần đủ hai phần: triệu chứng thay đổi điển hình và giới hạn luồng khí thở ra dao động (QĐ 1851/2020 mục 2.3.1). Chị có FEV1/FVC 0,70, FEV1 tăng 390 mL (17,6%) sau salbutamol, vượt mức > 12% và 200 mL (QĐ 1851 Bảng 1; GINA 2026 Box 1-2).",
+     "Vì sao suýt bỏ sót: chị nói 'chỉ ho chút', 'không khó thở' vì sợ nằm viện giữa mùa chốt sổ. Câu hỏi cảm giác nhận câu 'không'; câu hỏi việc làm (leo tầng, bỏ buổi tập, thức mấy giờ) mới lộ. Thêm nữa, câu chuyện chị Đoan kéo cả hai phía vào câu hỏi 'có viêm phổi không'; loại được viêm phổi rồi thì dễ yên tâm và cho về.",
+     "Viêm phổi: không sốt, mạch 84, thở 18, SpO₂ 98%, không ran nổ hay đông đặc (ACP/CDC 2016; QĐ 2147/2026 mục 3.1.1). Ho gà: không cơn, không rít hít vào, không nôn sau ho, ho chưa quá 2 tuần (ACCP 2006 khuyến cáo 5)."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng: cho về, điều trị hen ngay hôm nay, hẹn lại. Chị nói trọn câu, SpO₂ 98%, mạch 84, FEV1 77%: nhẹ hơn các ngưỡng phải chuyển cấp cứu như nói từng từ, SpO₂ < 90%, thở > 30, mạch > 120 (QĐ 1851/2020, xử trí đợt cấp).",
+     "Phát hiện hen làm đổi điều trị: với ho do viêm phế quản đơn thuần không cho giãn phế quản hay corticoid, trừ khi có bệnh đường thở nền như hen (NICE NG120 1.1.6).",
+     "Thuốc nền là corticoid hít kèm formoterol, không phải salbutamol đơn thuần (QĐ 1851/2020 Bảng 5; GINA 2026 Box 4-4). Liều thấp hay trung bình, có thêm prednisolone ngắn ngày hay không: các nguồn xếp mức nặng khác nhau, chị ở ranh giới nên đều chấp nhận.",
+     "Kháng sinh: ghi cả hai. GINA 2026 và QĐ 1851 chỉ dùng khi có bằng chứng nhiễm khuẩn; QĐ 708 mục 4.1a coi bệnh phổi kèm theo là chỉ định. Dù chọn cách nào, kháng sinh không thay được thuốc hít.",
+     "Lỗi hay gặp: kê kháng sinh và thuốc ho rồi đóng hồ sơ; kê salbutamol đơn độc; chuyển chụp CT vì sợ viêm phổi; không hẹn lại nên không ai nhắc chị rằng hen còn đó khi đã hết ho."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Budesonide–formoterol",
+      "ham_luong": "Ống hít 160/4,5 µg mỗi nhát (liều đo 200/6)",
+      "lieu": "Liều thấp: 1 nhát × 2 lần/ngày, hoặc liều trung bình: 2 nhát × 2 lần/ngày; cả hai thêm 1 nhát khi có triệu chứng",
+      "duong": "Hít",
+      "thoi_diem": "Sáng và tối; 1 nhát trước vận động nếu cần",
+      "so_ngay": "Dùng liên tục đến lần đánh giá 2–3 tháng, không tự ngưng",
+      "ghi_chu": "GINA 2026 Box 4-8 (bậc 3: liều thấp; bậc 4: trung bình); NG245 1.7.2; QĐ 1851/2020 Bảng 5. Quá 12 nhát/24 giờ phải đi khám (GINA). Súc miệng, nhổ ra. Phương án khác: ICS/LABA hằng ngày + thuốc cắt cơn riêng."
+     },
+     {
+      "thuoc": "Phương án thay thế: salmeterol–fluticason + salbutamol",
+      "ham_luong": "Bình xịt 25/125 µg; salbutamol 100 µg",
+      "lieu": "Salmeterol–fluticason 2 nhát × 2 lần/ngày; salbutamol 2 nhát mỗi 4–6 giờ khi cần",
+      "duong": "Hít",
+      "thoi_diem": "Sáng và tối",
+      "so_ngay": "Đến lần đánh giá lại",
+      "ghi_chu": "Chỉ dùng thay budesonide–formoterol, không dùng cả hai. Fluticason 500 µg/ngày là liều trung bình (QĐ 1851/2020 Bảng 5, 6); salbutamol theo GINA 2026 Box 9-2. Hơn 12 nhát salbutamol/24 giờ phải đi khám."
+     },
+     {
+      "thuoc": "Corticoid xịt mũi (budesonide hoặc fluticasone)",
+      "ham_luong": "Bình xịt mũi",
+      "lieu": "1–2 xịt mỗi bên mũi × 2 lần/ngày",
+      "duong": "Xịt mũi",
+      "thoi_diem": "Sau khi rửa mũi bằng nước muối",
+      "so_ngay": "Đến lần tái khám rồi đánh giá lại (thời gian: không có trong tài liệu đã tải)",
+      "ghi_chu": "QĐ 4235/2012, Ho kéo dài mục 3.1; QĐ 1851/2020 mục 3.4.1."
+     },
+     {
+      "thuoc": "Prednisolone (không bắt buộc)",
+      "ham_luong": "Viên 5 mg",
+      "lieu": "40–50 mg mỗi ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "5–7 ngày, không cần giảm liều",
+      "ghi_chu": "Chỉ khi chọn theo QĐ 1851/2020 Bảng 5; GINA 2026 (Box 4-4, Box 9-2) dành cho đợt nặng. Không kê đợt này cũng đúng."
+     },
+     {
+      "thuoc": "Kháng sinh: không kê, HOẶC amoxicillin + acid clavulanic",
+      "ham_luong": "Theo chế phẩm sẵn có",
+      "lieu": "Không kê; hoặc 3 g/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Nếu dùng: chia đều trong ngày",
+      "so_ngay": "0, hoặc 7–10 ngày",
+      "ghi_chu": "Không kê: GINA 2026 Box 9-4, QĐ 1851/2020, CHEST 2020. Kê: QĐ 708/2015 mục 4.1 (7–10 ngày), liều theo QĐ 4235/2012 mục 3. Cách chia liều và thời điểm so với bữa ăn: theo tờ hướng dẫn, không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Siro ho thảo dược (đang dùng)",
+      "ham_luong": "Theo nhãn",
+      "lieu": "Theo nhãn chai",
+      "duong": "Uống",
+      "thoi_diem": "Khi ho",
+      "so_ngay": "Dùng được đến khi bớt ho",
+      "ghi_chu": "Không bắt buộc. Hiệu quả của cao lá thường xuân: không có trong tài liệu đã tải. Không thay thuốc hít."
+     }
+    ],
+    "dan_do": [
+     "Em đang có hai việc: viêm phế quản do virus sẽ tự hết, còn hen (suyễn) là bệnh lâu dài. Hết ho không có nghĩa là hết hen, đừng tự ngưng thuốc hít (QĐ 1851/2020 mục 3.2.3).",
+     "Ho và nặng ngực tăng thì hít thêm 1 nhát, cả ngày không quá 12 nhát; 2–3 ngày không đỡ thì khám ngay (GINA 2026 Box 4-7, Box 9-2; QĐ 1851/2020 Hình 74).",
+     "Đi cấp cứu ngay nếu nói không hết câu, phải ngồi chồm ra trước mới thở được, hít thuốc mà không đỡ, môi tím hoặc lơ mơ (QĐ 1851/2020, xử trí đợt cấp).",
+     "Quay lại nếu sốt trên 38 độ, thở nhanh, đau ngực khi hít, khạc đờm mủ hay đờm màu rỉ sắt (QĐ 708/2015 mục 2; QĐ 2147/2026 mục 3.1.1), hoặc ho quá 2 tuần, ho thành tràng đến ói (ACCP 2006 khuyến cáo 5).",
+     "Ho sau viêm phế quản có thể còn đến khoảng 3 tuần, đôi khi 4 tuần (QĐ 708/2015 mục 2; NICE NG120 1.1.5).",
+     "Vẫn tập thể dục; khởi động kỹ; đeo khẩu trang khi dọn kho; báo bác sĩ mình bị hen trước khi mua thuốc giảm đau hay thuốc tim mạch (QĐ 1851/2020 mục 3.2.4).",
+     "Trong 1–2 tuần khám lại, mang theo ống hít để xem em hít; sau 2–3 tháng đo lại hơi thở (GINA 2026 mục 9, Box 4-4)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Uyên được giải thích có hai việc, học hít thuốc và cầm bản kế hoạch về. Sau 4 đêm chị ngủ thẳng giấc; tái khám ngày thứ 10, phổi hết rít, ho gần hết. Đến tuần thứ năm thấy khỏe hẳn, chị cất ống hít vào ngăn kéo, lỡ hẹn đo hơi thở vì quyết toán. Ba tháng sau, sau một đợt sổ mũi và buổi chạy tiếp sức của công ty, ho đêm và khò khè trở lại. Chị uống lại siro thảo dược ba ngày, nghĩ 'viêm phế quản nữa', rồi mới quay lại. FEV1 lại giảm và hồi phục sau salbutamol. TÁI PHÁT không phải do chẩn đoán sai hay thiếu kháng sinh, mà do hen là bệnh mạn tính đã bị ngưng thuốc kiểm soát khi hết triệu chứng và không ai theo dõi tiếp (QĐ 1851/2020 mục 3.2.3, 3.3.2). Bác sĩ khởi động lại MART, kiểm kỹ thuật hít, hỏi rào cản, thống nhất để một ống ở bàn làm việc và hẹn lịch có nhắc tin. Hai tháng sau chị chạy được hết quãng mà không phải dừng.",
+ "nhieu": [
+  "Chị Đoan bị viêm phổi sau ho tương tự: kéo sự chú ý vào 'có viêm phổi không' và 'xin kháng sinh'; loại xong viêm phổi dễ tưởng đã xong việc.",
+  "'Cảm rồi khiêng nặng nên ho' và chai siro thảo dược: lời giải thích có sẵn, che đi nét ho đến sau khi ngừng gắng sức.",
+  "Phủ nhận triệu chứng: 'không khó thở, không mệt' trong khi leo một tầng phải dừng và ba đêm liền ngồi dậy."
+ ],
+ "bai_hoc_bien": [
+  "Người trẻ, sinh hiệu đẹp, có ran rít sau cảm: chẩn đoán đầu tiên đúng một nửa. Luôn hỏi 'trước đợt này đã bao giờ như vậy chưa' trước khi đóng hồ sơ.",
+  "Triệu chứng đến hoặc nặng lên SAU khi ngừng vận động gợi ý co thắt phế quản do hen; khó thở do kém thể lực thì nghỉ là đỡ (GINA 2026, mục 1).",
+  "Người hay giảm nhẹ: thay 'có khó thở không' bằng 'leo đến tầng mấy phải đứng lại', 'đêm thức lúc mấy giờ', 'tuần này bỏ việc gì'.",
+  "Viêm phế quản tái diễn nhiều đợt kéo dài là lời mời đi tìm hen (CHEST 2020, Background).",
+  "Hỏi lý do thật: biết chuyện bạn thân thì mới trấn an đúng chỗ, và giải thích vì sao bệnh của mình khác.",
+  "Đo chức năng hô hấp trước khi bắt đầu corticoid hít; sau đó khó chứng minh hơn (QĐ 1851/2020 mục 2.3.1; GINA 2026 mục 1).",
+  "Tái phát của hen thường bắt đầu từ lúc người bệnh thấy khỏe: hẹn lại và giải thích thuốc kiểm soát là một phần của điều trị, không phải lời dặn cuối."
+ ],
+ "diem_nho": [
+  "Hen: triệu chứng thay đổi điển hình + FEV1 tăng > 12% và 200 mL sau giãn phế quản (QĐ 1851/2020 Bảng 1; GINA 2026 Box 1-2).",
+  "Thức giấc vì hen ≥ 1 lần/tuần lúc mới chẩn đoán: ICS–formoterol vừa duy trì vừa cắt cơn (GINA 2026 Box 4-4; QĐ 1851 Bảng 5).",
+  "Không điều trị hen bằng SABA đơn thuần (QĐ 1851 Bảng 5; NG245 1.6.3).",
+  "Người < 70 tuổi khỏe mạnh: không mạch > 100, thở > 24, nhiệt > 38 °C, khám phổi kiểu viêm phổi thì viêm phổi ít khả năng (ACP/CDC 2016).",
+  "Ho gà: ho > 2 tuần kèm cơn kịch phát, nôn sau ho hoặc tiếng rít hít vào (ACCP 2006 khuyến cáo 5)."
+ ],
+ "nguon": [
+  "TL-0127 · QĐ 1851/QĐ-BYT 2020 – Hen người lớn và trẻ ≥ 12 tuổi – mục 2.1–2.4, Bảng 1, 3, 5, Hình 74, mục 3.2–3.4, xử trí đợt cấp",
+  "TL-0137 · GINA 2026 – mục 1 (Box 1-2), Box 4-4, 4-7, 4-8, mục co thắt do gắng sức, kỹ thuật hít, Box 9-2, 9-4",
+  "TL-0254 · BTS/NICE/SIGN NG245 2024 – Asthma – 1.2.1, 1.6.3, 1.7.1–1.7.2",
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012 – Viêm phế quản cấp mục 2–3; Ho kéo dài mục 3.1",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Viêm phế quản cấp ở người lớn, mục 2, 4.1, 4.3",
+  "TL-0151 · CHEST 2020 – Acute cough due to acute bronchitis – Background, khuyến cáo 1, 3",
+  "NICE NG120 (2019, cập nhật 2025) – Cough (acute) – 1.1.4–1.1.6 (kho cũ)",
+  "TL-0146 · NICE NG237 2024 – 1.3.3, 1.3.4",
+  "TL-0156 · ACP/CDC 2016 – Acute respiratory tract infection in adults – viêm phế quản cấp",
+  "TL-0160 · ACCP 2006 – Postinfectious cough – ho gà, khuyến cáo 5",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 – VPMPCĐ người lớn – mục 3.1.1",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Bệnh lao – dấu hiệu nghi lao (ho trên 2 tuần)",
+  "Không có trong tài liệu đã tải: hiệu quả siro lá thường xuân; thời gian dùng corticoid xịt mũi; cách chia liều amoxicillin + acid clavulanic 3 g/24 giờ"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-24: viết mới HH-0644. Chẩn đoán thứ hai là hen chưa được chẩn đoán; dữ kiện không giải thích được bằng viêm phế quản nằm ở phan_tich_chan_doan.",
+  "Kháng sinh ghi hai cách theo mục HH-0571 trong sổ mâu thuẫn; corticoid uống chấm a; liều MART thấp hoặc trung bình gộp một mục c.",
+  "Số đo hô hấp ký, công thức máu, khoảng cách 40 km là chi tiết thiết kế cho khớp bệnh cảnh."
+ ]
+}

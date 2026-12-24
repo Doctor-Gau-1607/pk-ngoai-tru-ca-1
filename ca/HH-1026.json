@@ -1,0 +1,606 @@
+{
+ "ma_ca": "HH-1026",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn 2026-12-24",
+ "benh": "HH_viem_mui_xoang_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm mũi xoang cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm mô tế bào ổ mắt",
+   "Nấm xoang xâm lấn"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Không rõ yếu tố khởi phát",
+  "thuoc_dang_dung": "Thuốc hạ áp đang dùng",
+  "ly_do_that_su_den_kham": "Gia đình thúc ép đi khám"
+ },
+ "benh_nhan": {
+  "ten": "Ngô Tuấn Kiệt",
+  "tuoi": 9,
+  "gioi": "Nam",
+  "nghe": "Học sinh lớp 4, ở trong đội trống của trường",
+  "can_nang": 28,
+  "chieu_cao": 132,
+  "xung_ho": "Bác sĩ gọi bé là 'con' hoặc 'Kiệt'. Kiệt xưng 'con', gọi 'bác sĩ'. Mẹ xưng 'em', gọi 'bác sĩ', gọi con là 'cháu' hoặc 'thằng Kiệt'.",
+  "tinh_cach": "Kiệt lanh, hay nói 'con đỡ rồi' vì muốn kịp buổi tổng duyệt đội trống chiều nay; hỏi từng câu cụ thể thì trả lời đúng. Mẹ là công nhân may, xin nghỉ nửa ca, hơi vội, thương con nhưng nghĩ bệnh chỉ là cảm.",
+  "kieu_nhieu": "Cả nhà đã tự cho uống thuốc 5 ngày. Mẹ gọi chung là 'thuốc cảm với thuốc nóng', phải hỏi từng loại và xin xem vỏ thuốc mới rõ. Kiệt tự lấy chai xịt mũi của bố dùng mà không ai biết. Mẹ không tự kể thuốc huyết áp vì nghĩ không liên quan mũi.",
+  "nguoi_nha": "Mẹ, chị Hằng, 35 tuổi, đi cùng và trả lời chính (nguoi_noi = nguoi_nha); Kiệt tự trả lời khi được hỏi trực tiếp. Bà nội ở nhà là người nằng nặc bắt đi khám, không có mặt.",
+  "ten_nguoi_nha": "Chị Hằng (mẹ)",
+  "ngoai_hinh": {
+   "da": "#e8bd97",
+   "toc": "#1c1512",
+   "kieuToc": "tre",
+   "ao": "#ffffff",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e2b48e",
+    "toc": "#241a14",
+    "kieuToc": "bui",
+    "ao": "#6f9e8f",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nghẹt mũi, chảy mũi đặc, nhức đầu; ở nhà đã uống thuốc mà chưa hết",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am",
+   "ct",
+   "noi_soi"
+  ],
+  "loi_bao": "Cơ sở chỉ có xét nghiệm cơ bản (công thức máu, CRP, đường huyết, ure, creatinin, điện giải, tổng phân tích nước tiểu). Không có X-quang, siêu âm, CT, nội soi, không cấy vi khuẩn."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé Ngô Tuấn Kiệt, 9 tuổi, học sinh lớp 4, mẹ đưa đến vì nghẹt mũi, chảy mũi đặc, nhức đầu; gia đình đã cho uống thuốc ở nhà. Điều dưỡng Linh đo: nhiệt độ 38,3 °C, mạch 104 l/p, HA 122/80 mmHg, nhịp thở 22 l/p, SpO₂ 98% khí trời, nặng 28 kg, cao 132 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện truyền kháng sinh cho Kiệt là quá mức: bé tỉnh, uống được, mi mắt không sưng, không lồi mắt, không nhìn đôi, không dấu thần kinh, tức là chưa có dấu báo động nào phải nhập viện (EPOS 2020 Bảng 4.5.1); thuốc cần dùng là amoxicillin/clavulanat đường uống (IDSA 2012 khuyến cáo 3, 5). Bé phải nghỉ học, chịu kim truyền, mẹ mất thêm nhiều ngày công trong khi bà ở nhà càng tin cháu bệnh nặng.",
+    "chuyen_tuyen": "Chuyển tuyến để chụp CT xoang khi chưa nghi biến chứng không đổi hướng xử trí (IDSA 2012 khuyến cáo 24; AWaRe 2022 tr. 64). Mẹ con đi thêm một chặng, CT giá tham khảo trong app khoảng 1.200.000 đồng và bé chịu tia X, còn các thuốc co mạch và ibuprofen đang đẩy huyết áp lên vẫn chưa ai bảo ngưng.",
+    "cap_cuu": "Chuyển cấp cứu vì 'tăng huyết áp' là đọc sai tình huống: một lần đo 122/80 khi đang sốt, đau đầu, uống và xịt thuốc co mạch chưa đủ để kết luận huyết áp trẻ mất kiểm soát (ESH 2023 mục 15.1.2 cần đo nhiều lần), bé lại không nôn, không co giật, không nhìn mờ. Cả nhà hoảng, còn ổ mủ trong xoang bị bỏ trễ điều trị."
+   },
+   "loi_mo": "Dạ chào bác sĩ, cháu nó nghẹt mũi, nhức đầu mấy hôm nay. Ở nhà em cho uống thuốc rồi, mà bà nội cháu cứ giục đưa đi khám. (Kiệt: Con đỡ rồi mà mẹ, chiều con còn tập trống.)",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "122/80",
+    "nhiet": "38,3",
+    "nhip_tho": 22,
+    "spo2": 98,
+    "canh_bao": [
+     "nhiet",
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Nghẹt mũi, chảy mũi đặc, nhức đầu, ho về đêm; ở nhà uống thuốc mấy ngày chưa hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Hôm nay là ngày thứ 11. Ngày 1: sổ mũi trong, hắt hơi, hâm hấp. Ngày 4–5 đỡ gần hết, đi học và đá cầu bình thường. Ngày 7: sốt lại, mũi đặc, nghẹt nặng, nhức má. Không rõ vì sao khởi bệnh: không đi bơi, không chấn thương mũi mặt, không dầm mưa, trong nhà không ai cảm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi hỏi bệnh bắt đầu từ ngày nào, có lúc nào đỡ không, nặng lại từ khi nào. Hỏi chung chung mẹ chỉ nói 'cảm mấy hôm nay'.",
+     "k": 1,
+     "y": "Đỡ rồi nặng lại sau 5–6 ngày; hơn 10 ngày chưa khỏi"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Ngày 7–9 sốt 38,5–38,8 °C (mẹ kẹp nách), uống thuốc thì hạ rồi sốt lại. Tối qua 38,4 °C.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt trên 38 °C ở pha nặng lại"
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Mũi đặc vàng xanh, chảy và nghẹt bên phải nhiều hơn hẳn, đờm chảy xuống họng làm ho về đêm, miệng hôi, ngửi kém.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mủ mũi một bên, chảy sau họng"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đau má phải và chỗ sát gốc mũi giữa hai mắt, Kiệt chấm 6/10, cúi xuống buộc dây giày là đau tăng. Uống thuốc thì đỡ, đêm không đau đến thức giấc. Không đau răng.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau ở đâu, bên nào, cúi đầu có đau hơn không, đau mức mấy.",
+     "k": 1,
+     "y": "Đau mặt một bên"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Không sưng đỏ mi hay quanh mắt, không nhìn mờ, không nhìn đôi, liếc mắt không đau. Trán không sưng. Không nôn, không co giật, không lơ mơ, không đau đầu dữ dội.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi cụ thể về mắt, trán, nôn, tri giác.",
+     "k": 1,
+     "y": "Sàng lọc biến chứng ổ mắt, nội sọ"
+    },
+    {
+     "id": "nam",
+     "noi_dung": "Không chảy máu mũi, không tê mặt hay tê vòm miệng, không thấy mảng đen trong mũi miệng. Chưa từng bị đái tháo đường hay bệnh suy giảm miễn dịch. Cả năm nay không uống corticoid hay thuốc ức chế miễn dịch.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi chảy máu mũi, tê mặt, đái tháo đường, corticoid, thuốc ức chế miễn dịch.",
+     "k": 1,
+     "y": "Yếu tố nguy cơ và dấu hiệu nấm xâm lấn"
+    },
+    {
+     "id": "thuoc_nha",
+     "noi_dung": "(Mẹ) Từ ngày 7 đến nay, đúng 5 ngày: siro 'thuốc cảm' mua ở tiệm, ngày 3 lần (vỏ chai ghi paracetamol, phenylephrin, clorpheniramin); nóng quá thì thêm gói paracetamol; nhức đầu thì cho ibuprofen 200 mg, ngày 2–3 lần. Không có kháng sinh.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ở nhà đã uống gì, bao nhiêu, mấy ngày, có kháng sinh không. Hỏi chung thì mẹ chỉ nói 'thuốc cảm với hạ sốt'; phải xin xem vỏ thuốc.",
+     "k": 1,
+     "y": "Tự uống 5 ngày: co mạch uống, ibuprofen, paracetamol cộng dồn; chưa kháng sinh"
+    },
+    {
+     "id": "xit_mui",
+     "noi_dung": "Kiệt lấy chai xịt nghẹt mũi của bố (xylometazolin 0,1%) trong tủ, ngày xịt 4–5 lần, cả trong lớp. Mẹ không biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng bé có xịt, nhỏ thuốc gì vào mũi không. Hỏi qua mẹ thì mẹ trả lời 'không'.",
+     "k": 1,
+     "y": "Xịt co mạch nồng độ người lớn, dùng liên tục"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Khoảng 18 tháng trước Kiệt bị viêm mạch IgA (nổi ban xuất huyết ở chân, đau bụng), có tổn thương thận, đạm niệu kéo dài quá 3 tháng. Đợt đó có uống prednisolon vài tuần, ngưng đã hơn một năm. Từ đó uống enalapril 5 mg mỗi sáng do bác sĩ thận nhi kê vì đạm niệu và huyết áp hơi cao; tái khám 3 tháng một lần.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi hỏi bệnh đã từng mắc hoặc thuốc đang uống thường ngày.",
+     "k": 1,
+     "y": "Thuốc hạ áp đang dùng: enalapril; bệnh thận do viêm mạch IgA"
+    },
+    {
+     "id": "so_than",
+     "noi_dung": "Mẹ mang sổ khám thận, lần gần nhất 6 tuần trước: huyết áp 102/64 mmHg, creatinin 44 µmol/L, nước tiểu không đạm, không hồng cầu. Ở nhà có máy đo, thường 100–108/60–68. Sáng nay đã uống enalapril.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi hỏi kết quả tái khám thận, huyết áp ở nhà hoặc xin xem sổ.",
+     "k": 1,
+     "y": "Số đo nền để so sánh"
+    },
+    {
+     "id": "toan_than",
+     "noi_dung": "Mấy hôm nay ăn kém, uống nước hơi ít hơn nhưng vẫn uống được, đi tiểu như thường, nước tiểu không đỏ, không phù mặt hay chân, không đau bụng, không nôn, không tiêu chảy, không nổi ban lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không mất nước, không dấu đợt thận tái phát"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc, từng uống amoxicillin không sao. Hơn 3 tháng nay không dùng kháng sinh. Không viêm mũi dị ứng, chưa từng viêm xoang. Nuốt được viên thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng penicillin, kháng sinh gần đây"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "(Mẹ) Em tính cho uống thêm vài hôm, nhưng bà nội không chịu: bà nghe cháu kêu nhức đầu là sợ 'huyết áp lên, đứt mạch máu', hàng xóm lại nói xoang để lâu chạy lên não. Bà nói không đưa đi thì bà tự chở.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi ai lo nhất, vì sao hôm nay đi khám, hoặc gia đình mong gì.",
+     "k": 1,
+     "y": "Lý do thật: gia đình thúc ép; nỗi sợ của bà"
+    },
+    {
+     "id": "truong",
+     "noi_dung": "Chiều nay Kiệt tổng duyệt đội trống, sợ bác sĩ bắt nghỉ nên cứ nói đỡ rồi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Trẻ nói giảm triệu chứng",
+     "nhieu": 1
+    },
+    {
+     "id": "xong_la",
+     "noi_dung": "(Mẹ) Bà còn nấu nồi lá xông, bắt trùm mền xông hai tối, cháu kêu ngộp nên thôi. Cả lớp mấy đứa cũng sổ mũi.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Chi tiết nhiễu",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, hơi mệt, giọng nghẹt mũi. Nặng 28 kg, cao 132 cm, BMI 16,1. Môi và niêm mạc miệng ẩm, da đàn hồi tốt. Không phù mi, không phù chân.",
+     "k": 1,
+     "hien": "Tỉnh, giọng nghẹt mũi. Môi ẩm, không phù."
+    },
+    "hong_tai_mui": {
+     "a": "Soi mũi trước (đèn, banh mũi): niêm mạc và cuốn dưới hai bên phù đỏ; khe giữa phải có mủ nhầy vàng xanh, bên trái chỉ ít nhầy trong đục. Niêm mạc không loét, không mảng đen, không vùng hoại tử, không chảy máu; không thấy dị vật hay khối. Họng đỏ nhẹ, mủ nhầy chảy thành sau họng; amidan không to. Ấn đau xoang hàm phải. Hai màng nhĩ bình thường.",
+     "k": 1,
+     "hien": "Mũi phù đỏ, khe giữa phải có mủ nhầy vàng xanh. Họng có dịch đục chảy xuống. Ấn đau má phải."
+    },
+    "mat": {
+     "a": "Mi hai bên không sưng, không đỏ. Kết mạc không cương tụ, không phù. Nhãn cầu cân xứng, không lồi, không lệch. Vận nhãn đủ các hướng, không đau, không nhìn đôi. Thị lực 10/10 mỗi mắt, nhận màu đúng. Đồng tử đều, phản xạ ánh sáng tốt.",
+     "k": 1,
+     "hien": "Mi không sưng. Nhãn cầu cân xứng, vận nhãn đủ, không đau khi liếc. Thị lực 10/10 hai mắt."
+    },
+    "day_v": {
+     "a": "Cảm giác nông ba nhánh dây V hai bên đều, không tê, không giảm cảm giác vùng má; cảm giác vòm miệng bình thường.",
+     "k": 1,
+     "hien": "Cảm giác mặt hai bên đều, không tê."
+    },
+    "rang_ham_mat": {
+     "a": "Răng không sâu lớn, gõ răng hàm trên không đau. Niêm mạc vòm miệng hồng, không mảng đen, không loét.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Hạch dưới hàm hai bên nhỏ, mềm, không đau. Trán không sưng phồng, không ấn đau. Cổ mềm.",
+     "k": 1,
+     "hien": "Hạch dưới hàm nhỏ. Trán không sưng. Cổ mềm."
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng tốt. Cổ mềm, không dấu màng não, các dây sọ bình thường, không yếu liệt.",
+     "k": 1,
+     "hien": "Tỉnh, cổ mềm, không dấu thần kinh khu trú."
+    },
+    "ha_hai_tay": {
+     "a": "Cho ngồi nghỉ 5 phút, dùng băng quấn cỡ trẻ em, đo bằng ống nghe: tay phải 118/76, tay trái 116/76 mmHg. Vẫn cao hơn số đo nền ở sổ (102/64) và ở nhà (100–108/60–68).",
+     "k": 1,
+     "hien": "Đo lại sau 5 phút nghỉ, băng quấn cỡ trẻ em: tay phải 118/76, tay trái 116/76 mmHg."
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p, không co lõm. Rì rào phế nang êm hai phổi, không ran, không rít.",
+     "k": 0,
+     "hien": "Nhịp thở 22 l/p, không co lõm lồng ngực.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "da": {
+     "a": "Không ban xuất huyết mới ở cẳng chân, mông; không sẩn, không mụn mủ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không sờ thấy.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Các khớp không sưng, không đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "a",
+     "r": "BC 13,4 G/L · Neutrophil 74% · Hb 132 g/L · TC 342 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 13.4,
+      "neu_pct": 74,
+      "neu": 9.92,
+      "lym_pct": 18,
+      "lym": 2.41,
+      "mono_pct": 7,
+      "mono": 0.94,
+      "eos_pct": 1,
+      "eos": 0.13,
+      "baso_pct": 0,
+      "baso": 0,
+      "rbc": 4.6,
+      "hgb": 132,
+      "hct": 0.396,
+      "plt": 342
+     },
+     "n": "Không bắt buộc để chẩn đoán (AWaRe 2022 tr. 64: thường không cần xét nghiệm máu). Khoảng tham chiếu trên phiếu là của người lớn."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 42 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 42
+     },
+     "n": "CRP tăng là một trong năm tiêu chuẩn gợi ý vi khuẩn (EPOS 2020 Hình 1.4.1). Ở bé, đã đủ tiêu chuẩn bằng lâm sàng nên có hay không cũng được."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 4,6 mmol/L · Creatinin 46 µmol/L (6 tuần trước: 44 µmol/L, theo sổ khám thận)",
+     "n": "Nên làm: trẻ bệnh thận đang dùng enalapril, vừa uống ibuprofen 5 ngày, ăn uống kém. NSAID độc thận (KDIGO 2024 mục 4.1); người bệnh thận dùng thuốc có hại cho thận cần theo dõi chức năng thận, điện giải (QĐ 2388/2024 mục 7.4.2). So với số nền của chính bé, không đọc theo khoảng tham chiếu người lớn."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Na 138 mmol/L · K 4,2 mmol/L · Cl 103 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.2,
+      "cl": 103
+     },
+     "n": "Enalapril cùng NSAID đều có thể làm tăng kali (KDIGO 2024 Hình 32, Bảng 26); kiểm một lần khi đã dùng chung 5 ngày."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Protein vết · Hồng cầu âm tính · Bạch cầu âm tính · Nitrit âm tính · Tỷ trọng 1,022",
+     "bang": {
+      "u_sg": "1.022",
+      "u_pro": "Vết",
+      "u_ery": "Âm tính",
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính"
+     },
+     "n": "Rẻ, nhanh, trả lời câu hỏi 'thận có bùng lại không': không hồng cầu, đạm chỉ vết trong lúc sốt. Hẹn thử lại khi hết bệnh."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,3 mmol/L",
+     "n": "Loại nhanh đái tháo đường, yếu tố nguy cơ của nấm xoang xâm lấn (EPOS 2020 mục 4.5.3.4)."
+    },
+    "cay": {
+     "v": "n",
+     "n": "Cơ sở không cấy. Cấy dịch tỵ hầu không đáng tin và không được khuyến cáo (IDSA 2012 khuyến cáo 23)."
+    },
+    "uacr": {
+     "v": "n",
+     "n": "Đang sốt thì chưa phải lúc đánh giá lại đạm niệu; làm theo hẹn khám thận."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp nghi do vi khuẩn, ưu thế bên phải (xoang hàm – sàng), ngày 11, đỡ rồi nặng lại, chưa biến chứng",
+     "ok": 1,
+     "n": "Sổ mũi 5–6 ngày đang đỡ rồi sốt, mủ mũi, đau mặt tăng lại (IDSA 2012 khuyến cáo 1; AWaRe 2022 tr. 64; QĐ 5643/2015 mục 3.1.1 tr. 108). Có đủ dịch đổi màu, đau một bên, sốt trên 38 °C, hai pha, CRP tăng (EPOS 2020 cần ≥ 3/5, Hình 1.4.1)."
+    },
+    {
+     "t": "Huyết áp tăng so với nền, nghĩ do thuốc co mạch uống và xịt, ibuprofen, kèm đau và sốt, ở trẻ đang dùng enalapril vì bệnh thận do viêm mạch IgA",
+     "ok": 1,
+     "n": "Thuốc thông mũi làm tăng huyết áp kéo dài theo liều, NSAID làm tăng nhẹ theo liều (ESH 2023 Bảng 20). Cần đo lại sau khi ngưng thuốc rồi mới kết luận."
+    },
+    {
+     "t": "Viêm mô tế bào ổ mắt (và viêm mô tế bào trước vách)",
+     "n": "Không phù đỏ mi, không lồi mắt, không phù kết mạc, vận nhãn đủ và không đau, không nhìn đôi, thị lực 10/10 (QĐ 40/2015, Viêm tổ chức hốc mắt mục 3; EPOS 2020 mục 4.7.3.3). Vì đau sát gốc mũi (vùng xoang sàng) nên phải khám mắt và dặn kỹ."
+    },
+    {
+     "t": "Viêm mũi xoang do nấm xâm lấn",
+     "n": "Thể này gần như chỉ gặp ở người suy giảm miễn dịch hoặc đái tháo đường chưa kiểm soát (EPOS 2020 mục 4.5.3.4, 8.6.3). Bé không có, prednisolon ngưng hơn một năm; không tê mặt, không hoại tử niêm mạc, không chảy máu, diễn tiến không dữ dội (QĐ 5643/2015, Viêm mũi xoang do nấm mục 3.1.3)."
+    },
+    {
+     "t": "Cảm lạnh (viêm mũi xoang do virus) kéo dài",
+     "n": "Cảm lạnh đơn thuần kéo dài dưới 10 ngày (EPOS 2020 mục 4.1.1); bé đã ngày 11 và nặng lại sau khi đỡ. Nước mũi vàng xanh đơn độc không đủ để nói vi khuẩn (AWaRe 2022 tr. 67), ở đây còn có sốt lại và đau một bên."
+    },
+    {
+     "t": "Cơn tăng huyết áp nguy cấp hoặc đợt thận tái phát gây nhức đầu",
+     "n": "Nhức đầu đi cùng đau má, tăng khi cúi, đỡ khi uống giảm đau; không nôn, không co giật, không rối loạn thị giác hay tri giác; không phù, nước tiểu không hồng cầu, creatinin như nền."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng sinh amoxicillin/acid clavulanic uống (500 mg amoxicillin mỗi 8 giờ hoặc 1 g mỗi 12 giờ, hoặc liều cao 90 mg/kg/ngày chia 2; 5 ngày hoặc 7–14 ngày hoặc 10–14 ngày), HOẶC theo dõi chờ 48–72 giờ chưa dùng kháng sinh nhưng hẹn khám lại chắc chắn",
+     "v": "c",
+     "n": "Kê ngay: IDSA 2012 khuyến cáo 2, 3 (amoxicillin/clavulanat cho trẻ, mạnh); QĐ 5643/2015, Viêm mũi xoang trẻ em mục 4.2.1; bé còn có bệnh thận nền (AWaRe 2022 tr. 65: cân nhắc từng ca khi có bệnh nền). Theo dõi chờ: AWaRe 2022 tr. 65 (đa số không cần kháng sinh; riêng khung theo dõi chờ của AWaRe ghi cho ca dưới 10 ngày đang đỡ, bé không nằm trong khung này), EPOS 2020 Bảng 1.4.5 (ở trẻ chưa thấy hơn giả dược, nhiều tác dụng phụ hơn). Liều: AWaRe 2022 tr. 65 (≥ 20 kg); liều cao IDSA khuyến cáo 5 khi phế cầu kháng penicillin ≥ 10% (QĐ 5643 bài viêm xoang cấp mục 4.2.1 ghi 25%). Thời gian: 5 ngày (AWaRe 2022 tr. 65); 7–14 ngày (QĐ 5643 trẻ em mục 4.2.1); 10–14 ngày (IDSA 2012 khuyến cáo 15); khác nhau do năm, chứng cứ yếu ở trẻ và xu hướng rút ngắn."
+    },
+    {
+     "t": "Ngưng ngay siro cảm có phenylephrin và chai xịt xylometazolin của bố",
+     "v": "c",
+     "n": "Thuốc thông mũi làm tăng huyết áp kéo dài theo liều (ESH 2023 Bảng 20); IDSA 2012 khuyến cáo 18 không khuyến cáo co mạch và kháng histamin trong viêm xoang vi khuẩn. QĐ 5643/2015 trẻ em mục 4.2.1 nêu xylometazolin 0,05%, chai của bố đậm gấp đôi; xịt kéo dài làm bệnh nặng hơn (mục 4.2.1 bài viêm xoang cấp)."
+    },
+    {
+     "t": "Ngưng ibuprofen; giảm đau hạ sốt chỉ bằng paracetamol theo cân nặng, từ một nguồn duy nhất",
+     "v": "c",
+     "n": "Bệnh thận: tránh hoặc hạn chế NSAID, ưu tiên paracetamol (QĐ 2388/2024 mục 7.4.2; KDIGO 2024 mục 4.1). Liều 10–15 mg/kg mỗi 6 giờ, 20–<30 kg 300 mg (AWaRe 2022 tr. 65); không quá 60 mg/kg/ngày (QĐ 708/2015). Siro cảm cũng có paracetamol nên dễ cộng dồn."
+    },
+    {
+     "t": "Tiếp tục enalapril 5 mg mỗi sáng, không tự ngưng; chỉ xem lại khi nôn, tiêu chảy, uống kém",
+     "v": "c",
+     "n": "Trẻ viêm thận IgA/viêm mạch IgA có đạm niệu kéo dài dùng ức chế men chuyển (KDIGO 2021 Practice Point 2.8.1.1). Nếu phải tạm ngưng khi bệnh cấp mất nước thì ghi rõ ngày uống lại (KDIGO 2024 Practice Point 4.3.2)."
+    },
+    {
+     "t": "Rửa mũi bằng nước muối sinh lý",
+     "v": "c",
+     "n": "QĐ 5643/2015 mục 4.2.1 (rất cần thiết); AWaRe 2022 tr. 65. EPOS 2020 Bảng 1.4.4 (người lớn) chưa đủ chứng cứ để khuyên khi đã có kháng sinh."
+    },
+    {
+     "t": "Dặn đi khám ngay khi sưng đỏ quanh mắt, lồi mắt, nhìn đôi hoặc mờ, đau khi liếc, sưng trán, đau đầu dữ dội, nôn, lơ mơ, cứng cổ; tê mặt hoặc mảng đen trong mũi miệng",
+     "v": "c",
+     "n": "Dấu báo động chuyển ngay: EPOS 2020 Hình 1.4.1, Bảng 4.5.1; dấu nấm xâm lấn: EPOS 2020 mục 8.6.3; QĐ 5643/2015, Viêm mũi xoang do nấm mục 3.1.3."
+    },
+    {
+     "t": "Hẹn khám lại sau 48–72 giờ (sớm hơn nếu nặng lên), đo huyết áp lại",
+     "v": "c",
+     "n": "IDSA 2012 khuyến cáo 19: đổi hướng nếu nặng lên sau 48–72 giờ hoặc không đỡ sau 3–5 ngày; QĐ 5643/2015 mục 4.2.1: thất bại 72 giờ thì đánh giá lại."
+    },
+    {
+     "t": "Đo huyết áp ở nhà mỗi ngày đến khi về mức nền, báo bác sĩ thận nhi; thử lại nước tiểu khi hết bệnh",
+     "v": "c",
+     "n": "ESH 2023 mục 15.1: đo tại nhà dùng theo dõi trẻ đang điều trị; đích ở trẻ bệnh thận thấp hơn người không bệnh (ESH 2023 mục 15.1.2; KDIGO 2024 Practice Point 3.4.3)."
+    },
+    {
+     "t": "Giải thích cho mẹ (để nói lại với bà) vì sao chưa phải 'đứt mạch máu' hay 'xoang lên não', nêu dấu nào mới đáng lo; cho bé đi học khi hết sốt, khỏe hơn",
+     "v": "c",
+     "n": "Lý do thật của lượt khám là bà ép đi; nếu bà không yên thì dễ tự mua thêm thuốc hoặc đưa đi nơi khác."
+    },
+    {
+     "t": "Corticoid xịt mũi hỗ trợ",
+     "v": "a",
+     "n": "IDSA 2012 khuyến cáo 17 (chủ yếu khi có viêm mũi dị ứng), AWaRe 2022 tr. 65, QĐ 5643/2015 mục 4.2.1; EPOS 2020 Bảng 1.4.3 chưa đủ chứng cứ ở trẻ. Thuốc, liều cho trẻ: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Amoxicillin đơn thuần thay cho amoxicillin/clavulanic",
+     "v": "a",
+     "n": "AWaRe 2022 tr. 65 coi hai thuốc tương đương; IDSA 2012 khuyến cáo 3 ưu tiên có clavulanat ở trẻ em."
+    },
+    {
+     "t": "Kê levofloxacin, moxifloxacin hoặc thuốc nhóm quinolon",
+     "v": "w",
+     "n": "Không dị ứng penicillin, beta-lactam là lựa chọn đầu (IDSA 2012 khuyến cáo 6); fluoroquinolon tác hại thường lớn hơn lợi ích khi còn lựa chọn khác (AAO-HNSF 2015, cảnh báo FDA 12/5/2016 đính kèm)."
+    },
+    {
+     "t": "Kê azithromycin, clarithromycin hoặc co-trimoxazol theo kinh nghiệm",
+     "v": "w",
+     "n": "Tỉ lệ kháng cao, không khuyến cáo (IDSA 2012 khuyến cáo 7, 8; QĐ 5643/2015 mục 4.2.1 cũng ghi kháng macrolid và TMP/SMX rất phổ biến, chỉ nêu cho người dị ứng beta-lactam)."
+    },
+    {
+     "t": "Cho tiếp tục xịt hoặc uống thuốc co mạch thêm vài ngày cho dễ thở",
+     "v": "w",
+     "n": "Bé đang dùng enalapril và huyết áp đã cao hơn nền; thuốc thông mũi làm huyết áp tăng kéo dài theo liều (ESH 2023 Bảng 20)."
+    },
+    {
+     "t": "Tiếp tục hoặc kê thêm ibuprofen, thuốc kháng viêm không steroid khác",
+     "v": "w",
+     "n": "Độc thận, gây tăng huyết áp (KDIGO 2024 mục 4.1; ESH 2023 Bảng 20); bệnh thận cần tránh hoặc hạn chế (QĐ 2388/2024 mục 7.4.2)."
+    },
+    {
+     "t": "Ngưng hẳn enalapril vì 'uống nhiều thuốc quá' hoặc đổi thuốc hạ áp ngay",
+     "v": "w",
+     "n": "Thuốc đang bảo vệ thận (KDIGO 2021 Practice Point 2.8.1.1). Ngưng ức chế hệ renin rồi quên uống lại là vấn đề hay gặp (KDIGO 2024 mục 4.3; số liệu người lớn). Huyết áp hôm nay có nguyên nhân gỡ được."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT hoặc X-quang xoang ngay",
+     "v": "w",
+     "n": "Chưa nghi biến chứng thì không cần hình ảnh (AWaRe 2022 tr. 64; IDSA 2012 khuyến cáo 24 chỉ chụp CT khi nghi biến chứng mủ); tốn kém, có tia X, không đổi xử trí."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp nghi do vi khuẩn, ưu thế bên phải (xoang hàm – sàng)",
+     "Thể 'đỡ rồi nặng lại', ngày thứ 11; chưa biến chứng ổ mắt, nội sọ",
+     "Không có yếu tố và dấu hiệu nấm xoang xâm lấn",
+     "Huyết áp cao hơn nền do thuốc tự dùng (phenylephrin, xylometazolin, ibuprofen), kèm đau, sốt",
+     "Bệnh thận do viêm mạch IgA đang dùng enalapril, chức năng thận hôm nay ổn",
+     "Bối cảnh: tự dùng thuốc 5 ngày, chưa kháng sinh; gia đình thúc ép đi khám"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi mốc ngày → sốt, mũi, đau mặt → dấu báo động mắt và não → thuốc đã uống, thuốc xịt, bệnh nền → khám mũi, mắt, đo lại huyết áp → xét nghiệm thận và nước tiểu → mới quyết kháng sinh.",
+     "Vì sao là viêm mũi xoang: nghẹt mũi, chảy mũi đổi màu, đau mặt, giảm ngửi; soi mũi trước thấy mủ ở khe giữa phải (QĐ 5643/2015 mục 3.1.1 tr. 109). Ở trẻ trên 6 tuổi nhức đầu là triệu chứng thường gặp (QĐ 5643/2015, Viêm mũi xoang trẻ em mục 3.1.1 tr. 82).",
+     "Vì sao nghĩ vi khuẩn: cảm 5–6 ngày đang đỡ rồi sốt, mủ, đau tăng (IDSA 2012 khuyến cáo 1; AWaRe 2022 tr. 64: nặng lên rõ sau giai đoạn nhẹ; QĐ 5643/2015 mục 3.1.1: xấu đi sau 5–7 ngày hoặc trên 10 ngày). EPOS 2020 (Hình 1.4.1) cần ≥ 3 trong 5; bé có cả 5.",
+     "Loại viêm mô tế bào ổ mắt: dấu gợi ý là lồi mắt, hạn chế vận nhãn, nhìn đôi, phù kết mạc, đau mắt (EPOS 2020 mục 4.7.3.3); QĐ 40/2015 thêm phù mi, sụp mi, giảm thị lực. Bé không có dấu nào. Trẻ trên 5 tuổi viêm tổ chức hốc mắt hay đi cùng viêm xoang (QĐ 40/2015), nên phải hỏi và khám mắt ngay cả khi ca trông điển hình.",
+     "Loại nấm xoang xâm lấn: gần như chỉ ở người suy giảm miễn dịch (EPOS 2020 mục 8.6.3); dấu hay gặp là đau, sưng mặt, sốt, rồi tê mặt, tê khẩu cái, liệt vận nhãn, hoại tử niêm mạc. Đau mặt và sốt không đặc hiệu, nên điểm quyết định là cơ địa và niêm mạc. Đợt prednisolon 18 tháng trước đã ngưng lâu; đường huyết 5,3 mmol/L.",
+     "Dừng lại kiểm tra trước khi kết luận: nhức đầu + huyết áp 122/80 + bệnh thận dễ kéo suy nghĩ sang tăng huyết áp. Nhưng đau khu trú ở má, tăng khi cúi, đi cùng mủ mũi; thần kinh, thị lực bình thường; nước tiểu không hồng cầu; creatinin 46 so với 44. Huyết áp có lời giải thích gỡ được: ba thứ thuốc và cơn đau.",
+     "Không tính được bách phân vị huyết áp vì bảng theo tuổi, giới, chiều cao không có trong tài liệu đã tải; so với số nền của chính bé thì 116–122/76–80 là cao. Chẩn đoán tăng huyết áp ở trẻ cần đo nhiều lần riêng biệt (ESH 2023 mục 15.1.2), nên hôm nay không chỉnh thuốc.",
+     "Lý do đến khám: bà nội sợ tai biến và 'xoang lên não'. Không hỏi thì không biết, và lời dặn sẽ không đến được người quyết định ở nhà."
+    ],
+    "phan_tich_xu_tri": [
+     "Gỡ thuốc gây hại trước: ngưng siro cảm có phenylephrin, chai xịt xylometazolin và ibuprofen (ESH 2023 Bảng 20; QĐ 2388/2024 mục 7.4.2). Giữ enalapril (KDIGO 2021).",
+     "Kháng sinh: kê ngay (IDSA 2012 khuyến cáo 2; QĐ 5643/2015) hoặc theo dõi chờ 48–72 giờ (AWaRe 2022; EPOS 2020) đều chấp nhận, vì chứng cứ kháng sinh ở trẻ yếu. Ở bé, đã quá 10 ngày, nặng lại, sốt trên 38 °C và có bệnh thận nên nghiêng về kê; chờ chỉ ổn khi chắc chắn khám lại được. Đơn dưới đây là cách kê.",
+     "Thuốc và liều: amoxicillin/clavulanic; 28 kg thuộc nhóm ≥ 20 kg: 500 mg amoxicillin mỗi 8 giờ (≈ 54 mg/kg/ngày) hoặc 1 g mỗi 12 giờ (≈ 71 mg/kg/ngày) (AWaRe 2022 tr. 65). Liều cao 90 mg/kg/ngày ≈ 1,26 g mỗi 12 giờ (IDSA 2012 khuyến cáo 5) khi phế cầu kháng penicillin nhiều. Trong hai cách, liều thấp hơn là con số thận trọng. Creatinin như nền; chỉnh liều theo thận cụ thể cho trẻ: không có trong tài liệu đã tải.",
+     "Thời gian: 5 ngày (AWaRe 2022), 7–14 ngày (QĐ 5643/2015 trẻ em) hoặc 10–14 ngày (IDSA 2012 khuyến cáo 15).",
+     "Không chụp, không chuyển hôm nay; điều kiện chuyển ngay là dấu báo động (EPOS 2020 Bảng 4.5.1). Cơ sở chỉ có xét nghiệm cơ bản vẫn đủ: chẩn đoán xoang là lâm sàng, còn xét nghiệm dùng để canh thận.",
+     "Hẹn 48–72 giờ: xem sốt, đau, mủ; đo huyết áp sau khi đã ngưng thuốc (mốc 48–72 giờ: IDSA 2012 khuyến cáo 19). Nếu huyết áp vẫn trên mức nền thì liên hệ bác sĩ thận nhi, không tự tăng thuốc."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin + acid clavulanic (nếu chọn kê ngay; theo dõi chờ thì chưa kê, hẹn 48–72 giờ)",
+      "ham_luong": "Viên hoặc bột pha theo dạng cơ sở có; liều tính theo amoxicillin",
+      "lieu": "1 g amoxicillin/lần × 2 lần/ngày (hoặc 500 mg × 3 lần/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Cách 12 giờ (hoặc 8 giờ)",
+      "so_ngay": "5 ngày (AWaRe 2022) hoặc 7–14 ngày (QĐ 5643) hoặc 10–14 ngày (IDSA 2012)",
+      "ghi_chu": "AWaRe 2022 tr. 65: 80–90 mg/kg/ngày, nhóm ≥ 20 kg 500 mg mỗi 8 giờ hoặc 1 g mỗi 12 giờ. Liều cao 90 mg/kg/ngày chia 2 (IDSA 2012 khuyến cáo 5) cũng chấp nhận. Kiểm lại dị ứng penicillin. Hàm lượng acid clavulanic cho trẻ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói hoặc viên theo dạng có sẵn",
+      "lieu": "300 mg/lần (≈ 10,7 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau hoặc sốt, cách ít nhất 6 giờ",
+      "so_ngay": "Trong những ngày còn đau, sốt",
+      "ghi_chu": "AWaRe 2022 tr. 65: 10–15 mg/kg mỗi 6 giờ, 20–<30 kg 300 mg; không quá 60 mg/kg/ngày ≈ 1,68 g (QĐ 708/2015). Không uống kèm siro cảm có paracetamol."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Dung dịch rửa hoặc xịt mũi",
+      "lieu": "Rửa hoặc xịt từng bên mũi",
+      "duong": "Mũi",
+      "thoi_diem": "Nhiều lần trong ngày, khi nghẹt",
+      "so_ngay": "Đến khi hết chảy mũi",
+      "ghi_chu": "QĐ 5643/2015 mục 4.2.1. Thể tích, số lần cho trẻ: không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Enalapril (đang dùng, giữ nguyên)",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài theo bác sĩ thận nhi",
+      "ghi_chu": "Đang dùng, không đổi (KDIGO 2021 Practice Point 2.8.1.1)."
+     }
+    ],
+    "dan_do": [
+     "Ngưng siro cảm, ibuprofen và chai xịt của bố; cất thuốc người lớn khỏi tầm tay, không tự mua thêm thuốc cảm, thuốc giảm đau khi chưa hỏi bác sĩ (KDIGO 2024 Practice Point 4.1.3).",
+     "Nếu có đơn kháng sinh: uống đủ số ngày ghi trên đơn; tiêu chảy nhiều, nổi mẩn, khó thở thì đến ngay. Nếu chọn theo dõi chờ: khám lại đúng hẹn 48–72 giờ (IDSA 2012 khuyến cáo 19; AWaRe 2022 tr. 65).",
+     "Đến ngay nếu mắt sưng đỏ, lồi, nhìn đôi hoặc mờ, đau khi liếc, trán sưng, đau đầu dữ dội, nôn, lơ mơ, cứng cổ (EPOS 2020 Bảng 4.5.1), hoặc tê mặt, mảng đen trong mũi miệng, chảy máu mũi.",
+     "Khám lại nếu nặng lên sau 48–72 giờ hoặc không đỡ sau 3–5 ngày (IDSA 2012 khuyến cáo 19).",
+     "Đo huyết áp mỗi sáng và ghi sổ; mang sổ khi khám lại và báo bác sĩ thận nhi. Phù mặt, tiểu ít, tiểu đỏ, ban xuất huyết trở lại: đi khám ngay, vì có thể bệnh thận hoạt động lại.",
+     "Nếu nôn, tiêu chảy, không uống được: gọi bác sĩ trước khi cho uống tiếp enalapril; nếu được bảo tạm ngưng thì hỏi rõ ngày uống lại (KDIGO 2024 Practice Point 4.3.2).",
+     "Nói với bà: nhức đầu lần này đi cùng ổ mủ ở xoang và huyết áp hơi cao do thuốc; những dấu kể trên mới là lúc phải chạy ngay."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Mẹ con đồng ý uống amoxicillin/clavulanic và ngưng ba thứ thuốc tự dùng. Sau 72 giờ Kiệt hết sốt, đỡ đau má, mũi loãng dần; huyết áp 108/68. Uống đủ 10 ngày thì hết triệu chứng. Hai tuần sau khám thận: huyết áp 102/66, creatinin 44 µmol/L, nước tiểu không đạm, không hồng cầu; bác sĩ thận nhi giữ nguyên enalapril. Bà nội nghe mẹ đọc lại tờ dặn dò, cất tủ thuốc lên cao.",
+ "nhieu": [
+  "Bà nội sợ 'đứt mạch máu', 'xoang lên não': nguyên nhân của lượt khám, không phải dấu hiệu bệnh.",
+  "Kiệt nói 'con đỡ rồi' để kịp tập trống.",
+  "Xông lá, cả lớp sổ mũi: không đổi chẩn đoán.",
+  "Nhức đầu kèm huyết áp 122/80 ở trẻ bệnh thận: hướng suy nghĩ dễ lạc sang tăng huyết áp."
+ ],
+ "bai_hoc_bien": [
+  "Tự uống thuốc 5 ngày: hỏi từng loại, xem vỏ, hỏi riêng thuốc nhỏ và xịt, hỏi chính đứa trẻ; chưa dùng kháng sinh cũng là thông tin cần ghi.",
+  "Thuốc hạ áp ở học sinh: hỏi vì sao dùng. Bệnh nền đó đổi cách chọn giảm đau (bỏ NSAID), cấm thuốc co mạch và biến xét nghiệm cơ bản thành công cụ canh thận.",
+  "Chỉ có xét nghiệm cơ bản: chẩn đoán viêm xoang và loại biến chứng dựa vào hỏi và khám; CTM, CRP chỉ hỗ trợ.",
+  "Gia đình thúc ép đi khám: tìm người đang lo và nỗi sợ cụ thể, trả lời đúng nỗi sợ đó bằng dấu hiệu dễ nhận.",
+  "Không rõ yếu tố khởi phát là chuyện thường; đừng gán cho một nguyên nhân không có."
+ ],
+ "diem_nho": [
+  "Trẻ viêm mũi xoang nghi vi khuẩn khi: ≥ 10 ngày không đỡ, khởi đầu nặng (sốt ≥ 39 °C kèm mủ 3–4 ngày), hoặc đỡ rồi nặng lại (IDSA 2012 khuyến cáo 1).",
+  "Luôn khám mắt: lồi mắt, hạn chế vận nhãn, nhìn đôi, giảm thị lực, phù quanh mắt, sưng trán là dấu chuyển ngay (EPOS 2020 Bảng 4.5.1).",
+  "Nấm xoang xâm lấn: nghĩ tới ở người suy giảm miễn dịch, đái tháo đường; hoại tử niêm mạc, tê mặt (EPOS 2020 mục 8.6.3).",
+  "Thuốc cảm phối hợp và thuốc xịt co mạch làm tăng huyết áp (ESH 2023 Bảng 20).",
+  "Bệnh thận: paracetamol thay NSAID (QĐ 2388/2024 mục 7.4.2)."
+ ],
+ "nguon": [
+  "Bộ Y tế. QĐ 5643/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng: Viêm mũi xoang trẻ em (tr. 81–84); Viêm mũi xoang cấp tính (tr. 108–112); Viêm mũi xoang do nấm (tr. 119–122). TL-0130",
+  "Bộ Y tế. QĐ 40/QĐ-BYT 2015, Hướng dẫn chẩn đoán và điều trị các bệnh về mắt: Viêm tổ chức hốc mắt. TL-0242",
+  "Bộ Y tế. QĐ 2388/QĐ-BYT 2024, Bệnh thận mạn, mục 7.4.2. TL-0280",
+  "Bộ Y tế. QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh (liều paracetamol trẻ em). TL-0015",
+  "IDSA 2012, Acute Bacterial Rhinosinusitis in Children and Adults (tóm tắt), khuyến cáo 1–25. TL-0159",
+  "EPOS 2020: Hình 1.4.1, Bảng 1.4.3, 1.4.5, 4.5.1; mục 4.1.1, 4.5.3.4, 4.7.3.3, 8.6.3. TL-0087",
+  "WHO AWaRe 2022, Acute sinusitis, tr. 61–70. TL-0018",
+  "AAO-HNSF 2015, Adult Sinusitis (Update), Statement 5 (cảnh báo fluoroquinolon). TL-0157",
+  "KDIGO 2021 Glomerular Diseases, Practice Point 2.8.1.1. TL-0680",
+  "KDIGO 2024 CKD: Practice Point 3.4.3, 4.1.3, 4.3.2; mục 4.1, 4.3. TL-0308",
+  "ESH 2023, Arterial Hypertension: Bảng 20; mục 15.1. TL-0312"
+ ],
+ "ghi_chu_bien_tap": [
+  "Soạn 2026-12-24. Đã đọc: TL-0130, TL-0242, TL-0280, TL-0015, TL-0159, TL-0087, TL-0018, TL-0157, TL-0680, TL-0308, TL-0312 (vị trí ở trường nguon).",
+  "Thiếu trong tài liệu đã tải: bảng bách phân vị huyết áp trẻ em; chỉnh liều amoxicillin/clavulanic theo thận cho trẻ; hàm lượng acid clavulanic cho trẻ; thể tích, số lần rửa mũi; thuốc, liều corticoid xịt mũi cho trẻ.",
+  "Mâu thuẫn ghi theo tai-lieu/mau_thuan.md: HH-0998 mục 1, 2; HH-0994 mục 1, 2; HH-1018 mục 1; HH-0967 (liều cao); HH-1012 mục 3, 4.",
+  "Ibuprofen chấm w vì bé có bệnh thận đạm niệu kéo dài (QĐ 2388, KDIGO 2024), khác tiền lệ HH-0994 (chấm a)."
+ ]
+}

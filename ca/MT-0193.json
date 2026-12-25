@@ -1,0 +1,965 @@
+{
+ "ma_ca": "MT-0193",
+ "phien_ban_kho": "0.3",
+ "benh": "MT_tha_nguyen_phat",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Nặng hơn",
+  "nhieu_benh_nhan": "Sợ hãi quá mức",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Thợ hàn",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Muốn được nghỉ khỏi công việc"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Văn Tấn",
+  "tuoi": 47,
+  "gioi": "Nam",
+  "nghe": "Thợ hàn xưởng sửa tàu cá",
+  "can_nang": 72,
+  "chieu_cao": 166,
+  "xung_ho": "Bác sĩ gọi ông là \"anh\". Anh xưng \"tui\", gọi \"bác sĩ\".",
+  "tinh_cach": "Thợ lâu năm, thường ít nói, nhưng đang rất sợ nên nói dồn, hỏi đi hỏi lại. Gọi huyết áp là \"máu lên\", gọi đột quỵ là \"đứt mạch máu\". Ngại nói chuyện muốn nghỉ vì sợ bị coi là trốn việc.",
+  "kieu_nhieu": "Sợ hãi quá mức: liên tục hỏi có đứt mạch máu não không, đòi chụp CT, đòi truyền. Hỏi chung thì kể quá lên (\"choáng muốn xỉu\"); hỏi cụ thể thì chỉ là nóng mặt, nặng đầu nhẹ.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#b98057",
+   "toc": "#171210",
+   "kieuToc": "ngan",
+   "ao": "#4d5d6e",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Nóng mặt, nặng đầu, hồi hộp sau ăn hải sản",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Anh Đinh Văn Tấn, 47 tuổi, thợ hàn ở xưởng sửa tàu cá. Đến vì nóng mặt, nặng đầu, hồi hộp từ tối qua sau bữa hải sản; sáng nay đo ở hiệu thuốc được 178/108 mmHg. Điều dưỡng Linh đo lúc tiếp đón: HA 176/106 mmHg, mạch 92 l/p.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Anh Tấn được đẩy đi cấp cứu. Ở đó không thấy tổn thương cơ quan đích cấp nên không có chỉ định truyền thuốc hạ áp (AHA/ACC 2025 mục 6.2). Anh tin mình suýt đứt mạch máu não, sợ hơn, càng đòi nghỉ hẳn.",
+    "chuyen_tuyen": "Anh mất thêm ngày công, chờ khám ở tuyến trên mà chưa được điều trị. Chuyển tuyến dành cho người dưới 40 tuổi, nghi THA thứ phát, nhiều bệnh nặng, biến chứng nặng hoặc không đạt đích dù đủ ≥ 3 thuốc (QĐ 5904/2019, Phần 1, Bước 4A). Anh chưa thuộc nhóm nào.",
+    "nhap_vien": "Anh nằm viện để \"truyền cho xuống\". Người không có tổn thương cơ quan đích cấp không nên bị hạ áp quyết liệt hay dùng thuốc đường tiêm (AHA/ACC 2025 mục 6.2). Anh tốn tiền, mất ngày công và càng tin mình bệnh nặng đến mức không đi làm được."
+   },
+   "loi_mo": "Bác sĩ ơi, tui sắp đứt mạch máu não rồi phải không? Tối qua ăn ghẹ xong mặt nóng rần, đầu nặng trịch, tim đập thình thịch, tui tưởng dị ứng đồ biển. Sáng ra tiệm thuốc đo gần một trăm tám. Bác cho tui chụp cái CT, rồi truyền cho nó xuống liền được không?",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "176/106",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tối qua sau bữa hải sản thì nóng mặt, nặng đầu, hồi hộp, tưởng dị ứng. Sáng nay đo ở hiệu thuốc 178/108. Anh sợ bị tai biến, xin chụp CT và truyền thuốc.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám (lời khai)"
+    },
+    {
+     "id": "bua_an",
+     "noi_dung": "Liên hoan tổ hàn: ghẹ, tôm hấp chấm muối tiêu chanh, khô cá nướng, khoảng 5 lon bia. Chừng một giờ sau thấy nóng mặt, nặng đầu. Không nổi mề đay, không sưng môi, không khó thở, không đau bụng, không nôn, không xây xẩm muốn ngất. Sáng nay chưa ăn gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại phản ứng dị ứng, biết lượng muối và bia"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Ăn hải sản mấy chục năm nay, chưa lần nào nổi mề đay hay sưng môi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử dị ứng"
+    },
+    {
+     "id": "cap_am",
+     "noi_dung": "Không đau ngực, không khó thở, không nhìn mờ, không yếu liệt, không nói đớ, không tiểu ít, không lơ mơ. Chỉ nặng nhẹ sau gáy, nghỉ thì đỡ, không phải đau đầu dữ dội.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ cơn THA cấp cứu"
+    },
+    {
+     "id": "tien_su_ha",
+     "noi_dung": "Khám sức khỏe ở xưởng năm ngoái đo 148/94, được dặn theo dõi mà bỏ qua. Ba tháng trước ghé trạm y tế vì trầy tay, đo 152/96. Chưa uống thuốc huyết áp bao giờ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "hỏi đã từng đo huyết áp, khám sức khỏe",
+     "k": 1,
+     "y": "HA đã cao từ trước, không phải chỉ do bữa hải sản hay do sợ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không uống thuốc gì thường xuyên. Gần đây không dùng thuốc giảm đau, thuốc cảm, thuốc xịt mũi, cam thảo, thuốc nam hay thuốc bổ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng: không"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Mẹ bị tăng huyết áp từ khoảng 58 tuổi. Không ai đột quỵ sớm, không ai bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử gia đình"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Trước tối qua chưa từng có cơn hồi hộp, vã mồ hôi, tái mặt lặp lại. Không yếu cơ, không chuột rút. Không tiểu máu, không bệnh thận. Ngủ có ngáy nhẹ, vợ không thấy ngưng thở, ban ngày không ngủ gật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tìm dấu hiệu gợi ý THA thứ phát"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Hút thuốc khoảng 15 năm, bỏ hẳn 5 năm nay. Bia 4–5 lon mỗi lần, tuần 2–3 lần. Cơm nhà ăn mặn: cá kho, mắm, canh nêm đậm. Không tập thể dục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ, lối sống"
+    },
+    {
+     "id": "nghe",
+     "noi_dung": "Hàn điện và cắt sắt ở xưởng sửa tàu cá 18 năm: chui hầm tàu nóng bức, leo giàn giáo hàn mạn tàu, máy mài rất ồn, hay cắt sắt cũ còn sơn. Đeo mặt nạ hàn nhưng ít đeo khẩu trang lọc bụi và nút tai.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "hỏi công việc",
+     "k": 1,
+     "y": "Phơi nhiễm nghề: nóng, ồn, khói hàn, chì, làm việc trên cao"
+    },
+    {
+     "id": "dot_quy",
+     "noi_dung": "Hai tháng trước anh Tám cùng tổ đang đứng giàn giáo thì ngã quỵ vì đột quỵ, giờ liệt nửa người. Từ đó anh cứ nghĩ sắp tới lượt mình.",
+     "che_do": "giau",
+     "dieu_kien_lo": "hỏi anh lo nhất điều gì, sao sợ đứt mạch máu",
+     "k": 1,
+     "y": "Nguồn gốc nỗi sợ"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Thiệt ra tui muốn xin bác giấy nghỉ một tháng. Tui sợ leo giàn rồi té như anh Tám, mà xưởng đang gấp tàu, ông chủ không cho nghỉ khơi khơi. Có giấy bác sĩ thì ổng mới chịu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "hỏi mong muốn ở lần khám, chuyện công việc, có gì ngại đi làm",
+     "k": 1,
+     "y": "Lý do thật: muốn được nghỉ khỏi công việc"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, lo lắng rõ, mặt hơi đỏ. Không phù, không vàng da. Không rạn da tím, mặt không tròn. Cân 72 kg, cao 166 cm (BMI 26,1), vòng eo 92 cm.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Sau ngồi nghỉ 10 phút: tay phải 168/102, tay trái 166/100 mmHg. Đo lại cách 2 phút: 166/102 mmHg. Chênh hai tay không đáng kể.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 166/100 mmHg, mạch 88. Đứng 1 phút 164/100, đứng 3 phút 164/102 mmHg, mạch 94. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Tiểu động mạch co hẹp nhẹ. Không xuất huyết, không xuất tiết, không phù gai thị.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Nhịp đều khoảng 92 lần/phút. T1, T2 rõ, không âm thổi, không T3. Mỏm tim liên sườn V đường giữa đòn trái.",
+     "k": 1,
+     "hien": "Nhịp đều, khoảng 92 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran, không rít. Nhịp thở 18 lần/phút.",
+     "k": 0,
+     "hien": "Nhịp thở 18 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, bẹn, mu chân đều và rõ hai bên, không trễ quay – bẹn. Không âm thổi ở cổ, bụng, hai hông.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, nói rõ, mặt cân đối, sức cơ 5/5 tứ chi, phối hợp tốt, không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không mề đay, không phù mạch, không ban. Da mặt, cổ sạm nắng, ửng đỏ. Vài sẹo bỏng nhỏ ở cẳng tay.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tuyến giáp không to, không hạch, không lồi mắt.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Mềm, không khối đập, không sờ thấy thận, không âm thổi quanh rốn.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Vai phải hơi mỏi khi giơ tay quá đầu lâu, không sưng nóng, tầm vận động đủ.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo âu rõ, hỏi đi hỏi lại về đột quỵ, đêm qua khó ngủ. Khí sắc không trầm, không ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "bang": {
+      "ure": 5.1,
+      "creat": 86,
+      "egfr": 97
+     },
+     "r": "Ure 5,1 mmol/L · Creatinin 86 µmol/L · eGFR 97",
+     "n": "Xét nghiệm cơ bản khi mới phát hiện THA (QĐ 5904/2019, Phần 1, Bước 2); cần có trước khi dùng ức chế men chuyển (QĐ 5904/2019, Phần 3, mục G)."
+    },
+    "lyte": {
+     "v": "e",
+     "bang": {
+      "na": 139,
+      "k": 4.1,
+      "cl": 103
+     },
+     "r": "Na 139 · K 4,1 · Cl 103 mmol/L",
+     "n": "Cơ bản (QĐ 5904/2019, Phần 1, Bước 2). K nền trước khi dùng ức chế men chuyển."
+    },
+    "glu": {
+     "v": "e",
+     "bang": {
+      "glu": 5.4
+     },
+     "r": "Glucose đói 5,4 mmol/L",
+     "n": "Cơ bản (QĐ 5904/2019, Phần 1, Bước 2)."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,4 · LDL-C 3,3 · HDL-C 1,1 · TG 2,1 mmol/L",
+     "ab": 1,
+     "n": "Cơ bản, cần để phân tầng nguy cơ tim mạch (QĐ 5904/2019, Phần 1, Bước 2, 3B)."
+    },
+    "acid_uric": {
+     "v": "e",
+     "r": "398 µmol/L",
+     "n": "Cơ bản (QĐ 5904/2019, Phần 1, Bước 2)."
+    },
+    "liver": {
+     "v": "e",
+     "r": "AST 28 U/L · ALT 34 U/L",
+     "n": "Cơ bản (QĐ 5904/2019, Phần 1, Bước 2)."
+    },
+    "ctm": {
+     "v": "e",
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 58,
+      "neu": 4.18,
+      "lym_pct": 31,
+      "lym": 2.23,
+      "mono_pct": 7,
+      "mono": 0.5,
+      "eos_pct": 3.4,
+      "eos": 0.24,
+      "baso_pct": 0.6,
+      "baso": 0.04,
+      "rbc": 5.1,
+      "hgb": 152,
+      "hct": 0.45,
+      "mcv": 88.2,
+      "mch": 29.8,
+      "mchc": 338,
+      "rdw": 12.8,
+      "plt": 238
+     },
+     "r": "BC 7,2 G/L · Hb 152 g/L · TC 238 G/L",
+     "n": "Hb/Hct là xét nghiệm cơ bản (QĐ 5904/2019, Phần 1, Bước 2)."
+    },
+    "ua": {
+     "v": "e",
+     "bang": {
+      "u_sg": 1.02,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "r": "Không protein, không hồng cầu, không glucose.",
+     "n": "Cơ bản (QĐ 5904/2019, Phần 1, Bước 2); tìm bệnh thận."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "12 mg/g",
+     "n": "Xét nghiệm thường quy (VSH/VNHA 2024, Bảng 10). Dưới 30 mg/g: chưa có albumin niệu (VSH/VNHA 2024, Bảng 11)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang đều 90 l/p, trục bình thường. Sokolow-Lyon 28 mm: không dày thất trái. Không biến đổi ST–T.",
+     "n": "ECG cho mọi người THA (ESC 2024, Bảng khuyến cáo 9; QĐ 5904/2019, Phần 1, Bước 2). Dày thất trái khi Sokolow-Lyon > 35 mm (VSH/VNHA 2024, Bảng 11)."
+    },
+    "chi_mau": {
+     "v": "u",
+     "r": "2,9 µg/dL",
+     "n": "Cắt, hàn sắt phủ sơn chì sinh bụi và hơi chì nồng độ cao (NIOSH Alert 91-116). Kết quả thấp hơn mốc tham chiếu 3,5 µg/dL (CSTE, theo NIOSH) và 5 µg/dL (AHA 2023). Mốc tham chiếu không phải ngưỡng an toàn: dưới 10 µg/dL chì vẫn liên quan tăng HA (NIOSH)."
+    },
+    "hba1c": {
+     "v": "a",
+     "r": "5,5%",
+     "n": "Glucose và HbA1c nằm trong xét nghiệm cơ bản của VSH/VNHA 2024 (Bảng 10)."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,8 mIU/L",
+     "n": "ESC 2024 Bảng 8 xếp vào xét nghiệm ban đầu; QĐ 5904/2019 Bước 2 không liệt kê."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Không dày thất trái, EF 64%.",
+     "n": "Có thể cân nhắc ở người mới phát hiện THA (ESC 2024, mục 7.4.3.2). Không bắt buộc để khởi trị."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "HA trung bình 24 giờ 152/96 mmHg.",
+     "n": "Dùng để đánh giá HA cả ngày ngoài phòng khám (VSH/VNHA 2024, mục Đ1.2.3); ở đây đã có HA cao ở nhiều lần khám."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Aldosteron 11 ng/dL · renin 1,6 ng/mL/giờ (tỷ ARR dưới ngưỡng sàng lọc).",
+     "n": "K bình thường, chưa kháng trị: chưa bắt buộc."
+    },
+    "metanephrin": {
+     "v": "a",
+     "r": "Trong giới hạn bình thường.",
+     "n": "Chỉ cần khi có cơn thừa catecholamine lặp lại (VSH/VNHA 2024, mục Đ2.1); đến nay mới một lần, sau bữa nhậu."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không thấy bất thường.",
+     "n": "Không có dấu thần kinh, không tiền sử mạch não: chưa có chỉ định hình ảnh não (VSH/VNHA 2024, Bảng 10). Chụp để trấn an không thay được giải thích."
+    },
+    "trop": {
+     "n": "Không đau ngực, ECG không thiếu máu."
+    },
+    "cxr": {
+     "n": "Không có triệu chứng hô hấp hay suy tim."
+    },
+    "doppler_than": {
+     "n": "Không có âm thổi bụng, K và creatinin bình thường."
+    },
+    "psg": {
+     "n": "Ngáy nhẹ, không ngưng thở được chứng kiến, không buồn ngủ ban ngày."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2, chưa thấy tổn thương cơ quan đích",
+     "ok": 1,
+     "n": "Sau nghỉ vẫn 166–168/100–102: độ 2 (160–179/100–109) (QĐ 5904/2019, Phần 1, Bước 3A). Trước đó đã 148/94 và 152/96 ở hai lần đo khác ngày."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "Cấp cứu cần HA ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024, mục 10.1.1). QĐ 5904/2019 (Phần 3, mục D.1) chuyển khẩn khi ≥ 200/120, hoặc ≥ 180/110 kèm triệu chứng. Anh không đạt cả hai."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "Khởi phát sau 40 tuổi, không hạ kali, không cơn kịch phát lặp lại, không âm thổi bụng, mạch bẹn đủ, nước tiểu và creatinin bình thường, không dùng thuốc làm tăng HA (VSH/VNHA 2024, mục Đ2.1, Đ2.4)."
+    },
+    {
+     "t": "Phản ứng dị ứng hoặc phản vệ do hải sản",
+     "n": "Không mày đay, phù mạch, ngứa, khó thở, đau bụng, nôn hay tụt huyết áp (TT 51/2017, Phụ lục I). HA tăng, không giảm."
+    },
+    {
+     "t": "Tăng huyết áp chỉ do lo âu hoặc áo choàng trắng",
+     "n": "Nỗi sợ làm số đo cao thêm, nhưng HA đã ≥ 140/90 ở hai lần đo trước đó khi anh không lo. Vẫn nên đo tại nhà để theo dõi."
+    },
+    {
+     "t": "Tăng huyết áp do nhiễm chì nghề nghiệp",
+     "n": "Chì máu 2,9 µg/dL, dưới mốc tham chiếu. Phơi nhiễm vẫn cần giảm, nhưng chưa đủ coi là nguyên nhân."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Thuốc: khởi phối hợp đôi liều thấp ngay (perindopril 5 mg + amlodipin 5 mg, ưu tiên viên phối hợp) kèm đo HA tại nhà; HOẶC chưa kê hôm nay, đo HA tại nhà 3–7 ngày rồi quyết định sớm, không quá 1 tháng",
+     "v": "c",
+     "n": "Kê ngay: khởi trị khi ≥ 140/90, độ 2 bắt đầu bằng 2 thuốc (QĐ 5904/2019, Phần 1, Bước 5 mục A.5, C.3); phối hợp đôi ngay khi đã xác nhận (VSH/VNHA 2024, Bảng 4; ESC 2024, Bảng khuyến cáo 16). Xác nhận trước: HA 160–179/100–109 nên xác nhận trong khoảng 1 tháng, ưu tiên đo ngoài phòng khám (ESC 2024, Bảng khuyến cáo 6); đo tại nhà giúp loại áo choàng trắng (VSH/VNHA 2024, mục Đ1.2.2). Khác nhau do một bên ưu tiên không chậm điều trị, một bên ưu tiên tránh chẩn đoán quá mức."
+    },
+    {
+     "t": "Khởi một thuốc hạ áp đơn độc",
+     "v": "a",
+     "n": "Không sai thuốc nhưng kém ưu tiên ở độ 2 (QĐ 5904/2019, Phần 1, Bước 5 mục B.2, C.3; ESC 2024, Bảng khuyến cáo 16)."
+    },
+    {
+     "t": "Nói rõ mục tiêu HA: dưới 130/80 mmHg nếu dung nạp",
+     "v": "c",
+     "n": "QĐ 5904/2019: tâm thu 120 đến < 130, tâm trương 70 đến < 80 (< 65 tuổi); VSH/VNHA 2024 Bảng 4: < 130/80. ESC 2024 Bảng khuyến cáo 18: tâm thu 120–129 nếu dung nạp."
+    },
+    {
+     "t": "Giải thích bình tĩnh: hôm nay không phải cấp cứu, chưa thấy tổn thương tim, thận; HA kiểm soát được; chưa cần CT hay truyền",
+     "v": "c",
+     "n": "Trình bày mềm mỏng, tránh gây lo quá mức (VSH/VNHA 2024, mục Đ3). Không tổn thương cơ quan đích cấp thì không hạ áp quyết liệt, không dùng đường tiêm (AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Dạy đo HA tại nhà: máy bắp tay, ngồi nghỉ 5 phút, sáng và tối, mỗi lần 2 số cách 1–2 phút, ghi sổ; không đo liên tục khi hoảng",
+     "v": "c",
+     "n": "VSH/VNHA 2024, mục Đ1.2.2; ESC 2024 mục 5.2.3. Trước đo không cà phê, thuốc lá, rượu bia: ít nhất 30 phút (VSH/VNHA 2024, mục Đ1.2.1) hoặc 2 giờ (QĐ 5904/2019, Phụ lục 1.1). Đo tại nhà có thể làm tăng lo âu và đo quá dày (ESH 2023, mục 4.7) nên phải dặn rõ số lần."
+    },
+    {
+     "t": "Giảm muối dưới 5 g/ngày, bớt nước chấm và đồ khô; giảm bia; tập 150 phút/tuần; giảm cân, giảm vòng eo; không hút lại thuốc",
+     "v": "c",
+     "n": "VSH/VNHA 2024, mục Đ3.7; QĐ 5904/2019, Phần 1, Bước 5 mục D.1 (bia ≤ 2 cốc/ngày và ≤ 10 cốc/tuần ở nam). Trần rượu bia theo tuần: ESC 2024 mục 8 khoảng 100 g cồn; VSH/VNHA 2024 mục Đ3.7 dưới 200 g. Mức 100 g thận trọng hơn. Đích cân nặng: BMI 18,5–22,9, vòng eo < 90 cm (QĐ 5904/2019, mục D.1) hoặc BMI 20–25, vòng eo < 94 cm (VSH/VNHA 2024, mục Đ3.7); mức của QĐ 5904 chặt hơn."
+    },
+    {
+     "t": "Công việc: khi HA chưa xuống hoặc còn nặng đầu, tạm không làm trên giàn giáo cao, không làm một mình trong hầm nóng; đeo nút tai, đeo khẩu trang lọc bụi khói khi cắt sắt sơn cũ",
+     "v": "c",
+     "n": "Người không đủ sức khỏe như bệnh tim, huyết áp không nên bố trí làm trên cao (Viện KH An toàn – Vệ sinh lao động). Ồn nghề nghiệp làm tăng nguy cơ THA (ESH 2023, mục 21.10). Cắt, hàn sắt phủ sơn chì sinh bụi và hơi chì nồng độ cao (NIOSH Alert 91-116). Ngưỡng HA để làm trên cao: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Nói thật về giấy nghỉ: chỉ cấp đúng số ngày không đủ sức làm việc theo tình trạng hôm nay, không cấp giấy nghỉ cả tháng; ghi lời dặn hạn chế leo cao để anh đưa cho xưởng",
+     "v": "c",
+     "n": "Giấy phải phù hợp tình trạng sức khỏe và hướng dẫn chuyên môn (TT 25/2025/TT-BYT, Điều 3). Thời gian nghỉ ngoại trú là thời gian người lao động không đủ sức đi làm (Điều 2)."
+    },
+    {
+     "t": "Nếu còn nặng đầu, choáng: cấp giấy nghỉ ngắn 1–2 ngày, ngày bắt đầu là ngày khám",
+     "v": "a",
+     "n": "Ngày bắt đầu nghỉ phải trùng ngày đến khám (TT 25/2025/TT-BYT, Mẫu số 07). Số ngày theo đánh giá lâm sàng; tài liệu không quy định số ngày cho THA."
+    },
+    {
+     "t": "Hẹn tái khám 2–4 tuần, thử lại creatinin, kali; dặn dấu hiệu phải đi cấp cứu ngay",
+     "v": "c",
+     "n": "Tái khám mỗi 2–4 tuần trong 2–3 tháng đầu (VSH/VNHA 2024, mục Đ4.1). Thử điện giải, creatinin 2–4 tuần sau khi khởi ức chế men chuyển (AHA/ACC 2025 mục 5.2.8)."
+    },
+    {
+     "t": "Bàn về statin sau khi ước tính nguy cơ tim mạch",
+     "v": "a",
+     "n": "Kiểm soát đồng thời rối loạn lipid máu (QĐ 5904/2019, Phần 1, Bước 5 mục A.7)."
+    },
+    {
+     "t": "Chỉ thay đổi lối sống 3 tháng, không thuốc, không đo tại nhà",
+     "v": "w",
+     "n": "HA 160–179/100–109 phải được xác nhận sớm và điều trị (ESC 2024, Bảng khuyến cáo 6; QĐ 5904/2019, Bước 5 mục A.5)."
+    },
+    {
+     "t": "Chẹn beta là thuốc đầu tay vì anh hồi hộp",
+     "v": "w",
+     "n": "Chẹn beta dùng khi có chỉ định riêng như đau thắt ngực, sau nhồi máu, suy tim, kiểm soát tần số (ESC 2024, Bảng khuyến cáo 16)."
+    },
+    {
+     "t": "Ngậm nifedipin tác dụng nhanh cho xuống liền",
+     "v": "h",
+     "n": "Hạ áp mạnh, khó kiểm soát (QĐ 5904/2019, Phần 3, mục D.1)."
+    },
+    {
+     "t": "Tiêm hoặc truyền thuốc hạ áp theo yêu cầu",
+     "v": "h",
+     "n": "Không có tổn thương cơ quan đích cấp: không dùng thuốc đường tiêm, tránh hạ quyết liệt (AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Cấp giấy nghỉ một tháng theo đề nghị",
+     "v": "w",
+     "n": "Không phù hợp tình trạng sức khỏe hiện tại (TT 25/2025/TT-BYT, Điều 3)."
+    },
+    {
+     "t": "Gạt đi: \"có gì đâu mà sợ, muốn trốn việc thì không có giấy\"",
+     "v": "w",
+     "n": "Làm anh mất tin, bỏ điều trị. Nỗi sợ và khó khăn ở xưởng là việc cần giải quyết cùng anh."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2 (phòng khám 166–176/100–106; trước đó 148/94, 152/96)",
+     "Chưa thấy tổn thương cơ quan đích (ECG, creatinin, UACR, đáy mắt chỉ co hẹp nhẹ)",
+     "Không phải cơn THA cấp cứu",
+     "Chưa có dấu hiệu gợi ý THA thứ phát",
+     "Yếu tố nguy cơ: thừa cân, vòng eo 92 cm, ăn mặn, bia, đã bỏ thuốc lá, rối loạn lipid máu, mẹ THA",
+     "Yếu tố nghề: ồn, khói hàn, chì, nóng, làm việc trên cao",
+     "Lo âu nhiều sau khi đồng nghiệp đột quỵ; mong được nghỉ việc"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: tách riêng ba việc. Bữa hải sản (dị ứng hay không), triệu chứng cấp (cấp cứu hay không), HA trước đó (bệnh mới hay đã có). Sau đó hỏi thuốc, dấu hiệu thứ phát, công việc và điều anh lo.",
+     "Không điển hình: anh đến vì tưởng dị ứng. Không có mày đay, phù mạch, khó thở, tụt HA nên không phải phản vệ (TT 51/2017). Nóng mặt, nặng đầu không đặc hiệu; THA thường không có triệu chứng riêng (VSH/VNHA 2024, mục Đ3).",
+     "Khám: đo lại sau nghỉ, đo hai tay, khám thần kinh, tim phổi, mạch, đáy mắt. Soi đáy mắt được khuyến cáo khi HA > 180/110 trong đánh giá cấp cứu hoặc ở người ĐTĐ (ESC 2024, mục 7); anh không thuộc hai nhóm đó, soi là làm thêm để tìm tổn thương.",
+     "Cận lâm sàng: làm đủ bộ cơ bản khi mới phát hiện (QĐ 5904/2019, Phần 1, Bước 2), thêm UACR (VSH/VNHA 2024, Bảng 10). Không cần CT, troponin.",
+     "Phân độ: 160–179/100–109 là độ 2 (QĐ 5904/2019, Bước 3A). Nguyên phát vì không có đặc điểm thứ phát.",
+     "Nghề: trong một nghiên cứu theo dõi 6 năm, thợ hàn tăng HA nhiều hơn nhóm chứng (Taj 2021; chỉ một nghiên cứu). Ồn nghề nghiệp liên quan THA (ESH 2023). Chì làm tăng HA (AHA 2023). Các yếu tố này góp phần, không đổi chẩn đoán."
+    ],
+    "phan_tich_xu_tri": [
+     "Ưu tiên một: trấn an có căn cứ. Nói anh đã được khám gì, kết quả gì, dấu hiệu nào mới là nguy hiểm.",
+     "Hai cách khởi thuốc đều chấp nhận được: kê phối hợp đôi ngay (QĐ 5904/2019; VSH/VNHA 2024) hoặc đo tại nhà rồi quyết trong không quá 1 tháng (ESC 2024). Ở anh, HA đã cao nhiều lần và độ 2 nên ở đây kê ngay.",
+     "Ức chế men chuyển + chẹn kênh canxi là phối hợp ưu tiên (ESC 2024, Bảng khuyến cáo 16); QĐ 5904/2019 (sơ đồ bước 2) cũng ghép amlodipin với perindopril.",
+     "Thợ hàn làm nơi nóng: thuốc hạ áp có thể làm HA thấp và dễ ngất khi nóng, mất nước; không tự ngưng thuốc đột ngột (CDC, thuốc và nắng nóng). Dặn trước để anh không tự bỏ.",
+     "Giấy nghỉ: trung thực. Không hứa giấy dài ngày. Giúp anh bằng lời dặn hạn chế việc trên cao trong lúc chỉnh thuốc."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Perindopril",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, giờ cố định",
+      "so_ngay": "28 ngày, tái khám trước khi hết thuốc",
+      "ghi_chu": "Khởi đầu 5 mg, duy trì 5–10 mg; kiểm tra creatinin, kali trước khi dùng; chống chỉ định: có thai, tiền sử phù mạch; tác dụng phụ: ho, tăng kali, phù mạch (QĐ 5904/2019, Phần 3, mục G). Ưu tiên viên phối hợp perindopril/amlodipin nếu có (ESC 2024, Bảng khuyến cáo 16)."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng perindopril",
+      "so_ngay": "28 ngày, tái khám trước khi hết thuốc",
+      "ghi_chu": "Khởi đầu 5 mg, duy trì 5–10 mg; tác dụng phụ: phù mắt cá, đỏ mặt, đánh trống ngực (QĐ 5904/2019, Phần 3, mục G)."
+     }
+    ],
+    "dan_do": [
+     "Đi cấp cứu ngay nếu HA ≥ 200/120, hoặc ≥ 180/110 kèm đau ngực, đau đầu dữ dội, khó thở, nhìn mờ, tiểu ít, nôn, lơ mơ, co giật, yếu liệt (QĐ 5904/2019, Phần 3, mục D.1).",
+     "Đo thấy cao mà không có dấu hiệu trên: ngồi nghỉ 5 phút đo lại, ghi sổ, không uống thêm hay ngậm thuốc (AHA/ACC 2025 mục 6.2: không hạ quyết liệt khi không có tổn thương cấp).",
+     "Sưng môi, lưỡi, khó thở sau uống thuốc: đi cấp cứu ngay. Ho kéo dài, phù cổ chân: báo bác sĩ (QĐ 5904/2019, Phần 3, mục G).",
+     "Ngày nóng: uống đủ nước, đứng dậy từ từ; choáng thì ngồi xuống chỗ an toàn và báo bác sĩ, không tự bỏ thuốc (CDC, thuốc và nắng nóng).",
+     "Hỏi bác sĩ hoặc dược sĩ trước khi mua thuốc giảm đau, thuốc cảm (AHA/ACC 2025, Bảng 11).",
+     "Mang sổ HA, vỉ thuốc khi tái khám."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 tuần",
+   "tiep_don": "Anh Tấn đến sớm hơn hẹn vì đêm qua tự đo được 190/112 mmHg. Điều dưỡng Linh đo lúc tiếp đón: HA 176/108 mmHg, mạch 96 l/p.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Anh được đẩy đi cấp cứu vì con số 190/112 đo lúc hoảng. Không có tổn thương cơ quan đích cấp nên không được truyền thuốc (AHA/ACC 2025 mục 6.2). Anh tin \"thuốc không ăn thua\", còn việc bỏ thuốc và viên giảm đau thì không ai phát hiện.",
+    "chuyen_tuyen": "Anh mang nhãn \"THA kháng trị\" trong khi mới dùng 2 thuốc. Kháng trị đòi hỏi đã đủ ≥ 3 thuốc có lợi tiểu mà không đạt (QĐ 5904/2019, Phần 1, Bước 4A). Anh mất ngày công, còn nguyên nhân thật vẫn đó.",
+    "nhap_vien": "Trong viện thuốc được phát đúng giờ nên số đo có thể đẹp, nhưng chuyện bỏ liều khi leo cao và thuốc giảm đau tự mua chưa được gỡ. Anh tốn tiền, nghỉ việc và tin chắc mình đã bệnh nặng. Không có chỉ định nằm viện khi không tổn thương cơ quan đích cấp (AHA/ACC 2025 mục 6.2)."
+   },
+   "loi_mo": "Bác sĩ, thuốc không ăn thua! Đêm qua tui đo nó lên một trăm chín. Tui đo đi đo lại cả đêm, không ngủ được. Chắc tui sắp như anh Tám thiệt rồi. Bác ghi cho tui nghỉ đi.",
+   "sinh_hieu": {
+    "mach": 96,
+    "ha": "176/108",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đêm qua đo 190/112 nên sợ. Nói thuốc uống không xuống.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do tái khám (lời khai)"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Được phát mỗi loại 28 viên, mở vỉ ra còn 16 viên mỗi loại: 21 ngày chỉ uống 12. Hôm nào leo giàn hay chui hầm thì bỏ, vì tuần đầu có bữa trưa nắng đứng dậy bị xây xẩm, sợ ngất rồi té. Nghe anh em nói thuốc huyết áp hại thận, uống là phải uống cả đời.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "hỏi uống thuốc ra sao, có quên, còn bao nhiêu viên",
+     "k": 1,
+     "y": "Không tuân thủ: nguyên nhân chính"
+    },
+    {
+     "id": "giam_dau",
+     "noi_dung": "Mười ngày nay đau vai phải do hàn trên đầu, ra tiệm thuốc mua viên diclofenac 50 mg, ngày uống 2 viên. Tưởng thuốc đau thường thì không sao, quên lời dặn.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "hỏi đau nhức, thuốc tự mua, thuốc giảm đau",
+     "k": 1,
+     "y": "NSAID làm tăng HA, giảm tác dụng thuốc"
+    },
+    {
+     "id": "xay_xam",
+     "noi_dung": "Xây xẩm chỉ một lần, giữa trưa trong hầm tàu nóng, đứng dậy nhanh; ngồi xuống vài giây là hết. Không ngất, không lặp lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá hạ áp tư thế"
+    },
+    {
+     "id": "do_ha",
+     "noi_dung": "Đo ở nhà lúc nào lo là đo. Đêm qua đo 7 lần liền, cao nhất 190/112. Mấy bữa bình thường sáng tối ghi sổ quanh 162–168/100–104.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phân biệt số đo lúc hoảng với HA thường ngày"
+    },
+    {
+     "id": "cap_am",
+     "noi_dung": "Không đau ngực, không khó thở, không yếu liệt, không nhìn mờ, tiểu bình thường. Đêm qua chỉ nặng đầu, không đau dữ dội.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Loại trừ cấp cứu"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không ho, không sưng môi, cổ chân không phù.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tác dụng phụ"
+    },
+    {
+     "id": "bia",
+     "noi_dung": "Tối nào lo quá thì uống 2 lon cho dễ ngủ.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Bia góp phần"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Xưởng vẫn bắt leo giàn. Tui đâu muốn bỏ nghề, chỉ sợ té. Nếu bác ghi cho tạm làm dưới đất thì chắc ổng chịu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "hỏi công việc, sợ điều gì khi đi làm",
+     "k": 1,
+     "y": "Lý do thật đằng sau xin nghỉ"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Sau nghỉ 10 phút: tay phải 172/106, tay trái 170/104 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 170/104 mmHg, mạch 92. Đứng 1 phút 166/104, đứng 3 phút 168/106, mạch 98. Không hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, không yếu liệt, không méo miệng, không dấu khu trú.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Như lần trước: co hẹp nhẹ, không xuất huyết, không phù gai.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Nhịp đều khoảng 96 lần/phút, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Nhịp đều, khoảng 96 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang rõ hai bên, không ran, không rít. Nhịp thở 18 lần/phút.",
+     "k": 0,
+     "hien": "Nhịp thở 18 lần/phút.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch ngoại vi đều, rõ, không âm thổi.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù mắt cá.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Ấn đau cơ thang và mỏm cùng vai phải, đau khi giơ tay quá đầu, tầm vận động đủ, sức cơ bình thường.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, mệt vì mất ngủ, lo lắng. Cân 72 kg, không phù.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo âu, mất ngủ đêm qua, không ý tưởng tự hại.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "bang": {
+      "ure": 5.8,
+      "creat": 98,
+      "egfr": 83
+     },
+     "r": "Ure 5,8 mmol/L · Creatinin 98 µmol/L · eGFR 83",
+     "n": "Creatinin tăng 86 → 98 (khoảng 14%), đang dùng ức chế men chuyển kèm NSAID. eGFR giảm đến 30% sau khởi ức chế men chuyển là chấp nhận được (AHA/ACC 2025 mục 5.2.9); NSAID cùng ức chế men chuyển có nguy cơ tổn thương thận cấp (Bảng 17)."
+    },
+    "lyte": {
+     "v": "e",
+     "bang": {
+      "na": 138,
+      "k": 4.6,
+      "cl": 102
+     },
+     "r": "Na 138 · K 4,6 · Cl 102 mmol/L",
+     "n": "Theo dõi sau khởi ức chế men chuyển (AHA/ACC 2025 mục 5.2.8)."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 94 l/p, không đổi so với lần trước."
+    },
+    "ua": {
+     "v": "a",
+     "bang": {
+      "u_sg": 1.022,
+      "u_ph": 6.0,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_bil": "Âm tính",
+      "u_ubg": "Bình thường",
+      "u_ery": "Âm tính"
+     },
+     "r": "Bình thường."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "HA trung bình 24 giờ 158/99 mmHg.",
+     "n": "Có thể dùng khi nghi số đo tại nhà không tin cậy; chưa bắt buộc."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Tỷ ARR dưới ngưỡng sàng lọc.",
+     "n": "Chưa đủ tiêu chuẩn kháng trị."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Không thấy bất thường.",
+     "n": "Không có dấu thần kinh."
+    },
+    "trop": {
+     "n": "Không đau ngực."
+    },
+    "ctm": {
+     "n": "Không có lý do lặp lại."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát độ 2 chưa đạt mục tiêu do uống thuốc không đều và đang dùng diclofenac",
+     "ok": 1,
+     "n": "Đếm thuốc: 12/21 liều. NSAID làm HA tăng theo liều, nhất là người đã THA (ESH 2023, Bảng 20). Chưa phải kháng trị."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "Không tổn thương cơ quan đích cấp; sau nghỉ 172/106; số 190/112 đo giữa cơn hoảng, lặp nhiều lần (ESC 2024, mục 10.1.1)."
+    },
+    {
+     "t": "Tăng huyết áp kháng trị",
+     "n": "Mới 2 thuốc, chưa có lợi tiểu, chưa uống đủ (QĐ 5904/2019, Phần 1, Bước 4A)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát chưa phát hiện",
+     "n": "HA cao từ trước khi dùng diclofenac; thuốc chỉ làm nặng thêm. K, creatinin, nước tiểu không gợi ý."
+    },
+    {
+     "t": "Tổn thương thận cấp do thuốc",
+     "n": "Creatinin tăng khoảng 14%, kali 4,6: chưa đến mức đó, nhưng phải ngưng NSAID và thử lại."
+    },
+    {
+     "t": "Hạ huyết áp tư thế do thuốc",
+     "n": "Không tụt khi đứng; một lần xây xẩm lúc nóng, đứng dậy nhanh."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng diclofenac; đau vai dùng paracetamol 500 mg khi đau, tối đa 3 lần/ngày",
+     "v": "c",
+     "n": "Tránh NSAID toàn thân (AHA/ACC 2025, Bảng 11). Paracetamol ở người THA: < 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3) hoặc < 4 g/ngày (AHA/ACC 2025, Bảng 11); 3 g thận trọng hơn. Dùng ngắn ngày."
+    },
+    {
+     "t": "Gel kháng viêm bôi tại chỗ vùng vai, nghỉ động tác giơ tay quá đầu",
+     "v": "a",
+     "n": "NSAID bôi là lựa chọn thay thế NSAID uống (AHA/ACC 2025, Bảng 11)."
+    },
+    {
+     "t": "Hỏi về việc uống thuốc không trách móc, đếm thuốc, cùng gỡ rào cản: nỗi sợ ngất khi leo cao, sợ hại thận, giờ uống, nhắc bằng điện thoại",
+     "v": "c",
+     "n": "Xác định rào cản một cách không phán xét, cùng lập kế hoạch (AHA/ACC 2025 mục 5.2.5). Tuân thủ, không tự bỏ thuốc (QĐ 5904/2019, Phần 1, Bước 5 mục D.2)."
+    },
+    {
+     "t": "Chuyển sang viên phối hợp cố định perindopril 5 mg/amlodipin 5 mg, uống 1 lần mỗi sáng",
+     "v": "c",
+     "n": "Viên phối hợp cải thiện tuân thủ (AHA/ACC 2025 mục 5.2.5; ESC 2024, Bảng khuyến cáo 16). Không có viên phối hợp thì giữ 2 viên cùng giờ."
+    },
+    {
+     "t": "Chưa thêm thuốc thứ ba hôm nay; uống đủ 2 thuốc 2 tuần, đo tại nhà rồi đánh giá lại",
+     "v": "c",
+     "n": "Trước khi tăng phải xem dùng thuốc có đúng, đủ, đều không (QĐ 5904/2019, Phần 1, Bước 5 mục C.6 và sơ đồ bước 4). Nếu uống đủ, đã ngưng NSAID mà còn trên đích thì thêm lợi tiểu indapamid SR 1,5 mg (QĐ 5904/2019, sơ đồ bước 3; ESC 2024, Bảng khuyến cáo 16)."
+    },
+    {
+     "t": "Thêm indapamid SR 1,5 mg ngay hôm nay",
+     "v": "a",
+     "n": "Đúng thuốc cho bước sau (QĐ 5904/2019, sơ đồ bước 3) nhưng sớm: chưa biết 2 thuốc uống đủ thì xuống bao nhiêu. Uống đủ cả ba cùng lúc dễ choáng khi làm nơi nóng."
+    },
+    {
+     "t": "Dặn đo đúng cách, mỗi sáng tối 2 số; khi hoảng không đo dồn dập, biết dấu hiệu nào mới phải đi cấp cứu",
+     "v": "c",
+     "n": "VSH/VNHA 2024, mục Đ1.2.2; đo tại nhà có thể làm tăng lo âu, đo quá dày (ESH 2023)."
+    },
+    {
+     "t": "Trấn an có căn cứ: khám và xét nghiệm hôm nay không thấy tổn thương cấp; thận, kali còn trong giới hạn; HA cao vì thuốc uống thiếu và viên giảm đau",
+     "v": "c",
+     "n": "Không tổn thương cơ quan đích cấp: tăng cường thuốc uống ngoại trú, không đường tiêm (AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Ngày nóng: uống đủ nước, đứng dậy chậm, choáng thì xuống chỗ an toàn và báo; không tự bỏ thuốc ngày đi làm",
+     "v": "c",
+     "n": "Thuốc nhóm ức chế men chuyển, chẹn canxi có thể làm HA thấp, dễ ngất khi nóng; không ngưng đột ngột khi chưa có kế hoạch (CDC, thuốc và nắng nóng)."
+    },
+    {
+     "t": "Ghi lời dặn: tạm làm dưới mặt đất, không leo giàn cao, không làm một mình trong hầm nóng đến khi HA ổn; giấy nghỉ chỉ cấp nếu hôm nay không đủ sức đi làm",
+     "v": "c",
+     "n": "Không bố trí làm trên cao người chưa đủ sức khỏe, trong đó có huyết áp (Viện KH An toàn – Vệ sinh lao động). Giấy phải đúng tình trạng (TT 25/2025/TT-BYT, Điều 3)."
+    },
+    {
+     "t": "Hẹn lại 2 tuần, mang vỉ thuốc và sổ HA; thử creatinin, kali",
+     "v": "c",
+     "n": "Theo dõi mỗi 2–4 tuần đến khi đạt đích (VSH/VNHA 2024, mục Đ4.1); creatinin, kali sau chỉnh thuốc (AHA/ACC 2025 mục 5.2.8)."
+    },
+    {
+     "t": "Ngưng hết thuốc hạ áp vì bị xây xẩm và sợ hại thận",
+     "v": "h",
+     "n": "Không tự ý bỏ thuốc (QĐ 5904/2019, Phần 1, Bước 5 mục D.2); ngưng đột ngột không có kế hoạch là điều cần tránh (CDC). HA đang 172/106."
+    },
+    {
+     "t": "Ngậm nifedipin tác dụng nhanh",
+     "v": "h",
+     "n": "Hạ áp mạnh, khó kiểm soát (QĐ 5904/2019, Phần 3, mục D.1)."
+    },
+    {
+     "t": "Thêm spironolacton vì \"thuốc không ăn thua\"",
+     "v": "w",
+     "n": "Spironolacton cân nhắc khi 3 thuốc chưa đạt (ESC 2024, Bảng khuyến cáo 16). Đang dùng ức chế men chuyển kèm NSAID, thêm thuốc giữ kali càng tăng kali máu (AHA/ACC 2025, Bảng 17)."
+    },
+    {
+     "t": "Cấp giấy nghỉ một tháng",
+     "v": "w",
+     "n": "Không phù hợp tình trạng sức khỏe (TT 25/2025/TT-BYT, Điều 3). Việc cần là đổi vị trí tạm thời."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát độ 2, chưa đạt mục tiêu",
+     "Không tuân thủ điều trị (uống 12/21 liều) do sợ ngất khi leo cao, sợ hại thận",
+     "Dùng NSAID (diclofenac) làm nặng thêm",
+     "Không phải cơn THA cấp cứu; chưa phải kháng trị",
+     "Lo âu nhiều, đo HA quá dày; đau vai do nghề"
+    ],
+    "phan_tich_chan_doan": [
+     "Nặng hơn: trước khi nói thuốc yếu, phải hỏi bốn điều: uống đủ không (đếm vỉ), đo đúng không, có thuốc làm tăng HA không, có dấu hiệu cấp không.",
+     "Đếm thuốc là cách đánh giá tuân thủ (AHA/ACC 2025 mục 5.2.5). Đến nửa số người bệnh không uống đúng sau 1 năm, nên hỏi điều này là việc thường lệ.",
+     "Diclofenac: anh không tự kể vì không coi là thuốc đáng kể. Phải hỏi riêng thuốc giảm đau tự mua.",
+     "190/112 đo khi hoảng, đo dồn dập, không kèm tổn thương cơ quan đích: không phải cấp cứu. Sau nghỉ còn 172/106."
+    ],
+    "phan_tich_xu_tri": [
+     "Bỏ NSAID và uống đủ hai thuốc là hai việc có thể làm ngay, rẻ và an toàn. Thêm thuốc khi chưa biết hai thuốc làm được bao nhiêu dễ gây choáng ở người làm trên cao.",
+     "Mỗi rào cản có một lời giải: sợ ngất thì uống nước, đứng chậm, tạm làm dưới đất; sợ hại thận thì cho xem creatinin, kali và hẹn thử lại; hay quên thì viên phối hợp, giờ cố định.",
+     "Trấn an phải đi kèm kế hoạch: khi nào đo, khi nào đi cấp cứu, khi nào tái khám.",
+     "Giấy nghỉ: điều anh cần thật là khỏi phải leo cao khi đang sợ. Lời dặn hạn chế công việc đáp ứng đúng điều đó mà không ghi sai tình trạng."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Perindopril/amlodipin (viên phối hợp)",
+      "ham_luong": "5 mg/5 mg",
+      "lieu": "1 viên × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng sau khi đo HA, kể cả ngày đi làm",
+      "so_ngay": "14 ngày, tái khám",
+      "ghi_chu": "Giữ liều hai thuốc (khởi đầu 5 mg mỗi thuốc, QĐ 5904/2019, Phần 3, mục G). Không có viên phối hợp thì uống perindopril 5 mg và amlodipin 5 mg cùng giờ."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg/lần, tối đa 3 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau vai",
+      "so_ngay": "5 ngày, còn đau thì khám lại",
+      "ghi_chu": "Tổng 1,5 g/ngày, dưới mức 3 g/ngày cho người THA (QĐ 361/2014, Phụ lục NSAID mục 3.3). Không dùng thêm thuốc khác có paracetamol."
+     }
+    ],
+    "dan_do": [
+     "Ngưng diclofenac và các viên giảm đau không rõ tên (AHA/ACC 2025, Bảng 11).",
+     "Uống thuốc mỗi sáng, cả ngày leo giàn hay chui hầm. Lỡ bị choáng thì ngồi xuống chỗ an toàn, uống nước, đo HA và gọi bác sĩ, không tự bỏ.",
+     "Đo sáng và tối, mỗi lần 2 số, không đo dồn lúc hoảng.",
+     "Đi cấp cứu ngay nếu HA ≥ 200/120, hoặc ≥ 180/110 kèm đau ngực, đau đầu dữ dội, khó thở, nhìn mờ, tiểu ít, nôn, lơ mơ, co giật, yếu liệt (QĐ 5904/2019, Phần 3, mục D.1).",
+     "Bia: bớt hẳn (QĐ 5904/2019, mục D.1), không dùng để dỗ giấc ngủ.",
+     "Hẹn 2 tuần (VSH/VNHA 2024, mục Đ4.1), mang vỉ thuốc, sổ HA."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Anh ngưng diclofenac, uống viên phối hợp mỗi sáng, xưởng cho tạm làm dưới đất. Sau 2 tuần HA tại nhà còn khoảng 146/92, creatinin và kali ổn, nên thêm indapamid SR 1,5 mg và theo dõi natri, kali. Sau 3 tháng HA tại nhà khoảng 126/78, hết nặng đầu, không còn đo dồn dập. Anh đã quay lại giàn giáo và không còn xin nghỉ.",
+ "nhieu": [
+  "Bữa hải sản: trùng lúc anh để ý đến triệu chứng, không có dấu hiệu dị ứng.",
+  "Đồng nghiệp đột quỵ: lý do của nỗi sợ, không phải dấu hiệu bệnh của anh.",
+  "Số 190/112 đo đêm mất ngủ, đo dồn: không dùng một mình để quyết định.",
+  "Chì máu 2,9 µg/dL: có phơi nhiễm cần giảm nhưng không giải thích được HA."
+ ],
+ "bai_hoc_bien": [
+  "Đến vì \"dị ứng hải sản\" vẫn phải đo HA đúng cách và hỏi các lần đo cũ.",
+  "Sợ hãi quá mức: trấn an bằng kết quả khám, xét nghiệm và kế hoạch cụ thể, không bằng CT hay truyền.",
+  "Nặng hơn: kiểm tra tuân thủ, thuốc làm tăng HA, cách đo trước khi tăng thuốc.",
+  "Muốn nghỉ việc: giấy đúng sự thật; giải quyết bằng hạn chế công việc nguy hiểm."
+ ],
+ "diem_nho": [
+  "Cấp cứu hay không dựa vào tổn thương cơ quan đích cấp, không chỉ vào con số.",
+  "Hỏi riêng thuốc giảm đau tự mua.",
+  "Người làm nơi nóng, trên cao dùng thuốc hạ áp: dặn trước về choáng để họ không tự bỏ.",
+  "Thợ hàn, cắt sắt cũ: nhớ ồn, khói hàn, chì."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Quản lý bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, 3A, 3B, 4A, 5); Phần 3 mục D.1, G; Phụ lục 1.1, 3.2.",
+  "VSH/VNHA 2024, Chiến lược thực hành lâm sàng quản lý tăng huyết áp – TL-0288 – Bảng 4, 10, 11; mục Đ1.2, Đ2, Đ3, Đ4.1.",
+  "ESC 2024, Elevated blood pressure and hypertension – TL-0305 – mục 5.2.3, 7.4.3, 8, 10.1.1; Bảng khuyến cáo 6, 9, 16, 18; Bảng 8.",
+  "ESH 2023, Management of arterial hypertension – TL-0312 – mục 4.7, 21.10; Bảng 20.",
+  "AHA/ACC 2025, Guideline for high blood pressure – TL-0297 – mục 5.2.5, 5.2.8, 5.2.9, 6.2; Bảng 11, 17.",
+  "BYT – QĐ 361/QĐ-BYT 2014, Bệnh cơ xương khớp – TL-0286 – Phụ lục NSAID mục 3.3.",
+  "BYT – TT 51/2017/TT-BYT, Phòng, chẩn đoán và xử trí phản vệ – TL-0014 – Phụ lục I.",
+  "BYT – TT 25/2025/TT-BYT (nguồn bổ sung tự tìm): https://vbpl.vn/TW/Lists/vbpq/Attachments/179729/25_2025_TT-BYT_639240.doc – Điều 2, 3, 10; Mẫu số 07.",
+  "Viện Khoa học An toàn và Vệ sinh lao động, Phòng ngừa tai nạn lao động do ngã cao (nguồn bổ sung tự tìm): https://vnniosh.vn/phong-ngua-tai-nan-lao-dong-do-nga-cao/",
+  "CDC, Heat and Medications – Guidance for Clinicians (nguồn bổ sung tự tìm): https://cdc.gov/heat-health/hcp/clinical-guidance/heat-and-medications-guidance-for-clinicians.html",
+  "NIOSH, Blood lead reference levels (nguồn bổ sung tự tìm): https://www.cdc.gov/niosh/lead/bll-reference/index.html",
+  "NIOSH Alert 91-116, Preventing lead poisoning in construction workers (nguồn bổ sung tự tìm): https://www.cdc.gov/niosh/docs/91-116/default.html",
+  "Lamas GA và cs., AHA Scientific Statement về kim loại và bệnh tim mạch, J Am Heart Assoc 2023 (nguồn bổ sung tự tìm): https://doi.org/10.1161/JAHA.123.029852",
+  "Taj T và cs., Scand J Work Environ Health 2021;47:52-61 (nguồn bổ sung tự tìm): https://doi.org/10.5271/sjweh.3908"
+ ],
+ "phien_ban_ca": 1,
+ "ghi_chu_bien_tap": [
+  "Viết 25/12/2026. Đọc TL-0284, TL-0288, TL-0305, TL-0312, TL-0297, TL-0286 (Phụ lục NSAID 3.3), TL-0014.",
+  "Khởi trị ngay hay xác nhận bằng HA tại nhà trước: ghi cả hai cách.",
+  "Không có trong tài liệu đã tải: số ngày nghỉ cho THA; ngưỡng HA để làm việc trên cao; liều diclofenac an toàn ở người THA; bằng chứng khói hàn – HA ngoài một nghiên cứu đoàn hệ."
+ ]
+}

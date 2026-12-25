@@ -1,0 +1,839 @@
+{
+ "ma_ca": "HH-0834",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn và đối chiếu nguồn 2026-12-25",
+ "benh": "HH_viem_phoi_cong_dong_nhu_nhi",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phổi cộng đồng",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "Thuyên tắc phổi"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Bệnh nhân hợp tác tốt",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Trẻ nhũ nhi (mẹ bán tạp hóa, bố đi biển)",
+  "yeu_to_khoi_phat": "Sau ăn hải sản",
+  "thuoc_dang_dung": "Không",
+  "ly_do_that_su_den_kham": "Sợ mắc ung thư",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Hải Phong",
+  "tuoi": 0.67,
+  "gioi": "Nam",
+  "nghe": "Trẻ nhũ nhi",
+  "can_nang": 8.5,
+  "chieu_cao": 70,
+  "xung_ho": "Bé 8 tháng chưa nói; mọi lời kể là của mẹ. Bác sĩ gọi mẹ là 'chị', mẹ xưng 'em', gọi con là 'bé Phong' hoặc 'nó'.",
+  "tinh_cach": "Mẹ 27 tuổi, bán tạp hóa tại nhà, thật thà, kể rành mạch, nhớ mốc ngày, hỏi gì đáp nấy, sẵn sàng làm theo lời dặn nếu được giải thích. Trong lòng lo nhiều vì chuyện con người chị họ. Bé quấy khi bị khám, được bế sát mẹ thì nằm yên.",
+  "kieu_nhieu": "Bệnh nhân hợp tác tốt: mẹ trả lời trung thực, không giấu triệu chứng. Chỉ nỗi sợ ung thư là chưa tự nói ra vì sợ bác sĩ cười, hỏi đến thì kể ngay.",
+  "nguoi_nha": "Mẹ bé, chị Tiên, là người kể toàn bộ bệnh sử (nguoi_noi = nguoi_nha). Bà nội không đi cùng, ý của bà được mẹ kể lại. Bố vừa đi biển về.",
+  "ten_nguoi_nha": "Mẹ bé (chị Tiên)",
+  "ngoai_hinh": {
+   "da": "#f0c6a2",
+   "toc": "#2b1e17",
+   "kieuToc": "tre",
+   "ao": "#8fc1e3",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dfa87d",
+    "toc": "#1d1512",
+    "kieuToc": "bui",
+    "ao": "#c98fa0",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Sổ mũi, ho, sốt, thở nhanh sau bữa hải sản của cả nhà",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé trai Đinh Hải Phong, 8 tháng, 8,5 kg, mẹ bế đến sáng thứ Tư vì sổ mũi 4 ngày, ho 3 ngày, sốt 2 ngày, từ đêm qua thở nhanh. Sinh hiệu: nhiệt 38,4 °C (nách), mạch 150 l/p, nhịp thở 56 l/p, SpO₂ 97% khí trời.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Phong bú được, SpO₂ 97%, không rút lõm, không dấu hiệu nguy hiểm: theo QĐ 101/2014 mục VII.1 và WHO Pocket book 2013 mục 4.2.2, bé điều trị tại nhà bằng thuốc uống. Nằm viện làm bé chịu kim truyền, thêm nguy cơ lây chéo ở buồng bệnh (QĐ 3312/2015 nhắc phòng lây chéo), mẹ phải đóng tiệm và tốn kém. Chị cũng dễ tin rằng con đã rất nặng.",
+    "chuyen_tuyen": "Bé không có SpO₂ < 92%, không gõ đục, không bệnh nền nên chưa có lý do chuyển (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.3). Chuyển lên bệnh viện nhi khiến mẹ con đi xa, chờ lâu ở nơi đông trẻ bệnh, và liều kháng sinh đầu dễ bị chậm nếu chưa cho trước khi đi (WHO Pocket book 2013 mục 4.2.2 khuyên cho ngay tại phòng khám).",
+    "theo_doi": "Giữ bé lại vài giờ để lau mát, khí dung rồi cho về tay không: sốt có thể hạ nhưng không được dựa vào đó để cho là bệnh nhẹ (NICE NG143 mục 1.4.8), còn thở nhanh và ran nổ vẫn đó. Mọi trẻ đã chẩn đoán viêm phổi đều cần kháng sinh (QĐ 708 Phụ lục 1 khuyến cáo 5.6); chậm thuốc, bé có thể thở mệt hơn, bú kém và phải nhập viện cấp cứu trong đêm."
+   },
+   "loi_mo": "Bác sĩ ơi, bé Phong nhà em sổ mũi, ho mấy hôm nay, rồi sốt, đêm qua em thấy nó thở lẹ lắm. Bà nội nói tại ăn cháo tôm tanh nên ho, em không biết có phải không.",
+   "sinh_hieu": {
+    "mach": 150,
+    "ha": "Không đo",
+    "nhiet": "38,4",
+    "nhip_tho": 56,
+    "spo2": 97,
+    "canh_bao": [
+     "nhiet",
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé sổ mũi từ sáng Chủ nhật, ho từ thứ Hai, sốt từ tối thứ Hai. Đêm qua mẹ thấy bé thở lẹ, bụng phập phồng nhanh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, mốc khởi phát"
+    },
+    {
+     "id": "hai_san",
+     "noi_dung": "Tối thứ Bảy bố đi biển về, cả nhà ăn tôm, mực, ghẹ ở nhà ông bà; bà nấu cháo tôm cho bé, lần đầu bé ăn tôm. Sáng Chủ nhật bé sổ mũi nên bà nội bảo \"ăn đồ tanh nên ho\", dặn mẹ kiêng hải sản.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Yếu tố khởi phát gây neo",
+     "nhieu": 1
+    },
+    {
+     "id": "sau_an",
+     "noi_dung": "Ăn cháo tôm xong và cả tối đó bé chơi bình thường: không nổi mẩn, không sưng môi mắt, không nôn, không tiêu chảy, không khò khè.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ngay sau ăn hải sản bé có nổi mẩn, sưng, nôn, khò khè gì không.",
+     "k": 1,
+     "y": "Loại trừ dị ứng thức ăn"
+    },
+    {
+     "id": "sac",
+     "noi_dung": "Lúc ăn không sặc, không ho sặc sụa, không tím. Triệu chứng đến dần qua từng ngày.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bé có bị sặc, hóc, ho đột ngột khi ăn không.",
+     "k": 1,
+     "y": "Loại trừ dị vật đường thở"
+    },
+    {
+     "id": "nguon_lay",
+     "noi_dung": "Bé Na 4 tuổi, con nhà bác ở sát bên, sổ mũi, ho cả tuần nay, ngày nào cũng qua ôm và hôn em.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi quanh bé có ai ho, sốt, sổ mũi không.",
+     "k": 1,
+     "y": "Nguồn lây virus"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Sốt 38 đến 38,8 °C đo ở nách, mẹ lau người bằng nước ấm. Bé quấy khi sốt cao, hạ thì chơi. Không co giật.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho có đờm lọc xọc, nhiều lúc ngủ dậy, đôi khi ho xong trớ chút sữa. Không ho rũ thành cơn, không tiếng rít, chưa từng khò khè.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tính chất ho"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú ít hơn mọi ngày một chút, mỗi cữ có lúc nhả ra thở rồi bú tiếp; cháo ăn được nửa chén. Không nôn tất cả, đi tiểu ướt tã như thường.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bé bú, ăn, uống, đi tiểu thế nào.",
+     "k": 1,
+     "y": "Khả năng bú, uống thuốc"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Không li bì, gọi dậy được, không co giật, không tím môi, không thở rên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu nguy hiểm toàn thân"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Chưa cho bé uống thuốc gì, kể cả thuốc hạ sốt hay kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đang dùng"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Chưa từng uống kháng sinh, chưa biết dị ứng thuốc hay thức ăn nào. Không chàm da. Bố mẹ không ai dị ứng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng (trước khi kê amoxicillin)"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Sinh đủ tháng 39 tuần, nặng 3,2 kg. Chưa nằm viện, chưa mổ, chưa đặt kim truyền lâu ngày, không bệnh tim bẩm sinh. Mẹ xét nghiệm HIV khi mang thai âm tính. Bú mẹ, ăn dặm từ 6 tháng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, yếu tố nguy cơ bệnh nặng và huyết khối"
+    },
+    {
+     "id": "lao",
+     "noi_dung": "Trong một năm nay không ai trong nhà hay người giữ bé ho kéo dài hoặc điều trị lao. Trước đợt này bé lên cân đều, lanh lợi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi có ai ho kéo dài, mắc lao; bé có sụt cân, chậm tăng cân không.",
+     "k": 1,
+     "y": "Sàng lọc lao"
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Sổ tiêm đủ tới giờ: BCG có sẹo, đủ 3 mũi 5 trong 1, uống đủ 3 liều bại liệt và đã tiêm bại liệt mũi 1. Chưa tiêm phế cầu, cúm.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiêm chủng"
+    },
+    {
+     "id": "khoi_thuoc",
+     "noi_dung": "Bố hay hút thuốc trong nhà những ngày ở bờ. Mẹ bán tạp hóa tại nhà, bà nội phụ giữ bé. Nhà cách phòng khám 3 km, có xe máy.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Môi trường, khả năng theo dõi"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Con của chị họ mẹ, 2 tuổi, đang điều trị ung thư máu ở bệnh viện tỉnh; lúc đầu cũng chỉ sốt, ho, uống thuốc không hết. Từ đó mẹ cứ sợ Phong sốt là bị ung thư máu, muốn thử máu, chụp phim cho chắc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, sợ bé bị bệnh gì, hoặc khi mẹ được hỏi sao muốn thử máu.",
+     "k": 1,
+     "y": "Động cơ thật: mẹ sợ bé bị ung thư"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt nhẹ, được dỗ thì nhìn theo và cười. Môi hồng, niêm mạc ẩm, khóc có nước mắt. Không tím, không thở rên, cánh mũi không phập phồng. Lòng bàn tay không nhợt. Nhiệt 38,4 °C.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 56 l/p đếm trọn 1 phút lúc bé nằm yên (ngưỡng thở nhanh 2–12 tháng: ≥ 50). Không rút lõm lồng ngực, không thở rít. Ran nổ nhỏ hạt đáy phổi phải phía sau. Rì rào phế nang nghe được đều hai bên, không ran rít, ran ngáy. Gõ không đục.",
+     "k": 1,
+     "hien": "Nhịp thở 56 l/p (đếm trọn 1 phút lúc bé nằm yên trên tay mẹ). Lồng ngực không rút lõm, không thở rít. Gõ hai bên không đục.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt cuối thì hít vào, đáy phổi phải."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 150 l/p, T1 T2 rõ, không âm thổi. Mạch bẹn rõ, chi ấm, làm đầy mao mạch dưới 2 giây.",
+     "k": 0,
+     "hien": "Tim đều, tần số 150 l/p. Mạch bẹn rõ, chi ấm, làm đầy mao mạch dưới 2 giây.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Mũi có dịch trong đục, niêm mạc phù nhẹ. Họng đỏ nhẹ, không giả mạc. Màng nhĩ hai bên sáng, không phồng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng. Không hạch to ở cổ, thượng đòn, nách. Cổ mềm.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan không to, lách không sờ thấy, không sờ thấy khối.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da hồng, không ban, không mày đay, không phù môi mí mắt, không chấm hay mảng xuất huyết, không vết bầm lạ. Có sẹo BCG vai trái.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,5 kg, dài 70 cm. Theo sổ sức khỏe, đường cân nặng đi đều, tháng trước 8,3 kg.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú được, bú có tiếng nuốt, chốc chốc nhả ra thở rồi bú tiếp. Không sặc.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Hai chân không phù, không sưng lệch, bóp bắp chân bé không khóc thét.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực cơ tốt, không dấu màng não, không dấu thần kinh khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "a",
+     "r": "Đám mờ không đều, ranh giới không rõ ở thùy dưới phổi phải. Không tràn dịch, không ứ khí khu trú, không dị vật cản quang. Bóng tim không to, trung thất không rộng, không thấy hạch rốn phổi.",
+     "ab": 1,
+     "n": "Không bắt buộc ở trẻ viêm phổi không nhập viện: QĐ 708/2015 Phụ lục 1 khuyến cáo 5.2 và AWaRe 2022 (CAP nhẹ) không cần chụp; QĐ 101/2014 mục VI.1 coi là bằng chứng khách quan ở nơi có máy (2–3 ngày đầu phim có thể bình thường)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "BC 14,8 G/L · Neutrophil 55% · Lympho 36% · Hb 112 g/L · TC 380 G/L · máy không báo tế bào non.",
+     "ab": 1,
+     "n": "Không bắt buộc: QĐ 101/2014 mục VI.2 làm ở nơi có máy; QĐ 708 Phụ lục 1 khuyến cáo 5.5 không làm thường quy; AWaRe 2022 ca nhẹ thường không cần. Không dùng làm xét nghiệm tầm soát ung thư khi khám không có dấu hiệu."
+    },
+    "crp": {
+     "v": "a",
+     "r": "34 mg/L",
+     "ab": 1,
+     "n": "Không phân biệt được virus với vi khuẩn và không nên làm thường quy (QĐ 708 Phụ lục 1 khuyến cáo 5.5). Kết quả không đổi quyết định dùng kháng sinh."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Đáy phổi phải: vùng đông đặc nhỏ dưới màng phổi có khí phế quản đồ. Không dịch màng phổi.",
+     "ab": 1,
+     "n": "WHO 2024 khuyến cáo 3: chưa đưa ra khuyến cáo dùng hay không dùng siêu âm phổi ở trẻ 2–59 tháng."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A/B âm tính · SARS-CoV-2 âm tính",
+     "n": "Cân nhắc khi lâm sàng gợi ý và có sẵn (AWaRe 2022, CAP nhẹ)."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Phát hiện rhinovirus.",
+     "n": "Xét nghiệm virus chỉ làm khi có dịch nghiêm trọng (QĐ 708 Phụ lục 1 khuyến cáo 5.4). Có virus cũng không loại được bội nhiễm vi khuẩn."
+    },
+    "cay": {
+     "v": "n",
+     "r": "Không lấy được đờm ở nhũ nhi điều trị ngoại trú.",
+     "n": "Tìm căn nguyên vi sinh không làm khi điều trị tại cộng đồng (QĐ 708 Phụ lục 1 khuyến cáo 5.4)."
+    },
+    "pct": {
+     "v": "n",
+     "r": "0,6 ng/mL",
+     "n": "Chỉ cần ở viêm phổi nặng điều trị nội trú (QĐ 708 khuyến cáo 5.5)."
+    },
+    "xpert_tre": {
+     "v": "n",
+     "r": "Không phát hiện vi khuẩn lao.",
+     "n": "Chưa có tiêu chuẩn nghi lao: bệnh mới 4 ngày, không tiếp xúc nguồn lây, lên cân đều (QĐ 162/2024, Bảng 1 và mục 3.4.1c)."
+    },
+    "igra": {
+     "v": "n",
+     "r": "Âm tính",
+     "n": "Không có tiếp xúc nguồn lây, không nghi lao."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "720 µg/L FEU",
+     "ab": 1,
+     "n": "Không nghi thuyên tắc phổi. D-dimer hay tăng khi nhiễm trùng, viêm (ESC 2019 mục 4.4) nên chỉ gây nhiễu."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Đông đặc nhỏ thùy dưới phổi phải; không khối, không hạch trung thất.",
+     "n": "Không có chỉ định ở viêm phổi không nặng; trẻ chịu tia không cần thiết. Nỗi lo ung thư được giải quyết bằng hỏi và khám."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng không nặng (thở nhanh 56 l/p, ran nổ đáy phổi phải), nhũ nhi 8 tháng, sau nhiễm virus đường hô hấp trên",
+     "ok": 1,
+     "n": "Ho, sốt kèm thở nhanh (≥ 50 l/p ở 2–12 tháng) và ran khu trú (QĐ 101/2014 mục V.1; QĐ 708 mục 3.1). Không có dấu hiệu nặng: bú được, không li bì, không co giật, không thở rên, không rút lõm, SpO₂ 97% (QĐ 101 mục V.2; WHO Pocket book 2013 mục 4.2.2)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Không nghĩ: bệnh 4 ngày (trẻ nghi lao khi bệnh kéo dài trên 2 tuần), không tiếp xúc nguồn lây, lên cân đều (QĐ 162/2024 Bảng 1, mục 3.4.1c). Đánh giá lại nếu viêm phổi không đáp ứng kháng sinh sau 2 tuần."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Không nghĩ: ở trẻ em thường đi kèm huyết khối tĩnh mạch sâu, hiếm khi vô căn, yếu tố khởi phát là bệnh mạn nặng, catheter tĩnh mạch trung tâm (ESC 2019 mục 3.2). Bé không có, và đã có chẩn đoán giải thích đủ."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Không khò khè, không ran rít ran ngáy, không ứ khí (QĐ 3312/2015 bài Viêm tiểu phế quản mục 3.1; WHO Pocket book 2013 Bảng 6)."
+    },
+    {
+     "t": "Cảm lạnh (nhiễm khuẩn hô hấp trên đơn thuần)",
+     "n": "Cảm lạnh không có thở nhanh, không ran khu trú (QĐ 708 mục 4.1–4.2)."
+    },
+    {
+     "t": "Dị ứng tôm (dị ứng thức ăn, phản vệ)",
+     "n": "Dị ứng qua IgE xuất hiện vài phút đến dưới 1 giờ sau ăn, hay gặp nhất ở da (QĐ 3312/2015, bài Dị ứng thức ăn mục 3.2). Bé không mày đay, không phù, triệu chứng đến hôm sau kèm sốt."
+    },
+    {
+     "t": "Dị vật đường thở",
+     "n": "Không có hội chứng xâm nhập (ho sặc sụa đột ngột khi ăn) (WHO Pocket book 2013 Bảng 6; QĐ 3312 bài Dị vật đường thở mục 3.1)."
+    },
+    {
+     "t": "Bệnh máu ác tính (bạch cầu cấp)",
+     "n": "Không xanh xao, không xuất huyết da niêm, gan lách hạch không to, bệnh mới vài ngày (các dấu hiệu gợi ý: QĐ 3312/2015, bài Bạch cầu cấp dòng lympho mục 2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị ngoại trú tại nhà: viêm phổi không nặng",
+     "v": "c",
+     "n": "QĐ 101/2014 mục VII.1; QĐ 3312/2015 mục 4.1; WHO Pocket book 2013 mục 4.2.2."
+    },
+    {
+     "t": "Amoxicillin uống: 80 mg/kg/ngày chia 2 (340 mg × 2) trong 5 ngày hoặc 3 ngày; hoặc 45 mg/kg/ngày chia 3, đủ 5–7 ngày",
+     "v": "c",
+     "n": "80 mg/kg/ngày: 5 ngày (QĐ 101/2014 mục VII.1.1a; QĐ 3312 mục 4.1.1); 3 ngày ở nơi HIV thấp (WHO 2024 khuyến cáo 1; WHO Pocket book 2013 mục 4.2.2). 45 mg/kg/ngày chia 3, ít nhất 5 ngày (QĐ 708/2015 mục 5.3b, nơi phế cầu kháng nhiều có thể 75–90 mg/kg/ngày chia 2). NICE NG250 2025 Bảng 2: 3–11 tháng 125 mg × 3 lần/ngày × 3 ngày. Khác nhau do năm, bằng chứng và bối cảnh; các cách đều đúng, 80 mg/kg là liều cao nhất."
+    },
+    {
+     "t": "Cho liều amoxicillin đầu tiên tại phòng khám và hướng dẫn mẹ đong thuốc",
+     "v": "c",
+     "n": "WHO Pocket book 2013 mục 4.2.2: cho liều đầu ở phòng khám, dạy mẹ cho các liều tiếp."
+    },
+    {
+     "t": "Chăm sóc tại nhà: tiếp tục bú mẹ, cho uống thêm, chia nhỏ bữa; làm thông thoáng mũi bằng nước muối sinh lý",
+     "v": "c",
+     "n": "QĐ 101 mục VII.1; WHO Pocket book 2013 mục 4.2.2; nước muối, hút mũi: QĐ 5643/2015, Viêm mũi xoang trẻ em mục 4.2.1."
+    },
+    {
+     "t": "Paracetamol 100 mg khi sốt làm bé khó chịu, hoặc khi nhiệt ở nách ≥ 38,5 °C",
+     "v": "c",
+     "n": "NICE NG143 mục 1.6.4–1.6.5 (dùng khi trẻ khó chịu, không chỉ để hạ số đo); QĐ 101 mục VII.2.3a và QĐ 3312 (≥ 38,5 °C, 10–15 mg/kg mỗi 6 giờ, viết trong phần viêm phổi nặng). NICE mục 1.6.2 không khuyên lau ấm, hai văn bản BYT có lau nước ấm."
+    },
+    {
+     "t": "Dặn đưa bé đến ngay khi có rút lõm lồng ngực, thở rít, tím, bỏ bú hoặc không uống được, li bì, co giật, nôn tất cả",
+     "v": "c",
+     "n": "QĐ 101 mục V.2, VII.1; QĐ 708 mục 4.4; WHO Pocket book 2013 mục 4.2.2."
+    },
+    {
+     "t": "Hẹn khám lại sau 2 ngày hoặc 3 ngày",
+     "v": "c",
+     "n": "2 ngày (QĐ 708 Phụ lục 1 khuyến cáo 5.3); 3 ngày (QĐ 101 mục VII.1.2; WHO Pocket book 2013 mục 4.2.2)."
+    },
+    {
+     "t": "Hỏi nỗi lo của mẹ, khám hạch, gan lách, da và giải thích vì sao chưa có dấu hiệu ung thư máu",
+     "v": "c",
+     "n": "QĐ 3312/2015, Bạch cầu cấp dòng lympho mục 2: mệt, chán ăn, sốt kéo dài (khởi phát vài tuần đến vài tháng), thiếu máu, xuất huyết dưới da, gan lách hạch to, đau xương khớp. Trả lời được nỗi lo thì mẹ mới yên tâm cho con uống thuốc tại nhà."
+    },
+    {
+     "t": "Giải thích đây không giống dị ứng tôm, không cần cho bé kiêng bú",
+     "v": "c",
+     "n": "Dị ứng qua IgE xảy ra trong khoảng 1 giờ, hay có mày đay, phù (QĐ 3312, Dị ứng thức ăn mục 3.2). Tiếp tục bú mẹ (QĐ 101 mục VIII.2)."
+    },
+    {
+     "t": "Chuyển bệnh viện nhi hoặc cho nhập viện",
+     "v": "a",
+     "n": "Bé không có chỉ định theo QĐ 101, QĐ 708 khuyến cáo 5.3, WHO. NICE NG250 khuyến cáo 1.2.6 cho phép cân nhắc chuyển hoặc hỏi ý kiến nhi khoa ở trẻ viêm phổi khám tuyến đầu."
+    },
+    {
+     "t": "Amoxicillin – clavulanic 80 mg/kg/ngày chia 2",
+     "v": "a",
+     "n": "QĐ 101 mục VII.1.1a, QĐ 3312 mục 4.1.1 cho phép; amoxicillin đơn chất vẫn là lựa chọn đầu (QĐ 708 khuyến cáo 5.7; AWaRe 2022)."
+    },
+    {
+     "t": "Azithromycin hoặc macrolid đơn trị ngay từ đầu",
+     "v": "w",
+     "n": "Macrolid dành cho dị ứng beta-lactam hoặc nghi vi khuẩn không điển hình (QĐ 3312 mục 4.1.1); tác nhân chính ở lứa tuổi này là phế cầu và H. influenzae (QĐ 101 mục VII.1.1a); phế cầu kháng erythromycin 64,6% (QĐ 708, Bảng II.5, số liệu 2003–2004)."
+    },
+    {
+     "t": "Tiêm ceftriaxon hoặc kháng sinh tiêm rồi cho về",
+     "v": "w",
+     "n": "Kháng sinh tiêm dành cho trường hợp biến chứng, nhiễm khuẩn huyết, nôn hoặc không hấp thu được (QĐ 708 Phụ lục 1 khuyến cáo 5.8); bé uống được."
+    },
+    {
+     "t": "Thuốc ho có codein, atropin, cồn; thuốc kháng histamin, co mạch mũi",
+     "v": "w",
+     "n": "WHO Pocket book 2013 mục 4.2.2: tránh thuốc ho chứa atropin, dẫn chất codein, cồn; QĐ 5643 (Viêm mũi xoang trẻ em mục 4.2.1): thận trọng co mạch, kháng histamin ở trẻ dưới 2 tuổi."
+    },
+    {
+     "t": "Khí dung giãn phế quản, corticoid",
+     "v": "w",
+     "n": "Bé không khò khè; phác đồ viêm phổi không nặng chỉ có kháng sinh và chăm sóc (QĐ 101 mục VII.1)."
+    },
+    {
+     "t": "Coi là dị ứng tôm, cho thuốc dị ứng và về, không kháng sinh",
+     "v": "h",
+     "n": "Bỏ sót viêm phổi: trẻ đã chẩn đoán viêm phổi đều cần kháng sinh (QĐ 708 Phụ lục 1 khuyến cáo 5.6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng, nhũ nhi 8 tháng",
+     "Mức độ: không nặng (thở nhanh 56 l/p, không rút lõm, không dấu hiệu toàn thân nặng, SpO₂ 97%)",
+     "Vị trí: đáy phổi phải (ran nổ khu trú)",
+     "Bối cảnh: khởi đầu bằng viêm đường hô hấp trên sau khi tiếp xúc trẻ lớn đang sổ mũi, ho; bữa hải sản chỉ trùng thời điểm",
+     "Đã loại trừ hoặc chưa nghĩ: lao phổi, thuyên tắc phổi, dị ứng tôm, dị vật đường thở, viêm tiểu phế quản; không có dấu hiệu bệnh máu ác tính"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự tiếp cận: (1) tìm dấu hiệu nguy hiểm trước: bú, uống, li bì, co giật, tím; (2) dựng mốc ngày và hỏi chuyện hải sản, sặc, dị ứng; (3) đếm nhịp thở trọn 1 phút lúc bé nằm yên, nhìn lồng ngực rồi mới nghe phổi (QĐ 708 mục 3.1); (4) cân bé để tính liều.",
+     "Vì sao là viêm phổi: ho, sốt, thở 56 l/p (≥ 50 ở 2–12 tháng) và ran nổ đáy phải (QĐ 101/2014 mục V.1; QĐ 708 mục 3.1). Chẩn đoán và mức độ ở trẻ em chủ yếu dựa vào lâm sàng (QĐ 101 mục V). NICE NG143 mục 1.2.22 cũng nghĩ viêm phổi khi trẻ sốt 6–12 tháng thở > 50 l/p hoặc có ran.",
+     "Vì sao không nặng: bú được, không li bì, không co giật, không thở rên, không rút lõm rất nặng, SpO₂ ≥ 90% (QĐ 101 mục V.2). QĐ 708 mục 4.3 còn xếp mọi rút lõm lồng ngực là viêm phổi nặng: bé không có rút lõm nên hai cách phân loại cùng kết luận. Mạch 150 l/p chưa quá ngưỡng 160 của trẻ dưới 12 tháng (NICE NG143 Bảng 1).",
+     "Phân biệt: viêm tiểu phế quản có khò khè, ran rít, ran ngáy (QĐ 3312 mục 3.1); cảm lạnh không thở nhanh; dị ứng tôm xảy ra trong khoảng 1 giờ, có mày đay, phù (QĐ 3312, Dị ứng thức ăn mục 3.2); dị vật có hội chứng xâm nhập.",
+     "Lao phổi: nghi khi bệnh kéo dài trên 2 tuần kèm triệu chứng gợi ý, hoặc có tiếp xúc nguồn lây (QĐ 162/2024 Bảng 1, mục 3.4.1c): cả hai đều không. Thuyên tắc phổi: rất hiếm khi vô căn ở trẻ, thường kèm bệnh mạn nặng, catheter tĩnh mạch trung tâm (ESC 2019 mục 3.2): không có; không làm D-dimer vì nhiễm trùng làm tăng giả (mục 4.4).",
+     "Nỗi lo ung thư máu: trả lời bằng hỏi và khám (không xanh, không xuất huyết, gan lách hạch không to, bệnh mới vài ngày) (QĐ 3312, Bạch cầu cấp dòng lympho mục 2), không phải bằng chụp CT hay xét nghiệm hàng loạt."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngoại trú: viêm phổi không nặng điều trị tại nhà, kèm dạy mẹ dấu hiệu phải quay lại và hẹn khám lại (QĐ 101 mục VII.1; WHO Pocket book 2013 mục 4.2.2). Gia đình cách 3 km, có xe, mẹ ở nhà: theo dõi được.",
+     "Kháng sinh: amoxicillin là thuốc đầu tay (phế cầu, H. influenzae). Liều và thời gian các nguồn khác nhau: 80 mg/kg/ngày chia 2 trong 5 ngày (QĐ 101 2014, QĐ 3312 2015) hoặc 3 ngày ở nơi HIV lưu hành thấp (WHO 2024); 45 mg/kg/ngày chia 3 trong 5–7 ngày (QĐ 708 2015); 125 mg × 3 trong 3 ngày (NICE NG250 2025, bối cảnh Anh). Cách nào cũng được chấm đúng.",
+     "Cận lâm sàng: cơ sở đủ phương tiện nhưng trẻ viêm phổi không nhập viện không cần X-quang, CRP thường quy (QĐ 708 Phụ lục 1 khuyến cáo 5.2, 5.5); không cấy, không PCR, không D-dimer, không CT.",
+     "Những việc sai: coi là dị ứng tôm mà bỏ kháng sinh; tiêm kháng sinh rồi cho về; macrolid đơn trị; thuốc ho chứa codein, kháng histamin cho nhũ nhi."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin hỗn dịch uống",
+      "ham_luong": "250 mg/5 mL",
+      "lieu": "340 mg/lần (40 mg/kg × 8,5 kg) ≈ 6,8 mL, 2 lần/ngày (80 mg/kg/ngày)",
+      "duong": "Uống, đong bằng ống tiêm",
+      "thoi_diem": "Liều đầu tại phòng khám, sau đó cách khoảng 12 giờ",
+      "so_ngay": "5 ngày (10 liều) hoặc 3 ngày (6 liều)",
+      "ghi_chu": "QĐ 101 mục VII.1.1a, QĐ 3312 mục 4.1.1 (5 ngày); WHO 2024 khuyến cáo 1 (3 ngày nơi HIV thấp). Cách khác: 127,5 mg (≈ 2,5 mL) × 3 lần/ngày, 5–7 ngày (QĐ 708 mục 5.3b); 125 mg × 3, 3 ngày (NICE NG250 Bảng 2); 375 mg mỗi 12 giờ cho 6 đến < 10 kg (AWaRe 2022 Bảng 12.5)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Gói bột hoặc siro 120–125 mg/5 mL",
+      "lieu": "100 mg/lần (≈ 11,8 mg/kg; khoảng cho phép 10–15 mg/kg = 85–128 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé khó chịu hoặc nách ≥ 38,5 °C; cách nhau ít nhất 6 giờ",
+      "so_ngay": "Khi cần; không quá 4 lần/24 giờ",
+      "ghi_chu": "AWaRe 2022 Bảng 12.3 (6 đến < 10 kg: 100 mg mỗi 6 giờ); không quá 60 mg/kg/ngày = 510 mg (QĐ 708, bài Viêm màng não mủ mục 4.2)."
+     },
+     {
+      "thuoc": "Nước muối sinh lý",
+      "ham_luong": "Natri clorid 0,9%",
+      "lieu": "Nhỏ mỗi bên mũi rồi hút nhẹ",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Khi nghẹt, trước cữ bú",
+      "so_ngay": "Trong đợt bệnh",
+      "ghi_chu": "QĐ 5643 (Viêm mũi xoang trẻ em mục 4.2.1). Số giọt, số lần mỗi ngày: không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Bé bị viêm phổi thể không nặng, chữa được ở nhà bằng thuốc uống. Không phải dị ứng tôm, chị vẫn cho bú bình thường.",
+     "Cho uống đủ số liều bác sĩ ghi, kể cả khi bé đã hết sốt; không tự đổi hay mua thêm thuốc.",
+     "Bú mẹ nhiều cữ hơn, uống thêm nước, ăn lỏng chia nhỏ; nhỏ nước muối, hút mũi trước khi bú (QĐ 101 mục VII.1; WHO Pocket book 2013).",
+     "Đến ngay nếu: lõm ngực khi hít vào, thở rít, tím, bỏ bú hoặc không uống được, nôn hết mọi thứ, li bì khó đánh thức, co giật (QĐ 101 mục V.2; QĐ 708 mục 4.4; WHO Pocket book 2013 mục 4.2.2).",
+     "Không dùng mật ong cho bé dưới 1 tuổi (NICE NG120 mục 1.2.1 chỉ nêu mật ong cho người trên 1 tuổi); không xông, không thuốc ho người lớn. Không ai hút thuốc trong nhà (QĐ 708 mục 6).",
+     "Tái khám sau 2–3 ngày, sớm hơn nếu chị thấy bé nặng lên hoặc còn lo (QĐ 708 Phụ lục 1 khuyến cáo 5.3; QĐ 101 mục VII.1.2)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 3 ngày",
+   "tiep_don": "Tái khám sáng thứ Bảy, sau 3 ngày. Mẹ cho biết bé hết sốt từ chiều thứ Năm, bú và chơi như trước, còn ho ít. Sinh hiệu: nhiệt 36,8 °C, mạch 122 l/p, nhịp thở 38 l/p, SpO₂ 99%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Phong hết sốt, thở 38 l/p, bú như trước: giữ lại nằm viện chỉ vì còn ho ít là điều trị thừa, trong khi ho sau viêm phổi có thể kéo dài đến 4 tuần ở trẻ khỏe (NICE NG250 khuyến cáo 1.10.2). Bé phải chịu kim tiêm, dễ lây bệnh mới ở buồng bệnh, và mẹ càng tin con mắc bệnh nặng.",
+    "chuyen_tuyen": "Chuyển tuyến để chụp CT, làm xét nghiệm tìm ung thư theo nỗi lo của mẹ không có cơ sở khi bé không xanh xao, không xuất huyết, gan lách hạch không to (QĐ 3312, Bạch cầu cấp dòng lympho mục 2). Trẻ đã khỏi cũng không cần chụp kiểm tra (QĐ 708 Phụ lục 1 khuyến cáo 5.2). Mẹ con tốn một ngày đi xa, chi phí và thêm nhiều đêm lo chờ kết quả."
+   },
+   "loi_mo": "Bé khỏe nhiều rồi bác sĩ, hết sốt, bú như trước. Mà sáng nó còn ho lụ khụ, thuốc còn phải uống nữa không, với bà nội đòi kiêng tôm luôn đó bác sĩ.",
+   "sinh_hieu": {
+    "mach": 122,
+    "ha": "Không đo",
+    "nhiet": "36,8",
+    "nhip_tho": 38,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "dien_tien",
+     "noi_dung": "Uống thuốc từ sáng thứ Tư, chiều thứ Năm hết sốt và từ đó không sốt lại. Bé thở êm, bú và ăn như trước, chơi, ngủ ngon.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đáp ứng điều trị"
+    },
+    {
+     "id": "lieu",
+     "noi_dung": "Đã uống đủ 6 liều, đúng lượng, từ sáng thứ Tư đến tối thứ Sáu. Sáng nay đi khám sớm nên chưa cho uống, chai thuốc còn đủ tới hết Chủ nhật.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bé đã uống mấy liều, có quên liều, ói thuốc không.",
+     "k": 1,
+     "y": "Tuân thủ, số liều đã dùng"
+    },
+    {
+     "id": "ho_con",
+     "noi_dung": "Còn ho vài tiếng buổi sáng, không thành cơn, không khò khè, đêm ngủ không ho. Sổ mũi gần hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho còn lại"
+    },
+    {
+     "id": "tho",
+     "noi_dung": "Mẹ đếm bé ngủ không còn thở lẹ, lồng ngực không lõm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết thở nhanh"
+    },
+    {
+     "id": "tac_dung_phu",
+     "noi_dung": "Không tiêu chảy, không nổi ban, không nôn trớ thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tác dụng phụ, dị ứng thuốc"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Bé Na đã hết sổ mũi; trong nhà không ai mới sốt hay ho kéo dài.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Nguồn lây"
+    },
+    {
+     "id": "tom",
+     "noi_dung": "Bà nội bảo từ nay kiêng tôm cho bé luôn; mẹ hỏi có cho ăn tôm lại được không.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Câu hỏi về ăn dặm",
+     "nhieu": 1
+    },
+    {
+     "id": "lo",
+     "noi_dung": "Mẹ vẫn chưa yên: con còn ho, hay là ung thư như bé nhà chị họ? Muốn chụp phim lại, thử máu cho chắc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi chị còn lo gì, muốn kiểm tra gì thêm.",
+     "k": 1,
+     "y": "Nỗi lo ung thư còn lại"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, chơi, cười, với lấy ống nghe. Môi hồng, niêm mạc ẩm. Nhiệt 36,8 °C.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 38 l/p đếm trọn 1 phút. Không rút lõm lồng ngực, không thở rít. Phổi thông khí đều, hết ran.",
+     "k": 1,
+     "hien": "Nhịp thở 38 l/p (đếm trọn 1 phút). Lồng ngực không rút lõm, không thở rít. Gõ không đục.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 122 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 122 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Mũi còn ít dịch trong. Họng không đỏ. Màng nhĩ hai bên bình thường.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Thóp phẳng, không hạch to.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, gan lách không to.",
+     "k": 1
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết, không vết bầm lạ, da niêm hồng.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 8,5 kg, bằng lần trước.",
+     "k": 0
+    },
+    "quan_sat_bu_me": {
+     "a": "Bú một mạch, không ngừng để thở.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "Đám mờ đáy phải còn mờ nhạt, không tràn dịch.",
+     "n": "Không chụp lại để theo dõi khi trẻ đã khỏe (QĐ 708 Phụ lục 1 khuyến cáo 5.2); hình trên phim thoái triển chậm hơn lâm sàng nên dễ làm lo thêm."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "BC 10,2 G/L · Hb 112 g/L · TC 405 G/L · máy không báo tế bào non.",
+     "n": "Không cần: khỏi trên lâm sàng, không có dấu hiệu gợi ý bệnh máu."
+    },
+    "crp": {
+     "v": "n",
+     "r": "4 mg/L",
+     "n": "Không cần: CRP không giúp quản lý viêm phổi không biến chứng (QĐ 708 Phụ lục 1 khuyến cáo 5.5)."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Vùng đông đặc nhỏ đáy phải thu lại, không dịch.",
+     "n": "Không cần khi đã khỏi trên lâm sàng."
+    },
+    "xpert_tre": {
+     "v": "n",
+     "r": "Không phát hiện vi khuẩn lao.",
+     "n": "Viêm phổi đã đáp ứng kháng sinh, không tiếp xúc nguồn lây."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng không nặng đã khỏi trên lâm sàng sau 3 ngày amoxicillin; còn ho nhẹ sau nhiễm",
+     "ok": 1,
+     "n": "Hết sốt gần 2 ngày, thở 38 l/p, không rút lõm, bú ăn như trước, phổi hết ran, SpO₂ 99% (QĐ 101 mục VII.1.2; WHO Pocket book 2013 mục 4.2.2; NICE NG250 khuyến cáo 1.10.2)."
+    },
+    {
+     "t": "Viêm phổi đáp ứng kém hoặc có biến chứng (tràn dịch, áp xe)",
+     "n": "Không: hết sốt, không còn thở nhanh, không gõ đục, thông khí đều (QĐ 708 Phụ lục 1 khuyến cáo 5.3, 5.11)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Đáp ứng nhanh với kháng sinh thường, không tiếp xúc nguồn lây, không sụt cân (QĐ 162/2024 Bảng 1)."
+    },
+    {
+     "t": "Bệnh máu ác tính (bạch cầu cấp)",
+     "n": "Hết sốt, khám không thiếu máu, không xuất huyết, gan lách hạch không to (QĐ 3312, Bạch cầu cấp dòng lympho mục 2)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kết luận đã khỏi theo tiêu chí lâm sàng: hết sốt không cần thuốc hạ sốt, hết thở nhanh, không rút lõm, bú ăn bình thường",
+     "v": "c",
+     "n": "QĐ 101 mục VII.1.2; WHO Pocket book 2013 mục 4.2.2; NICE NG250 khuyến cáo 1.10.2 (hết sốt, hết khó thở trong 3–4 ngày)."
+    },
+    {
+     "t": "Kháng sinh: ngưng sau 3 ngày đã đủ 6 liều, hoặc uống tiếp cho đủ 5 ngày đã hẹn; không đổi, không thêm thuốc",
+     "v": "c",
+     "n": "Ngưng ở 3 ngày: WHO 2024 khuyến cáo 1 (nơi HIV thấp), NICE NG250 khuyến cáo 1.6.4. Đủ liệu trình: QĐ 101 mục VII.1.1a và VII.1.2 (5 ngày); QĐ 708 mục 5.3b (đủ 5–7 ngày; ít nhất 5 ngày theo khuyến cáo 5.10)."
+    },
+    {
+     "t": "Không chụp X-quang hay làm xét nghiệm kiểm tra",
+     "v": "c",
+     "n": "QĐ 708 Phụ lục 1 khuyến cáo 5.2: không cần chụp lại khi trẻ đã khỏe và khỏi bệnh; chỉ chụp lại khi tổn thương rộng, hình tròn, xẹp phổi hoặc triệu chứng dai dẳng."
+    },
+    {
+     "t": "Dặn về ho còn lại và khi nào phải khám lại",
+     "v": "c",
+     "n": "Ho giảm dần, có thể kéo dài đến 4 tuần, trẻ khỏe thì thường không cần khám lại (NICE NG250 khuyến cáo 1.10.2). Ho từ 14 ngày trở lên cần tìm lao, hen, ho gà (WHO Pocket book 2013 mục 4.4, 4.7). Sốt lại, thở nhanh, bú kém: khám ngay (NICE khuyến cáo 1.10.4)."
+    },
+    {
+     "t": "Giải quyết nỗi lo ung thư: nói rõ bé đã khỏi, chỉ ra dấu hiệu nào mới cần thử máu",
+     "v": "c",
+     "n": "Sốt kéo dài, xanh xao, xuất huyết dưới da, gan lách hạch to, đau xương khớp (QĐ 3312, Bạch cầu cấp dòng lympho mục 2) thì đưa đi khám và làm công thức máu."
+    },
+    {
+     "t": "Cho bé ăn dặm lại bình thường, kể cả tôm, để ý phản ứng trong giờ đầu",
+     "v": "c",
+     "n": "Đợt này không có biểu hiện dị ứng; dị ứng qua IgE thường xuất hiện trong khoảng 1 giờ (QĐ 3312, Dị ứng thức ăn mục 3.2). Chỉ tránh thức ăn đã xác định gây dị ứng (mục 6)."
+    },
+    {
+     "t": "Phòng bệnh: bú mẹ tiếp, tiêm sởi và bại liệt mũi 2 lúc đủ 9 tháng, hỏi tiêm phế cầu, cúm; không hút thuốc trong nhà; rửa tay",
+     "v": "c",
+     "n": "QĐ 101 mục VIII (bú mẹ đến ít nhất 12 tháng; vắc xin phế cầu, cúm); TT 10/2024/TT-BYT (sởi khi đủ 9 tháng, bại liệt tiêm mũi 2 khi đủ 9 tháng); QĐ 708 mục 6 (khói thuốc, vệ sinh tay)."
+    },
+    {
+     "t": "Hẹn thêm một lần sau 1–2 tuần để nghe lại phổi",
+     "v": "a",
+     "n": "Không bắt buộc khi trẻ khỏe (NICE NG250 khuyến cáo 1.10.2); chấp nhận được nếu gia đình còn lo."
+    },
+    {
+     "t": "Chụp X-quang hoặc CT ngực, xét nghiệm tìm ung thư cho mẹ yên tâm",
+     "v": "w",
+     "n": "Trẻ đã khỏi không cần chụp lại (QĐ 708 khuyến cáo 5.2); CT thêm tia xạ mà không trả lời được câu hỏi nào, kết quả phim còn mờ dễ làm mẹ hoảng hơn."
+    },
+    {
+     "t": "Đổi sang kháng sinh mạnh hơn hoặc thêm macrolid vì còn ho",
+     "v": "w",
+     "n": "Bé đã đáp ứng; macrolid chỉ thêm khi không đáp ứng hoặc nghi vi khuẩn không điển hình (QĐ 708 Phụ lục 1 khuyến cáo 5.7)."
+    },
+    {
+     "t": "Kê thuốc ho, long đờm, kháng histamin",
+     "v": "w",
+     "n": "Tránh thuốc ho chứa atropin, codein, cồn (WHO Pocket book 2013 mục 4.2.2); thận trọng kháng histamin dưới 2 tuổi (QĐ 5643, Viêm mũi xoang trẻ em mục 4.2.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng không nặng ở nhũ nhi 8 tháng: đã khỏi trên lâm sàng sau 3 ngày amoxicillin",
+     "Ho nhẹ còn lại sau nhiễm, chưa cần tìm nguyên nhân khác",
+     "Không biến chứng, không tác dụng phụ thuốc",
+     "Mẹ còn lo ung thư máu: chưa có dấu hiệu nào"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự tái khám: hỏi sốt, bú, thở; đếm số liều đã uống; đếm nhịp thở, nhìn lồng ngực, nghe phổi; khám nhanh da, hạch, gan lách.",
+     "Tiêu chí khỏi là lâm sàng: nhiệt 36,8 °C, thở 38 l/p (< 50), không rút lõm, SpO₂ 99%, bú như trước, phổi hết ran (QĐ 101 mục VII.1.2; WHO Pocket book 2013 mục 4.2.2). Không dùng phim để xác nhận khỏi.",
+     "Còn ho: phù hợp diễn tiến thường gặp, ho có thể kéo dài đến 4 tuần (NICE NG250 khuyến cáo 1.10.2). Nếu ho từ 14 ngày, sụt cân, sốt lại thì mở lại chẩn đoán: lao, hen, ho gà, dị vật (WHO Pocket book 2013 mục 4.7)."
+    ],
+    "phan_tich_xu_tri": [
+     "Ngưng thuốc khi nào: WHO 2024 và NICE NG250 2025 cho dừng sau 3 ngày khi trẻ ổn định; QĐ 101 2014 cho uống hết 5 ngày; QĐ 708 2015 ít nhất 5 ngày. Khác nhau do năm ban hành và bối cảnh, cả hai cách đều đúng.",
+     "Khi nào cần chụp lại dù đã khỏi: tổn thương rộng, viêm phổi hình tròn, xẹp phổi trên phim đầu, hoặc triệu chứng còn dai dẳng (QĐ 708 Phụ lục 1 khuyến cáo 5.2). Bé không thuộc nhóm nào.",
+     "Nỗi lo của mẹ: không gạt đi. Nói cụ thể bé khỏi nhờ thuốc trong 2 ngày, khám không có dấu hiệu gợi ý ung thư máu, và kể tên những dấu hiệu nào mới cần thử máu (QĐ 3312, Bạch cầu cấp dòng lympho mục 2)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin hỗn dịch (chỉ khi chọn uống đủ 5 ngày)",
+      "ham_luong": "250 mg/5 mL",
+      "lieu": "340 mg (≈ 6,8 mL) × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sáng nay và tối, cách 12 giờ",
+      "so_ngay": "Thêm 2 ngày (4 liều), hết vào tối Chủ nhật; hoặc ngưng từ hôm nay (đã đủ 3 ngày)",
+      "ghi_chu": "QĐ 101 mục VII.1.2 (tiếp tục hết liệu trình); WHO 2024 khuyến cáo 1 (3 ngày). Nếu đã kê 45 mg/kg/ngày chia 3 thì uống tiếp đủ 5–7 ngày (QĐ 708 mục 5.3b)."
+     }
+    ],
+    "dan_do": [
+     "Phong đã khỏi viêm phổi. Còn ho ít là bình thường, sẽ bớt dần; không cần chụp phim hay thử máu lại.",
+     "Ngưng thuốc hôm nay hoặc uống nốt đến tối Chủ nhật theo đúng điều bác sĩ dặn, không giữ thuốc thừa cho lần sau.",
+     "Khám lại ngay nếu sốt lại, thở nhanh, lõm ngực, bú kém, mệt không chơi (NICE NG250 khuyến cáo 1.10.4); ho từ 2 tuần trở lên cũng nên khám lại.",
+     "Cho ăn dặm lại đủ món, kể cả tôm; để ý nổi mẩn, sưng môi, nôn, khò khè trong giờ đầu, có thì đến cơ sở y tế.",
+     "Tiêm sởi và bại liệt mũi 2 khi đủ 9 tháng (TT 10/2024); hỏi thêm vắc xin phế cầu, cúm. Bố ra ngoài khi hút thuốc."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bé Phong được cho liều amoxicillin đầu tại phòng khám, hết sốt từ chiều hôm sau, tái khám ngày thứ Bảy thở 38 l/p, phổi hết ran. Ho bớt dần và hết sau chừng 10 ngày, bé không sốt lại. Đủ 9 tháng, bé được tiêm sởi và bại liệt mũi 2. Mẹ cho ăn lại cháo tôm, bé không nổi mẩn. Chị Tiên bớt ám ảnh chuyện ung thư vì biết dấu hiệu nào mới đáng lo.",
+ "nhieu": [
+  "Bữa hải sản và lời bà nội \"ăn đồ tanh nên ho\": trùng thời điểm với nhiễm virus có thể lây từ bé Na, không phải dị ứng hay nguyên nhân gây viêm phổi.",
+  "Con người chị họ bị ung thư máu từng sốt, ho: làm mẹ đòi thử máu, chụp phim; khám và bệnh sử cấp không ủng hộ bệnh ác tính."
+ ],
+ "bai_hoc_bien": [
+  "Nhũ nhi không kể được triệu chứng: đếm nhịp thở trọn 1 phút lúc nằm yên, nhìn lồng ngực, quan sát bú trước khi nghe phổi (QĐ 708 mục 3.1).",
+  "Cân nặng chi phối liều: amoxicillin, paracetamol tính theo 8,5 kg và đổi ra mL cho mẹ đong.",
+  "Sau ăn hải sản ở trẻ ăn dặm: hỏi mốc giờ, mày đay, phù, nôn (dị ứng) và hội chứng xâm nhập (dị vật); có sốt, ran khu trú thì không đổ cho đồ ăn.",
+  "Ca điển hình vẫn cần dừng lại kiểm tra: dấu hiệu nguy hiểm, rút lõm, gõ đục và giảm thông khí là những điều đổi hướng sang nhập viện.",
+  "Nỗi sợ ung thư của cha mẹ giải quyết bằng hỏi, khám và hướng dẫn dấu hiệu cảnh báo, không bằng chụp chiếu.",
+  "Đỡ hoàn toàn khi tái khám: xác nhận bằng lâm sàng, đếm số liều, không chụp kiểm tra."
+ ],
+ "diem_nho": [
+  "Viêm phổi trẻ 2–12 tháng: ho, sốt kèm ít nhất một trong thở ≥ 50 l/p, rút lõm lồng ngực, ran hoặc giảm thông khí (QĐ 101 mục V.1).",
+  "Nặng: bỏ bú, không uống được, li bì, co giật, thở rên, rút lõm rất nặng, tím hoặc SpO₂ < 90% (QĐ 101 mục V.2); nhập viện khi SpO₂ < 92% (QĐ 708 khuyến cáo 5.3).",
+  "Amoxicillin đầu tay: 80 mg/kg/ngày chia 2, 5 ngày (QĐ 101, QĐ 3312) hoặc 3 ngày (WHO 2024); 45 mg/kg/ngày chia 3, 5–7 ngày (QĐ 708).",
+  "Khám lại sau 2 ngày (QĐ 708) hoặc 3 ngày (QĐ 101, WHO); không đỡ hoặc nặng lên thì nhập viện hoặc đổi hướng (QĐ 101 mục VII.1.2).",
+  "Không chụp X-quang lại khi trẻ đã khỏi (QĐ 708 khuyến cáo 5.2). Ho có thể còn đến 4 tuần (NICE NG250 1.10.2); ho ≥ 14 ngày phải tìm nguyên nhân (WHO Pocket book 2013).",
+  "Paracetamol: 10–15 mg/kg/lần, không quá 60 mg/kg/ngày (QĐ 101 mục VII.2.3; QĐ 708, bài Viêm màng não mủ); nhũ nhi không dùng mật ong (NICE NG120)."
+ ],
+ "nguon": [
+  "Bộ Y tế, QĐ 101/QĐ-KCB 2014 – Hướng dẫn xử trí viêm phổi cộng đồng ở trẻ em (TL-0243): mục V, VI, VII.1, VII.2.3, VIII",
+  "Bộ Y tế, QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh (TL-0015): Viêm phổi cộng đồng ở trẻ em mục 3–6, Phụ lục 1; Viêm màng não mủ mục 4.2",
+  "Bộ Y tế, QĐ 3312/QĐ-BYT 2015 – Bệnh thường gặp ở trẻ em (TL-0037): Viêm phổi do vi khuẩn, Viêm tiểu phế quản cấp, Dị ứng thức ăn, Dị vật đường thở, Bạch cầu cấp dòng lympho",
+  "Bộ Y tế, QĐ 162/QĐ-BYT 2024 – Bệnh lao (TL-0123): Bảng 1, mục 3.4.1",
+  "Bộ Y tế, QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng (TL-0130): Viêm mũi xoang trẻ em mục 4.2.1",
+  "Bộ Y tế, Thông tư 10/2024/TT-BYT – lịch tiêm chủng bắt buộc (TL-0005)",
+  "WHO 2024 – Guideline on management of pneumonia and diarrhoea in children up to 10 years (TL-0245): khuyến cáo 1, 3",
+  "WHO 2013 – Pocket book of hospital care for children (TL-0250): Bảng 6, mục 4.2.2, 4.4, 4.7",
+  "WHO AWaRe antibiotic book 2022 (TL-0018): Community-acquired pneumonia – mild, Bảng 12.3, 12.5",
+  "NICE NG250 2025 – Pneumonia: diagnosis and management: khuyến cáo 1.2.6, 1.6.4, 1.10.2, 1.10.4, Bảng 2",
+  "NICE NG143 (bản 2025) – Fever in under 5s (TL-0262): mục 1.2.15, 1.2.22, 1.4.8, 1.6, Bảng 1",
+  "NICE NG120 2019 – Cough (acute): mục 1.2.1",
+  "ESC/ERS 2019 – Acute pulmonary embolism (TL-0089): mục 3.1–3.2, 4.4",
+  "Không có trong tài liệu đã tải: thang đánh giá xác suất thuyên tắc phổi cho nhũ nhi; khoảng tham chiếu công thức máu theo tuổi; số lần nhỏ mũi mỗi ngày"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-25: soạn mới. Sổ cái: nghề nghiệp của trẻ → nghề bố mẹ; 'sau ăn hải sản' → cả nhà ăn hải sản, bé ăn cháo tôm lần đầu; 'sợ mắc ung thư' là nỗi lo của mẹ (ung thư máu ở con của người chị họ).",
+  "Liều và thời gian amoxicillin, hẹn khám lại 2/3 ngày, X-quang, nhập viện, hạ sốt: theo các mục đã có trong sổ mâu thuẫn (HH-0735, HH-0876, NH-0652, NH-0619, NH-0199), ghi cả hai cách.",
+  "Ngưỡng thở nhanh QĐ 101 ghi '≥ 50' theo PDF (bản chữ nhầm '>'; sổ mâu thuẫn 23/12/2026). Công thức máu ghi dạng chữ vì bảng tham chiếu của app là của người lớn.",
+  "Âm thanh: AT-PHOI-RAN-NO-01 (đáy phải lượt 1), AT-PHOI-BT-NL-01, AT-TIM-NHANH-01 (tệp ≈ 115 l/p; tần số thật ghi bằng chữ)."
+ ]
+}

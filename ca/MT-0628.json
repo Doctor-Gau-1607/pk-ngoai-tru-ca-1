@@ -1,0 +1,710 @@
+{
+ "ma_ca": "MT-0628",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết 26/12/2026",
+ "benh": "MT_benh_than_man",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Bệnh thận mạn",
+  "chan_doan_phai_loai_tru": [
+   "Tổn thương thận cấp",
+   "Hẹp ĐM thận"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Lễ tân khách sạn",
+  "yeu_to_khoi_phat": "Sau stress công việc",
+  "thuoc_dang_dung": "Thuốc dị ứng tự mua",
+  "ly_do_that_su_den_kham": "Muốn được truyền dịch",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao"
+ },
+ "benh_nhan": {
+  "ten": "Quách Hữu Lộc",
+  "tuoi": 46,
+  "gioi": "Nam",
+  "nghe": "Lễ tân khách sạn ở Vũng Tàu",
+  "can_nang": 61,
+  "chieu_cao": 168,
+  "xung_ho": "Bác sĩ gọi là 'anh'. Anh tự xưng 'tôi', gọi 'bác sĩ'.",
+  "tinh_cach": "Lịch sự, cười xã giao, quen miệng 'dạ không sao' như ở quầy. Sợ mất việc, muốn giải pháp nhanh. Nói giọng miền Nam.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi chung chung thì nói khỏe, chưa bệnh gì. Kết quả khám sức khỏe cũ, chuyện tiểu sậm màu và thuốc giảm đau chỉ lộ khi hỏi cụ thể, không trách móc.",
+  "nguoi_nha": null,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#d9ae8c",
+   "toc": "#1e1a18",
+   "kieuToc": "ngan",
+   "ao": "#f2f2ee",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Ngứa khắp người, mệt, khó ngủ",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có X-quang (CT, nội soi cũng không làm được tại đây)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 46 tuổi, lễ tân khách sạn, đến khám vì ngứa khắp người, mệt, khó ngủ khoảng 2 tháng; cho là do dị ứng và ca đêm mùa cuối năm. Sinh hiệu lúc tiếp đón: HA 148/94 mmHg, mạch 84 l/p, SpO₂ 98%.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Anh Lộc về với toa kháng histamin mới hoặc một chai truyền. Ibuprofen và cetirizin liều cao vẫn tiếp diễn, anh buồn ngủ ở ca đêm, không có thuốc bảo vệ thận. Phát hiện muộn thì dễ vào viện vì quá tải dịch, tăng huyết áp nặng, phải lọc máu gấp, ít lựa chọn điều trị thay thế hơn (KDIGO 2024 Bảng 34).",
+    "theo_doi": "Giữ anh ở phòng khám vài giờ hoặc vài ngày để \"theo dõi và truyền cho hạ creatinin\": số cũ đã cho thấy đây là bệnh mạn, trong khi truyền dịch tinh thể là để bù thể tích cho tổn thương thận cấp trước thận (QĐ 2388 mục 4.11.6.2a); truyền cho anh chỉ thêm tải muối, nước và nguy cơ quá tải (mục 4.11.6.1); việc chính là chuyển chuyên khoa thận thì bị trễ.",
+    "nhap_vien": "Cho anh nhập viện khi không có quá tải dịch, hội chứng urê máu hay tăng kali nặng (QĐ 2388 mục 5.1.2): anh mất ca Tết, tốn viện phí, càng tin mình chỉ cần \"nằm truyền cho khỏe\" và dễ bỏ theo dõi ngoại trú sau đó."
+   },
+   "loi_mo": "Chào bác sĩ. Dạ dạo này tôi ngứa quá, gãi muốn trầy da, uống thuốc dị ứng hoài hổng đỡ. Đêm ngủ không được, người mệt rã. Cuối năm khách đông, chắc stress nó hành.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "148/94",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ngứa khắp người khoảng 2 tháng, càng đêm càng ngứa; người mệt, ngủ chập chờn. Tôi nghĩ do dị ứng với stress ca đêm.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Ngứa, mệt, mất ngủ kéo dài"
+    },
+    {
+     "id": "ngua",
+     "noi_dung": "Ngứa lưng, hai tay, hai cẳng chân, gãi tới rướm máu. Hổng nổi mề đay, hổng mụn nước, hổng có lằn đỏ; gãi xong mới thấy trầy. Ở nhà hổng ai ngứa, kẽ tay hổng ngứa.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ngứa toàn thân không kèm ban nguyên phát, không lây"
+    },
+    {
+     "id": "thuoc_di_ung",
+     "noi_dung": "Tôi mua cetirizin 10 mg ở nhà thuốc uống chừng 3 tuần nay, tối 1 viên; đêm nào ngứa quá uống thêm viên nữa. Ngứa vẫn vậy mà vô ca thì ríu mắt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Cetirizin tự mua, quá liều so với chức năng thận, không đỡ"
+    },
+    {
+     "id": "giam_dau",
+     "noi_dung": "Đứng quầy lâu hay nhức đầu, mỏi lưng, tôi uống ibuprofen 400 mg, tuần 2–3 viên, mấy tháng nay rồi. Tôi đâu coi đó là thuốc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi cụ thể thuốc giảm đau, thuốc nhức đầu, thuốc mua lẻ ngoài thuốc dị ứng.",
+     "k": 1,
+     "y": "Ibuprofen (NSAID) dùng lặp lại"
+    },
+    {
+     "id": "met",
+     "noi_dung": "Ba bốn tháng nay xách vali cho khách lên lầu 3 là phải đứng thở. Ăn không ngon, sáng hay lợm giọng, quần rộng ra – cân còn 61, hồi hè 64.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mệt khi gắng sức, chán ăn, buồn nôn sáng, sụt cân"
+    },
+    {
+     "id": "tieu",
+     "noi_dung": "Đêm dậy tiểu 2 lần, nước tiểu nhiều bọt, xả nước rồi còn đọng. Tôi tưởng tại cà phê ca đêm. Tiểu vẫn nhiều, không buốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiểu đêm, nước tiểu nhiều bọt"
+    },
+    {
+     "id": "tieu_mau_cu",
+     "noi_dung": "Hồi ngoài 30 tuổi có vài lần viêm họng xong một hai ngày tiểu ra màu như xá xị, rồi tự hết, nên tôi hổng đi khám.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi về màu nước tiểu, từng tiểu đỏ hay sậm, hoặc tiểu bất thường sau viêm họng.",
+     "k": 1,
+     "y": "Đái máu đại thể theo đợt viêm họng trước đây"
+    },
+    {
+     "id": "kham_sk",
+     "noi_dung": "Tháng 2 năm ngoái khám sức khỏe của khách sạn: huyết áp 142/90, nước tiểu đạm 2+, hồng cầu 2+, creatinin 132, bác sĩ dặn đi khám thận. Tôi sợ quản lý biết rồi không ký hợp đồng tiếp nên cất luôn, vợ cũng không hay. Điện thoại còn tấm hình nè.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'trước giờ có bệnh gì' thì đáp 'dạ khỏe re, hổng bệnh gì'. Chỉ nói khi bác sĩ hỏi cụ thể khám sức khỏe định kỳ hoặc giấy xét nghiệm cũ, giọng không trách móc, hoặc khi được trấn an kết quả không gửi về chỗ làm.",
+     "k": 1,
+     "y": "Kết quả cũ 22 tháng: creatinin 132, protein và hồng cầu niệu (bằng chứng mạn tính)"
+    },
+    {
+     "id": "benh_khac",
+     "noi_dung": "Chưa thử đường, chưa uống thuốc huyết áp bao giờ. Không sỏi thận, không gút.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Má tôi cao huyết áp. Trong nhà không ai chạy thận hay bệnh thận từ nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Không đau ngực, không khó thở khi nằm, không phù, tiểu không ít đi. Không sốt, không đau khớp, không nổi ban, không ho ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng cấp cứu hay bệnh hệ thống"
+    },
+    {
+     "id": "stress",
+     "noi_dung": "Cuối năm khách đoàn dồn dập, tôi đổi ca đêm liên tục. Nửa tháng trước bị khách phàn nàn, quản lý lập biên bản, từ đó ngủ 4–5 tiếng, ngứa như dữ hơn.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ca đêm ăn mì ly, xúc xích, uống 3–4 ly cà phê, có bữa thêm lon nước tăng lực. Hút chừng 5 điếu một ngày lúc căng. Bia thì tiệc tất niên mới uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn mặn, hút thuốc lá"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Thiệt ra tôi muốn bác sĩ truyền cho chai đạm hay chai nước cho mát gan, hết ngứa, khỏe để trụ tới Tết. Anh bảo vệ bên tôi truyền ở phòng tư, khen dữ lắm.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi anh mong hôm nay được làm gì, anh nghĩ cái gì sẽ giúp, hoặc đã từng truyền dịch chưa.",
+     "k": 1,
+     "y": "Lý do thật: muốn được truyền dịch"
+    },
+    {
+     "id": "bot_giat",
+     "noi_dung": "Tháng rồi khách sạn đổi chỗ giặt ủi, đồng phục thơm mùi lạ, tôi nghi dị ứng cái đó.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "lung",
+     "noi_dung": "Hai bên thắt lưng mỏi sau mỗi ca đứng, nằm nghỉ thì đỡ. Vợ nói chắc đau thận.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Sau nghỉ 5 phút: tay phải 148/92, tay trái 146/92 mmHg.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Da xanh nhạt. Cân 61 kg, cao 168 cm (BMI 21,6). Không phù mặt.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc nhợt nhẹ, củng mạc không vàng.",
+     "k": 1
+    },
+    "da": {
+     "a": "Da khô bong vảy mịn, nhiều vết gãi trầy và chấm đóng mài ở cẳng chân, tương tự ở cẳng tay và lưng. Không sẩn phù, không mụn nước, không tổn thương nguyên phát; kẽ ngón tay, cổ tay không rãnh ghẻ.",
+     "k": 1,
+     "hien": "Cẳng chân (anh chỉ thêm hai cẳng tay và lưng cũng vậy): bề mặt da như trong ảnh. Kẽ ngón tay, cổ tay không thấy gì lạ.",
+     "media": [
+      {
+       "vi_tri": "Cẳng chân",
+       "id": "HA-DA-1260",
+       "chu": "Da cẳng chân khô, bong vảy li ti, rải rác nhiều chấm nhỏ màu đỏ sậm đã đóng mài."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1 T2 rõ, không âm thổi, không tiếng cọ màng ngoài tim.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không tiếng cọ."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, không sờ thấy thận, không khối, không âm thổi cạnh rốn.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch đều hai bên; không âm thổi động mạch cảnh, đùi, bụng.",
+     "k": 1
+    },
+    "chi_duoi": {
+     "a": "Không phù.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Rung thận âm tính, không cầu bàng quang.",
+     "k": 0
+    },
+    "nuoc_tieu_mau": {
+     "a": "Nước tiểu vàng nhạt, nhiều bọt lâu tan, không đỏ.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Không sưng đau khớp; căng nhẹ cơ cạnh sống thắt lưng.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng sạch, amidan không to.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Định hướng tốt, không run vẫy, không dấu khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Ure 19,8 mmol/L · Creatinin 244 µmol/L · eGFR 28 mL/ph/1,73m² (CKD-EPI 2021)",
+     "ab": 1,
+     "bang": {
+      "ure": 19.8,
+      "creat": 244,
+      "egfr": 28
+     },
+     "n": "So creatinin 132 µmol/L (eGFR khoảng 59) của 22 tháng trước: giảm trên 3 tháng nên là mạn. eGFR < 60 lần đầu đo tại đây vẫn nên làm lại trong 2 tuần (QĐ 2388/2024 mục 3.2.3)."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "UACR 1.150 mg/g (≈ 130 mg/mmol)",
+     "ab": 1,
+     "n": "A3 (> 300 mg/g; QĐ 2388/2024 Bảng 8). Từ 70 mg/mmol (700 mg/g) trở lên không cần làm lại để khẳng định (QĐ 2388 mục 3.2.2)."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Protein 3+ · Hồng cầu 2+ · Bạch cầu, nitrit, glucose, ceton âm tính · Tỷ trọng 1,012 · pH 5,5",
+     "ab": 1,
+     "bang": {
+      "u_sg": 1.012,
+      "u_ph": 5.5,
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_pro": "3+",
+      "u_glu": "Âm tính",
+      "u_ket": "Âm tính",
+      "u_ery": "2+"
+     },
+     "n": "Hồng cầu từ 1+ trở lên cần đánh giá tiếp (QĐ 2388 mục 3.2.2); đi cùng protein niệu gợi ý nguồn gốc cầu thận."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 5,1 · Cl 108 mmol/L",
+     "ab": 1,
+     "bang": {
+      "na": 138,
+      "k": 5.1,
+      "cl": 108
+     },
+     "n": "Kali hơi cao: cần biết trước khi khởi ức chế hệ renin-angiotensin."
+    },
+    "ctm": {
+     "v": "e",
+     "r": "Hb 106 g/L, hồng cầu đẳng bào đẳng sắc; bạch cầu 7,2 G/L; tiểu cầu 232 G/L",
+     "ab": 1,
+     "bang": {
+      "wbc": 7.2,
+      "neu_pct": 62.0,
+      "neu": 4.46,
+      "lym_pct": 27.0,
+      "lym": 1.94,
+      "mono_pct": 7.0,
+      "mono": 0.5,
+      "eos_pct": 3.0,
+      "eos": 0.22,
+      "baso_pct": 1.0,
+      "baso": 0.07,
+      "rbc": 3.66,
+      "hgb": 106,
+      "hct": 0.32,
+      "mcv": 88,
+      "mch": 29.0,
+      "mchc": 329,
+      "plt": 232
+     }
+    },
+    "abdus": {
+     "v": "e",
+     "r": "Thận phải 90 × 42 mm, thận trái 88 × 41 mm; vỏ mỏng 7–8 mm, tăng hồi âm, phân biệt tủy – vỏ kém. Không ứ nước, không sỏi. Gan mật bình thường.",
+     "ab": 1,
+     "n": "Siêu âm làm được dù không có X-quang. Thận nhỏ, vỏ mỏng là bằng chứng mạn tính (KDIGO 2024 điểm thực hành 1.1.3.1; QĐ 2388 mục 3.3); không tắc nghẽn."
+    },
+    "ferritin_sat": {
+     "v": "u",
+     "r": "Ferritin 150 ng/mL · TSAT 24%",
+     "n": "Đánh giá thiếu máu; thiếu máu là một chỉ định chuyển chuyên khoa thận (QĐ 2388 mục 4.2)."
+    },
+    "canxi": {
+     "v": "u",
+     "r": "Canxi toàn phần 2,14 mmol/L"
+    },
+    "phospho_mg": {
+     "v": "u",
+     "r": "Phospho 1,72 mmol/L · Magie 0,92 mmol/L",
+     "ab": 1,
+     "n": "Theo dõi canxi, phospho 3–6 tháng/lần ở giai đoạn 4 (QĐ 2388 Bảng 27)."
+    },
+    "bicarbonat": {
+     "v": "u",
+     "r": "HCO₃⁻ 20 mmol/L",
+     "ab": 1,
+     "n": "Chưa dưới 18 mmol/L nên chưa cần bicarbonat (QĐ 2388 mục 4.1.2.2); theo dõi."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol TP 5,9 · LDL-C 3,8 · HDL-C 0,95 · TG 2,3 mmol/L",
+     "ab": 1
+    },
+    "glu": {
+     "v": "u",
+     "r": "Glucose đói 5,2 mmol/L"
+    },
+    "hba1c": {
+     "v": "u",
+     "r": "5,4%",
+     "n": "Cùng glucose đói: chưa thấy đái tháo đường làm nguyên nhân."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang 84 l/p; Sokolow-Lyon 36 mm; sóng T không cao nhọn, QRS không giãn.",
+     "ab": 1,
+     "n": "Xem dấu tăng kali (QĐ 2388 mục 4.9.2) và dày thất trái."
+    },
+    "virus_mau": {
+     "v": "u",
+     "r": "HBsAg âm tính · anti-HCV âm tính · HIV âm tính",
+     "n": "Sàng lọc viêm gan B cho người BTM chưa biết tình trạng nhiễm, gồm HBsAg, anti-HBc, anti-HBs (QĐ 2388 mục 4.12.1.1)."
+    },
+    "anti_hbs_hbc": {
+     "v": "a",
+     "r": "Anti-HBs âm tính · anti-HBc âm tính",
+     "n": "Chưa có miễn dịch: tiêm vắc xin viêm gan B khi MLCT < 30 (QĐ 2388 mục 4.1.2.3)."
+    },
+    "acid_uric": {
+     "v": "a",
+     "r": "510 µmol/L",
+     "ab": 1,
+     "n": "Không triệu chứng: không hạ acid uric chỉ để làm chậm BTM (KDIGO 2024 KC 3.14.2; QĐ 2388 mục 4.1.2.1)."
+    },
+    "doppler_than": {
+     "v": "a",
+     "r": "Không thấy hẹp động mạch thận hai bên (vận tốc đỉnh tâm thu < 200 cm/s).",
+     "n": "ESC 2024 bệnh động mạch ngoại biên Bảng 13 kể suy thận không giải thích được là dấu gợi ý, ở đây đã có hướng cầu thận. Siêu âm Doppler là khảo sát đầu tay khi nghi hẹp (mục 8.3.2; PSV > 200 cm/s gợi hẹp > 50%)."
+    },
+    "ana": {
+     "v": "a",
+     "r": "ANA âm tính, anti-dsDNA âm tính",
+     "n": "Tìm nguyên nhân cầu thận; có thể để chuyên khoa làm."
+    },
+    "bo_the": {
+     "v": "a",
+     "r": "C3 1,1 g/L · C4 0,28 g/L (bình thường)"
+    },
+    "upcr": {
+     "v": "a",
+     "r": "UPCR 1.700 mg/g",
+     "n": "Khi UACR ≥ 70 mg/mmol có thể dùng UPCR thay (QĐ 2388 mục 3.2.2)."
+    },
+    "cystatin_c": {
+     "v": "a",
+     "r": "Cystatin C 2,4 mg/L; eGFR creatinin–cystatin C khoảng 27"
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 1,8 mIU/L, FT4 bình thường"
+    },
+    "chuc_nang_gan": {
+     "v": "a",
+     "r": "Bilirubin, ALP, GGT bình thường; albumin 37 g/L",
+     "n": "Loại ngứa do ứ mật."
+    },
+    "ige_tong": {
+     "v": "n",
+     "r": "IgE toàn phần 40 IU/mL",
+     "n": "Không có ban, không có bối cảnh dị ứng; không giúp quyết định."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Cơ sở không có X-quang.",
+     "n": "Không khó thở, phổi trong: không cần chuyển chỉ để chụp phim."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Bệnh thận mạn giai đoạn G4A3 (eGFR 28, UACR 1.150 mg/g), nghi nguyên nhân cầu thận; kèm tăng huyết áp, thiếu máu; ngứa liên quan bệnh thận",
+     "ok": 1,
+     "n": "eGFR < 60 và albumin niệu kéo dài trên 3 tháng (QĐ 2388 Bảng 6): 22 tháng trước đã có protein, hồng cầu niệu, creatinin 132; siêu âm thận nhỏ, vỏ mỏng. Nguyên nhân chưa xác định; bệnh thận IgA là khả năng, chỉ khẳng định bằng sinh thiết (QĐ 2388, bài Bệnh thận IgA mục 3.3)."
+    },
+    {
+     "t": "Tổn thương thận cấp",
+     "n": "Không có tăng creatinin trong 48 giờ hay 7 ngày được ghi nhận (QĐ 2388 Bảng 30); có số cũ 22 tháng và thận nhỏ, vỏ mỏng. Không nôn, tiêu chảy, tiểu không ít. Ibuprofen có thể chồng đợt cấp nên vẫn làm lại creatinin trong 2 tuần."
+    },
+    {
+     "t": "Hẹp động mạch thận",
+     "n": "Không có các dấu gợi ý chính: khởi phát THA trước 30 tuổi, THA nặng sau 55, âm thổi bụng, THA kháng trị, phù phổi đột ngột, hai thận chênh rõ (ESC 2024 PAD Bảng 13). Protein và hồng cầu niệu hướng về cầu thận."
+    },
+    {
+     "t": "Mày đay hoặc viêm da tiếp xúc (dị ứng)",
+     "n": "Không sẩn phù, không ban đỏ theo vùng tiếp xúc đồng phục, không tổn thương nguyên phát; kháng histamin không đỡ."
+    },
+    {
+     "t": "Ghẻ",
+     "n": "Không rãnh ghẻ kẽ tay, cổ tay; người nhà không ngứa."
+    },
+    {
+     "t": "Mệt, mất ngủ, ngứa do căng thẳng công việc",
+     "n": "Stress có thật nhưng không giải thích được thiếu máu, protein niệu, creatinin cao. Chỉ nghĩ tới sau khi loại nguyên nhân thực thể."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xin kết quả cũ, hỏi lại không trách móc, nói rõ thông tin khám không tự gửi về khách sạn",
+     "v": "c",
+     "n": "Số cũ quyết định mạn hay cấp: bằng chứng mạn tính dựa vào eGFR, albumin niệu cũ và hình ảnh (KDIGO 2024 điểm thực hành 1.1.3.1; QĐ 2388 mục 3.3)."
+    },
+    {
+     "t": "Chuyển khám chuyên khoa Thận sớm (không cấp cứu), giấy chuyển ghi số cũ – mới, UACR, tổng phân tích nước tiểu, siêu âm",
+     "v": "c",
+     "n": "Đủ nhiều tiêu chí: eGFR < 30, UACR > 700 mg/g, đái máu kèm albumin niệu, nguyên nhân chưa rõ, mất eGFR > 5 mL/phút/năm (QĐ 2388 mục 4.2; KDIGO 2024 Hình 48). Hẹn trong khoảng 2 tuần là lựa chọn của ca."
+    },
+    {
+     "t": "Khởi losartan 25 mg (hoặc 50 mg) 1 lần/ngày; thử creatinin, kali sau 2–4 tuần",
+     "v": "c",
+     "n": "Khuyến cáo mạnh ức chế hệ RAA khi BTM G1–G4 A3 không đái tháo đường (KDIGO 2024 KC 3.6.1, 1B). Khởi đầu 25 mg (QĐ 5904 Phần 3 mục G) hoặc 50 mg (QĐ 2388 Bảng 12): cả hai đúng, 25 mg thận trọng hơn khi K 5,1. MLCT < 30 cần cân nhắc và theo dõi sát HA, chức năng thận, điện giải (QĐ 2388 mục 7.4.2)."
+    },
+    {
+     "t": "Thêm dapagliflozin 10 mg/ngày (ngay hôm nay hoặc khi tái kiểm sau khởi losartan); dặn tạm ngưng khi nhịn ăn kéo dài, mổ, ốm nặng",
+     "v": "c",
+     "n": "eGFR ≥ 20 và UACR ≥ 200 mg/g (KDIGO 2024 KC 3.7.2, 1A; QĐ 2388 mục 4.1.2.1, liều dapagliflozin 10 mg và tạm ngưng khi nhịn ăn kéo dài, phẫu thuật, nguy kịch)."
+    },
+    {
+     "t": "Ngưng ibuprofen và các NSAID; nhức đầu thì paracetamol 500 mg khi cần, tổng dưới 3 g/ngày",
+     "v": "c",
+     "n": "QĐ 2388 mục 7.4.2: tránh hoặc hạn chế NSAID, ưu tiên paracetamol; QĐ 361/2014 Phụ lục NSAID mục 3.3: người có bệnh gan, thận dùng acetaminophen < 3 g/ngày."
+    },
+    {
+     "t": "Ngưng cetirizin; dưỡng ẩm da, không gãi mạnh; giải thích ngứa do thận, không phải dị ứng",
+     "v": "c",
+     "n": "Kháng histamin phần lớn không hiệu quả với ngứa do BTM; dưỡng ẩm giảm ngứa khi da khô (Verduzco & Shirazian, Kidney Int Rep 2020 – nguồn bổ sung tự tìm; KDIGO 2024 Bảng 38). Cetirizin phải giảm liều khi thận tổn thương (QĐ 3942/2014 Bảng 4); CrCl ước tính khoảng 29: tối đa 5 mg mỗi 2 ngày (SmPC cetirizin, emc – nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Không truyền dịch, truyền đạm; hỏi điều anh mong, giải thích vì sao và đưa việc làm thay thế",
+     "v": "c",
+     "n": "Chỉ tiêm khi không dùng được đường khác (TT 51/2017/TT-BYT Điều 4 khoản 1); dung dịch tinh thể dành cho tổn thương thận cấp do mất thể tích (QĐ 2388 mục 4.11.6.2a); quá tải thể tích phải tránh. Truyền đạm đi ngược việc giữ đạm 0,8 g/kg (KDIGO 2024 KC 3.3.1.1)."
+    },
+    {
+     "t": "Đo huyết áp đúng cách tại nhà; đích HATT 120–129 mmHg (hoặc < 120 nếu dung nạp)",
+     "v": "c",
+     "n": "ESC 2026 mục 5.2.1: eGFR < 30 thì cá thể hóa, 120–129 hợp lý cho nhiều người; KDIGO 2024 KC 3.4.1: < 120 nếu dung nạp (đo chuẩn hóa). Cả hai đều đúng."
+    },
+    {
+     "t": "Ăn giảm muối < 5 g/ngày (bỏ mì ly, xúc xích ca đêm), đạm khoảng 50 g/ngày (0,8 g/kg), bớt món rất giàu kali nhưng không kiêng hết rau quả; bỏ thuốc lá",
+     "v": "c",
+     "n": "Natri < 2 g/ngày (KDIGO 2024 KC 3.3.2.1; QĐ 2388 mục 4.1.2.1). Đạm 0,8 g/kg (KDIGO 3.3.1.1); 0,55–0,60 g/kg chỉ khi bác sĩ thận giám sát (QĐ 2388 mục 4.1.1). Bỏ thuốc lá; phòng tăng kali nhưng cân nhắc kỹ việc hạn chế rau quả (QĐ 2388 mục 4.1.1)."
+    },
+    {
+     "t": "Quyết định statin: atorvastatin 20 mg/ngày, hoặc ước tính nguy cơ 10 năm trước rồi quyết",
+     "v": "c",
+     "n": "ESC 2026 Bảng khuyến cáo 10 (I, A): phác đồ statin tích cực, an toàn ở BTM, cho mọi BTM eGFR < 60 chưa thay thế thận; QĐ 2388 mục 4.6.3, Bảng 20 (atorvastatin 20 mg). KDIGO 2024 KC 3.15.1.3: tuổi 18–49 chỉ gợi ý khi có bệnh mạch vành, ĐTĐ, đột quỵ hoặc nguy cơ 10 năm > 10%. Khởi nay hay hoãn để tính nguy cơ đều đúng."
+    },
+    {
+     "t": "Dặn dấu hiệu đi cấp cứu và tạm xếp lịch ca: khó thở, phù nhanh, tiểu ít hẳn, lơ mơ, đau ngực, yếu cơ, hồi hộp, nôn nhiều",
+     "v": "c",
+     "n": "Quá tải dịch, hội chứng urê máu cao, viêm màng ngoài tim là chỉ định xét lọc máu (QĐ 2388 mục 5.1.2); tăng kali gây yếu liệt, rối loạn nhịp (QĐ 2388 mục 4.9.2)."
+    },
+    {
+     "t": "Tiêm vắc xin cúm hằng năm, phế cầu; viêm gan B nếu chưa miễn dịch",
+     "v": "a",
+     "n": "QĐ 2388 Bảng 44 (cúm 1B; phế cầu khi MLCT < 30, 1B) và mục 4.1.2.3 (viêm gan B khi MLCT < 30)."
+    },
+    {
+     "t": "Thêm amlodipin 5 mg ngay nếu muốn hạ áp nhanh hơn",
+     "v": "a",
+     "n": "QĐ 2388 mục 4.3.2.2: phối hợp ức chế RAS với chẹn canxi hoặc lợi tiểu. Chỉ losartan rồi chỉnh sau 2–4 tuần cũng được."
+    },
+    {
+     "t": "Xin giấy nghỉ hoặc đổi bớt ca đêm ít ngày để ngủ, gợi ý hỗ trợ tâm lý",
+     "v": "a",
+     "n": "Stress và thiếu ngủ cuối năm làm nặng ngứa, mệt; đề xuất của ca."
+    },
+    {
+     "t": "Cho về với chẩn đoán dị ứng, stress: đổi hoặc tăng kháng histamin, hẹn khi không đỡ",
+     "v": "w",
+     "n": "Bỏ sót BTM G4A3: mất cơ hội dùng thuốc bảo vệ thận và chuyển sớm (KDIGO 2024 Bảng 34)."
+    },
+    {
+     "t": "Truyền NaCl, glucose hoặc đạm theo yêu cầu",
+     "v": "w",
+     "n": "Không chỉ định (TT 51/2017 Điều 4 khoản 1); quá tải thể tích và đạm thừa ở người eGFR 28 (QĐ 2388 mục 4.11.6.1; KDIGO 3.3.1.1)."
+    },
+    {
+     "t": "Kê meloxicam, diclofenac hoặc ibuprofen cho mỏi lưng",
+     "v": "h",
+     "n": "NSAID gây độc thận, tăng kali, nhất là cùng ức chế RAS (QĐ 2388 mục 4.9.1, 7.4.2, 9.2)."
+    },
+    {
+     "t": "Kê corticoid uống hoặc tiêm cho ngứa",
+     "v": "w",
+     "n": "Không có tổn thương viêm hay dị ứng; thêm thuốc không chỉ định làm nhiễu chẩn đoán."
+    },
+    {
+     "t": "Kê thuốc ngủ, an thần cho mất ngủ",
+     "v": "w",
+     "n": "Ngủ kém có nguyên nhân ngứa và stress chưa giải quyết; người làm ca đêm dễ ngủ gật khi trực."
+    },
+    {
+     "t": "Kê allopurinol vì acid uric 510",
+     "v": "w",
+     "n": "Tăng acid uric không triệu chứng: gợi ý không hạ để làm chậm BTM (KDIGO 2024 KC 3.14.2); chỉ điều trị khi có triệu chứng (QĐ 2388 mục 4.1.2.1)."
+    },
+    {
+     "t": "Nhập viện để lọc máu hoặc truyền dịch",
+     "v": "w",
+     "n": "Chưa có chỉ định lọc máu. Ngứa, chán ăn, sụt cân nằm trong dấu hiệu cân nhắc lọc máu của suy thận nặng, nhưng thường chỉ định khi MLCT còn 5–7 (QĐ 2388 mục 5.1.2); anh 28."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Bệnh thận mạn G4 (eGFR 28) A3 (UACR 1.150 mg/g), tiến triển nhanh (eGFR 59 → 28 trong 22 tháng)",
+     "Nguyên nhân chưa xác định, hướng cầu thận (protein + hồng cầu niệu; tiền sử tiểu màu xá xị sau viêm họng)",
+     "Biến chứng: tăng huyết áp, thiếu máu đẳng bào (Hb 106), tăng phospho, bicarbonat giảm nhẹ, kali 5,1",
+     "Ngứa liên quan BTM (da khô, vết gãi, không ban nguyên phát)",
+     "Đang dùng thuốc không phù hợp thận: ibuprofen, cetirizin liều cao"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: đặc điểm ngứa (có ban trước khi gãi không, ai cùng ngứa) → thuốc đang uống, kể cả giảm đau mua lẻ → mệt, ăn uống, cân → nước tiểu (bọt, màu, tiểu đêm) → khám sức khỏe cũ → mong muốn hôm nay. Khám: huyết áp, da, niêm mạc, phù, tim phổi, âm thổi bụng. Cận lâm sàng: creatinin–eGFR, điện giải, công thức máu, tổng phân tích nước tiểu, UACR, siêu âm bụng.",
+     "Vì sao không điển hình: không phù, không tiểu ít; bệnh nhân đến vì ngứa và mệt, tự quy cho dị ứng và stress. Cái suýt làm bỏ qua: giấu kết quả cũ, ngứa được chữa như bệnh da. Ở giai đoạn sớm BTM thường không triệu chứng; triệu chứng thường xuất hiện muộn (QĐ 2388 mục 3.1).",
+     "Mạn hay cấp: cần bằng chứng kéo dài trên 3 tháng (QĐ 2388 Bảng 6 và mục 3.3). Ở đây: số cũ 22 tháng, thận nhỏ vỏ mỏng, thiếu máu đẳng bào. eGFR < 60 lần đầu ở cơ sở này vẫn làm lại trong 2 tuần (QĐ 2388 mục 3.2.3).",
+     "Phân tầng: G4 (15–29) và A3 (> 300 mg/g) (QĐ 2388 Bảng 7, 8) – G4A3 thuộc nhóm nguy cơ cao nhất, chuyên khoa thận theo dõi ít nhất 4 lần mỗi năm (QĐ 2388 Bảng 9).",
+     "Loại tổn thương thận cấp: không đủ tiêu chuẩn thời gian (tăng ≥ 0,3 mg/dL trong 48 giờ hoặc ≥ 1,5 lần trong 7 ngày; QĐ 2388 Bảng 30), nhưng NSAID vẫn có thể chồng đợt cấp nên ngưng và thử lại.",
+     "Loại hẹp động mạch thận: không có dấu gợi ý trong ESC 2024 PAD Bảng 13 (THA sớm trước 30, THA kháng trị, âm thổi bụng, phù phổi đột ngột, thận chênh); hồng cầu và protein niệu hướng cầu thận. Doppler làm được nếu còn nghi (khảo sát đầu tay, mục 8.3.2); CT mạch không có ở đây do không có X-quang."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển chuyên khoa thận là quyết định chính: nguyên nhân chưa rõ, eGFR < 30, UACR > 700 và đái máu (QĐ 2388 mục 4.2; KDIGO 2024 Hình 48). Không phải cấp cứu vì không quá tải, không urê máu nặng, kali chỉ tăng nhẹ.",
+     "Trong lúc chờ, làm ngay phần cơ sở làm được: ngưng thuốc hại thận, chỉnh thuốc, khởi ức chế RAA và SGLT2, đo huyết áp, ăn giảm muối. Bác sĩ không chuyên khoa loại nguyên nhân chức năng như NSAID, chỉnh liều thuốc theo MLCT, tư vấn ăn uống (QĐ 2388 Bảng 10); ức chế RAA, SGLT2 theo mục 4.1.2.1.",
+     "Sau khi khởi losartan: kiểm creatinin, kali sau 2–4 tuần; creatinin tăng quá 30% trong 4 tuần thì xem xét giảm hoặc ngưng (KDIGO điểm thực hành 3.6.4; QĐ 2388 mục 4.3.2.2), hoặc quá 25% theo QĐ 2388 mục 7.4.2 (thận trọng hơn). Kali tăng thì ưu tiên biện pháp hạ kali trước khi giảm thuốc (KDIGO 2024 điểm thực hành 3.6.3). Chức năng thận xấu đi rõ sau khi dùng ức chế hệ RAA cũng là dấu gợi ý hẹp động mạch thận: khi đó siêu âm Doppler (ESC 2024 PAD Bảng 13, mục 8.3.2).",
+     "Truyền dịch: hỏi ra mong muốn trước, công nhận nỗi mệt, rồi giải thích bằng số của chính anh (creatinin 132 → 244): nước vào tĩnh mạch không sửa được bộ lọc đã xơ, lại có thể làm tăng huyết áp, ứ dịch. Đưa việc thay thế: thuốc bảo vệ thận, dưỡng ẩm, hẹn cụ thể.",
+     "Ngứa: xử trí theo hướng da khô và bệnh thận (dưỡng ẩm; thuốc ức chế kênh canxi alpha2delta như gabapentin do bác sĩ chỉnh liều; KDIGO 2024 Bảng 38). Không có liều gabapentin trong ca vì để bác sĩ thận chỉnh.",
+     "Giấy nghỉ và bí mật: kết quả khám của anh là thông tin riêng; chỉ cấp giấy nghỉ theo yêu cầu, không tự báo khách sạn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "Viên 25 mg",
+      "lieu": "25 mg × 1 lần/ngày (hoặc 50 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định theo lịch ca của anh",
+      "so_ngay": "Lâu dài; thử creatinin, kali sau 2–4 tuần, tái khám",
+      "ghi_chu": "25 mg (QĐ 5904 Phần 3 mục G) hoặc 50 mg (QĐ 2388 Bảng 12). Ưu tiên liều tối đa dung nạp sau đó (KDIGO 2024 điểm thực hành 3.6.1). Không phối hợp thêm ức chế men chuyển (KDIGO KC 3.6.4)."
+     },
+     {
+      "thuoc": "Dapagliflozin",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng giờ losartan hoặc thêm sau tái kiểm",
+      "so_ngay": "Lâu dài, đến khi lọc máu hoặc ghép (QĐ 2388 mục 4.1.2.1)",
+      "ghi_chu": "Tạm ngưng khi nhịn ăn kéo dài, mổ, ốm nặng (QĐ 2388 mục 4.1.2.1). Dặn vệ sinh vùng sinh dục, báo nếu ngứa rát: có tăng nhiễm nấm sinh dục, thường nhẹ (KDIGO 2024, phần bàn luận khuyến cáo 3.7)."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng giờ mỗi ngày",
+      "so_ngay": "Lâu dài (nếu quyết định dùng)",
+      "ghi_chu": "QĐ 2388 Bảng 20; ESC 2026 Bảng KC 10. Có thể hoãn để tính nguy cơ 10 năm (KDIGO 3.15.1.3)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg mỗi lần khi nhức đầu, cách ít nhất 6 giờ; không quá 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi cần",
+      "so_ngay": "Ngắn, khi đau",
+      "ghi_chu": "Trần dưới 3 g/ngày cho người bệnh thận (QĐ 361/2014 Phụ lục NSAID mục 3.3); mốc 2 g và khoảng cách là lựa chọn thận trọng của ca."
+     },
+     {
+      "thuoc": "Kem dưỡng ẩm không mùi",
+      "ham_luong": "Kem hoặc mỡ",
+      "lieu": "Bôi lớp mỏng ngày 2 lần",
+      "duong": "Bôi da",
+      "thoi_diem": "Sau tắm và trước khi ngủ",
+      "so_ngay": "Duy trì",
+      "ghi_chu": "Dưỡng ẩm khi da khô (KDIGO 2024 Bảng 38; Verduzco & Shirazian 2020). Số lần bôi là lựa chọn của ca."
+     }
+    ],
+    "dan_do": [
+     "Mang giấy chuyển và ảnh kết quả cũ đến chuyên khoa thận (lý do chuyển: QĐ 2388 mục 4.2), trong khoảng 2 tuần (mốc do ca chọn); có sinh thiết thận hay không do bác sĩ ở đó quyết.",
+     "Theo dõi đều ở chuyên khoa thận, ít nhất 4 lần mỗi năm (QĐ 2388 Bảng 9).",
+     "Thử lại creatinin, eGFR, kali sau 2 tuần và 2–4 tuần sau khi uống losartan (QĐ 2388 mục 3.2.3; KDIGO 2024 điểm thực hành 3.6.2).",
+     "Bỏ hẳn thuốc giảm đau mua lẻ và cetirizin liều cao; mua thuốc gì cũng nói mình có bệnh thận.",
+     "Không truyền dịch, truyền đạm, không uống thuốc nam, thuốc không rõ; muối dưới 5 g/ngày (KDIGO KC 3.3.2.1), đạm vừa phải khoảng 50 g/ngày (KDIGO KC 3.3.1.1); bỏ thuốc lá.",
+     "Đo huyết áp tại nhà: ngồi tựa lưng, nghỉ từ 5 phút, đo 2 lần cách 1–2 phút (QĐ 2388 mục 4.3.1); đo sáng và tối (lựa chọn của ca), ghi sổ mang theo.",
+     "Đi cấp cứu ngay nếu khó thở, phù nhanh, tiểu ít hẳn, lơ mơ, đau ngực, yếu cơ, tim đập bất thường hoặc nôn không ăn uống được (QĐ 2388 mục 4.9.2, 5.1.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Xử trí ẩu nhưng may mắn không sao (diễn biến do ca dựng). Khâu ẩu: phòng khám chiều đông, anh nài quá nên được cho truyền 500 mL NaCl 0,9% \"cho yên tâm\" khi chưa đợi kết quả creatinin, kali, không nghe phổi, không xem phù; toa losartan phát ra mà không hẹn ngày thử lại máu, giấy giới thiệu chỉ ghi \"khám thận khi rảnh\". May mắn: hôm đó anh chưa phù, tiểu còn tốt, kali chỉ 5,1; chưa hết chai anh đã rút kim vì quản lý gọi vô ca, không khó thở. Ba hôm sau vợ thấy toa, bắt anh đặt lịch bệnh viện. Bác sĩ thận thử lại: kali 5,2, creatinin 251; không sinh thiết vì thận đã nhỏ, xếp nghi bệnh cầu thận mạn, chỉnh thuốc, hẹn mỗi tháng. Kết cục tạm ổn không làm việc truyền và không hẹn theo dõi thành đúng: thiếu lịch thử máu, một đợt kali cao hay ứ dịch có thể đã lọt qua.",
+ "nhieu": [
+  "Đổi chỗ giặt đồng phục: không ban theo vùng tiếp xúc, không liên quan.",
+  "Mỏi thắt lưng sau ca đứng, vợ nói \"đau thận\": cơ học, BTM thường không đau lưng kiểu này."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: hỏi \"có bệnh gì không\" thường không đủ; hỏi cụ thể giấy khám sức khỏe, kết quả cũ, không phán xét, nói rõ bí mật.",
+  "Không có X-quang: siêu âm vẫn làm được, đủ xem kích thước thận và tắc nghẽn; phần cần CT (nếu nghi hẹp động mạch thận) phải chuyển.",
+  "Không điển hình: ngứa không có ban nguyên phát kèm mệt và nước tiểu bọt phải nghĩ tới bệnh toàn thân, không chỉ dị ứng.",
+  "Muốn truyền dịch: hỏi ra mong đợi rồi trả lời bằng kế hoạch thay thế, không chiều cho yên chuyện.",
+  "Suýt gây hại: không sao sau một chai truyền không làm chai truyền đó đúng."
+ ],
+ "diem_nho": [
+  "Chẩn đoán BTM: eGFR < 60 hoặc tổn thương thận (UACR > 30 mg/g…) kéo dài ≥ 3 tháng (QĐ 2388 Bảng 6).",
+  "Phân giai đoạn: G4 là 15–29; A3 là UACR > 300 mg/g (QĐ 2388 Bảng 7, 8).",
+  "Chuyển chuyên khoa thận khi eGFR < 30, UACR > 700 mg/g hoặc albumin niệu kèm đái máu, nguyên nhân chưa rõ (QĐ 2388 mục 4.2; KDIGO 2024 Hình 48).",
+  "BTM A3: ức chế RAA và SGLT2 (eGFR ≥ 20) là nền tảng (KDIGO 2024 KC 3.6.1, 3.7.2).",
+  "Ngứa do BTM: dưỡng ẩm trước; kháng histamin ít hiệu quả."
+ ],
+ "nguon": [
+  "BYT – QĐ 2388/QĐ-BYT 2024, Bệnh thận mạn và một số bệnh lý thận – TL-0280 – mục 3.1–3.3, Bảng 6–9; 4.1.1, 4.1.2, 4.2, 4.3.2.2, Bảng 12; 4.6.3, Bảng 20; 4.9; 4.11.6, Bảng 30; 4.12.1.1; 5.1.2; 7.4.2; 9.2; Bảng 27, 44; bài Bệnh thận IgA.",
+  "KDIGO 2024 CKD Guideline – TL-0308 – KC 3.3.1.1, 3.3.2.1, 3.4.1, 3.6.1, 3.6.4, 3.7.2, 3.14.2, 3.15.1.3; điểm thực hành 1.1.3.1, 3.6.1–3.6.4; Bảng 34, 38; Hình 48.",
+  "ESC 2026 Guidelines CVD and CKD – TL-0293 – mục 5.2.1; Bảng khuyến cáo 10.",
+  "ESC 2024 Peripheral arterial and aortic diseases – TL-0058 – mục 8.3.2, Bảng 13.",
+  "BYT – TT 51/2017/TT-BYT – TL-0014 – Điều 4 khoản 1.",
+  "BYT – QĐ 361/QĐ-BYT 2014 – TL-0286 – Phụ lục NSAID mục 3.3.",
+  "BYT – QĐ 5904/QĐ-BYT 2019 – TL-0284 – Phần 3 mục G (losartan).",
+  "BYT – QĐ 3942/QĐ-BYT 2014, Dị ứng – miễn dịch lâm sàng (kho cũ) – Bảng 4 dược động học kháng histamin.",
+  "Nguồn bổ sung tự tìm: SmPC cetirizine 10 mg (emc) https://www.medicines.org.uk/emc/product/1710/smpc",
+  "Nguồn bổ sung tự tìm: Verduzco & Shirazian, Kidney Int Rep 2020;5:1387 https://pmc.ncbi.nlm.nih.gov/articles/PMC7486142",
+  "Ảnh da: SCIN (Google Research & Stanford)."
+ ],
+ "ghi_chu_bien_tap": [
+  "26/12/2026: viết ca MT-0628 (Sonnet). Đọc TL-0280, TL-0308, TL-0293, TL-0058, TL-0014, TL-0286, TL-0284, QĐ 3942/2014; 2 nguồn web bổ sung (cetirizin, ngứa do BTM).",
+  "Thiếu tài liệu: liều gabapentin cho ngứa do BTM không lọc máu, thời hạn hẹn chuyên khoa, liều dưỡng ẩm, công cụ tính nguy cơ 10 năm cho người Việt. Số liệu cận lâm sàng, diễn biến sau khám do ca dựng."
+ ]
+}

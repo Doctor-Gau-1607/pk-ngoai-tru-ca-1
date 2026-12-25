@@ -1,0 +1,901 @@
+{
+ "ma_ca": "MT-0119",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "Tăng huyết áp nguyên phát (theo dõi)",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Tăng huyết áp nguyên phát (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Cơn THA cấp cứu"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Có",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có X-quang",
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Côn trùng đốt",
+  "thuoc_dang_dung": "Tự mua kháng sinh không rõ",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Lê Văn Nhiêu",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Nông dân đã nghỉ hưu (trước trồng lúa, nay giao ruộng cho con trai, còn làm vườn mít, nuôi vài con gà)",
+  "can_nang": 54,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'bác Nhiêu' hoặc 'ông'. Ông xưng 'tui', gọi bác sĩ là 'bác sĩ', gọi con gái là 'con Thắm'.",
+  "tinh_cach": "Hiền, thật thà, nói giọng miền Tây, hay cười trừ. Tằn tiện, sợ phiền con. Mê chuyến hành hương đến mức giấu những gì sợ làm mình không được đi.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: chỉ mang theo ít tiền, hỏi giá từng thứ và 'cái này có cần không'; xin bỏ thứ 'làm cho đủ'. Kể thiếu: chỉ nói chuyện ong đốt, không tự nhắc huyết áp cũ.",
+  "nguoi_nha": "Con gái",
+  "ten_nguoi_nha": "Lê Thị Thắm",
+  "ngoai_hinh": {
+   "da": "#b9835c",
+   "toc": "#d8d8d8",
+   "kieuToc": "ngan",
+   "ao": "#6b5b45",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d3a27c",
+    "toc": "#1f1a16",
+    "kieuToc": "buoc",
+    "ao": "#7d4f6b",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "binh"
+   }
+  }
+ },
+ "ly_do_kham": "Ong đốt cẳng tay còn sưng ngứa, uống thuốc mua ngoài chợ chưa đỡ",
+ "khoa_cls": {
+  "nhom": [
+   "xquang"
+  ],
+  "loi_bao": "Phòng khám không có máy X-quang (cũng không có CT, nội soi); làm được xét nghiệm, que thử nước tiểu, điện tim, siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Lê Văn Nhiêu, 78 tuổi, nông dân đã nghỉ, được con gái chở đến. Ông chìa cẳng tay trái: bốn hôm trước phát bụi sau vườn bị ong vò vẽ đốt, còn sưng ngứa. Sinh hiệu lúc tiếp đón: HA 192/100 mmHg, mạch 86 l/p, nhiệt 36,8 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Ông Nhiêu bị chuyển cấp cứu hạ áp đường tĩnh mạch chỉ vì con số 192/100, dù tỉnh táo, không đau ngực, khó thở, nhìn mờ hay yếu liệt. Hạ nhanh ở người THA lâu năm có thể gây thiếu tưới máu cơ quan do mất tự điều hòa; không có tổn thương cơ quan đích cấp thì chỉnh thuốc uống ngoại trú (AHA/ACC 2025 mục 6.2). Cha con tốn tiền xe, viện phí, còn gói thuốc không tên vẫn nằm trong túi.",
+    "nhap_vien": "Ông Nhiêu nằm viện vì 'huyết áp cao quá', trong khi chưa đạt tiêu chuẩn chuyển khẩn (≥ 200/120, hoặc ≥ 180/110 kèm triệu chứng: QĐ 5904 Phần 3 mục D.1). Người 78 tuổi nằm viện dễ mệt, mất ngủ, cha con tốn khoản tiền đang dành dụm. Ra viện vẫn chưa ai hỏi vì sao ông bỏ thuốc nên khả năng bỏ tiếp rất cao.",
+    "chuyen_tuyen": "Ông được giấy chuyển lên tuyến trên để 'kiểm tra huyết áp và chụp phim', dù không có dấu hiệu THA thứ phát rõ hay biến chứng nặng (QĐ 5904 Phần 1 Bước 4 mục A). Ông ngại đi xa, tiền không đủ nên nhiều khả năng cất giấy ở nhà. Huyết áp 190 tiếp tục không được điều trị, nguy cơ đột quỵ và suy tim vẫn còn nguyên."
+   },
+   "loi_mo": "Chào bác sĩ. Tui bị ong đốt cái tay, bốn bữa rồi còn sưng, ngứa quá trời. Tui ra chợ mua thuốc uống mà chưa thấy xẹp, bác sĩ coi cho thuốc nào mạnh hơn. Mà khám coi nhiêu tiền nghen, tui mang theo ít thôi.",
+   "sinh_hieu": {
+    "mach": 86,
+    "ha": "192/100",
+    "nhiet": "36,8",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bốn hôm trước bị ong đốt ở cẳng tay trái, nay còn sưng và ngứa, muốn xin thuốc mạnh hơn cho mau xẹp.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám bề ngoài"
+    },
+    {
+     "id": "vet_dot",
+     "noi_dung": "Phát bụi chuối sau vườn trúng tổ ong vò vẽ, bị chích 2 mũi ở cẳng tay gần cổ tay. Đau buốt, sưng ngay; sưng nhất ngày thứ hai, hai bữa nay bớt đau, còn ngứa. Không thấy đỏ lan lên, không chảy mủ, không sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến tại chỗ, chưa bội nhiễm"
+    },
+    {
+     "id": "toan_than_sau_dot",
+     "noi_dung": "Lúc bị đốt không khó thở, không nghẹn cổ, không nổi mề đay khắp người, không choáng ngất. Mấy bữa nay đi tiểu như thường, nước tiểu vàng, không đau mỏi bắp thịt. Trước giờ bị ong đốt vài lần không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không phản vệ, không dấu ngộ độc nọc"
+    },
+    {
+     "id": "thuoc_mua",
+     "noi_dung": "Ra tiệm thuốc ngoài chợ mua thuốc chia sẵn từng gói, uống ngày 2 gói đã 3 ngày, còn 2 gói trong túi áo. Mỗi gói có 1 viên con nhộng đỏ vàng (người bán nói là 'trụ sinh'), 2 viên tròn nhỏ màu trắng, 1 viên dẹt màu hồng. Không vỏ, không tên, không toa.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi thuốc đang uống, thuốc tự mua, hoặc xin coi gói thuốc.",
+     "k": 1,
+     "y": "Tự mua kháng sinh không rõ, kèm viên lạ (không loại được NSAID, corticoid)"
+    },
+    {
+     "id": "tha_cu",
+     "noi_dung": "Bị 'cao máu' từ hồi 73 tuổi, trạm y tế xã cho amlodipin 5 mg ngày 1 viên, uống đều thì xuống cỡ 135/80. Năm tháng trước thấy khỏe, lại nghe nói uống hoài hại thận nên ngưng, từ đó không đo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có bệnh gì không' thì nói 'khỏe re'. Chỉ kể khi hỏi cụ thể huyết áp, thuốc huyết áp đã từng uống, hoặc khi bác sĩ báo huyết áp cao.",
+     "k": 1,
+     "y": "THA đã biết, tự ngưng thuốc: huyết áp tái tăng"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Hai ba bữa nay sáng dậy hơi nặng đầu, lát hết, không đau dữ dội. Không đau ngực, không khó thở, không nhìn mờ, không yếu tay chân, không méo miệng, nói không đớ, không buồn nôn, không lơ mơ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không triệu chứng tổn thương cơ quan đích cấp"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Ngủ không ngáy to, con gái không thấy ngưng thở. Không có cơn hồi hộp vã mồ hôi, không yếu cơ, chuột rút. Trước gói thuốc này không uống thuốc đau nhức, thuốc nam hay thuốc bổ gì. Chưa nghe nói bệnh thận.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chưa có dấu gợi ý THA thứ phát"
+    },
+    {
+     "id": "loi_song",
+     "noi_dung": "Ăn khô cá kho mặn, mắm, canh nêm đậm. Bỏ thuốc rê hơn mười năm; rượu đế chỉ một ly nhỏ đám tiệc. Ngày nào cũng ra vườn làm lặt vặt.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Ăn mặn"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Tự ăn, tắm, mặc đồ, đạp xe ra đầu xóm, còn làm vườn; cả năm nay không té. Đứng dậy không xây xẩm. Nghễnh ngãng nhẹ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "78 tuổi còn tự lập, không suy yếu rõ: ảnh hưởng cách điều trị"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Trong túi chỉ mang một trăm tám chục ngàn. Đề nghị thử cái gì ông cũng hỏi giá và 'cái này có cần không bác sĩ, hay làm cho đủ?'; nghe lý do rõ thì chịu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ đề nghị xét nghiệm hoặc hỏi về tiền.",
+     "k": 1,
+     "nhieu": 1,
+     "y": "Không đủ tiền xét nghiệm: phải xếp ưu tiên"
+    },
+    {
+     "id": "tu_doan",
+     "noi_dung": "Ông cho là 'chắc tại ong đốt nhức nên máu nó lên', hết sưng thì tự xuống.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Cách giải thích dễ kéo theo"
+    },
+    {
+     "id": "con_gai",
+     "noi_dung": "Con gái Thắm kể ở nhà có máy đo bắp tay mua cho má, ba không chịu đo vì 'đo ra số cao thêm lo'.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người hỗ trợ đo huyết áp và nhắc thuốc"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Chuyện thật: chùa tổ chức đoàn đi hành hương Yên Tử bằng máy bay, công ty du lịch đòi người từ 75 tuổi nộp giấy khám sức khỏe. Cả đời ông chưa đi máy bay, đã gom tiền đóng trước. Ông muốn xin giấy, nhưng sợ bác sĩ thấy tay sưng, máu cao thì không cho đi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi còn cần gì nữa, có dự định đi đâu, sao hôm nay mới đi khám, hoặc khi bàn lịch tái khám.",
+     "k": 1,
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Nghỉ 10 phút, đo hai lần mỗi tay: phải 188/98, trái 186/96 mmHg. Nghỉ thêm 20 phút: 186/96. Hai tay chênh dưới 10 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Ngồi nghỉ 5 phút: 188/98, mạch 84. Đứng 1 phút: 182/96, mạch 90. Đứng 3 phút: 184/98. Không hạ HA tư thế, không xây xẩm.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, nói chuyện rõ, nghễnh ngãng nhẹ. Cân nặng 54 kg, cao 162 cm (BMI 20,6). Không phù mặt, không vàng da.",
+     "k": 0
+    },
+    "da": {
+     "a": "Cẳng tay trái gần cổ tay: một sẩn phù đỏ khoảng 1,5 cm, giữa có điểm đốt đóng vảy nhỏ, quầng hồng nhạt; cạnh đó một vết đốt nhỏ đã đóng vảy. Không nóng rõ, không mủ, không vệt đỏ lan, không sờ thấy hạch nách. Không mề đay nơi khác.",
+     "k": 1,
+     "hien": "Cẳng tay trái gần cổ tay có hai chỗ đốt, chỗ lớn khoảng 1,5 cm.",
+     "media": [
+      {
+       "vi_tri": "Cẳng tay trái",
+       "id": "HA-DA-0858",
+       "chu": "Một sẩn hồng đỏ khoảng 1–1,5 cm, giữa có điểm vảy, quầng hồng nhạt; cạnh đó một vết xước nhỏ; không mụn nước, không mủ."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 86 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 86 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu hai bên, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Thở đều 18 l/p, không gắng sức.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói rõ. Không liệt mặt, sức cơ 5/5 bốn chi, không lệch tay, Babinski âm tính.",
+     "k": 1
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc hẹp nhẹ, bắt chéo động–tĩnh mạch nhẹ. Không xuất huyết, xuất tiết, phù gai thị (đèn soi cầm tay, khó thấy chu biên).",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, đùi, mu chân rõ hai bên. Không âm thổi động mạch cảnh, không âm thổi vùng bụng.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù, bắp chân mềm.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng dậy khỏi ghế không chống tay, đi vững, quay người ổn.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,9 mmol/L · Creatinin 102 µmol/L · eGFR 65 mL/ph/1,73m² (sổ khám năm ngoái: creatinin 96)",
+     "bang": {
+      "ure": 6.9,
+      "creat": 102,
+      "egfr": 65
+     },
+     "n": "ESC 2024 Bảng 15, mục 7 (I, A): đo creatinin, eGFR ở mọi người THA; cũng cần trước khi dùng thuốc ức chế hệ renin (QĐ 5904 Phần 3 mục G nêu cho ức chế men chuyển) và để so sánh sau ong đốt (50.000 đ)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 4,2 · Cl 103 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.2,
+      "cl": 103
+     },
+     "n": "Kali trước khi phối hợp ức chế thụ thể (QĐ 5904 Phần 1 Bước 2 mục 7; Phần 3 mục G) (60.000 đ)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 84 l/p, trục trái nhẹ. SV1 + RV5 = 37 mm (dày thất trái theo điện thế). Không ST chênh, không sóng Q, không rung nhĩ.",
+     "n": "Điện tim cho mọi người THA (ESC 2024 Bảng 15, I, B; QĐ 5904 Bước 2 mục 10). Sokolow-Lyon > 35 mm là dày thất trái (ESC 2024 Hình 12; VSH/VNHA 2024 Bảng 11): tổn thương mạn, không phải cấp (50.000 đ)."
+    },
+    "que_nt": {
+     "v": "e",
+     "r": "Protein vết · Hồng cầu âm tính · Glucose âm tính · Bạch cầu âm tính · Nitrit âm tính · Tỷ trọng 1.020",
+     "bang": {
+      "u_pro": "Vết",
+      "u_ery": "Âm tính",
+      "u_glu": "Âm tính",
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_sg": 1.02
+     },
+     "n": "Protein niệu định tính đủ cho xét nghiệm cơ bản (QĐ 5904 Bước 2 mục 9); máu âm tính không gợi ý tiểu huyết cầu tố hay myoglobin sau ong đốt (QĐ 3610, Ong đốt, mục 3a) (15.000 đ)."
+    },
+    "uacr": {
+     "v": "a",
+     "r": "UACR 28 mg/g",
+     "n": "ESC 2024 (I, A) khuyến cáo đo cùng creatinin; hôm nay que thử đủ, để dành tiền (120.000 đ)."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol toàn phần 5,2 · LDL-C 3,2 · HDL-C 1,2 · TG 1,6 mmol/L",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Bước 2 mục 6) nhưng không đổi quyết định hôm nay; làm khi có điều kiện (120.000 đ)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose máu 6,4 mmol/L (ông đã ăn sáng, không phải mẫu đói)",
+     "n": "Mẫu không đói khó đọc; thử lúc đói khi tái khám (QĐ 5904 Bước 2 mục 5)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Hb 132 g/L · BC 7,8 G/L · TC 230 G/L",
+     "bang": {
+      "hgb": 132,
+      "wbc": 7.8,
+      "plt": 230
+     },
+     "n": "Hemoglobin thuộc xét nghiệm cơ bản (QĐ 5904 Bước 2 mục 4) nhưng không đổi quyết định hôm nay; không sốt, không dấu nhiễm trùng, hoãn khi thiếu tiền."
+    },
+    "crp": {
+     "v": "n",
+     "r": "CRP 4 mg/L",
+     "n": "Không dấu bội nhiễm."
+    },
+    "ck": {
+     "v": "a",
+     "r": "CK 110 U/L",
+     "n": "QĐ 3610 có CK khi ong đốt nặng; 2 mũi, nước tiểu không có máu, không đau cơ thì chưa cần."
+    },
+    "echo": {
+     "v": "a",
+     "r": "Dày đồng tâm thất trái nhẹ, EF 62%, van tim không bệnh lý đáng kể.",
+     "n": "ESC 2024 Bảng 15 (I, B): siêu âm tim khi điện tim bất thường hoặc có triệu chứng tim; chưa đổi quyết định hôm nay và vượt tiền (250.000 đ), hẹn làm sau."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phòng khám không có X-quang.",
+     "thay_the": "ecg",
+     "n": "Không nằm trong xét nghiệm cơ bản THA (QĐ 5904 Bước 2); phim chỉ cần nếu khám phân loại sức khỏe, làm ở cơ sở khám sức khỏe đủ điều kiện."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "Phòng khám không có CT.",
+     "n": "Khám thần kinh bình thường, không dấu cấp."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Troponin T hs 9 ng/L",
+     "n": "Không đau ngực, điện tim không thiếu máu cấp."
+    },
+    "aldo": {
+     "v": "n",
+     "r": "Aldosteron, renin trong giới hạn.",
+     "n": "Đang có lý do rõ làm HA cao (bỏ thuốc, thuốc không tên), K bình thường; chưa sàng lọc."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát đã biết, tái tăng nặng (độ 3 theo QĐ 5904, độ 2 theo VSH/VNHA 2024) do tự ngưng amlodipin 5 tháng; có dày thất trái trên điện tim, chưa có tổn thương cơ quan đích cấp; 78 tuổi còn tự lập",
+     "ok": 1,
+     "n": "192/100, đo lại 186/96. Tâm thu ≥ 180 là độ 3 (QĐ 5904 Bước 3A). Năm năm trước đáp ứng amlodipin, ngưng rồi cao lại. HA ≥ 180/110 và dày thất trái xếp ít nhất nhóm nguy cơ cao (QĐ 5904 Bước 3B mục 2a, 2c)."
+    },
+    {
+     "t": "Phản ứng tại chỗ sau ong vò vẽ đốt (2 mũi), đang lui, chưa bội nhiễm, không phản ứng toàn thân",
+     "ok": 1,
+     "n": "Sưng đau giảm sau ngày thứ hai, không nóng đỏ lan, không sốt; nhiễm trùng thứ phát nếu có thường quanh ngày thứ 5 với sưng nóng đỏ đau tăng lại (QĐ 3610, Ong đốt, mục 5)."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "Không đau đầu dữ dội, đau ngực, khó thở, nhìn mờ, dấu thần kinh; đáy mắt không xuất huyết hay phù gai; điện tim không thiếu máu cấp; creatinin gần mức cũ. Không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1); chưa tới ngưỡng chuyển khẩn (QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát (gồm do thuốc: NSAID, corticoid có thể trong gói thuốc không tên)",
+     "n": "HA > 180 ở mọi tuổi là dấu gợi ý cần nghĩ tới (VSH/VNHA 2024, Tiền sử và triệu chứng gợi ý THA thứ phát), nhưng ông có lý do rõ (bỏ thuốc), từng đáp ứng tốt, K 4,2, không ngưng thở khi ngủ. NSAID và corticoid làm tăng HA (AHA/ACC 2025 Bảng 11): ngưng gói thuốc rồi đánh giá lại; không đạt dù đủ thuốc thì tầm soát."
+    },
+    {
+     "t": "Viêm mô tế bào bội nhiễm sau ong đốt",
+     "n": "Không nóng, đỏ lan, mủ, sốt; sưng đang giảm."
+    },
+    {
+     "t": "Tổn thương thận cấp do nọc ong (tiêu cơ vân, tan máu)",
+     "n": "Chỉ 2 mũi (người lớn > 30 mũi mới là nặng: QĐ 3610, Ong đốt, mục 1), tiểu bình thường, que thử không có máu, creatinin 102 so với 96."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho ông nghỉ, đo lại đúng quy trình (hai tay, tư thế), rà triệu chứng và tổn thương cơ quan đích cấp trước khi cho về",
+     "v": "c",
+     "n": "HA ≥ 180/110 phải loại trừ cấp cứu (ESC 2024 Bảng khuyến cáo 6); đo tư thế trước khi khởi hay tăng thuốc (ESC 2024 Bảng 15, I, B); quy trình đo (QĐ 5904 Phụ lục 1.1)."
+    },
+    {
+     "t": "Ngưng hẳn gói thuốc mua ngoài chợ (cả viên 'trụ sinh'), mang gói còn lại tái khám; không mua thuốc không nhãn",
+     "v": "c",
+     "n": "Không có chỉ định kháng sinh cho vết đốt chưa bội nhiễm (QĐ 3610, Ong đốt, mục 5); viên lạ không loại được NSAID, corticoid làm tăng HA (AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Khởi lại thuốc hạ áp, phối hợp liều thấp: amlodipin 5 mg + losartan 25 mg (hoặc perindopril) mỗi sáng",
+     "v": "c",
+     "n": "QĐ 5904 Bước 5 mục B.2 (phối hợp sớm, trừ độ 1 nguy cơ thấp, ≥ 80 tuổi hoặc dễ tổn thương); ESC 2024 Bảng 15 (I, B: phối hợp ngay từ đầu; I, A: dưới 85 tuổi không suy yếu vừa–nặng điều trị như người trẻ); VSH/VNHA 2024 (I, A: phối hợp đôi liều thấp)."
+    },
+    {
+     "t": "Chỉ khởi lại amlodipin 5 mg một mình, hẹn thêm thuốc sau",
+     "v": "a",
+     "n": "Chấp nhận nếu cân nhắc ông dễ tổn thương ở tuổi 78 (QĐ 5904 Bước 5 mục B.2); ESC 2024 Bảng 15 nêu ngoại lệ là từ 85 tuổi, hạ HA tư thế có triệu chứng hoặc suy yếu vừa–nặng."
+    },
+    {
+     "t": "Xếp xét nghiệm trong 180.000 đ: creatinin–ure, điện giải, điện tim, que thử nước tiểu; hoãn mỡ máu, đường huyết, UACR, siêu âm tim, giải thích từng thứ vì sao",
+     "v": "c",
+     "n": "Đúng nhóm đổi quyết định hôm nay (thận–kali trước thuốc, tổn thương cơ quan đích, loại cấp cứu); phần còn lại làm khi tái khám (QĐ 5904 Bước 2, khoảng cách mục 2: xét nghiệm cơ bản nhắc lại 6–12 tháng hoặc sớm hơn khi bất thường)."
+    },
+    {
+     "t": "Chăm sóc vết đốt: rửa sạch, chườm lạnh, bôi kem kháng histamin; đau thì paracetamol (dưới 3 g/ngày); dặn dấu hiệu bội nhiễm",
+     "v": "c",
+     "n": "QĐ 3610, Ong đốt, mục 4 và 5; kem promethazin bôi không quá 3–4 ngày, che nắng (SmPC Phenergan 2% cream); paracetamol < 3 g/ngày ở người cao tuổi, THA (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    },
+    {
+     "t": "Nói rõ: huyết áp cao phải uống lâu dài, số đẹp cũng không tự ngưng; hướng dẫn con gái đo HA tại nhà và ghi sổ; giảm mắm, khô, canh mặn",
+     "v": "c",
+     "n": "QĐ 5904 Bước 5 mục D.2; VSH/VNHA 2024 (đo tại nhà 3–7 ngày, sáng tối, mỗi lần 2 phép đo); ESC 2024 Bảng 15 (I, A: khoảng 5 g muối/ngày)."
+    },
+    {
+     "t": "Về giấy khám sức khỏe: nói thật là hôm nay chưa làm được; hạ huyết áp trước, rồi khám sức khỏe đúng quy định ở cơ sở đủ điều kiện",
+     "v": "c",
+     "n": "Lần khám bệnh ngoại trú này không phải khám sức khỏe để cấp giấy (TT 32/2023 Điều 30 khoản 2a); khi khám sức khỏe phải ghi đúng bệnh đang có (TT 25/2026, Mẫu số 03 mục IV)."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần (hoặc sớm hơn nếu có triệu chứng), mang sổ HA và vỉ thuốc",
+     "v": "c",
+     "n": "Theo dõi sát trong tháng đầu khi khởi trị (QĐ 5904 Bước 2, khoảng cách mục 3); eGFR đo 2–4 tuần sau khởi thuốc (AHA/ACC 2025 mục 5.2.9)."
+    },
+    {
+     "t": "Kê 'trụ sinh mạnh hơn' theo yêu cầu",
+     "v": "w",
+     "n": "Không bội nhiễm; kháng sinh chỉ khi sưng nóng đỏ đau tăng, sốt (QĐ 3610, Ong đốt, mục 5)."
+    },
+    {
+     "t": "Kê prednisolon uống để mau xẹp",
+     "v": "w",
+     "n": "QĐ 3610 nêu prednisolon để giảm phù nề khi ong đốt, nhưng phù ở đây chỉ vài cm, ông đang HA 190; corticoid toàn thân làm tăng HA, nên tránh khi được (AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Cho kháng histamin thế hệ 1 uống (chlorpheniramin, promethazin) để đỡ ngứa",
+     "v": "w",
+     "n": "Tránh ở người cao tuổi: kháng cholinergic, lú lẫn, té ngã (AGS Beers 2023 Bảng 2)."
+    },
+    {
+     "t": "Chuyển cấp cứu hạ áp",
+     "v": "w",
+     "n": "HA dưới 200/120, không triệu chứng nặng hay tổn thương cấp (QĐ 5904 Phần 3 mục D.1; AHA/ACC 2025 mục 6.2)."
+    },
+    {
+     "t": "Ký giấy 'đủ sức khỏe' ngay để ông kịp nộp",
+     "v": "w",
+     "n": "Chưa khám sức khỏe đúng mẫu, HA đang 190; ghi không đúng tình trạng là giấy sai (TT 25/2026, Mẫu số 03 mục IV)."
+    },
+    {
+     "t": "Cho ngậm hoặc uống nifedipin tác dụng nhanh để hạ liền",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh vì hạ mạnh, khó kiểm soát."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp nguyên phát đã biết, tái tăng nặng (192/100, độ 3 theo QĐ 5904; độ 2 theo VSH/VNHA 2024) do tự ngưng amlodipin 5 tháng",
+     "Dày thất trái theo điện tim (nguy cơ tim mạch cao); chưa có tổn thương cơ quan đích cấp, không hạ HA tư thế",
+     "Phản ứng tại chỗ sau 2 mũi ong vò vẽ đốt, chưa bội nhiễm, không phản ứng toàn thân",
+     "Đang tự uống gói thuốc không tên có 'trụ sinh' và viên lạ (cần ngưng)",
+     "Mong muốn thật: xin giấy khám sức khỏe để đi hành hương"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi bệnh: từ vết đốt đi tới ba điều ông không tự kể: thuốc đang uống (gói thuốc chợ), huyết áp cũ (đã bỏ thuốc), và còn cần gì nữa (giấy sức khỏe). Rà triệu chứng cơ quan đích và dấu toàn thân sau ong đốt.",
+     "Khám: đo lại sau nghỉ, hai tay, tư thế; tim, phổi, thần kinh, đáy mắt (đáy mắt khuyến cáo khi HA > 180/110: ESC 2024 Bảng 15, I, C); xem vết đốt tìm bội nhiễm, mề đay.",
+     "Cận lâm sàng trong 180.000 đ: creatinin 50 + điện giải 60 + điện tim 50 + que thử 15 = 175 nghìn. Creatinin không đổi nhiều, K bình thường, không protein đáng kể, không máu; điện tim dày thất trái, không thiếu máu cấp.",
+     "Kết luận: THA nguyên phát tái tăng do bỏ thuốc; vết đốt là tại chỗ, không giải thích được HA 190. Đừng dừng ở 'đau nên HA lên' (câu hỏi dừng lại suy nghĩ: nếu hết đau mà HA vẫn cao thì sao?).",
+     "Loại trừ cấp cứu: không tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1: ≥ 180/110 kèm tổn thương cấp); QĐ 5904 chuyển khẩn khi ≥ 200/120 hoặc ≥ 180/110 kèm triệu chứng. THA thứ phát: chưa có dấu gợi ý ngoài mức HA cao; ngưng viên lạ, đo lại, không đạt thì tầm soát.",
+     "Lưu ý áp dụng (≥ 75 tuổi): người rất cao tuổi ít có trong thử nghiệm và hay biểu hiện kín; ở đây ông còn tự lập, không suy yếu rõ nên áp dụng được khuyến cáo cho người dưới 85 tuổi, kèm đo HA tư thế mỗi lần chỉnh thuốc."
+    ],
+    "phan_tich_xu_tri": [
+     "Không hạ gấp: HA cao không tổn thương cấp thì khởi lại thuốc uống ngoại trú, không tiêm, không ngậm (AHA/ACC 2025 mục 6.2; QĐ 5904 Phần 3 mục D.1).",
+     "Phối hợp liều thấp amlodipin + losartan vì HA rất cao, nguy cơ cao, 78 tuổi chưa suy yếu (QĐ 5904 Bước 5 mục B.2; ESC 2024; VSH/VNHA 2024). Amlodipin ông từng dung nạp; losartan bắt đầu 25 mg (QĐ 5904 Phần 3 mục G).",
+     "Vết đốt: chăm sóc tại chỗ; không kháng sinh, không prednisolon, không uống kháng histamin thế hệ 1. Vết sạch, không nhiễm bẩn nên không cần SAT (QĐ 3610, Ong đốt, mục 4: tiêm phòng uốn ván khi vùng đốt nhiễm bẩn).",
+     "Giấy sức khỏe: nói trước lộ trình để ông không giấu số đo hay bỏ khám: kiểm soát HA, rồi khám sức khỏe đúng mẫu ở cơ sở đủ điều kiện; giấy có giá trị 12 tháng kể từ ngày ký (TT 32/2023 Điều 38 khoản 4a)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, giờ cố định",
+      "so_ngay": "Dùng lâu dài; cấp 30 ngày, tái khám sau 2 tuần",
+      "ghi_chu": "Khởi 5 mg, duy trì 5–10 mg; có thể phù mắt cá, đỏ mặt, hồi hộp (QĐ 5904 Phần 3 mục G)."
+     },
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "25 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng amlodipin",
+      "so_ngay": "Dùng lâu dài; cấp 30 ngày",
+      "ghi_chu": "Liều khởi đầu 25 mg (QĐ 5904 Phần 3 mục G); thay bằng perindopril cũng được. Kiểm creatinin, kali 2–4 tuần sau (AHA/ACC 2025 mục 5.2.8, 5.2.9). Tránh NSAID: làm giảm tác dụng mọi thuốc hạ áp do giữ natri; phối hợp chẹn canxi dihydropyridin với ức chế hệ renin còn giảm nguy cơ phù chân (AHA/ACC 2025 Bảng 11, Bảng 17)."
+     },
+     {
+      "thuoc": "Kem promethazin (Phenergan)",
+      "ham_luong": "Kem 2% (SmPC Phenergan 2% cream, nguồn bổ sung tự tìm)",
+      "lieu": "Bôi một lớp mỏng 2–3 lần/ngày",
+      "duong": "Bôi tại chỗ đốt",
+      "thoi_diem": "Khi còn ngứa, sau khi rửa sạch",
+      "so_ngay": "Hết ngứa thì thôi; không quá 3–4 ngày nếu chưa hỏi lại bác sĩ (SmPC Phenergan 2% cream)",
+      "ghi_chu": "QĐ 3610, Ong đốt, mục 4: chườm lạnh, kem kháng histamin 2–3 lần/ngày. Ông làm vườn: che, tránh nắng chỗ bôi (nguy cơ nhạy cảm ánh sáng); không bôi lên da rỉ nước, nhiễm trùng hay chàm (SmPC Phenergan 2% cream). Chỉ bôi, không uống."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "500 mg/lần khi đau, cách ít nhất 6 giờ, tối đa 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "3 ngày, hết đau thì thôi",
+      "ghi_chu": "Người cao tuổi, THA: dưới 3 g/ngày, tránh NSAID (QĐ 361/2014, Phụ lục NSAID mục 3.3); ca kê tối đa 2 g cho thận trọng (khoảng cách 6 giờ và 3 ngày là chọn của ca, không có trong tài liệu đã tải)."
+     }
+    ],
+    "dan_do": [
+     "Bỏ hẳn các gói thuốc chợ; lần sau mang gói còn lại cho bác sĩ coi.",
+     "Uống amlodipin và losartan mỗi sáng, cả hai, dù đo số đã đẹp (QĐ 5904 Bước 5 mục D.2).",
+     "Con gái đo HA sáng và tối, mỗi lần 2 lần cách 1–2 phút, ngồi nghỉ trước khi đo, ghi sổ 3–7 ngày trước hẹn (VSH/VNHA 2024, đo tại nhà).",
+     "Đi cấp cứu ngay khi HA ≥ 200/120, hoặc ≥ 180/110 kèm đau ngực, khó thở, đau đầu dữ dội, nhìn mờ, yếu liệt, nói đớ, lơ mơ, tiểu ít (QĐ 5904 Phần 3 mục D.1). Không tự ngậm thuốc hạ áp.",
+     "Kem bôi ngứa: dùng không quá 3–4 ngày, che nắng chỗ bôi (SmPC Phenergan 2% cream, Rwanda FDA 2025).",
+     "Vết đốt: giữ sạch, không gãi; sưng nóng đỏ đau tăng lại hoặc sốt thì đi khám; khó thở, nổi mề đay khắp người, choáng, nước tiểu sẫm hay tiểu ít thì đi cấp cứu (QĐ 3610, Ong đốt, mục 3 và 5).",
+     "Ăn bớt mắm, khô, canh nêm mặn, khoảng 5 g muối/ngày (ESC 2024; QĐ 5904 Phụ lục 3.2).",
+     "Tái khám sau 2 tuần, mang sổ HA và vỉ thuốc (theo dõi sát trong tháng đầu: QĐ 5904 Bước 2, khoảng cách mục 3); huyết áp ổn hơn thì làm giấy khám sức khỏe ở cơ sở đủ điều kiện."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Ông Nhiêu tái khám sau 2 tuần cùng con gái, mang sổ huyết áp và hai vỉ thuốc. Tay đã hết sưng. Sinh hiệu lúc tiếp đón: HA 164/90 mmHg, mạch 76 l/p, nhiệt 36,6 °C, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông bị chuyển lên tuyến tim mạch vì 'uống hai thuốc mà không xuống', dù chưa uống đủ cả hai. Tiêu chuẩn chuyển là không đạt HA mục tiêu dù đã đủ ≥ 3 thuốc có lợi tiểu (QĐ 5904 Phần 1 Bước 4 mục A.3). Cha con tốn một ngày đi xa và tiền xét nghiệm, ông lo mất chuyến đi mà cách dùng thuốc ở nhà vẫn không ai sửa.",
+    "nhap_vien": "Ông nằm viện vì HA 164/90 'trước khi đi xa', không triệu chứng. Không có tiêu chuẩn nhập viện ở mức này (QĐ 5904 Phần 3 mục D.1; ESC 2024 mục 10.1.1). Người 78 tuổi nằm viện thêm mệt, tốn tiền, và lần sau ông càng sợ đi khám.",
+    "cap_cuu": "Ông bị xử trí như cơn THA cấp cứu, hạ thêm bằng thuốc tiêm, trong khi HA 164/90 đã giảm rõ và ông khỏe. Hạ quá tay ở người lâu năm THA dễ gây choáng, té, thiếu máu não (AHA/ACC 2025 mục 6.2). Ông có thể bỏ luôn thuốc vì 'uống vô bị xỉu'."
+   },
+   "loi_mo": "Bác sĩ coi, tay tui hết sưng rồi. Ở nhà con Thắm đo cũng xuống nhiều, tui khỏe re. Bác sĩ coi được thì cho tui xin cái giấy sức khỏe, bên chùa họ hối nộp rồi.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "164/90",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tái khám theo hẹn; tay hết sưng ngứa từ tuần đầu. Xin giấy khám sức khỏe, công ty du lịch hẹn nộp trong hai tuần nữa. Kỳ này mang hai trăm ngàn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, hạn nộp giấy"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Amlodipin uống đều mỗi sáng. Losartan thì chỉ uống bữa nào đo trên 150, sợ 'hai thứ thuốc hạ quá lên máy bay xỉu', để dành. Cấp 30 viên mỗi thứ: amlodipin còn 16, losartan còn 23.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi cách uống từng thuốc, đếm vỉ, hoặc hỏi con gái.",
+     "k": 1,
+     "y": "Uống không đủ thuốc thứ hai: đáp ứng một phần"
+    },
+    {
+     "id": "ha_nha",
+     "noi_dung": "Sổ 7 ngày sáng tối: trung bình 156/86 (tâm thu 146–166, tâm trương 80–92).",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "HA ngoài phòng khám còn cao"
+    },
+    {
+     "id": "trieu_chung2",
+     "noi_dung": "Hết nặng đầu. Không choáng khi đứng dậy, không phù chân, không ho, không đau ngực, không khó thở, không yếu liệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dung nạp tốt, không biến cố"
+    },
+    {
+     "id": "thuoc_khac",
+     "noi_dung": "Không mua gói thuốc chợ nữa. Mỏi gối thì uống paracetamol một hai lần.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Đã ngưng viên lạ"
+    },
+    {
+     "id": "loi_song2",
+     "noi_dung": "Bớt khô mắm, còn ăn canh nêm đậm; vẫn ra vườn mỗi ngày.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "giay",
+     "noi_dung": "Giấy công ty đưa chỉ ghi 'giấy khám sức khỏe', không nói phải phân loại hay cần chụp phim. Ông xin bác sĩ ghi 'sức khỏe tốt' và đừng ghi huyết áp, 'kẻo họ không cho đi'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ giải thích giấy sẽ ghi gì, hoặc hỏi công ty cần giấy loại nào.",
+     "k": 1,
+     "y": "Muốn giấy không ghi bệnh"
+    },
+    {
+     "id": "tien2",
+     "noi_dung": "Vẫn hỏi giá trước; chịu thử lại máu thận khi nghe là để coi thuốc mới có hại thận không.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ đề nghị xét nghiệm.",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Ngân sách hạn chế"
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Nghỉ 10 phút: phải 164/90, trái 162/88 mmHg; đo lại sau 2 phút 162/88.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Ngồi nghỉ 5 phút: 162/88, mạch 76. Đứng 1 phút: 156/86. Đứng 3 phút: 158/86. Giảm tối đa 6/2 mmHg: không hạ HA tư thế.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tươi, nói chuyện vui. Cân 54 kg, không phù mặt.",
+     "k": 0
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm dịu, không ran.",
+     "k": 0,
+     "hien": "Thở đều 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù mắt cá hai chân.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "da": {
+     "a": "Cẳng tay trái còn hai chấm thâm nhạt chỗ đốt, không sưng, không nóng đỏ.",
+     "k": 0,
+     "hien": "Chỗ đốt ở cẳng tay trái còn hai chấm thâm nhạt."
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Ure 7,1 mmol/L · Creatinin 106 µmol/L · eGFR 62 mL/ph/1,73m²",
+     "bang": {
+      "ure": 7.1,
+      "creat": 106,
+      "egfr": 62
+     },
+     "n": "Đo eGFR 2–4 tuần sau khởi thuốc; với thuốc ức chế hệ renin, eGFR giảm tới 30% là dự kiến (AHA/ACC 2025 mục 5.2.9). 102 → 106 là trong giới hạn."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 139 · K 4,4 · Cl 103 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.4,
+      "cl": 103
+     },
+     "n": "Kali sau khi thêm losartan (AHA/ACC 2025 mục 5.2.8)."
+    },
+    "glu": {
+     "v": "a",
+     "r": "Glucose máu đói 5,8 mmol/L",
+     "bang": {
+      "glu": 5.8
+     },
+     "n": "Xét nghiệm cơ bản còn thiếu (QĐ 5904 Bước 2 mục 5); làm được nếu còn tiền."
+    },
+    "lipid": {
+     "v": "a",
+     "r": "Cholesterol toàn phần 5,3 · LDL-C 3,3 · HDL-C 1,2 · TG 1,7 mmol/L",
+     "n": "Xét nghiệm cơ bản, nhắc lại định kỳ 6–12 tháng (QĐ 5904 Bước 2); không đổi quyết định hôm nay."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 76 l/p, dày thất trái theo điện thế như trước.",
+     "n": "Làm cách đây 2 tuần, không triệu chứng mới."
+    },
+    "que_nt": {
+     "v": "n",
+     "r": "Protein vết, hồng cầu âm tính.",
+     "n": "Không đổi quyết định hôm nay."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Phòng khám không có X-quang.",
+     "n": "Nếu công ty đòi giấy phân loại sức khỏe, khám ở cơ sở đủ điều kiện: mục khám phân loại để đi học, đi làm có X-quang tim phổi (TT 25/2026, Mẫu số 03 mục III.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp nguyên phát đang điều trị, đỡ một phần sau 2 tuần (192/100 → 164/90; HA nhà 156/86), chưa đạt mục tiêu vì uống losartan không đều; không hạ HA tư thế, thận và kali ổn",
+     "ok": 1,
+     "n": "Giảm 28/10 mmHg khi mới chủ yếu uống 1 thuốc. Đạt mục tiêu cần 1–3 tháng (QĐ 5904 Bước 5 mục A.3; ESC 2024 mục 8.3.5: lý tưởng trong 3 tháng); chưa thể gọi là thất bại."
+    },
+    {
+     "t": "Tăng huyết áp kháng trị",
+     "n": "Kháng trị/không đạt dù đủ ≥ 3 thuốc (QĐ 5904 Bước 4 mục A.3); ông mới 2 thuốc và chưa uống đủ."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát",
+     "n": "HA đã giảm rõ khi uống lại và bỏ viên lạ; chưa cần tầm soát."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "Không triệu chứng, HA 164/90."
+    },
+    {
+     "t": "Tổn thương thận hoặc tăng kali do losartan",
+     "n": "Creatinin 102 → 106, K 4,2 → 4,4: trong giới hạn (AHA/ACC 2025 mục 5.2.8, 5.2.9)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đếm vỉ, hỏi cách uống từng thuốc, giải thích không uống theo số đo; con gái xếp hộp thuốc chia ngày và nhắc",
+     "v": "c",
+     "n": "Xem lại việc dùng thuốc khi chưa đạt mục tiêu (QĐ 5904 Bước 5 mục C.6); chủ động hỗ trợ tuân thủ: nhắc giờ, đơn giản hóa phác đồ (ESC 2024 Hình 11)."
+    },
+    {
+     "t": "Giữ amlodipin 5 mg + losartan 25 mg, uống đủ cả hai; mua được viên phối hợp liều cố định thì càng tốt; đánh giá lại sau 2–4 tuần",
+     "v": "c",
+     "n": "ESC 2024 Bảng 15 (I, B): viên phối hợp liều cố định; theo dõi sát trong tháng đầu (QĐ 5904 Bước 2, khoảng cách mục 3)."
+    },
+    {
+     "t": "Đặt mục tiêu huyết áp cho ông và nói rõ với hai cha con: trước mắt tâm thu 130 đến dưới 140, dung nạp tốt thì xuống dưới 130/80 (hoặc tâm thu 120–129); đạt trong 1–3 tháng",
+     "v": "c",
+     "n": "Các nguồn khác nhau, cách nào cũng được: QĐ 5904 (2019) Bước 5 mục A.2: người ≥ 65 tuổi tâm thu 130 đến dưới 140, tâm trương 70 đến dưới 80; VSH/VNHA 2024 Bảng 4: dưới 130/80 nếu dung nạp; ESC 2024 Bảng 15: tâm thu 120–129 nếu dung nạp (I, A); ESH 2023 (65–79 tuổi): dưới 140/80 là đích chính (I, A), dưới 130/80 nếu dung nạp tốt (I, B). QĐ 5904 viết cho trạm y tế xã; các bản mới dựa thêm thử nghiệm hạ áp tích cực. Thời hạn: QĐ 5904 Bước 5 mục A.3."
+    },
+    {
+     "t": "Tăng losartan 50 mg ngay hôm nay",
+     "v": "a",
+     "n": "Không sai nếu chắc ông sẽ uống đủ (khởi đầu 25 mg, liều duy trì tối ưu 100 mg: QĐ 5904 Phần 3 mục G), nhưng chưa biết đáp ứng khi uống đúng."
+    },
+    {
+     "t": "Thử lại creatinin và kali; giữ lại mỡ máu cho lần có điều kiện",
+     "v": "c",
+     "n": "Kiểm thận, kali 2–4 tuần sau khởi thuốc ức chế hệ renin (AHA/ACC 2025 mục 5.2.8, 5.2.9; 110.000 đ, vừa tiền)."
+    },
+    {
+     "t": "Giấy khám sức khỏe: không ghi 'bình thường', không giấu huyết áp; hẹn 2–4 tuần HA ổn hơn rồi khám sức khỏe đúng quy định ở cơ sở đủ điều kiện, mang đơn thuốc và phiếu xét nghiệm",
+     "v": "c",
+     "n": "Mẫu 03 hỏi tiền sử tăng huyết áp, ghi huyết áp đo được và bệnh, tật ở kết luận (TT 25/2026, Mẫu số 03); người có bệnh được tư vấn điều trị (TT 32/2023 Điều 37 khoản 3b). Phòng khám không có X-quang nên không làm đủ nếu công ty đòi giấy phân loại (Mẫu 03 mục III.1)."
+    },
+    {
+     "t": "Nếu công ty chỉ cần khám theo yêu cầu: cơ sở khám sức khỏe đủ điều kiện kết luận từng chuyên khoa theo yêu cầu, không phân loại",
+     "v": "a",
+     "n": "TT 25/2026 sửa Điều 36 khoản 7 TT 32/2023. Việc khám để cấp giấy phải làm theo quy trình khám sức khỏe, không phải lần khám bệnh này (TT 32/2023 Điều 30 khoản 2a)."
+    },
+    {
+     "t": "Dặn khi đi xa: mang đủ thuốc và toa trong túi xách tay, uống đúng giờ, mang sổ HA; giữ ngưỡng đi cấp cứu như cũ",
+     "v": "c",
+     "n": "Duy trì thuốc (QĐ 5904 Bước 5 mục D.2); ngưỡng cấp cứu (Phần 3 mục D.1). Hướng dẫn riêng về đi máy bay ở người THA: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Thêm thuốc thứ ba (lợi tiểu) ngay hôm nay",
+     "v": "w",
+     "n": "Chưa uống đủ 2 thuốc; 3 thuốc khi không đạt với 2 thuốc đã dùng đúng (ESC 2024, I, B)."
+    },
+    {
+     "t": "Cấp hoặc xác nhận giấy 'sức khỏe tốt', không ghi huyết áp",
+     "v": "w",
+     "n": "Giấy phải ghi bệnh, tật đang có (TT 25/2026 Mẫu 03 mục IV)."
+    },
+    {
+     "t": "Cho ngưng hoặc giảm thuốc vì 'đỡ rồi'",
+     "v": "w",
+     "n": "Không tự ý bỏ, giảm thuốc (QĐ 5904 Bước 5 mục D.2); duy trì suốt đời nếu dung nạp (ESC 2024, I, A)."
+    },
+    {
+     "t": "Đưa nifedipin tác dụng nhanh ngậm dự phòng lúc đi máy bay",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "THA nguyên phát đang điều trị, đỡ một phần (164/90; HA nhà 156/86), chưa đạt mục tiêu",
+     "Nguyên nhân chính: chỉ uống losartan khi đo cao; không hạ HA tư thế, creatinin và kali ổn",
+     "Phản ứng ong đốt đã khỏi",
+     "Muốn giấy khám sức khỏe không ghi huyết áp: cần giải thích thẳng"
+    ],
+    "phan_tich_chan_doan": [
+     "Hỏi: tách từng thuốc ('sáng nay uống viên nào?'), đếm vỉ, đọc sổ HA; đây là chỗ khác giữa đáp ứng chậm bình thường và thất bại điều trị sớm.",
+     "Khám và xét nghiệm: HA tư thế trước khi chỉnh thuốc (ESC 2024 Bảng 15, I, B); thận–kali sau losartan.",
+     "Mục tiêu HA, ghi cả bốn: QĐ 5904 (2019, ≥ 65 tuổi) tâm thu 130 đến dưới 140, tâm trương 70 đến dưới 80; VSH/VNHA 2024 dưới 130/80 nếu dung nạp; ESC 2024 tâm thu 120–129 nếu dung nạp; ESH 2023 (65–79 tuổi) dưới 140/80 là đích chính, dưới 130/80 nếu dung nạp tốt. Khác do năm và bằng chứng dùng. Ông chưa đạt mức nào."
+    ],
+    "phan_tich_xu_tri": [
+     "Sửa tuân thủ trước khi tăng bậc; nói bằng lý do của chính ông: muốn đi an toàn thì phải uống đủ, không phải uống khi số cao.",
+     "Giữ hai thuốc liều hiện tại, đánh giá lại 2–4 tuần; chưa đạt khi đã uống đủ thì tăng losartan hoặc amlodipin, rồi mới thêm lợi tiểu (ESC 2024; QĐ 5904 Bước 5 mục C).",
+     "Giấy sức khỏe: thương ông nhưng không ghi sai; ghi đúng là THA đang điều trị. Làm đúng thủ tục ở cơ sở đủ điều kiện; giấy có giá trị 12 tháng (TT 32/2023 Điều 38 khoản 4a)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài; còn 16 viên, cấp thêm cho đủ chuyến đi",
+      "ghi_chu": "Giữ liều (QĐ 5904 Phần 3 mục G: 5–10 mg)."
+     },
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "25 mg",
+      "lieu": "1 viên/ngày, uống đều",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng, cùng amlodipin",
+      "so_ngay": "Dùng lâu dài; còn 23 viên",
+      "ghi_chu": "Không uống theo số đo. Creatinin, kali đã kiểm. Có viên phối hợp amlodipin–losartan phù hợp liều thì thay được (hàm lượng viên phối hợp không có trong tài liệu đã tải)."
+     }
+    ],
+    "dan_do": [
+     "Mỗi sáng uống đủ hai viên, không uống theo số đo, không tự ngưng (QĐ 5904 Bước 5 mục D.2); con gái xếp sẵn hộp thuốc theo ngày.",
+     "Đo HA sáng tối, ghi sổ; tái khám sau 2–4 tuần, khi ổn thì 1–3 tháng một lần (QĐ 5904 Bước 2, khoảng cách mục 3).",
+     "Đi hành hương: thuốc và toa mang theo người; không ngậm thuốc hạ áp.",
+     "Giấy sức khỏe: đến cơ sở khám sức khỏe đủ điều kiện, khai đúng bệnh và thuốc đang uống.",
+     "Khi có điều kiện: siêu âm tim vì điện tim có dày thất trái (ESC 2024 Bảng 15, I, B) và bổ sung đường máu đói, mỡ máu còn thiếu (QĐ 5904 Bước 2 mục 5, 6).",
+     "Đi cấp cứu khi HA ≥ 200/120 hoặc ≥ 180/110 kèm triệu chứng nặng (QĐ 5904 Phần 3 mục D.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Sau lượt 2 ông uống đủ hai thuốc, con gái xếp hộp; ba tuần sau HA nhà khoảng 142/82. Ông khám sức khỏe ở bệnh viện đa khoa khu vực (có X-quang), giấy ghi đúng tăng huyết áp đang điều trị, và đi hành hương được. Ba tháng sau về, thấy khỏe, ông bỏ losartan rồi bỏ luôn amlodipin, đau gối lại mua gói thuốc chợ. Một sáng nặng đầu, con gái đo 178/94 và chở đến: tăng huyết áp tái phát vì cái gốc (tin 'khỏe là hết bệnh', mua thuốc không tên) chưa được giữ. Lần này khởi lại đúng thuốc, hẹn mỗi tháng, đếm vỉ và đăng ký quản lý bệnh mạn ở trạm y tế.",
+ "nhieu": [
+  "Vết ong đốt: kéo chú ý vào tay; chỉ là phản ứng tại chỗ, không giải thích được HA 190.",
+  "'Đau nên máu lên': ông tự giải thích; lý do thật là bỏ amlodipin 5 tháng.",
+  "Viên 'trụ sinh' trong gói: đòi kháng sinh mạnh hơn trong khi không bội nhiễm; các viên lạ đi kèm không loại được NSAID, corticoid.",
+  "Không đủ tiền: chọn creatinin, điện giải, điện tim, que thử; hoãn mỡ máu, UACR, siêu âm tim.",
+  "Giấy khám sức khỏe: ông giấu huyết áp vì sợ không được đi; phải nói thật và chỉ đường đi đúng."
+ ],
+ "bai_hoc_bien": [
+  "Người ≥ 75 tuổi đến vì chuyện 'vặt' (ong đốt) có thể đang mang tăng huyết áp rất cao không triệu chứng: đo HA và hỏi thuốc đã bỏ cho mọi người cao tuổi.",
+  "HA ≥ 180/110: việc đầu tiên là tìm tổn thương cơ quan đích cấp; không có thì khởi lại thuốc uống, không hạ gấp (ESC 2024 Bảng khuyến cáo 6; AHA/ACC 2025 mục 6.2).",
+  "Gói thuốc không tên: ngưng, giữ lại cho bác sĩ coi; kháng sinh cho vết đốt chỉ khi bội nhiễm (QĐ 3610).",
+  "Đỡ một phần phải hỏi từng viên thuốc trước khi tăng bậc (QĐ 5904 Bước 5 mục C.6).",
+  "Tái phát sau khi 'đạt' được thứ muốn: giữ người bệnh bằng hẹn tháng, hộp thuốc, người nhà; duy trì suốt đời nếu dung nạp (ESC 2024, I, A)."
+ ],
+ "diem_nho": [
+  "Cấp cứu THA: HA ≥ 180/110 kèm tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1); QĐ 5904 chuyển khẩn khi ≥ 200/120 hoặc ≥ 180/110 kèm triệu chứng.",
+  "≥ 180/110 gọi độ 3 theo QĐ 5904, độ 2 theo VSH/VNHA 2024.",
+  "Người < 85 tuổi, không suy yếu vừa–nặng điều trị như người trẻ, đo HA tư thế trước khi khởi hay tăng thuốc (ESC 2024).",
+  "Ong vò vẽ đốt người lớn > 30 mũi là nặng; bội nhiễm hiếm, thường quanh ngày thứ 5 (QĐ 3610).",
+  "Giấy khám sức khỏe: khám bệnh ngoại trú không thay được khám sức khỏe; khám theo yêu cầu thì không phân loại (TT 32/2023; TT 25/2026)."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019, Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã – TL-0284 – Phần 1 (Bước 2, Bước 3A, 3B, 4, 5; Phụ lục 1.1); Phần 3 mục D.1, G; Phụ lục 3.2.",
+  "BYT – QĐ 3610/QĐ-BYT 2015, Hướng dẫn chẩn đoán và xử trí ngộ độc – TL-0035 – bài Ong đốt, mục 1, 3, 4, 5.",
+  "BYT – QĐ 361/QĐ-BYT 2014, bệnh cơ xương khớp – TL-0286 – Phụ lục NSAID mục 3.3.",
+  "BYT – TT 32/2023/TT-BYT (TL-0669) Điều 30, 37, 38; TT 25/2026/TT-BYT (TL-0668 và bản sửa đổi) Điều 36, Phụ lục XXIV Mẫu số 03.",
+  "VSH/VNHA 2024 – TL-0288 – mục tiêu điều trị, khuyến cáo phối hợp, đo HA tư thế, đo tại nhà, THA thứ phát, tổn thương cơ quan đích.",
+  "ESC 2024 Guidelines for elevated BP and hypertension – TL-0305 – mục 8.3.5, 10.1.1; Hình 11, Hình 12; Bảng khuyến cáo 6; Bảng 15.",
+  "ESH 2023 – TL-0312 – mục 15.3, bảng Treatment strategies in older persons.",
+  "AHA/ACC 2025 – TL-0297 – mục 5.2.8, 5.2.9, 6.2; Bảng 11, Bảng 17.",
+  "AGS Beers Criteria 2023 – TL-0022 – Bảng 2.",
+  "Nguồn bổ sung tự tìm: SmPC Phenergan 2% cream (promethazine), bản đăng trên Rwanda FDA 2025 – https://rwandafda.gov.rw/wp-content/uploads/2025/06//Phenergan_2_cream_Promethazine_2_gr_SmPC.pdf – chỉ định, cách bôi, thời gian, chống chỉ định, nhạy cảm ánh sáng."
+ ],
+ "ghi_chu_bien_tap": [
+  "Bản 1 (2026-12-25). Đã đọc: TL-0284 (Phần 1 toàn bộ, Phụ lục 1.1, Phần 3 mục D.1, G); TL-0035 (Ong đốt); TL-0305 (10.1.1, 7.4.2, 8.3.5, Bảng khuyến cáo 6, 10, Bảng 15, Hình 11, 12); TL-0288; TL-0297 (6.2, 5.2.8, 5.2.9, Bảng 11, Bảng 17); TL-0312 (15.3); TL-0022 (Bảng 2); TL-0286 (Phụ lục NSAID); TL-0668, TL-0669 (khám sức khỏe).",
+  "Mâu thuẫn ghi cả hai (mục có sẵn): mục tiêu HA ≥ 65 tuổi (MT-0042, MT-0200); phân độ độ 3/độ 2 (TQ-0067); cấp cứu THA (MT-0058); phối hợp đôi hay đơn trị (MT-0166); paracetamol người cao tuổi (TH-0295); giấy khám sức khỏe (NH-0050, MT-1033).",
+  "Thiếu tài liệu (đã bổ sung từ web): hàm lượng, thời gian bôi kem promethazin. Còn thiếu: hướng dẫn đi máy bay ở người THA; thành phần viên thuốc trong gói (không nhận dạng được, ca không đoán tên).",
+  "Khác MT-0087 (kiến đốt, THA mới, đòi kháng sinh) và MT-0197 (thiếu tiền, hưu giáo viên): ca này bỏ thuốc rồi tái tăng, ong vò vẽ, gói thuốc chợ, xin giấy đi hành hương, kết cục tái phát."
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "ma_ca": "HH-1254",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": "1 – viết 26/10/2026, soát nguồn với bản chữ kho tài liệu 0.3",
+ "phien_ban_ca": "2 – sửa yếu tố khởi phát 2026-12-25 (trước đó: 1 – viết 26/10/2026, soát nguồn với bản chữ kho tài liệu 0.3)",
  "benh": "HH_covid_19",
  "so_cai": {
   "chuyen_khoa": "Hô hấp cấp tính",
@@ -21,7 +21,7 @@
   "co_co_do": "Không",
   "so_luot_kham": 2,
   "nghe_nghiep": "Trẻ nhũ nhi",
-  "yeu_to_khoi_phat": "Sau uống rượu bia",
+  "yeu_to_khoi_phat": "Sau tiếp xúc trong nhà với bố mắc COVID-19",
   "thuoc_dang_dung": "Kháng sinh theo toa cũ",
   "ly_do_that_su_den_kham": "Bạn bè có bệnh tương tự"
  },
@@ -34,7 +34,7 @@
   "chieu_cao": 71,
   "xung_ho": "Bé trai 8 tháng (ở nhà gọi là bé Bơ), chưa nói được, chỉ ê a, khóc khi bị khám, bám mẹ. Mẹ kể bệnh: bác sĩ gọi mẹ là 'chị', mẹ xưng 'em' với bác sĩ và gọi bé là 'con' hoặc 'Bơ'.",
   "tinh_cach": "Mẹ 28 tuổi, bán hàng ở chợ, nói nhanh, tính toán từng đồng, hỏi giá trước khi đồng ý bất cứ việc gì. Thương con nhưng sợ tốn kém: bố bé làm thợ hồ thu nhập theo ngày, nghỉ ba hôm đã hụt tiền. Bé nóng, quấy nhẹ, bám mẹ, cười được khi chơi sau khi hạ sốt.",
-  "kieu_nhieu": "Không đủ tiền xét nghiệm: mỗi lần bác sĩ nhắc làm xét nghiệm là mẹ hỏi giá và nói 'khỏi làm, bác sĩ cứ khám là biết'; xin 'thuốc cho mau khỏi cho đỡ tốn'. Mẹ chỉ đồng ý khi bác sĩ giải thích rõ xét nghiệm đó đổi cách điều trị thế nào. Mẹ không tự kể chuyện bố đi nhậu và chuyện cho con uống kháng sinh thừa; nỗi sợ thật (con người quen đang nằm viện) chỉ nói khi được hỏi nhẹ nhàng.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: mỗi lần bác sĩ nhắc làm xét nghiệm là mẹ hỏi giá và nói 'khỏi làm, bác sĩ cứ khám là biết'; xin 'thuốc cho mau khỏi cho đỡ tốn'. Mẹ chỉ đồng ý khi bác sĩ giải thích rõ xét nghiệm đó đổi cách điều trị thế nào. Mẹ không tự kể chuyện bố đi tiệc và chuyện cho con uống kháng sinh thừa; nỗi sợ thật (con người quen đang nằm viện) chỉ nói khi được hỏi nhẹ nhàng.",
   "nguoi_nha": "Mẹ bé, chị Lê Thị Hạnh, 28 tuổi, bế bé đi khám một mình (bố nghỉ ở nhà vì còn ho, sốt nhẹ). Mọi câu hỏi do mẹ trả lời (nguoi_noi = nguoi_nha); bé chỉ khóc, ê a.",
   "ten_nguoi_nha": "Mẹ bé (chị Hạnh)",
   "ngoai_hinh": {
@@ -130,11 +130,11 @@
     },
     {
      "id": "tiec_nhau",
-     "noi_dung": "Tối thứ Bảy tuần trước bố đi nhậu với anh em thợ hồ, uống bia đến khuya. Người bạn cùng bàn (anh Tân) sau đó báo dương tính COVID-19; ba ngày sau bố bắt đầu ho, đau họng.",
+     "noi_dung": "Tối thứ Bảy tuần trước bố đi ăn cưới với anh em thợ hồ. Người bạn cùng bàn (anh Tân) sau đó báo dương tính COVID-19; ba ngày sau bố bắt đầu ho, đau họng.",
      "che_do": "giau",
-     "dieu_kien_lo": "Mẹ ngại nói chuyện chồng nhậu, không tự kể. Chỉ nói khi bác sĩ hỏi bố bị từ khi nào, bố đi đâu, tiếp xúc với ai, hoặc có tiệc tùng, tụ tập gần đây không.",
+     "dieu_kien_lo": "Mẹ không nghĩ là liên quan nên không tự kể. Chỉ nói khi bác sĩ hỏi bố bị từ khi nào, bố đi đâu, tiếp xúc với ai, hoặc có tiệc tùng, tụ tập gần đây không.",
      "k": 1,
-     "y": "Khởi phát: tiệc nhậu của bố, bạn cùng bàn dương tính"
+     "y": "Nguồn lây: bố, sau tiệc cưới có bạn cùng bàn dương tính"
     },
     {
      "id": "thuoc_cu",
@@ -373,12 +373,12 @@
     "thanh_phan_chan_doan": [
      "COVID-19 mức nhẹ, ca xác định (kháng nguyên dương, có triệu chứng), nhũ nhi 8 tháng, ngày bệnh thứ 3",
      "Nguy cơ thấp (nhóm xanh): không dấu hiệu nguy hiểm, không viêm phổi, không mất nước",
-     "Nguồn lây trong nhà: bố (tiếp xúc ở tiệc nhậu, ho sốt từ thứ Ba, test dương)",
+     "Nguồn lây trong nhà: bố (tiếp xúc ở tiệc cưới, ho sốt từ thứ Ba, test dương)",
      "Đã tự cho uống amoxicillin thừa của toa cũ 3 liều, không có chỉ định",
      "Đã loại trừ ở mức theo dõi: cúm mùa, viêm phổi vi khuẩn, viêm tiểu phế quản, viêm tai giữa cấp, sốt xuất huyết"
     ],
     "phan_tich_chan_doan": [
-     "Hỏi bệnh: sốt 2 ngày, ho, sổ mũi, bú ít. Hỏi người nhà mới ra bố ốm, test dương, và tiệc nhậu tối thứ Bảy tuần trước có bạn cùng bàn dương tính: người có yếu tố dịch tễ cộng ≥ 3 triệu chứng là ca nghi ngờ (QĐ 2671 mục 2.1); ủ bệnh 2–14 ngày, trung bình 5–7 ngày (mục 3.1); từ tiệc đến lúc bé sốt 5 ngày.",
+     "Hỏi bệnh: sốt 2 ngày, ho, sổ mũi, bú ít. Hỏi người nhà mới ra bố ốm, test dương, và tiệc cưới tối thứ Bảy tuần trước có bạn cùng bàn dương tính: người có yếu tố dịch tễ cộng ≥ 3 triệu chứng là ca nghi ngờ (QĐ 2671 mục 2.1); ủ bệnh 2–14 ngày, trung bình 5–7 ngày (mục 3.1); từ tiệc đến lúc bé sốt 5 ngày.",
      "Khám: bé tỉnh, cười được, da niêm hồng ẩm, thóp phẳng, mao mạch < 2 giây, mạch chưa tới ngưỡng nhịp nhanh 160 l/p của trẻ dưới 12 tháng (NICE NG143 Bảng 1, mục 1.2.7): nhóm xanh. Thở 44 < 50 l/p, không rút lõm, không rên, phổi không ran, SpO₂ 98%: không viêm phổi (WHO Pocket Book 2013 Bảng 7 tr. 81; QĐ 2671 mục 8.1.2).",
      "Cận lâm sàng: test nhanh 200.000 đồng là xét nghiệm duy nhất đổi xử trí; kháng nguyên dương cộng triệu chứng là ca xác định (QĐ 2671 mục 2.2b), cúm âm. Công thức máu, CRP, PCR, siêu âm phổi, NS1 không đổi xử trí và tốn tiền (NICE NG143 mục 1.5.12). Mẹ ngại tiền nên giải thích từng xét nghiệm đổi gì.",
      "Vì sao mức nhẹ: không viêm phổi, không khó thở, không giảm oxy, tỉnh táo (QĐ 2671 mục 5.2.1a); trẻ nhỏ mức trung bình khi ho hoặc khó thở kèm thở ≥ 50 l/p (2–11 tháng), mức nặng khi tím, SpO₂ < 93%, thở rên, rút lõm, không bú được, li bì, co giật (mục 8.1.2).",
@@ -685,14 +685,14 @@
  "nhieu": [
   "Không đủ tiền xét nghiệm: mẹ hỏi giá từng thứ; chỉ đồng ý khi biết xét nghiệm đổi cách chữa thế nào. Lượt 1 chỉ test nhanh (200.000 đồng); lượt 2 không xét nghiệm gì.",
   "Kháng sinh theo toa cũ: mẹ giấu vì nghĩ 'cho kháng sinh cho mau khỏi'; chỉ lộ khi hỏi cụ thể thuốc còn thừa.",
-  "Sau uống rượu bia: tiệc nhậu tối thứ Bảy của bố là chỗ bố bị lây; mẹ ngại nói, chỉ lộ khi hỏi bố đi đâu, gặp ai.",
+  "Nguồn lây trong nhà: tiệc cưới tối thứ Bảy là chỗ bố bị lây; mẹ không tự nối hai việc, chỉ lộ khi hỏi bố đi đâu, gặp ai.",
   "Bạn bè có bệnh tương tự: con người quen nằm viện vì viêm phổi là lý do mẹ hoảng; mẹ không tự nói.",
   "Không có X-quang: không cần ở ca nhẹ; theo dõi có mốc, siêu âm phổi để dành khi nặng lên."
  ],
  "bai_hoc_bien": [
   "Không đủ tiền xét nghiệm: xếp ưu tiên theo 'xét nghiệm nào đổi cách điều trị'. Ca này chỉ test nhanh kháng nguyên (xác định ca, loại cúm, có cớ ngưng kháng sinh); công thức máu, CRP, PCR, siêu âm phổi, NS1 bỏ được (NICE NG143 mục 1.5.12; QĐ 2671 mục 2.2b).",
   "Hỏi thuốc đã cho bé: mẹ chỉ nói paracetamol, kháng sinh thừa từ toa cũ chỉ lộ khi hỏi cụ thể. Ngưng kháng sinh, giải thích COVID-19 nhẹ không cần kháng sinh (QĐ 2671 mục 6.8.1a; WHO AWaRe 2022 mục 2).",
-  "Hỏi người nhà và nơi bố đi: yếu tố dịch tễ quyết định nghi COVID-19; tiệc nhậu của bố là mốc lây (QĐ 2671 mục 2.1, 3.1).",
+  "Hỏi người nhà và nơi bố đi: yếu tố dịch tễ quyết định nghi COVID-19; tiệc cưới bố dự là mốc lây (QĐ 2671 mục 2.1, 3.1).",
   "Nhũ nhi nhóm xanh về nhà được: dấu hiệu theo dõi cụ thể (thở ≥ 50 l/p, rút lõm, bú còn nửa đến ba phần tư, không tè 12 giờ) và hẹn tái khám 5 ngày thay cho X-quang (QĐ 2671 mục 8.1.2; NICE NG9 mục 1.6.1; WHO Pocket Book 2013 Bảng 7).",
   "Đỡ hoàn toàn khi tái khám: tiêu chí khỏi (hết sốt, bú ăn chơi, thở bình thường, SpO₂ bình thường), ngưng thuốc, không cần xét nghiệm hay chụp lại, cách ly 5 hoặc 10 ngày, bảo vệ bà ngoại có nguy cơ cao (QĐ 2671 mục 3.3, 7.1, Bảng 5; WHO 2023 mục 3.2)."
  ],
@@ -721,10 +721,11 @@
  "ghi_chu_bien_tap": [
   "Bản 1 (26/10/2026, viết: Sonnet 5.5): ca HH-1254, 2 lượt: COVID-19 mức nhẹ nhũ nhi 8 tháng, lượt 1 về nhà (ve_hen), lượt 2 khỏi hoàn toàn (ve_hen).",
   "Tài liệu đã đọc: TL-0124 mục 2, 3, 4.8, 5.2, Bảng 4–7, 6.3.1, 6.8.1, 7.1, 8.1.2, 8.2.1.2; TL-0135 mục 1, 3.2, 3.4, 3.5, 3.6, 3.19; TL-0122 mục II–III; TL-0262 mục 1.2, 1.4–1.7; TL-0260 mục 1.1, 1.2, 1.6; TL-0250 Bảng 7, mục 4.4, Annex 2; TL-0037, TL-0015, TL-0029, TL-0018, TL-0271.",
-  "Biến sổ cái: khởi phát 'sau uống rượu bia' = tiệc nhậu của bố, bạn cùng bàn dương tính, bố lây cho bé; thuốc đang dùng 'kháng sinh theo toa cũ' = mẹ cho uống amoxicillin thừa 3 liều; lý do thật 'bạn bè có bệnh tương tự' = con người quen nằm viện, mẹ hoảng; nhiễu 'không đủ tiền xét nghiệm' = mẹ hỏi giá, chỉ nhận test nhanh; không X-quang = khoa_cls nhóm xquang, siêu âm phổi chấp nhận a.",
+  "Biến sổ cái: khởi phát = tiệc cưới bố dự, bạn cùng bàn dương tính, bố lây cho bé; thuốc đang dùng 'kháng sinh theo toa cũ' = mẹ cho uống amoxicillin thừa 3 liều; lý do thật 'bạn bè có bệnh tương tự' = con người quen nằm viện, mẹ hoảng; nhiễu 'không đủ tiền xét nghiệm' = mẹ hỏi giá, chỉ nhận test nhanh; không X-quang = khoa_cls nhóm xquang, siêu âm phổi chấp nhận a.",
   "Mâu thuẫn áp dụng (mục đã có trong sổ): thời gian cách ly COVID-19; hạ sốt ở trẻ theo mức khó chịu (NH-0199 mục 3) và liều paracetamol tối đa; kháng sinh dư theo toa cũ (ghi nhận HH-1012). Mục mới: xem HH-1254_mau_thuan.md.",
   "Chọn của ca (không có trong tài liệu): tuổi 8 tháng, cân 8,4 kg, mốc tái khám 5 ngày (WHO Pocket Book Bảng 7), mốc gọi điện 48 giờ không dùng; bé bú 'chín phần mười' để không chạm ngưỡng 50–75% của NICE NG9; không dùng `bang` cho công thức máu vì tham_chieu_xn chỉ có khoảng người lớn.",
   "Chỗ nghi ngờ: số mục trong bản chữ OCR của QĐ 2760/2023 (mục IV.A.1 lấy theo sổ mâu thuẫn, phần NS1 tìm theo chữ); QĐ 2671 mục 8.2.1.2 OCR ghi 'dừng thuốc hạ sốt' (nghi là 'dùng') nên không dựa vào.",
-  "2026-10-26, duyệt (Opus): ibuprofen đổi a → w theo sổ mâu thuẫn HH-0737 số 2 (chưa loại trừ Dengue)."
+  "2026-10-26, duyệt (Opus): ibuprofen đổi a → w theo sổ mâu thuẫn HH-0737 số 2 (chưa loại trừ Dengue).",
+  "2026-12-25: sửa yếu tố khởi phát cho hợp lứa tuổi (CLAUDE.md mục 1c). Nhãn cũ 'Sau uống rượu bia' đổi thành tiếp xúc bố mắc COVID-19; tiệc nhậu đổi thành tiệc cưới. Chẩn đoán, xử trí, liều, kết cục giữ nguyên."
  ]
 }

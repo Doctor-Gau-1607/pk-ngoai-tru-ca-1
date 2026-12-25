@@ -1,0 +1,582 @@
+{
+ "ma_ca": "HH-0366",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới, đối chiếu kho tài liệu (2026-12-25)",
+ "benh": "HH_viem_hong_virus",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm họng cấp do virus",
+  "chan_doan_phai_loai_tru": [
+   "Viêm họng liên cầu nhóm A",
+   "Bạch hầu"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Bộ đội",
+  "yeu_to_khoi_phat": "Tiếp xúc người bệnh ho",
+  "thuoc_dang_dung": "Thuốc ngủ, an thần",
+  "ly_do_that_su_den_kham": "Sợ đột quỵ",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Vi Thị Hoài Thương",
+  "tuoi": 23,
+  "gioi": "Nữ",
+  "nghe": "Quân nhân chuyên nghiệp, trực tổng đài thông tin của một đơn vị đóng ở huyện, luân phiên ca đêm",
+  "can_nang": 52,
+  "chieu_cao": 160,
+  "xung_ho": "Bác sĩ gọi cô là 'em'. Cô xưng 'em', gọi 'bác sĩ'; lúc căng thẳng quen miệng 'báo cáo bác sĩ'.",
+  "tinh_cach": "Gọn gàng, kỷ luật, trả lời ngắn đúng câu được hỏi. Ngại nói chuyện riêng, sợ bị coi là yếu đuối, sợ đơn vị biết mình uống thuốc ngủ rồi không cho trực. Được hỏi nhẹ nhàng và được hứa giữ kín thì kể rõ.",
+  "kieu_nhieu": "Tự uống thuốc 5 ngày trước khi đến khám nhưng chỉ nói gọn 'em uống thuốc cảm ngoài tiệm'. Phải hỏi từng loại mới kể: viên cảm, viên con nhộng (kháng sinh), thuốc giảm đau uống thêm, thuốc ngủ. Hỏi 'có sốt không' thì nói 'không', vì đang uống thuốc hạ sốt. Vỉ thuốc còn trong túi, hỏi thì đưa ra.",
+  "nguoi_nha": "",
+  "ten_nguoi_nha": "",
+  "ngoai_hinh": {
+   "da": "#d8a27c",
+   "toc": "#1d1512",
+   "kieuToc": "bui",
+   "ao": "#5f7345",
+   "aoKieu": "dong_phuc",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "lo"
+  }
+ },
+ "ly_do_kham": "Đau họng, ho 5 ngày, uống thuốc chưa khỏi",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám đa khoa khu vực có xét nghiệm cơ bản, test nhanh, điện tim, X-quang, siêu âm; không có máy CT (muốn chụp phải lên bệnh viện tỉnh)."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Vi Thị Hoài Thương, nữ 23 tuổi, quân nhân, tranh thủ buổi sáng sau ca trực đến khám vì đau họng, ho 5 ngày, đã mua thuốc uống. Sinh hiệu: nhiệt độ 36,9 °C, mạch 92 l/p, HA 118/76 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân nặng 52 kg, cao 160 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Thương được gửi lên bệnh viện tỉnh để chụp CT sọ não vì nặng đầu và từng tê tay: mất cả ngày đi lại, tốn tiền, phải xin đổi ca, trong khi cô không có dấu thần kinh khu trú hay rối loạn ý thức đột ngột để nghĩ tới đột quỵ (Hướng dẫn đột quỵ não BYT 2020, phần chẩn đoán lâm sàng). Cô càng tin mình bị bệnh ở não. Viên cảm và thuốc ngủ uống chồng nhau vẫn chưa ai rà, nên sáng hôm sau cô vẫn nặng đầu trên ghế trực.",
+    "nhap_vien": "Cô nhập viện vì viêm họng 5 ngày, sinh hiệu bình thường, ăn uống được, không có nhiễm trùng toàn thân nặng hay biến chứng mưng mủ, là những lý do chuyển viện của NICE NG84 2018 (khuyến cáo 1.1.13). Cô tốn chi phí, bỏ ca trực, nằm chung phòng với người bệnh hô hấp khác. Nhập viện còn dễ kéo theo kháng sinh tiêm mà phần lớn viêm họng không cần (WHO AWaRe 2022, chương 6).",
+    "theo_doi": "Cô được giữ lại phòng khám vài giờ để theo dõi: không có chỉ số nào đáng theo dõi (SpO₂ 98%, thở 18 l/p, không sốt), cô ngồi chờ giữa nhiều người ho và mất buổi ngủ bù. Nguyên nhân nặng đầu là hai thuốc cùng gây buồn ngủ, chỉ giải quyết được bằng rà thuốc và dặn dò cụ thể (QĐ 3942/2014, bài kháng histamin H1; ESRS 2023 mục 4.2.1), không phải bằng ngồi lại."
+   },
+   "loi_mo": "Báo cáo bác sĩ, em đau họng mấy hôm nay, uống thuốc ngoài tiệm rồi mà chưa khỏi. Đầu cũng cứ nặng nặng. Bác sĩ khám giúp em.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "118/76",
+    "nhiet": "36,9",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau rát họng, ho và sổ mũi 5 ngày, đã mua thuốc uống mà chưa hết. Nghề trực tổng đài phải nói nhiều nên càng rát.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám, thời gian bệnh"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Ngày 1: rát họng, hắt hơi, người hơi ớn. Ngày 2: chảy mũi trong, nghẹt mũi, ho khan. Ngày 3: đau họng nhất, giọng khàn. Hai hôm nay đau họng đỡ hơn một chút, mũi đặc hơn, còn ho và khàn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến: ho, sổ mũi, khàn tiếng, đau họng đang giảm"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Tối ngày 1, trước khi uống viên thuốc đầu tiên, mượn nhiệt kế của chị cùng phòng đo được 37,6 °C. Từ đó đo hai lần đều dưới 37,5 °C, nhưng lúc đo đang có thuốc trong người. Không rét run, không vã mồ hôi đêm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt trước khi dùng thuốc hạ sốt"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Chị Thắm nằm giường bên ho, sổ mũi từ tuần trước; trong kíp trực còn hai người nữa ho, hắt hơi. Cả bọn dùng chung tai nghe, micro ở bàn tổng đài. Không ai bị chẩn đoán gì đặc biệt, mấy người đó đỡ dần.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người ho trong tập thể"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Từ ngày 1 uống viên cảm cúm mua ở quầy thuốc, mỗi ngày 3 viên (sáng, trưa, tối); sáng nay uống lúc 6 giờ. Trên vỉ ghi: paracetamol 500 mg, phenylephrine 10 mg, chlorpheniramine 2 mg.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'uống thuốc gì' thì nói 'thuốc cảm ngoài tiệm'. Hỏi tên thuốc, mấy viên, mấy ngày, hay xin xem vỉ thì đưa vỉ ra và kể rõ.",
+     "k": 1,
+     "y": "Thuốc phối hợp: paracetamol, co mạch, kháng histamin thế hệ 1"
+    },
+    {
+     "id": "khang_sinh",
+     "noi_dung": "Cũng từ ngày 1 mua 10 viên con nhộng amoxicillin 500 mg, không đơn, uống sáng một viên, tối một viên; sáng nay uống viên thứ chín, còn một viên. Uống thấy không khác gì. Không nổi ban, không tiêu chảy.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Chỉ kể khi bác sĩ hỏi có uống kháng sinh, viên con nhộng, thuốc trụ sinh không, hoặc hỏi còn thuốc gì khác ngoài thuốc cảm.",
+     "k": 1,
+     "y": "Kháng sinh tự mua, liều dở, 5 ngày"
+    },
+    {
+     "id": "giam_dau_them",
+     "noi_dung": "Đau đầu, đau họng quá thì uống thêm paracetamol 500 mg loại để sẵn trong tủ, mỗi ngày 2–4 viên. Không biết viên cảm cũng có chất đó. Không uống ibuprofen hay aspirin.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Kể khi hỏi có uống thêm thuốc giảm đau, hạ sốt riêng không.",
+     "k": 1,
+     "y": "Cộng dồn paracetamol 2,5–3,5 g/ngày"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "Ba tuần nay uống diazepam 5 mg mua ở quầy thuốc quen ngoài chợ, không đơn: lúc đầu 2–3 tối một tuần, 1 viên; 5 ngày nay tối nào cũng 1 viên vì ho khó ngủ, kể cả ngủ bù ban ngày sau trực đêm. Không uống rượu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng về thuốc ngủ, thuốc an thần, hoặc hỏi ngủ thế nào rồi hỏi tiếp có dùng gì để ngủ. Cô ngập ngừng và xin đừng báo đơn vị. Bác sĩ hứa giữ kín thì kể đủ.",
+     "k": 1,
+     "y": "Thuốc ngủ benzodiazepin tự mua, dùng cùng kháng histamin"
+    },
+    {
+     "id": "nang_dau",
+     "noi_dung": "Từ ngày 2–3, sáng dậy đầu nặng, chóng váng nhẹ, miệng khô, ngồi trực hay ngủ gật; đến chiều thì tỉnh dần. Không đau đầu dữ dội, không nôn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Buồn ngủ, nặng đầu buổi sáng theo giờ uống thuốc"
+    },
+    {
+     "id": "te_tay",
+     "noi_dung": "Sáng hôm kia ngủ dậy thấy tê ngón út và ngón đeo nhẫn bàn tay trái, do nằm nghiêng đè tay; vẩy chừng hai, ba phút là hết. Tay vẫn cầm nắm bình thường. Từ đó không bị lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi có tê, yếu tay chân không, hoặc hỏi cô lo nhất chuyện gì.",
+     "k": 1,
+     "y": "Tê tay thoáng qua do tư thế"
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không yếu tay chân, không méo miệng, không nói ngọng hay không hiểu người khác nói, không mờ hay mất nhìn, không nhìn đôi, đi đứng không loạng choạng, không ngất, không có cơn đau đầu đột ngột dữ dội.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu đột quỵ"
+    },
+    {
+     "id": "nguy_co",
+     "noi_dung": "Khám sức khỏe đơn vị đầu năm huyết áp bình thường, không bệnh tim, không đái tháo đường. Không hút thuốc, không dùng thuốc tránh thai, không dùng chất kích thích. Không bị đau nửa đầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có yếu tố nguy cơ đột quỵ rõ"
+    },
+    {
+     "id": "canh_bao_am",
+     "noi_dung": "Vẫn nuốt được cơm, cháo và nước, không chảy nước dãi, há miệng bình thường, không khó thở, không sưng cổ, không đau ngực, không đau tai, không nổi ban.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hiệu biến chứng"
+    },
+    {
+     "id": "bach_hau_dt",
+     "noi_dung": "Hồi nhỏ tiêm chủng đủ theo sổ mẹ giữ. Ba tháng nay không đi đâu khỏi huyện, đơn vị và quanh vùng không nghe có ca bạch hầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử tiêm chủng, dịch tễ bạch hầu"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc, thức ăn. Chưa từng đau dạ dày. Không hen.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng, chống chỉ định trước khi kê thuốc"
+    },
+    {
+     "id": "kinh",
+     "noi_dung": "Kinh đều, kỳ gần nhất bắt đầu cách đây 10 ngày, như mọi tháng.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hong_guong",
+     "noi_dung": "Tối qua soi gương bằng đèn điện thoại thấy một hạt trắng nhỏ trong họng bên trái, hơi thở hôi. Lên mạng đọc thấy bảo có thể là mủ hoặc bạch hầu.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "Một tuần trực đêm 2–3 buổi, hôm sau ngủ bù chập chờn. Sáu tuần nay khó vào giấc, nằm cả tiếng mới ngủ, cứ nghĩ chuyện ở nhà. Vẫn ăn được, làm việc được, không có ý nghĩ làm hại bản thân.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi về giấc ngủ, ca trực thì kể.",
+     "k": 1,
+     "y": "Khó ngủ do ca đêm và lo lắng"
+    },
+    {
+     "id": "me_dot_quy",
+     "noi_dung": "Mẹ 50 tuổi ở quê, tăng huyết áp mà bỏ thuốc, sáu tuần trước bị đột quỵ; hôm đó mẹ kêu nặng đầu, tê tay rồi méo miệng. Mẹ đang tập đi lại, cô mới về thăm được một lần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi bệnh trong gia đình, hỏi nhà có chuyện gì, hoặc hỏi em lo điều gì.",
+     "k": 1,
+     "y": "Tiền sử gia đình, nguồn gốc nỗi lo"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Cô sợ mình sắp đột quỵ giống mẹ: nặng đầu, chóng váng, tê tay y như lời bố kể. Muốn hỏi có cần chụp cắt lớp đầu không, nhưng không dám nói ở quân y đơn vị vì sợ lộ chuyện thuốc ngủ và bị cắt ca trực.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi em lo nhất điều gì, sao đầu nặng mà em sốt ruột vậy, hay em nghĩ mình bị gì.",
+     "k": 1,
+     "y": "Lý do thật: sợ đột quỵ"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, hơi ngáp, trả lời rõ ràng. Thể trạng trung bình (BMI 20,3). Da niêm hồng, môi không khô. Nói giọng hơi khàn, nghẹt mũi, thỉnh thoảng ho khan. Không khó thở.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Há miệng rộng bình thường. Niêm mạc họng đỏ nhẹ, thành sau họng có vài hạt lympho và dịch nhầy trong chảy xuống. Hai amidan không sưng to, không có mảng trắng hay màng phủ; lưỡi gà ở giữa, trụ trước hai bên không phồng. Một hạt trắng ngà 1–2 mm nằm trong miệng một hốc amidan trái, khều nhẹ bằng tăm bông là bật ra, vụn, mùi hôi, niêm mạc bên dưới nguyên vẹn, không chảy máu. Niêm mạc mũi phù nề, nhiều nhầy trắng trong. Hai màng nhĩ bình thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ trước hay hạch góc hàm sưng đau. Cổ không sưng, cử động cổ bình thường. Ấn xoang không đau.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, không co kéo. Gõ trong, rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, không co kéo. Lồng ngực cân đối, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói trôi chảy, hiểu lệnh. Đồng tử đều, vận nhãn bình thường, không rung giật nhãn cầu, mặt cân đối. Sức cơ tứ chi 5/5, nghiệm pháp Barré tay, chân âm tính. Cảm giác hai bên đều, kể cả ngón út và ngón đeo nhẫn tay trái. Phản xạ gân xương đều, Babinski âm tính. Ngón tay chỉ mũi đúng, đi nối gót thẳng, Romberg âm tính. Cổ mềm.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Kết mạc không đỏ. Đồng tử đều 3 mm, phản xạ ánh sáng tốt. Thị lực thô và thị trường đối chiếu bình thường.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 118/76 mmHg, mạch 88 l/p. Đứng 1 và 3 phút 114/74 mmHg, mạch 96 l/p. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết, không nổi mề đay.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau, gan lách không sờ thấy.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_lien_cau": {
+     "v": "a",
+     "r": "Âm tính",
+     "n": "Không cần: ho, sổ mũi, khàn tiếng gợi ý virus, thường không xét nghiệm liên cầu (IDSA 2012 khuyến cáo 4); Centor 0 (WHO AWaRe 2022, chương 6). Làm cũng được. Lưu ý cô đã uống amoxicillin 5 ngày nên kết quả âm kém tin cậy hơn."
+    },
+    "cay_hong_gas": {
+     "v": "n",
+     "r": "Không mọc liên cầu tan huyết nhóm A (mẫu lấy khi đang dùng amoxicillin).",
+     "n": "Không cần. Đang uống amoxicillin thì cấy dễ âm: ở trẻ 4–17 tuổi viêm họng liên cầu dùng penicillin hoặc erythromycin, 83% cấy âm trong 24 giờ đầu (Snellman 1993, nguồn bổ sung tự tìm)."
+    },
+    "phet_hong": {
+     "v": "n",
+     "r": "Soi: tạp khuẩn thường trú, không thấy trực khuẩn hình chùy.",
+     "n": "Không cần: không có giả mạc, không dịch tễ bạch hầu (QĐ 2957/2020 mục 3.1, 5.1)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Hb 131 g/L · BC 6,4 G/L · Neutrophil 58% · Lympho 32% · TC 268 G/L",
+     "bang": {
+      "hgb": 131,
+      "wbc": 6.4,
+      "neu_pct": 58,
+      "neu": 3.71,
+      "lym_pct": 32,
+      "lym": 2.05,
+      "plt": 268
+     },
+     "n": "Thường không cần xét nghiệm máu trong viêm họng (WHO AWaRe 2022, chương 6)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "4 mg/L",
+     "bang": {
+      "crp": 4
+     },
+     "n": "Không cần: không nghi viêm phổi, không nhiễm trùng nặng."
+    },
+    "aslo": {
+     "v": "n",
+     "n": "Không dùng để chẩn đoán viêm họng cấp vì phản ánh nhiễm liên cầu đã qua (IDSA 2012 khuyến cáo 3)."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Tim phổi không thấy bất thường.",
+     "n": "Không cần: mạch dưới 100, thở dưới 24, không sốt trên 38 °C, khám phổi bình thường thì ít khả năng viêm phổi (ACP/CDC 2016, tr. 427)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A/B âm tính · SARS-CoV-2 âm tính",
+     "n": "Không bắt buộc ở người trẻ không nguy cơ, ngày thứ 5, không sốt cao. Trong tập thể đang có nhiều người ho, làm cũng chấp nhận được."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "5,3 mmol/L",
+     "n": "Loại nhanh hạ đường huyết khi chóng váng; không bắt buộc."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Nhịp xoang 90 l/p, trục bình thường, không rối loạn nhịp, QT bình thường.",
+     "n": "Không cần: không đau ngực, không hồi hộp, không ngất, tim đều."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính",
+     "n": "Kỳ kinh gần nhất đúng hạn; thử trước khi kê thuốc nếu còn nghi ngờ."
+    },
+    "ct_nao": {
+     "v": "n",
+     "r": "(Nếu ở nơi có CT) không thấy bất thường.",
+     "n": "Không cần: khám thần kinh bình thường, không có triệu chứng thần kinh đột ngột. CT dùng khi nghi đột quỵ để loại chảy máu não (Hướng dẫn đột quỵ não BYT 2020, mục chụp cắt lớp vi tính). Nếu có dấu hiệu đó thì gọi cấp cứu, chuyển ngay nơi có CT."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "r": "Không thấy bất thường.",
+     "n": "Không cần: cùng lý do với CT."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm họng cấp do virus (viêm mũi họng cấp) ngày thứ 5, kèm nặng đầu buồn ngủ do thuốc (diazepam tự mua uống cùng viên cảm có kháng histamin); người bệnh lo đột quỵ",
+     "ok": 1,
+     "n": "Ho, sổ mũi, khàn tiếng, họng đỏ nhẹ không xuất tiết, không hạch, Centor 0; sau tiếp xúc người ho (IDSA 2012 khuyến cáo 4; WHO AWaRe 2022, chương 6). Nặng đầu buổi sáng đi cùng hai thuốc gây buồn ngủ (QĐ 3942/2014 bài kháng histamin H1; ESRS 2023 mục 4.2.1), khám thần kinh bình thường."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Centor 0 (không sốt trên 38 °C, có ho, không hạch cổ trước đau, không xuất tiết amidan); McIsaac 0 (IDSA 2025 Bảng 3). Sổ mũi, ho, khàn tiếng nghiêng mạnh về virus (IDSA 2012 khuyến cáo 4). Amoxicillin và thuốc hạ sốt đang dùng có thể làm mờ bệnh cảnh, nên dựa cả vào diễn tiến từ ngày đầu."
+    },
+    {
+     "t": "Bạch hầu họng",
+     "n": "Không có giả mạc trắng ngà dính chặt, bóc chảy máu; không hạch góc hàm sưng đau; đã tiêm chủng, không đi đến vùng dịch (QĐ 2957/2020 mục 3.1, 5.1). Hạt trắng khều ra dễ, niêm mạc dưới nguyên vẹn là chất bã đậu trong hốc amidan."
+    },
+    {
+     "t": "Đột quỵ não hoặc cơn thiếu máu não thoáng qua",
+     "n": "Không yếu liệt, không méo miệng, không nói khó, không mất thị lực, không mất thăng bằng, khám thần kinh bình thường (Hướng dẫn đột quỵ não BYT 2020). Tê hai ngón tay sau khi nằm đè, hết sau vài phút; không tăng huyết áp, không thuốc tránh thai, không hút thuốc."
+    },
+    {
+     "t": "Cúm hoặc COVID-19",
+     "n": "Không sốt cao, không đau mỏi nhiều; có thể làm test nhanh khi trong tập thể có nhiều người bệnh. Xử trí ngoại trú của ca này không đổi."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Sinh hiệu bình thường, phổi trong (ACP/CDC 2016, tr. 427)."
+    },
+    {
+     "t": "Áp xe quanh amidan",
+     "n": "Không chảy dãi, không khó nuốt, không sưng đau cổ (ACP/CDC 2016, tr. 428); khám thấy há miệng được, lưỡi gà không lệch, trụ trước không phồng."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Không kê thêm kháng sinh, bỏ viên amoxicillin tự mua còn lại; hoặc (theo QĐ 5643) kê kháng sinh beta-lactam đủ liều, đủ 10 ngày",
+     "v": "c",
+     "n": "Hai cách, do nguồn khác nhau. (1) Không kháng sinh: Centor 0–2 chỉ điều trị triệu chứng (WHO AWaRe 2022, chương 6); không kê khi Centor 0–2 (NICE NG84 2018 khuyến cáo 1.1.6). (2) QĐ 5643/2015, bài Viêm mũi họng cấp tính mục 4.1, 4.3.1 và bài Viêm họng cấp tính mục 4.1: viêm mũi họng, họng đỏ cấp chưa có xét nghiệm thì điều trị như liên cầu (penicillin V hoặc amoxicillin 10 ngày). Khác nhau vì năm và cách cân nhắc nguy cơ biến chứng với hại của kháng sinh. Cả hai đều không chấp nhận uống dở 2 viên mỗi ngày rồi bỏ."
+    },
+    {
+     "t": "Bỏ viên cảm phối hợp và các viên paracetamol uống chồng; giảm đau bằng một loại, tính đủ liều cả ngày (paracetamol hoặc ibuprofen)",
+     "v": "c",
+     "n": "Viên cảm có chlorpheniramine gây buồn ngủ, thường bị cấm cho người vận hành máy (QĐ 3942/2014, bài kháng histamin H1), đang cộng với diazepam; phenylephrine có thể làm tăng huyết áp (AHA/ACC 2025 Bảng 11). Paracetamol có ở cả hai loại cô uống: tối đa 4 g/ngày (WHO AWaRe 2022, chương 6); ibuprofen 200–400 mg mỗi 6–8 giờ (cùng nguồn). Viên phối hợp có giảm triệu chứng cảm ở một số người (ACP/CDC 2016, tr. 431), nhưng ở cô hại nhiều hơn lợi."
+    },
+    {
+     "t": "Ngừng diazepam, không kê thuốc ngủ mới; không uống thuốc gây buồn ngủ trước hoặc trong ca trực; dặn báo lại nếu mất ngủ tăng hay bứt rứt",
+     "v": "c",
+     "n": "Benzodiazepin gây lệ thuộc, lú lẫn ban đêm, tồn dư hôm sau, nhất là thuốc tác dụng dài (ESRS 2023 mục 4.2.1). Dùng dưới 1 tháng thường ngừng được không cần giảm dần, có thể giảm ngắn nếu người bệnh lo; phải dặn báo triệu chứng cai hoặc mất ngủ dội lại (Hướng dẫn giảm benzodiazepine, J Gen Intern Med 2025, Bảng 3 và khuyến cáo 2–3)."
+    },
+    {
+     "t": "Hướng dẫn vệ sinh giấc ngủ, sắp xếp ngủ bù sau trực; còn mất ngủ thì khám lại để làm liệu pháp nhận thức – hành vi cho mất ngủ",
+     "v": "c",
+     "n": "Vệ sinh giấc ngủ (QĐ 2058/2020 Bài 27 mục 4.3). Liệu pháp nhận thức – hành vi là điều trị đầu tay cho mất ngủ mạn (ESRS 2023). QĐ 2058 mục 4.3 cũng liệt kê thuốc ngủ, gồm diazepam, cho mất ngủ không thực tổn; ở cô nguyên nhân (ho, ca đêm, lo lắng) chưa được xử lý và đang trực, nên chưa kê."
+    },
+    {
+     "t": "Giải thích vì sao đây không phải đột quỵ, hỏi và đáp nỗi lo về mẹ; dạy dấu hiệu F-A-S-T phải gọi cấp cứu ngay (cho cả cô và mẹ)",
+     "v": "c",
+     "n": "Dấu cảnh báo đột ngột: tê yếu một bên mặt, tay, chân; rối loạn ý thức; nói khó; mất thị lực; chóng mặt, mất thăng bằng; đau đầu dữ dội (Hướng dẫn đột quỵ não BYT 2020, mục truyền thông giáo dục người bệnh). Không giải tỏa nỗi lo thì cô vẫn mất ngủ và lại tìm thuốc."
+    },
+    {
+     "t": "Giữ kín thông tin thuốc ngủ; khuyên cô tự trao đổi với quân y đơn vị về việc trực khi đang dùng thuốc gây buồn ngủ",
+     "v": "c",
+     "n": "Người bệnh được giữ bí mật thông tin đã cung cấp, trừ khi đồng ý chia sẻ hoặc trường hợp luật định (Luật Khám bệnh, chữa bệnh 15/2023 Điều 10 khoản 2). Quy định riêng của quân đội về thuốc ngủ và ca trực: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn khám lại nếu nặng lên nhanh, sốt cao, khó nuốt, chảy dãi, sưng cổ, khó thở, hoặc đau họng không bắt đầu đỡ sau 1 tuần; ho quá 2 tuần thì sàng lọc lao",
+     "v": "c",
+     "n": "NICE NG84 2018 khuyến cáo 1.1.5, 1.1.7; ACP/CDC 2016, tr. 428; QĐ 5643/2015 Nhiễm trùng khoang cổ sâu mục 4.1 (cổ sưng, khó thở, khó nuốt); ho kéo dài trên 2 tuần là triệu chứng nghi lao quan trọng (QĐ 162/2024 Phần II Bảng 1)."
+    },
+    {
+     "t": "Đeo khẩu trang, rửa tay, không dùng chung tai nghe, micro chưa lau; uống đủ nước, bớt nói khi khàn",
+     "v": "c",
+     "n": "Lây qua nước bọt, nước mũi (QĐ 5643/2015 Viêm họng cấp tính mục 2.2, 6); rửa tay là cách hiệu quả nhất giảm lây cảm lạnh (ACP/CDC 2016, tr. 431); uống đủ nước (NICE NG84 2018 khuyến cáo 1.2.2)."
+    },
+    {
+     "t": "Súc họng nước muối hoặc dung dịch kiềm ấm, viên ngậm họng; rửa mũi nước muối sinh lý",
+     "v": "a",
+     "n": "Súc họng BBM ngày 3–4 lần (QĐ 5643/2015 Viêm họng cấp tính mục 4.2.2); viên ngậm có thuốc chỉ giảm đau được ít (NICE NG84 2018 khuyến cáo 1.2.3); nước muối để nhỏ mũi và súc họng khi đọng nhầy (QĐ 5643/2015, bài Ngạt mũi, mục 5)."
+    },
+    {
+     "t": "Prednisolon 5 mg, alpha chymotrypsin uống",
+     "v": "a",
+     "n": "QĐ 5643/2015 Viêm họng cấp tính mục 4.2.1 có kê; IDSA 2012 khuyến cáo 10 không khuyến cáo corticoid hỗ trợ (nói cho viêm họng liên cầu). Không cần ở ca nhẹ này."
+    },
+    {
+     "t": "Đổi sang kháng sinh mạnh hơn (amoxicillin/clavulanic, cefixim, azithromycin) vì uống 5 ngày chưa khỏi",
+     "v": "w",
+     "n": "Chưa khỏi là do bệnh virus đang đúng quỹ đạo, không phải do thuốc yếu. Kháng sinh không rút ngắn phần lớn nhiễm trùng hô hấp cấp và có tác dụng phụ (ACP/CDC 2016, tr. 429)."
+    },
+    {
+     "t": "Kê tiếp diazepam hoặc thuốc ngủ mạnh hơn để ngủ cho lại sức",
+     "v": "w",
+     "n": "Cô đang trực, đang buồn ngủ ban ngày và uống kèm kháng histamin; benzodiazepin gây lệ thuộc và tồn dư hôm sau (ESRS 2023 mục 4.2.1); QĐ 2058/2020 Bài 27 mục 4.1 dặn hạn chế lạm dụng nhóm gây nghiện."
+    },
+    {
+     "t": "Chuyển bệnh viện tỉnh chụp CT sọ não cho yên tâm",
+     "v": "w",
+     "n": "Không có dấu thần kinh hay rối loạn ý thức đột ngột nên không có lý do nghĩ tới đột quỵ (Hướng dẫn đột quỵ não BYT 2020). Chuyển đi chỉ tốn kém, tăng lo, bỏ sót việc rà thuốc."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm họng cấp (viêm mũi họng cấp) do virus, ngày thứ 5, không biến chứng",
+     "Đã loại viêm họng liên cầu nhóm A (Centor 0, có ho, sổ mũi, khàn tiếng) và bạch hầu (không giả mạc, đã tiêm chủng, không dịch tễ)",
+     "Nặng đầu, buồn ngủ buổi sáng do thuốc: diazepam tự mua cộng viên cảm có chlorpheniramine",
+     "Tự dùng kháng sinh không đủ liều, paracetamol từ hai nguồn",
+     "Không có đột quỵ; lo sợ đột quỵ sau biến cố của mẹ, khó ngủ liên quan ca đêm và lo lắng"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi bệnh (diễn tiến từng ngày, sốt trước khi uống thuốc, người xung quanh, TỪNG loại thuốc, giấc ngủ, điều đang lo) → khám họng, hạch, phổi, thần kinh → cân nhắc xét nghiệm (hầu như không cần) → chẩn đoán → xử trí.",
+     "Vì sao là virus: ho, chảy mũi, nghẹt mũi, khàn tiếng là những dấu hiệu gợi ý virus, khi có chúng thường không cần xét nghiệm liên cầu (IDSA 2012 khuyến cáo 4). Yếu tố khởi phát rõ: nhiều người trong phòng, kíp trực đang ho.",
+     "Chấm điểm: Centor gồm sốt trên 38 °C, không ho, hạch cổ trước đau, amidan xuất tiết: cô 0 điểm, khả năng liên cầu rất thấp, chỉ điều trị triệu chứng (WHO AWaRe 2022, chương 6). McIsaac cũng 0 vì tuổi 15–44 không cộng điểm (IDSA 2025 Bảng 3, nhóm 0–1 là nguy cơ thấp).",
+     "Thuốc đã uống làm méo bệnh cảnh: paracetamol che sốt nên phải hỏi nhiệt độ trước viên đầu tiên (37,6 °C). Amoxicillin có thể làm cấy liên cầu âm giả: ở trẻ viêm họng liên cầu dùng penicillin hoặc erythromycin, 83% cấy âm trong 24 giờ đầu (Snellman 1993, Pediatrics, nguồn bổ sung tự tìm); số liệu cho người lớn và cho test nhanh không có trong tài liệu đã đọc.",
+     "Loại bạch hầu: giả mạc bạch hầu trắng ngà rồi ngả vàng, lan trên amidan, dính chặt, bóc chảy máu và mọc lại nhanh (QĐ 2957/2020 mục 3.1.3); ca nghi ngờ cần giả mạc kèm dịch tễ (mục 5.1). Hạt trắng 1–2 mm trong hốc, khều ra dễ, mùi hôi là chất bã đậu (hốc amidan chứa chất bã đậu, QĐ 5643/2015 Viêm amidan).",
+     "Vì sao không phải đột quỵ: không có dấu nào đột ngột (yếu liệt, méo miệng, nói khó, mất thị lực, mất thăng bằng, đau đầu dữ dội), khám thần kinh bình thường (Hướng dẫn đột quỵ não BYT 2020). Nặng đầu lặp lại mỗi sáng sau khi uống thuốc tối, chiều thì tỉnh: phù hợp thuốc gây buồn ngủ (QĐ 3942/2014, ESRS 2023 mục 4.2.1). Tê hai ngón tay sau khi nằm đè, hết trong vài phút.",
+     "Điểm dừng để tự hỏi: có dữ kiện nào virus không giải thích được? Đầu nặng và tê tay. Phải tìm lời giải cho chúng (thuốc, tư thế, nỗi lo) rồi mới kết thúc buổi khám, không gộp vội vào 'cảm'."
+    ],
+    "phan_tich_xu_tri": [
+     "Hướng đúng là cho về, điều trị triệu chứng và rà thuốc, hẹn khám lại theo mốc và dấu hiệu. Không có lý do chuyển viện: không nhiễm trùng toàn thân nặng, không biến chứng mưng mủ (NICE NG84 2018 khuyến cáo 1.1.13).",
+     "Kháng sinh, ghi cả hai cách: WHO AWaRe 2022 (chương 6) và NICE NG84 2018 (khuyến cáo 1.1.6) không dùng khi Centor 0–2; QĐ 5643/2015 (Viêm mũi họng cấp tính mục 4.1, 4.3.1) điều trị như liên cầu khi chưa có xét nghiệm, penicillin V hoặc amoxicillin 10 ngày. Cách nào cũng phải dừng kiểu uống 2 viên mỗi ngày rồi bỏ dở. Phòng khám này có test nhanh: nếu làm và âm tính thì lý do kê theo QĐ 5643 yếu đi.",
+     "Rà thuốc là việc có ích nhất buổi khám: bỏ chồng chéo paracetamol (tối đa 4 g/ngày, WHO AWaRe 2022 chương 6), bỏ kháng histamin gây buồn ngủ đi cùng diazepam (QĐ 3942/2014), ngừng diazepam và dặn theo dõi mất ngủ dội lại (ESRS 2023 mục 4.2.1; Hướng dẫn giảm benzodiazepine 2025).",
+     "Không có CT không phải trở ngại ở ca này: quyết định dựa vào hỏi bệnh và khám thần kinh. CT chỉ cần khi nghi đột quỵ, và khi đó việc đúng là gọi cấp cứu, chuyển ngay nơi có CT (Hướng dẫn đột quỵ não BYT 2020).",
+     "Nói chuyện về nỗi lo: công nhận mẹ bị đột quỵ là lý do dễ hiểu để sợ; chỉ cho cô thấy khám thần kinh bình thường, giải thích vì sao đầu nặng; dạy F-A-S-T để cô dùng cho cả mẹ. Nói rõ thông tin thuốc ngủ được giữ kín (Luật Khám bệnh, chữa bệnh 2023 Điều 10).",
+     "Quỹ đạo hồi phục để hẹn: đau họng có thể kéo dài khoảng 1 tuần (NICE NG84 2018 khuyến cáo 1.1.1), QĐ 5643/2015 ghi viêm họng do virus thường 3–5 ngày; ho cấp có thể tới 3–4 tuần (NICE NG120 2019 khuyến cáo 1.1.1). Ho quá 2 tuần, nhất là sống tập thể, cần sàng lọc lao (QĐ 162/2024 Phần II Bảng 1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (thay cho viên cảm và các viên uống thêm)",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1–2 viên mỗi lần, cách nhau 4–6 giờ; tổng không quá 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau họng, đau đầu hoặc sốt",
+      "so_ngay": "Khi còn đau; hết đau thì ngừng",
+      "ghi_chu": "TL-0018, WHO AWaRe 2022, chương 6 (500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày; suy gan tối đa 2 g). Hoặc ibuprofen 200–400 mg mỗi 6–8 giờ, uống khi no: tối đa 2,4 g/ngày (AWaRe); NICE NG84 2018 (phần bằng chứng) coi liều thấp ≤ 1,2 g/ngày an toàn hơn về tim mạch, con số thận trọng hơn."
+     },
+     {
+      "thuoc": "Natri clorid 0,9%",
+      "ham_luong": "Chai dung dịch đẳng trương",
+      "lieu": "Nhỏ, rửa mũi hằng ngày; súc họng khi đọng nhầy",
+      "duong": "Tại chỗ",
+      "thoi_diem": "Sáng, tối và khi nghẹt mũi",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "QĐ 5643/2015 bài Ngạt mũi mục 5 (nhỏ mũi natri clorid 0,9%, súc họng nước muối nhạt khi ứ đọng dịch nhầy; súc họng BBM ngày 3–4 lần ở bài Viêm họng cấp tính mục 4.2.2). Dùng thay cho thuốc co mạch uống (AHA/ACC 2025 Bảng 11 gợi ý nước muối mũi)."
+     },
+     {
+      "thuoc": "Kháng sinh: không kê (bỏ amoxicillin tự mua còn lại)",
+      "ham_luong": "—",
+      "lieu": "Không dùng. Nếu chọn cách của QĐ 5643: penicillin V 3 triệu UI/ngày chia 3 lần, hoặc amoxicillin 500 mg mỗi 8 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Theo đơn nếu kê",
+      "so_ngay": "Không dùng; hoặc đủ 10 ngày theo QĐ 5643",
+      "ghi_chu": "Không kháng sinh: WHO AWaRe 2022 chương 6, NICE NG84 2018 khuyến cáo 1.1.6. Cách QĐ 5643/2015: Viêm mũi họng cấp tính mục 4.3.1 (liều penicillin V, 10 ngày; amoxicillin không nêu liều, lấy 500 mg mỗi 8 giờ theo AWaRe)."
+     },
+     {
+      "thuoc": "Diazepam 5 mg (đang tự dùng): ngừng",
+      "ham_luong": "—",
+      "lieu": "Không uống nữa; không kê thuốc ngủ thay thế",
+      "duong": "—",
+      "thoi_diem": "Từ tối nay",
+      "so_ngay": "—",
+      "ghi_chu": "ESRS 2023 mục 4.2.1; Hướng dẫn giảm benzodiazepine (J Gen Intern Med 2025) Bảng 3: dùng dưới 1 tháng nguy cơ cai thấp hơn nhưng vẫn có thể, dặn báo lại."
+     }
+    ],
+    "dan_do": [
+     "Em bị viêm họng do virus, đang đỡ dần. Đau họng thường khoảng một tuần là hết (NICE NG84 2018 khuyến cáo 1.1.1); ho có thể kéo đến 3–4 tuần rồi mới dứt (NICE NG120 2019 khuyến cáo 1.1.1). Kháng sinh không làm virus hết nhanh hơn.",
+     "Bỏ viên cảm, không uống thêm hai loại cùng có paracetamol; mỗi ngày không quá 4 g paracetamol (WHO AWaRe 2022, chương 6). Đọc tên hoạt chất trên vỉ trước khi uống.",
+     "Ngừng thuốc ngủ. Đầu nặng buổi sáng sẽ đỡ dần; nếu mất ngủ tăng, bứt rứt, run thì quay lại (Hướng dẫn giảm benzodiazepine 2025).",
+     "Ngủ: đi ngủ khi buồn ngủ, dậy đúng giờ, không cà phê buổi tối, tập thư giãn, tập thể dục hằng ngày (QĐ 2058/2020 Bài 27 mục 4.3).",
+     "Gọi cấp cứu ngay nếu đột ngột méo miệng, yếu hoặc tê một bên, nói khó, mất nhìn, loạng choạng hay đau đầu dữ dội (Hướng dẫn đột quỵ não BYT 2020). Dặn cả người nhà ở quê.",
+     "Quay lại ngay nếu người mệt lả, sốt cao, nuốt không được, chảy dãi, sưng cổ, khó thở (ACP/CDC 2016, tr. 428; NICE NG84 2018 khuyến cáo 1.1.13; QĐ 5643/2015 Nhiễm trùng khoang cổ sâu mục 4.1); khám lại nếu sau 1 tuần đau họng không đỡ, hoặc ho quá 2 tuần (QĐ 162/2024).",
+     "Đeo khẩu trang, rửa tay, lau tai nghe và micro trước khi giao ca; uống đủ nước, bớt nói khi khàn."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Thương bỏ viên cảm, kháng sinh và diazepam ngay hôm đó. Hai sáng sau đầu đã nhẹ, không tê tay lại; hai đêm đầu ngủ chập chờn hơn rồi ổn dần. Đến ngày bệnh thứ 9 họng hết đau, nhưng cô vẫn trực đêm, nói cả ca trên tổng đài nên ho và khàn dai dẳng. Ngày thứ 15 cô quay lại vì còn ho: không sốt, không sụt cân, phổi trong; được hỏi các dấu hiệu lao và chụp X-quang phổi vì ho quá 2 tuần (QĐ 162/2024), phim bình thường. Ngày thứ 24 hết ho hẳn, không cần thêm kháng sinh. Chậm hơn cô mong đợi nhưng vẫn trong quỹ đạo ho cấp 3–4 tuần (NICE NG120 2019). Mẹ cô đi lại khá hơn; cô ngủ được mà không cần thuốc.",
+ "nhieu": [
+  "Đầu nặng, chóng váng và một lần tê hai ngón tay trái khiến cô (và có thể cả bác sĩ) nghĩ tới đột quỵ: thật ra là tồn dư thuốc ngủ cộng kháng histamin, và tê do nằm đè tay.",
+  "Hạt trắng trong hốc amidan cô soi gương thấy, ngỡ là mủ hay bạch hầu: chất bã đậu, khều ra dễ, niêm mạc dưới nguyên vẹn."
+ ],
+ "bai_hoc_bien": [
+  "Tự uống thuốc trước 5 ngày: hỏi từng nhóm (cảm, giảm đau, kháng sinh, thuốc ngủ, thuốc nam), tên, liều, số ngày, xin xem vỉ. Paracetamol che sốt; kháng sinh có thể làm cấy liên cầu âm giả.",
+  "Thuốc ngủ thường không được kể vì không 'liên quan đến họng' và vì sợ bị đánh giá. Hỏi giấc ngủ trước, hứa giữ kín, rồi hỏi dùng gì để ngủ.",
+  "Sợ đột quỵ: đừng chỉ nói 'em trẻ, không sao đâu'. Hỏi vì sao sợ, khám thần kinh đầy đủ trước mặt người bệnh, rồi dạy dấu hiệu cần gọi cấp cứu.",
+  "Người trong quân ngũ, trực đêm: thuốc gây buồn ngủ ảnh hưởng trực tiếp công việc; tính riêng tư và nguy cơ mất ca trực quyết định họ kể thật hay không.",
+  "Sống tập thể: nhiều người cùng ho là gợi ý virus lây, nhưng cũng là lý do nhớ sàng lọc lao khi ho quá 2 tuần.",
+  "Không có CT: không có triệu chứng thần kinh đột ngột, khám bình thường thì không có lý do chụp; khi có dấu hiệu thì không chờ, chuyển ngay.",
+  "Khỏi chậm hơn mong đợi chưa phải thất bại điều trị: so với mốc đau họng khoảng 1 tuần, ho 3–4 tuần trước khi nghĩ tới đổi chẩn đoán hay kháng sinh."
+ ],
+ "diem_nho": [
+  "Ho, sổ mũi, khàn tiếng, loét miệng: gợi ý virus, thường không xét nghiệm liên cầu (IDSA 2012 khuyến cáo 4).",
+  "Centor 0–2: điều trị triệu chứng (WHO AWaRe 2022; NICE NG84 2018 khuyến cáo 1.1.6); QĐ 5643/2015 vẫn điều trị như liên cầu khi chưa có xét nghiệm – nhớ cả hai.",
+  "Giả mạc bạch hầu: dính chặt, bóc chảy máu, mọc lại nhanh (QĐ 2957/2020 mục 3.1.3).",
+  "Cảnh báo đột quỵ: tê yếu một bên, méo miệng, nói khó, mất nhìn, mất thăng bằng, đau đầu dữ dội, đều khởi phát đột ngột (Hướng dẫn đột quỵ não BYT 2020).",
+  "Paracetamol tối đa 4 g/ngày, cộng tất cả các viên có paracetamol (WHO AWaRe 2022).",
+  "Benzodiazepin: ngủ tạm nhưng gây lệ thuộc, tồn dư hôm sau (ESRS 2023 mục 4.2.1)."
+ ],
+ "nguon": [
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng – Ngạt mũi mục 5; Viêm họng cấp tính mục 2, 3, 4.1, 4.2, 5, 6; Viêm mũi họng cấp tính mục 4.1, 4.3.1, 5.1; Viêm amidan mục 3.1.1.2, 5.1; Nhiễm trùng khoang cổ sâu mục 4.1",
+  "TL-0158 · IDSA 2012 – Group A Streptococcal Pharyngitis – khuyến cáo 3, 4, 10",
+  "TL-0140 · IDSA 2025 – Group A Streptococcal Pharyngitis (cập nhật thang điểm) – Bảng 3",
+  "TL-0018 · WHO AWaRe 2022 – chương 6 Pharyngitis",
+  "NICE NG84 2018 – Sore throat (acute) (kho cũ) – khuyến cáo 1.1.1, 1.1.5–1.1.7, 1.1.13, 1.2.2, 1.2.3; phần bằng chứng về NSAID",
+  "NICE NG120 2019 – Cough (acute) (kho cũ) – khuyến cáo 1.1.1",
+  "TL-0156 · ACP/CDC 2016 – Antibiotic use for acute respiratory tract infection – tr. 427–431",
+  "TL-0129 · QĐ 2957/QĐ-BYT 2020 – Bạch hầu – mục 3.1, 5.1",
+  "TL-0030 · Bộ Y tế 2020 – Hướng dẫn chẩn đoán và xử trí đột quỵ não – phần lâm sàng, chụp cắt lớp vi tính, truyền thông giáo dục người bệnh",
+  "BYT 2014 – QĐ 3942 – Dị ứng – miễn dịch lâm sàng (kho cũ) – bài Sử dụng thuốc kháng histamin H1",
+  "TL-0297 · AHA/ACC 2025 – High Blood Pressure – Bảng 11",
+  "TL-0443 · QĐ 2058/QĐ-BYT 2020 – Rối loạn tâm thần thường gặp – Bài 27 mục 4.1, 4.3",
+  "TL-0464 · ESRS 2023 – European Insomnia Guideline – tóm tắt, mục 4.2.1",
+  "TL-0575 · Brunner et al. 2025 – Joint Clinical Practice Guideline on Benzodiazepine Tapering (J Gen Intern Med) – Bảng 3, khuyến cáo 2–3",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Bệnh lao – Phần II Bảng 1",
+  "TL-0007 · Luật Khám bệnh, chữa bệnh số 15/2023/QH15 – Điều 10 khoản 2",
+  "Nguồn bổ sung tự tìm: Snellman LW và cộng sự. Duration of positive throat cultures for group A streptococci after initiation of antibiotic therapy. Pediatrics 1993;91(6):1166-70. https://pubmed.ncbi.nlm.nih.gov/8502522/",
+  "Không có trong tài liệu đã tải: quy định quân đội về thuốc ngủ và ca trực; tương tác chlorpheniramine – diazepam nêu đích danh"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-25: viết mới theo sổ cái HH-0366. Nữ 23 tuổi, quân nhân, khởi phát sau tiếp xúc người ho, tự uống viên cảm + amoxicillin + paracetamol 5 ngày, giấu diazepam 3 tuần, sợ đột quỵ vì mẹ; không có CT; khỏi chậm (ho đến ngày 24).",
+  "Mâu thuẫn kháng sinh trong viêm họng ghi cả hai cách theo mục đã có trong sổ (QĐ 5643 so với AWaRe/NICE); ibuprofen 1,2 g so 2,4 g theo mục HH-0266; thuốc ngủ theo các mục HH-1388, TT-0161. Không có mâu thuẫn mới.",
+  "Âm thanh: AT-PHOI-BT-NL-01, AT-TIM-BT-NL-01 (mạch 92, dùng tệp nhịp thường). Không dùng ảnh da."
+ ]
+}

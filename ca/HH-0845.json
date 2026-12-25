@@ -1,0 +1,842 @@
+{
+ "ma_ca": "HH-0845",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – 2026-12-25",
+ "benh": "HH_viem_phoi_cong_dong",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phổi cộng đồng",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "Thuyên tắc phổi"
+  ],
+  "nhom_tuoi": "Học sinh (6–15 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Mang chẩn đoán tự tra trên mạng",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "loai_ket_cuc": "Xử trí ẩu nhưng may mắn không sao",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Học sinh",
+  "yeu_to_khoi_phat": "Tiếp xúc người bệnh ho",
+  "thuoc_dang_dung": "Thuốc ngủ an thần",
+  "ly_do_that_su_den_kham": "Sợ nhồi máu cơ tim"
+ },
+ "benh_nhan": {
+  "ten": "Dương Thiên Thư",
+  "tuoi": 13,
+  "gioi": "Nữ",
+  "nghe": "Học sinh lớp 8",
+  "can_nang": 48,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi em là \"con\" hoặc \"em\"; Thư xưng \"con\". Mẹ xưng \"chị\", gọi con là \"nó\", \"cháu\".",
+  "tinh_cach": "Ít nói trước mặt mẹ, học giỏi, gặp chuyện thì tự lên mạng đọc. Đang giấu nỗi sợ sau khi ông mất.",
+  "kieu_nhieu": "Mang chẩn đoán tự tra trên mạng: mở lời bằng \"rối loạn thần kinh tim\" và xin thuốc ngủ mạnh hơn. Bị gạt đi thì im, chỉ gật; được hỏi vì sao nghĩ vậy và được hỏi riêng thì kể thật.",
+  "nguoi_nha": "Mẹ, chị Nhàn, 39 tuổi, công nhân, vội vì xin nghỉ nửa buổi; hay trả lời thay, cho rằng con thức khuya xem điện thoại. Không biết con tự uống thêm thuốc và sợ tim.",
+  "ten_nguoi_nha": "Chị Nhàn (mẹ)",
+  "ngoai_hinh": {
+   "da": "#eac09c",
+   "toc": "#231a14",
+   "kieuToc": "buoc",
+   "ao": "#e9eef5",
+   "aoKieu": "dong_phuc",
+   "kinh": true,
+   "nep": 0,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dfae86",
+    "toc": "#2a1d15",
+    "kieuToc": "bui",
+    "ao": "#7a9b76",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Sốt, ho 3 ngày, đau nhói ngực trái; em xin thuốc ngủ",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT. Cần chụp CT thì phải chuyển tuyến."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Em Dương Thiên Thư, 13 tuổi, học lớp 8, mẹ đưa đến vì sốt cao, ho 3 ngày, từ hôm qua đau nhói ngực trái. Sinh hiệu: nhiệt độ 38,9 °C, mạch 112 l/p, HA 104/66 mmHg, nhịp thở 32 l/p, SpO₂ 96% khí trời, cân nặng 48 kg, cao 156 cm.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Thư tỉnh, uống được, không rút lõm, SpO₂ 96% nên viêm phổi không nặng điều trị tại nhà được (QĐ 101 mục V, VII.1); cân nhắc chuyển nhi là được phép (NICE NG250 khuyến cáo 1.2.6) nhưng không phải bắt buộc. Nằm viện làm mẹ phải nghỉ làm, tốn tiền, em dễ bị tiêm kháng sinh dù uống được (đường tiêm dành cho ca biến chứng, không dung nạp; QĐ 708 khuyến cáo 5.8). Với một em đang sợ chết vì tim, nằm viện dễ làm em tin bệnh mình rất nặng.",
+    "chuyen_tuyen": "Chuyển tỉnh để chụp CT hay khám tim là không cần: đau theo nhịp thở, có ran khu trú, đau ngực ở trẻ hiếm do tim (Saleeb 2011: 99% không tìm thấy nguyên nhân tim). Đi xa làm chậm liều kháng sinh đầu trong khi mọi trẻ viêm phổi cần kháng sinh (QĐ 708 khuyến cáo 5.6), gia đình tốn kém và em càng tin mình có bệnh tim.",
+    "cap_cuu": "Gọi cấp cứu như một cơn nhồi máu cơ tim sẽ tái hiện đúng cảnh em thấy ở ông, làm em hoảng và mất ngủ nặng hơn. Em có sốt, đau màng phổi, ran nổ một đáy phổi, sinh hiệu chưa có dấu nguy kịch; đau ngực ở trẻ hiếm do tim (Saleeb 2011). Điều cần làm là kháng sinh uống sớm và giải thích, còn cấp cứu dành cho dấu nặng như tím, rút lõm rất nặng, li bì (QĐ 101 mục V.2)."
+   },
+   "loi_mo": "Dạ, con tra mạng rồi: đau nhói ngực trái với tim đập nhanh là rối loạn thần kinh tim, còn sốt ho là cúm thôi. Bác sĩ kê cho con thuốc ngủ mạnh hơn được không ạ? Mấy đêm nay con không ngủ được.",
+   "sinh_hieu": {
+    "mach": 112,
+    "ha": "104/66",
+    "nhiet": "38,9",
+    "nhip_tho": 32,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Sốt cao và ho 3 ngày nay, từ hôm qua đau nhói ngực bên trái, tối qua tim đập nhanh, không ngủ được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "tu_tra",
+     "noi_dung": "Em đưa điện thoại: bài trên mạng viết đau nhói ngực trái, tim đập nhanh, mất ngủ là \"rối loạn thần kinh tim\". Em tin vậy, còn sốt ho thì nghĩ là cúm.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "benh_su",
+     "noi_dung": "Khoảng 6 ngày trước sổ mũi, đau họng, ho khan nhẹ, vẫn đi học. 3 ngày trước, buổi chiều tự nhiên sốt 39,5 °C, rét run, ho nhiều lên và có đờm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát cấp: sốt cao đột ngột sau đợt viêm đường hô hấp trên"
+    },
+    {
+     "id": "dom",
+     "noi_dung": "Đờm vàng đặc, không lẫn máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ho đờm mủ, không ho ra máu"
+    },
+    {
+     "id": "dau_nguc",
+     "noi_dung": "Đau nhói dưới ngực trái lan ra hông, tăng khi hít sâu, khi ho và khi nằm nghiêng trái. Ngồi yên thở nông thì đỡ. Không lan lên tay hay hàm, không vã mồ hôi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau ngực kiểu màng phổi bên trái"
+    },
+    {
+     "id": "tim_dap",
+     "noi_dung": "Tim đập nhanh lúc sốt cao và lúc nằm lo. (Mẹ đo bằng máy huyết áp ở nhà: hạ sốt thì mạch còn khoảng 90.) Trước đợt này chạy nhảy, học thể dục bình thường, chưa bao giờ ngất hay xỉu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không ngất, không triệu chứng khi gắng sức trước đó"
+    },
+    {
+     "id": "toan_trang",
+     "noi_dung": "Leo cầu thang thấy mệt hơn thường ngày, ngồi nghỉ thì đỡ. Ăn ít, uống được, không nôn. Đi tiểu bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu nguy hiểm: uống được, không nôn"
+    },
+    {
+     "id": "ha_sot",
+     "noi_dung": "(Mẹ kể) Cho uống paracetamol 500 mg ngày 3 lần, hạ được vài giờ rồi sốt lại. Chưa uống kháng sinh nào.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc đã dùng, chưa dùng kháng sinh"
+    },
+    {
+     "id": "thuoc_ngu",
+     "noi_dung": "(Mẹ kể) Khoảng 7 tuần nay con khó ngủ nên mẹ mua rotundin 30 mg ở nhà thuốc, mỗi tối cho 1 viên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc ngủ an thần không kê đơn: rotundin"
+    },
+    {
+     "id": "thuoc_them",
+     "noi_dung": "Hai đêm nay em tự lấy thêm 1 viên nữa (tổng 60 mg mỗi đêm), mẹ không biết.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi riêng em, hỏi nhẹ nhàng có đêm nào uống nhiều hơn mẹ đưa không.",
+     "k": 1,
+     "y": "Tự tăng liều thuốc an thần"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc hay thức ăn. Hồi 8 tuổi viêm tai có uống amoxicillin, không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử dị ứng trước khi kê kháng sinh"
+    },
+    {
+     "id": "tiep_xuc",
+     "noi_dung": "Em trai 6 tuổi (bé Bi) sổ mũi, ho tuần trước, nay đỡ. Bạn cùng bàn ho, nghỉ học mấy hôm. Không ai trong nhà hay trong lớp ho kéo dài trên 2 tuần, không ai mắc lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiếp xúc người ho; không có nguồn lây lao"
+    },
+    {
+     "id": "lao_am",
+     "noi_dung": "Trước đợt này không ho kéo dài, không sụt cân, không sốt về chiều, không đổ mồ hôi đêm. Đã tiêm phòng lao lúc nhỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lao"
+    },
+    {
+     "id": "tdp_am",
+     "noi_dung": "Không mổ, không chấn thương hay bó bột, không nằm một chỗ, không đi xe đường dài. Không uống thuốc nội tiết hay thuốc tránh thai. Bắp chân không sưng đau. Trong nhà không ai bị huyết khối. Kỳ kinh gần nhất cách đây 2 tuần, bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có yếu tố thúc đẩy huyết khối"
+    },
+    {
+     "id": "giac_ngu",
+     "noi_dung": "Từ khi ông nội mất (7 tuần), đêm nào cũng nằm lâu mới ngủ, hay giật mình. Sáng dậy mệt, lên lớp buồn ngủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Mất ngủ kéo dài sau biến cố"
+    },
+    {
+     "id": "ong_noi",
+     "noi_dung": "Ông nội ở chung nhà, mất 7 tuần trước vì nhồi máu cơ tim. Hôm đó em ở nhà với ông, ông ôm ngực kêu khó thở, em gọi mẹ. Giờ em đau ngực, tim đập nhanh nên sợ mình bị nhồi máu cơ tim như ông, sợ ngủ rồi không dậy. Em không dám nói vì sợ mẹ khóc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi riêng em lo nhất điều gì, sợ bệnh gì, vì sao không ngủ được, hoặc đã từng chứng kiến ai đau ngực chưa.",
+     "k": 1,
+     "y": "Động cơ thật: sợ nhồi máu cơ tim"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "(Mẹ kể) Ông mất năm 71 tuổi, có tăng huyết áp, hút thuốc lâu năm. Bố mẹ khỏe. Họ hàng không ai bị bệnh tim khi còn trẻ hay đột tử.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có tiền sử gia đình bệnh tim sớm"
+    },
+    {
+     "id": "tam_ly",
+     "noi_dung": "Nhớ ông, đôi lúc khóc một mình, vẫn đi học và chơi với bạn được. Không có ý nghĩ làm hại bản thân; uống thêm viên thuốc chỉ để ngủ được.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi riêng về tâm trạng, nỗi buồn, ý nghĩ làm hại bản thân.",
+     "k": 1,
+     "y": "Sàng lọc an toàn: uống thêm thuốc không nhằm tự hại"
+    },
+    {
+     "id": "tiem_chung",
+     "noi_dung": "(Mẹ kể) Tiêm đủ lịch tiêm chủng mở rộng. Năm nay chưa tiêm cúm; không nhớ đã tiêm phế cầu chưa.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dien_thoai",
+     "noi_dung": "(Mẹ chen vào) Tại nó thức khuya ôm điện thoại nên mới mệt, mới đau ngực.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, mệt, môi hơi khô. Không tím, không li bì, nói trọn câu. Thời gian đổ đầy mao mạch dưới 2 giây. Cân 48 kg, cao 156 cm (BMI 19,7).",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 32 l/p, không rút lõm lồng ngực, không co kéo. Đáy phổi trái phía sau-bên: rung thanh tăng, gõ đục, ran nổ nhỏ hạt. Phổi phải bình thường. Không nghe tiếng cọ màng phổi. Gõ đục kèm rung thanh tăng, ran nổ: hội chứng đông đặc đáy trái (tràn dịch thì gõ đục kèm tiếng thở giảm, QĐ 708 Phụ lục 1 khuyến cáo 5.3).",
+     "k": 1,
+     "hien": "Nhịp thở 32 l/p, không rút lõm lồng ngực. Đáy phổi trái phía sau-bên: rung thanh tăng, gõ đục. Phổi phải rung thanh, gõ bình thường.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt đáy phổi trái."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Nhịp đều, nhanh 112 l/p, T1 T2 rõ, không âm thổi, không tiếng ngựa phi, không tiếng cọ màng ngoài tim.",
+     "k": 1,
+     "hien": "Nhịp đều, tần số 112 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp tim nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù. Hai bắp chân mềm, không đau, chu vi bằng nhau, không đỏ nóng.",
+     "k": 1
+    },
+    "co_xuong_khop": {
+     "a": "Ấn khớp ức sườn và thành ngực trái không có điểm đau chói tái hiện cơn đau.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amidan không mủ. Màng nhĩ hai bên bình thường. Còn ít dịch mũi.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ to, tĩnh mạch cổ không nổi.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không to.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, cổ mềm, không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Lo lắng, khí sắc hơi buồn, rơm rớm nước mắt khi nhắc đến ông. Tư duy mạch lạc, không có ý nghĩ tự hại.",
+     "k": 1
+    },
+    "di_bo_spo2": {
+     "a": "Đi bộ 1 phút trong hành lang: SpO₂ 96% → 95%, nhịp thở 34 l/p, không tím.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang nhanh 112 l/p, trục bình thường, PR 0,14 giây, QRS 0,08 giây, QTc 420 ms. Không ST chênh, không sóng Q bất thường, không chênh PR lan tỏa.",
+     "n": "Hữu ích ở ca này: em sợ nhồi máu cơ tim, mạch nhanh, đang uống rotundin (quá liều gây QTc kéo dài, QĐ 3610/2015, Ngộ độc rotundin) và nếu chọn macrolid thì cần để ý QT (QĐ 2147/2026 mục 4.4). ECG bình thường là bằng chứng để trấn an, không thay cho bệnh sử và khám."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Đám mờ đông đặc thùy dưới phổi trái, có hình phế quản hơi. Góc sườn hoành hai bên nhọn (không tràn dịch). Không hang, đỉnh phổi sáng, không hạch rốn phổi to, bóng tim không to.",
+     "ab": 1,
+     "n": "Làm hay không đều được: nơi có máy, X-quang là bằng chứng khách quan (QĐ 101/2014 mục VI.1); trẻ không cần nhập viện thì không cần chụp (QĐ 708/2015 Phụ lục 1 khuyến cáo 5.2; WHO AWaRe 2022 chương 12: thể nhẹ thường không cần). Trong 2–3 ngày đầu phim có thể bình thường (QĐ 101 mục VI.1)."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Bạch cầu 17,6 G/L, đa nhân trung tính 83%.",
+     "ab": 1,
+     "bang": {
+      "wbc": 17.6,
+      "neu_pct": 83.0,
+      "neu": 14.6,
+      "lym_pct": 10.0,
+      "lym": 1.76,
+      "mono_pct": 6.0,
+      "mono": 1.06,
+      "eos_pct": 0.5,
+      "eos": 0.09,
+      "baso_pct": 0.5,
+      "baso": 0.09,
+      "rbc": 4.5,
+      "hgb": 128,
+      "hct": 0.385,
+      "mcv": 85.6,
+      "mch": 28.4,
+      "mchc": 332,
+      "rdw": 13.0,
+      "plt": 310
+     },
+     "n": "Bạch cầu, nhất là đa nhân trung tính, thường tăng khi viêm phổi do vi khuẩn (QĐ 101 mục VI.2). Không bắt buộc ở trẻ điều trị tại cộng đồng (QĐ 708 Phụ lục 1 khuyến cáo 5.5)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "118 mg/L",
+     "ab": 1,
+     "bang": {
+      "crp": 118
+     },
+     "n": "CRP tăng cao hợp với vi khuẩn (QĐ 101 mục VI.2) nhưng viêm phổi không điển hình cũng có thể tăng (QĐ 3312/2015, Viêm phổi không điển hình, mục 4); không dùng một mình để phân biệt (QĐ 708 khuyến cáo 5.5)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Vùng đông đặc đáy phổi trái có khí phế quản đồ di động, không dịch màng phổi.",
+     "ab": 1,
+     "n": "Thay được X-quang nếu người làm thạo (ATS 2025 câu hỏi 1, chứng cứ ở người lớn)."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Cúm A/B âm tính; SARS-CoV-2 âm tính.",
+     "n": "Làm khi lâm sàng gợi ý và có sẵn (WHO AWaRe 2022 chương 12, thể nhẹ)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "D-dimer 1.350 µg/L FEU (tăng).",
+     "ab": 1,
+     "n": "Không cần: đã có chẩn đoán thay thế rõ, không yếu tố thúc đẩy huyết khối. D-dimer hay tăng khi nhiễm trùng nặng, viêm (ESC 2019 thuyên tắc phổi, mục 4.4) nên kết quả này không giúp chẩn đoán mà dễ kéo theo đòi chụp CT."
+    },
+    "trop": {
+     "v": "n",
+     "r": "Troponin I không phát hiện tăng.",
+     "n": "Không cần: đau kiểu màng phổi ở trẻ có sốt, ran khu trú, ECG bình thường. Đau ngực ở trẻ hiếm khi do tim (Saleeb 2011: 37/3700 trẻ đau ngực được xác định do tim)."
+    },
+    "echo": {
+     "n": "Không cần: tim không âm thổi, không dấu suy tim, không ngất, ECG bình thường."
+    },
+    "xpert": {
+     "n": "Chưa cần: bệnh mới vài ngày, không tiếp xúc lao. Trẻ nghĩ lao khi bệnh kéo dài trên 2 tuần, hoặc viêm phổi cấp không đáp ứng kháng sinh 2 tuần (QĐ 162/2024 Phần II, Bảng 1)."
+    },
+    "cay": {
+     "n": "Không cần ở thể nhẹ điều trị ngoại trú (WHO AWaRe 2022 chương 12; QĐ 708 Phụ lục 1 khuyến cáo 5.4)."
+    },
+    "mycoplasma": {
+     "n": "Chỉ làm khi nghi (QĐ 708 Phụ lục 1 khuyến cáo 5.4); bệnh cảnh này nghiêng về phế cầu. Nghĩ lại nếu không đáp ứng."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng thùy dưới phổi trái, không nặng, nghĩ do phế cầu (ICD-10 J18.1)",
+     "ok": 1,
+     "n": "Ho, sốt kèm thở nhanh (32 l/p) và khám phổi bất thường (ran nổ) là đủ chẩn đoán lâm sàng (QĐ 101 mục V.1; QĐ 708 Phụ lục 1 khuyến cáo 5.1). Không có dấu nặng: tỉnh, uống được, không rút lõm, không tím, SpO₂ 96% (QĐ 101 mục V.2)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Không nghĩ: bệnh khởi phát cấp, mới vài ngày (mốc nghi lao ở trẻ là trên 2 tuần, QĐ 162/2024 Phần II Bảng 1), không sụt cân, không nguồn lây. Nghĩ lại nếu viêm phổi không đáp ứng kháng sinh 2 tuần (cùng bảng)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Rất ít nghĩ: có chẩn đoán thay thế rõ, không chấn thương, bất động, thuốc nội tiết, tiền sử huyết khối; SpO₂ 96%. Viêm phổi vẫn là yếu tố nguy cơ huyết khối mức vừa (ESC 2019 Bảng 3) và mạch 112 nên phải xem mạch có giảm khi hạ sốt (mẹ đo khoảng 90). Wells, PERC phải dùng thận trọng ở trẻ (Hennelly 2016)."
+    },
+    {
+     "t": "Nhồi máu cơ tim / bệnh tim cấp (nỗi sợ của em)",
+     "n": "Không nghĩ: đau theo nhịp thở và ho, có sốt và hội chứng đông đặc, ECG không thiếu máu cơ tim. Đau ngực ở trẻ hiếm do tim (Saleeb 2011)."
+    },
+    {
+     "t": "Rối loạn thần kinh tim / lo âu gây đau ngực (em tự tra)",
+     "n": "Lo âu và mất ngủ là có thật, nhưng không giải thích được sốt cao, ran nổ, gõ đục. Không được dán nhãn chức năng khi còn dấu thực thể."
+    },
+    {
+     "t": "Cúm hoặc nhiễm virus hô hấp đơn thuần",
+     "n": "Đợt viêm long trước đó có thể là virus, nhưng sốt cao trở lại, đờm vàng, dấu khu trú một đáy phổi gợi ý vi khuẩn bội nhiễm (virus và vi khuẩn có thể đồng nhiễm, WHO AWaRe 2022 chương 12)."
+    },
+    {
+     "t": "Viêm phổi không điển hình do Mycoplasma",
+     "n": "Hay gặp ở trẻ trên 5 tuổi (QĐ 101 mục IV) nhưng thường triệu chứng thực thể nghèo, bạch cầu trung tính có thể không tăng (QĐ 3312, Viêm phổi không điển hình, mục 3–4); ở đây sốt rét run đột ngột, ran khu trú rõ. Vẫn phải xem đáp ứng."
+    },
+    {
+     "t": "Tràn dịch hoặc viêm mủ màng phổi",
+     "n": "Chưa nghĩ: rung thanh tăng, không mất tiếng thở. Gõ đục kèm tiếng thở giảm mới là dấu tràn dịch cần chuyển viện (QĐ 708 Phụ lục 1 khuyến cáo 5.3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kháng sinh uống ngay, đủ liệu trình (thường 5 ngày): amoxicillin 500 mg × 3 lần/ngày (hoặc 1 g × 2 lần/ngày), HOẶC macrolid (azithromycin 500 mg × 1 lần/ngày lúc đói)",
+     "v": "c",
+     "n": "Hai cách đều đúng. Amoxicillin: NICE NG250 2025 Bảng 2 (12–17 tuổi: 500 mg × 3 × 5 ngày, được dùng liều cao hơn); WHO AWaRe 2022 Bảng 12.5 (từ 20 kg: 500 mg mỗi 8 giờ hoặc 1 g mỗi 12 giờ); QĐ 708/2015 Phụ lục 1 khuyến cáo 5.7 (amoxicillin là thuốc uống chọn đầu). Macrolid đầu tay cho trẻ trên 5 tuổi: QĐ 101/2014 mục VII.1.1b (azithromycin 10 mg/kg/ngày, 3–5 ngày), QĐ 3312/2015 (azithromycin 5 ngày). Khác nhau vì QĐ 101 và QĐ 3312 xếp Mycoplasma lên đầu ở lứa tuổi này, còn QĐ 708, NICE và WHO chọn amoxicillin trước. Thời gian amoxicillin: 5 ngày (NICE; QĐ 708 khuyến cáo 5.10: ít nhất 5 ngày) hoặc 3 ngày (WHO AWaRe Bảng 12.5 khi không rút lõm, vùng ít HIV)."
+    },
+    {
+     "t": "Điều trị ngoại trú tại nhà, mẹ theo dõi",
+     "v": "c",
+     "n": "Viêm phổi không nặng điều trị tại nhà hoặc trạm y tế (QĐ 101 mục VII.1; QĐ 3312 mục 4). NICE NG250 khuyến cáo 1.2.6 cho phép cân nhắc hỏi nhi khoa hay chuyển viện với trẻ em."
+    },
+    {
+     "t": "Hạ sốt, giảm đau bằng paracetamol 500 mg khi sốt từ 38,5 °C hoặc đau ngực nhiều, cách ít nhất 6 giờ; uống đủ nước, ăn lỏng chia bữa",
+     "v": "c",
+     "n": "48 kg: 10–15 mg/kg = 480–720 mg mỗi lần (WHO AWaRe Bảng 12.3); ngưỡng hạ sốt 38,5 °C theo QĐ 3312, mục điều trị triệu chứng. Nước, chia nhỏ bữa: QĐ 101 mục VII.1."
+    },
+    {
+     "t": "Giải thích đau ngực do phổi (màng phổi), không phải nhồi máu cơ tim; cho em xem ECG; ghi nhận việc em tự tìm hiểu, không chê",
+     "v": "c",
+     "n": "Trả lời đúng nỗi sợ thật và gỡ chẩn đoán tự tra mà em không mất mặt. Đau ngực ở trẻ hiếm do tim (Saleeb 2011)."
+    },
+    {
+     "t": "Ngưng uống thêm liều; ngưng rotundin trong đợt này, mẹ giữ thuốc; thay bằng vệ sinh giấc ngủ",
+     "v": "c",
+     "n": "Rotundin không cần đơn nhưng không nên tự dùng khi chưa hỏi bác sĩ; quá liều gây ức chế hô hấp, viêm phổi do sặc, QTc kéo dài (QĐ 3610/2015, Ngộ độc rotundin). Liều gây ngủ 30–90 mg nêu trong bài này không ghi cho trẻ em. Vệ sinh giấc ngủ: QĐ 2058/2020 Bài 27 mục 4.3."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay",
+     "v": "c",
+     "n": "Thở nhanh hơn hoặc khó thở tăng, rút lõm, tím hoặc SpO₂ thấp, không uống được, lơ mơ (QĐ 101 mục V; QĐ 708 khuyến cáo 5.3 nhập viện khi SpO₂ < 92%, QĐ 101 xếp nặng khi < 90%); còn sốt sau 48 giờ dùng thuốc (QĐ 708 khuyến cáo 5.11)."
+    },
+    {
+     "t": "Hẹn khám lại sau 2–3 ngày, rồi sau 2 tuần để xác nhận khỏi và xem lại giấc ngủ",
+     "v": "c",
+     "n": "2 ngày (QĐ 708 khuyến cáo 5.3) hoặc 3 ngày (QĐ 101 mục VII.1.2). Ho và triệu chứng thường cần 2–3 tuần mới hết hẳn (WHO AWaRe 2022 chương 12)."
+    },
+    {
+     "t": "Nói chuyện riêng với em, hỏi về nỗi buồn, giấc ngủ, ý nghĩ tự hại; báo mẹ phần cần thiết với sự đồng ý của em",
+     "v": "a",
+     "n": "Mất ngủ kéo dài sau biến cố tang, tự tăng liều thuốc; rối loạn cảm xúc là nguyên nhân hàng đầu của mất ngủ không thực tổn (QĐ 2058 Bài 27 mục 2)."
+    },
+    {
+     "t": "Chuyển khoa nhi hoặc cho nhập viện theo dõi",
+     "v": "a",
+     "n": "NICE NG250 khuyến cáo 1.2.6 cho phép cân nhắc; theo QĐ 101 và QĐ 3312 thể không nặng không cần."
+    },
+    {
+     "t": "Phối hợp amoxicillin với macrolid ngay từ đầu",
+     "v": "a",
+     "n": "Thường dành cho khi không đáp ứng, nghi không điển hình hoặc rất nặng (QĐ 708 Phụ lục 1 khuyến cáo 5.7)."
+    },
+    {
+     "t": "Kháng sinh tiêm (ceftriaxon) tại phòng khám",
+     "v": "w",
+     "n": "Đường tiêm dành cho biến chứng, nhiễm khuẩn huyết, nôn hoặc không hấp thu được (QĐ 708 Phụ lục 1 khuyến cáo 5.8). Em uống được. Phần thân QĐ 708 mục 5.3c có liệt kê kháng sinh tiêm cho trẻ trên 5 tuổi mà không phân mức độ; ở thể không nặng ca này theo khuyến cáo 5.8 và điều trị ngoại trú bằng thuốc uống (QĐ 101 mục VII.1)."
+    },
+    {
+     "t": "Kê thuốc ức chế ho (codein, dextromethorphan)",
+     "v": "w",
+     "n": "Đang nhiễm trùng đường hô hấp dưới cần ho để tống đờm (QĐ 4235/2012, Ho kéo dài, mục 3.2)."
+    },
+    {
+     "t": "Kê thuốc ngủ mạnh hơn hoặc benzodiazepin như em xin",
+     "v": "w",
+     "n": "Benzodiazepin ít lợi ích ở người trẻ (Canada 2014, lo âu trẻ em) và cần hạn chế lạm dụng (QĐ 2058 Bài 27 mục 4.1); em lại vừa tự tăng liều."
+    },
+    {
+     "t": "Chẩn đoán \"rối loạn thần kinh tim, cúm\", cho thuốc ngủ và thuốc cảm, không kháng sinh",
+     "v": "h",
+     "n": "Bỏ sót viêm phổi. Mọi trẻ được chẩn đoán viêm phổi cần kháng sinh (QĐ 708 Phụ lục 1 khuyến cáo 5.6)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng thùy dưới phổi trái ở trẻ 13 tuổi (J18.1)",
+     "Mức độ không nặng, không biến chứng; điều trị ngoại trú (QĐ 101 mục V, VII.1)",
+     "Căn nguyên nghĩ phế cầu, chưa loại trừ vi khuẩn không điển hình",
+     "Đi kèm: mất ngủ, lo sợ nhồi máu cơ tim sau khi ông mất; tự tăng liều rotundin",
+     "Đã loại trừ hoặc ít nghĩ: lao phổi, thuyên tắc phổi, bệnh tim cấp"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự hỏi: hỏi mở rồi dựng mốc thời gian (viêm long → sốt cao rét run) → tính chất đau ngực → dấu nặng → thuốc đã dùng, dị ứng → tiếp xúc, lao, huyết khối → cuối cùng hỏi RIÊNG: con sợ nhất điều gì. Khám: toàn trạng, SpO₂, đếm nhịp thở, nghe kỹ đáy phổi sau, tim, chân.",
+     "Vì sao là viêm phổi: ho, sốt, dấu khu trú ở phổi (QĐ 101 mục V.1). Đếm đủ một phút: 32 l/p, vượt ngưỡng thở nhanh của trẻ trên 5 tuổi (30, QĐ 101 mục V.1; QĐ 3312 mục 1); cùng sốt, ho là đủ theo tiêu chuẩn của QĐ 708 Phụ lục 1 khuyến cáo 5.1, ran nổ và gõ đục chỉ rõ chỗ tổn thương.",
+     "Dừng lại trước khi chốt: nếu không phải viêm phổi thì cái gì nguy hiểm? Thuyên tắc phổi (đau màng phổi, mạch nhanh): không yếu tố thúc đẩy, mạch giảm khi hạ sốt theo lời mẹ. Bệnh tim: ECG bình thường, không ngất. Lao: thời gian quá ngắn.",
+     "Chẩn đoán tự tra: \"rối loạn thần kinh tim\" nghe hợp vì em đau ngực, tim nhanh, mất ngủ, nhưng không giải thích được sốt và dấu đông đặc. Công nhận phần đúng (có lo, có mất ngủ) rồi chỉ cho em phần không khớp.",
+     "Ông nội mất năm 71 tuổi: không phải tiền sử bệnh tim sớm theo mốc nam dưới 55, nữ dưới 60 (ESC/EAS 2019, khung 4). Vẫn phải trả lời nỗi sợ bằng lời rõ ràng."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: tại nhà. Không có dấu nặng nào; nhập viện chỉ là lựa chọn để cân nhắc (NICE NG250 khuyến cáo 1.2.6).",
+     "Chọn kháng sinh – hai cách: (A) amoxicillin theo QĐ 708/2015 Phụ lục 1 khuyến cáo 5.7, NICE NG250 2025 Bảng 2 và WHO AWaRe 2022 Bảng 12.5; (B) macrolid theo QĐ 101/2014 và QĐ 3312/2015 cho trẻ trên 5 tuổi. Chọn B thì nhớ số liệu cũ: phế cầu kháng erythromycin 64,6% (QĐ 708, Bảng II.5, ASTS 2003–2004). Chọn A thì nhớ amoxicillin không diệt Mycoplasma (vi khuẩn không điển hình kháng tự nhiên beta-lactam, WHO AWaRe Bảng 12.1). Vì vậy khám lại sau 2–3 ngày là bắt buộc.",
+     "Liều amoxicillin: WHO AWaRe Bảng 12.5 ghi 80–90 mg/kg/ngày nhưng nấc từ 20 kg chỉ 1,5–2 g/ngày; NICE 1,5 g/ngày và cho phép cao hơn. Ở 48 kg, ghi đơn 1,5–2 g/ngày; không đỡ thì đánh giá lại, không tự tăng mù.",
+     "Nếu khám lại chưa đỡ mà không nặng hơn: đang dùng macrolid thì đổi hoặc kết hợp amoxicillin (QĐ 101 mục VII.1.2), hoặc cân nhắc tetracyclin/quinolon nếu macrolid không hiệu quả sau 3 ngày (Liang 2026 mục 3.3.3; QĐ 3312, Viêm phổi không điển hình, mục 6.3); đang dùng amoxicillin thì thêm macrolid (QĐ 708 khuyến cáo 5.7). Nặng lên thì nhập viện. Không có CT không cản trở gì: ca này không cần CT.",
+     "Việc không nên làm: tiêm kháng sinh, ức chế ho, cho thêm thuốc ngủ, chụp/chuyển chỉ để tìm \"bệnh tim\"."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Lựa chọn A – Amoxicillin",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên × 3 lần/ngày, hoặc 2 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cách đều mỗi 8 giờ (hoặc 12 giờ); liều đầu ngay hôm nay",
+      "so_ngay": "5 ngày (NICE; QĐ 708): 15 hoặc 20 viên; hoặc 3 ngày (WHO AWaRe, không rút lõm)",
+      "ghi_chu": "NICE NG250 Bảng 2; WHO AWaRe Bảng 12.5; QĐ 708 khuyến cáo 5.7, 5.10. Đã dùng amoxicillin không dị ứng."
+     },
+     {
+      "thuoc": "Lựa chọn B – Azithromycin (không dùng cùng lúc với A lúc khởi đầu)",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg/ngày (≈ 10 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "1 lần/ngày, lúc đói",
+      "so_ngay": "3–5 ngày (QĐ 101); 5 ngày (QĐ 3312)",
+      "ghi_chu": "QĐ 101 mục VII.1.1b. Cách khác của QĐ 708 mục 5.3c: 10 mg/kg ngày đầu, rồi 5 mg/kg (250 mg) × 4 ngày. Để ý QT (QĐ 2147 mục 4.4)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên/lần (≈ 10 mg/kg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt từ 38,5 °C hoặc đau nhiều; cách ít nhất 6 giờ, tối đa 4 lần/ngày",
+      "so_ngay": "Khi cần, khoảng 3 ngày",
+      "ghi_chu": "10–15 mg/kg mỗi 6 giờ (WHO AWaRe Bảng 12.3); ngưỡng 38,5 °C: QĐ 3312. Không uống thêm thuốc cảm có paracetamol."
+     }
+    ],
+    "dan_do": [
+     "Con bị viêm phổi ở đáy phổi trái. Đau khi hít vào là do màng phổi bị viêm theo; điện tim của con bình thường, đây không phải nhồi máu cơ tim.",
+     "Uống đủ số ngày kháng sinh đã kê kể cả khi đã hết sốt. Nghỉ học đến khi hết sốt và khỏe lại.",
+     "Quay lại ngay nếu thở nhanh hơn hay khó thở tăng, rút lõm ngực, môi tím, lơ mơ, không uống được, đau ngực tăng, ho ra máu; còn sốt sau 48 giờ uống thuốc (QĐ 101 mục V.2; QĐ 708 khuyến cáo 5.11).",
+     "Mẹ cất rotundin, con không tự lấy thuốc. Đi ngủ đúng giờ, bỏ điện thoại trước khi ngủ, không trà sữa, cà phê buổi tối; khó ngủ vì sợ thì gọi mẹ.",
+     "Che miệng khi ho, rửa tay, dùng cốc chén riêng với em Bi. Khám lại sau 2–3 ngày (QĐ 708 khuyến cáo 5.3; QĐ 101 mục VII.1.2), rồi sau 2 tuần."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 2 tuần",
+   "tiep_don": "Thư tái khám theo hẹn sau 2 tuần. Lần khám lại ngày thứ 3: đã hết sốt, thở bình thường, được dặn uống đủ kháng sinh. Sinh hiệu hôm nay: nhiệt độ 36,7 °C, mạch 82 l/p, HA 106/68 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân 48 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Thư hết triệu chứng, phổi trong, nên chuyển đi chụp CT \"tìm sẹo\" không trả lời được câu hỏi nào; X-quang lại cũng không cần khi trẻ đã khỏe (QĐ 708 khuyến cáo 5.2). Mẹ tốn một ngày và chi phí, còn em hiểu là bác sĩ cũng nghi có gì nguy hiểm, nỗi sợ về ngực và tim dễ quay lại.",
+    "nhap_vien": "Một em đã đi học lại, SpO₂ 98%, khám bình thường không có lý do nằm viện. Nhập viện làm em nghỉ học thêm, có nguy cơ bị cho kháng sinh lần nữa không cần thiết và xác nhận niềm tin rằng mình bệnh nặng."
+   },
+   "loi_mo": "Dạ con hết bệnh rồi. Nhưng con đọc trên mạng viêm phổi hay để lại sẹo, chắc phải chụp CT mới biết hết chưa, đúng không bác sĩ?",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "106/68",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đến đúng hẹn để xem đã khỏi hẳn chưa. Em thấy khỏe.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Tái khám xác nhận khỏi"
+    },
+    {
+     "id": "mang2",
+     "noi_dung": "Em đọc trên mạng viêm phổi khỏi rồi vẫn để lại sẹo, sau dễ bị lại, phải chụp CT mới biết hết chưa.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "me_muon",
+     "noi_dung": "(Mẹ) Cho cháu chụp lại phim, kê thêm một đợt thuốc với thuốc bổ phổi cho chắc.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 2
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Sốt hết từ ngày thứ 2 uống thuốc; khám lại ngày thứ 3 thì thở bình thường. Đau ngực hết khoảng ngày 5, ho thưa dần, hết hẳn khoảng ngày 11.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến đúng kỳ vọng"
+    },
+    {
+     "id": "thuoc_ks",
+     "noi_dung": "Uống đủ 5 ngày kháng sinh, không tiêu chảy, không nổi mẩn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tuân thủ, không tác dụng phụ"
+    },
+    {
+     "id": "hien_tai",
+     "noi_dung": "Không sốt, không ho, không đau ngực, không khó thở. Ăn ngon, đi học lại một tuần nay, leo cầu thang bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Hết triệu chứng, chức năng về nền"
+    },
+    {
+     "id": "gang_suc",
+     "noi_dung": "Hôm qua chạy theo xe đưa đón, tim đập mạnh một lúc rồi hết, không đau ngực, không choáng hay ngất. Em vẫn hơi ngại tiết thể dục.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gắng sức không có triệu chứng báo động"
+    },
+    {
+     "id": "giac_ngu",
+     "noi_dung": "Ngưng rotundin từ hôm khám đầu, mẹ cất thuốc. Tuần này chỉ 1 đêm trằn trọc lâu, các đêm khác ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Giấc ngủ cải thiện, không còn dùng thuốc"
+    },
+    {
+     "id": "tam_ly2",
+     "noi_dung": "Bớt sợ ngủ không dậy từ khi được giải thích và xem điện tim. Vẫn nhớ ông, cuối tuần cùng mẹ đi thăm mộ. Không có ý nghĩ làm hại bản thân.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi riêng còn lo gì về tim, tâm trạng ra sao.",
+     "k": 1,
+     "y": "Nỗi sợ đã giảm; không có nguy cơ tự hại"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "Bé Bi đã khỏe, trong nhà không ai ho.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi tắn, da niêm hồng. Cân 48 kg.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Rung thanh, gõ hai bên bình thường; rì rào phế nang rõ, không ran ở hai đáy.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Rung thanh, gõ hai bên bình thường.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang bình thường, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Đều 82 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 1,
+     "hien": "Nhịp đều, 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 bình thường, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Không phù, không đau bắp chân.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng sạch, mũi thông.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc bình thường, nói chuyện cởi mở, còn xúc động nhẹ khi nhắc ông. Không có ý nghĩ tự hại.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "Đám mờ thùy dưới trái đã tan gần hết, còn ít đường mờ; không dịch.",
+     "n": "Không cần chụp lại khi trẻ đã khỏe và khỏi bệnh (QĐ 708 Phụ lục 1 khuyến cáo 5.2). Chụp lại khi tổn thương diện rộng, viêm phổi hình tròn, xẹp phổi hoặc triệu chứng dai dẳng (cùng khuyến cáo)."
+    },
+    "ctm": {
+     "n": "Không cần: hết triệu chứng; khỏi bệnh đánh giá bằng lâm sàng."
+    },
+    "crp": {
+     "n": "Không cần lặp lại khi đã khỏe (CRP không giúp quản lý viêm phổi không biến chứng, QĐ 708 khuyến cáo 5.5)."
+    },
+    "ecg": {
+     "n": "Không cần: ECG lần trước bình thường, hết sốt mạch đã về 82, không triệu chứng khi gắng sức."
+    },
+    "echo": {
+     "n": "Không cần: không âm thổi, không ngất, không đau ngực khi gắng sức."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng thùy dưới phổi trái đã khỏi; mất ngủ, lo âu sau tang đang cải thiện",
+     "ok": 1,
+     "n": "Hết sốt, ho, đau ngực, nhịp thở và SpO₂ bình thường, phổi trong, sinh hoạt về nền."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Không nghĩ: viêm phổi đáp ứng kháng sinh và hết triệu chứng trong chưa đầy 2 tuần (mốc nghi lao: không đáp ứng 2 tuần, QĐ 162/2024 Bảng 1)."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Không nghĩ: hết đau ngực, không khó thở, mạch 82, SpO₂ 98%."
+    },
+    {
+     "t": "Di chứng phổi cần chụp CT",
+     "n": "Không có cơ sở: không triệu chứng, khám bình thường."
+    },
+    {
+     "t": "Bệnh tim cần khám chuyên khoa",
+     "n": "Không nghĩ: tim đập nhanh khi chạy rồi hết là đáp ứng gắng sức; không ngất khi gắng sức, không tiền sử đột tử ở người trẻ trong nhà (đặc điểm cần lo theo ESC 2018 ngất, người lớn)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã khỏi dựa vào lâm sàng, ngừng điều trị; không thêm kháng sinh, không thuốc bổ phổi",
+     "v": "c",
+     "n": "Đủ liệu trình (ít nhất 5 ngày, QĐ 708 khuyến cáo 5.10), hết triệu chứng, khám bình thường."
+    },
+    {
+     "t": "Không chụp lại X-quang hay CT; giải thích cho em và mẹ khi nào mới cần",
+     "v": "c",
+     "n": "QĐ 708 Phụ lục 1 khuyến cáo 5.2; NICE NG250 khuyến cáo 1.12.1 (không chụp thường quy cho người đã ra viện). Phòng khám không có CT và ca này không có lý do chuyển đi chụp."
+    },
+    {
+     "t": "Cho đi học, học thể dục lại, tăng dần; dừng và đi khám nếu đau ngực, ngất hoặc khó thở bất thường khi gắng sức",
+     "v": "c",
+     "n": "Ngất khi gắng sức là đặc điểm gợi ý nguyên nhân tim (ESC 2018 ngất, người lớn). Mốc ngày nghỉ thể dục sau viêm phổi: không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Tiếp tục ngủ không dùng thuốc; hẹn đánh giá lại, chuyển tâm lý – tâm thần nhi nếu mất ngủ ≥ 3 đêm/tuần kéo dài ≥ 1 tháng, buồn nhiều hoặc có ý nghĩ tự hại",
+     "v": "c",
+     "n": "Tiêu chuẩn mất ngủ không thực tổn theo ICD-10; liệu pháp tâm lý, vệ sinh giấc ngủ (QĐ 2058/2020 Bài 27 mục 3.1.1, 4.3)."
+    },
+    {
+     "t": "Hẹn tiêm vắc xin cúm năm nay, kiểm tra mũi phế cầu trong sổ tiêm",
+     "v": "a",
+     "n": "Cúm hằng năm cho mọi người từ 6 tháng (CDC-ACIP 2025–26). Tiêm cúm, phế cầu, ho gà là phòng viêm phổi (QĐ 101 mục VIII.3)."
+    },
+    {
+     "t": "Dặn khám lại khi sốt, ho tái phát, thở nhanh; không cần hẹn định kỳ vì viêm phổi",
+     "v": "a",
+     "n": "Đánh giá lại khi triệu chứng còn hoặc trở lại (QĐ 708 Phụ lục 1 khuyến cáo 5.3)."
+    },
+    {
+     "t": "Kê thêm một đợt kháng sinh \"cho chắc\"",
+     "v": "w",
+     "n": "Đã khỏi; thêm kháng sinh chỉ thêm tác dụng phụ và kháng thuốc."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT theo yêu cầu",
+     "v": "w",
+     "n": "Không có chỉ định; không giải quyết nỗi sợ, tốn kém cho gia đình."
+    },
+    {
+     "t": "Kê thuốc ngủ để \"ngủ cho lại sức\"",
+     "v": "w",
+     "n": "Giấc ngủ đã cải thiện không cần thuốc; hạn chế lạm dụng (QĐ 2058 Bài 27 mục 4.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng thùy dưới trái đã khỏi, không di chứng lâm sàng",
+     "Mất ngủ, lo sợ bệnh tim sau tang ông: đang cải thiện, đã ngưng rotundin"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí khỏi dùng ở đây: hết sốt, hết ho và đau ngực, thở 18 l/p, SpO₂ 98%, phổi trong, ăn ngủ và đi học lại. Không tiêu chí nào cần phim hay máu (QĐ 708 khuyến cáo 5.2, 5.5).",
+     "So với lượt 1: nhiệt độ 38,9 → 36,7; mạch 112 → 82; nhịp thở 32 → 18; SpO₂ 96 → 98%. Mạch về bình thường khi hết sốt củng cố việc không phải thuyên tắc phổi hay bệnh tim.",
+     "Ho hết sau khoảng 2 tuần là bình thường (2–3 tuần, WHO AWaRe 2022 chương 12; NICE NG250 khuyến cáo 1.10.2: có thể tới 4 tuần)."
+    ],
+    "phan_tich_xu_tri": [
+     "Câu hỏi của em (sẹo phổi, CT): hỏi em đọc ở đâu, sợ gì; trả lời bằng kết quả khám của chính em, rồi nêu khi nào mới cần chụp. Không cười, không chụp cho vui lòng.",
+     "Mẹ xin thêm thuốc: giải thích khỏi là do đã đủ liệu trình; thuốc thêm không làm phổi \"chắc\" hơn.",
+     "Đừng đóng hồ sơ ở phổi: lý do thật đến khám là sợ tim. Hỏi lại riêng, kiểm tra giấc ngủ, việc dùng thuốc và nguy cơ tự hại, để ngỏ cửa quay lại.",
+     "Kết cục đẹp dễ làm quên soát lại quy trình lượt đầu: đã hỏi dị ứng, thuốc ngủ, nỗi sợ chưa, đã nghe đáy phổi sau chưa."
+    ],
+    "don_thuoc": [],
+    "dan_do": [
+     "Phổi con đã khỏi: khám bình thường, không cần chụp phim hay CT.",
+     "Học thể dục lại, tăng dần trong tuần. Tim đập nhanh khi chạy rồi hết là bình thường; đau ngực, ngất hay khó thở lạ khi vận động thì đi khám ngay.",
+     "Quay lại nếu sốt, ho trở lại, thở nhanh, đau ngực.",
+     "Giữ giờ ngủ đều, không tự uống thuốc ngủ. Mất ngủ từ 3 đêm một tuần kéo dài cả tháng, buồn nhiều hoặc có ý nghĩ làm hại mình thì nói với mẹ và quay lại để được giới thiệu chuyên gia.",
+     "Tiêm cúm năm nay; mang sổ tiêm chủng đến để xem mũi phế cầu."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Thư khỏi hẳn viêm phổi: hết sốt từ ngày thứ hai uống thuốc, hết ho sau khoảng 11 ngày, ngủ lại được không cần thuốc, đi học thể dục. Nhưng kết cục đẹp này cũng có thể đến từ một lượt khám ẩu (near miss): bác sĩ đông bệnh nghe \"cúm với rối loạn thần kinh tim\", không đếm nhịp thở, không vạch áo nghe đáy phổi sau, không hỏi dị ứng và thuốc đang uống, kê thuốc cảm, thêm thuốc ngủ, rồi mẹ nài thêm nên ghi đại một đợt kháng sinh. Nếu đợt thuốc ấy tình cờ trúng tác nhân, em vẫn khỏi và cả nhà khen bác sĩ. Cái bị bỏ lại: không ai biết em đang uống gấp đôi rotundin, không ai hẹn khám lại nếu thuốc thất bại, nỗi sợ chết vì tim vẫn nguyên. Khỏi bệnh không chứng minh quy trình đúng.",
+ "nhieu": [
+  "Đau nhói ngực trái, tim đập nhanh, mất ngủ và bài trên mạng về \"rối loạn thần kinh tim\": kéo người khám về bệnh chức năng; sốt, ran khu trú mới là chìa khóa.",
+  "Em trai sổ mũi, bạn cùng bàn ho: dễ kết luận \"cúm lây\"; sốt cao trở lại sau viêm long phải tìm bội nhiễm.",
+  "Mẹ đổ cho thức khuya xem điện thoại, che mất chuyện tang ông và thuốc ngủ."
+ ],
+ "bai_hoc_bien": [
+  "Học sinh 13 tuổi tự khai được: hỏi em trước, và dành vài phút không có mẹ để hỏi thuốc, nỗi sợ, tâm trạng.",
+  "Người bệnh mang chẩn đoán tự tra: hỏi \"con đọc thấy gì khớp với con\", giữ phần đúng, chỉ ra dữ kiện nó không giải thích được.",
+  "Không có CT: với viêm phổi không nặng và xác suất thuyên tắc rất thấp, CT không đổi xử trí; thay bằng bệnh sử, khám, theo dõi mạch khi hạ sốt và hẹn lại.",
+  "Đỡ hoàn toàn khi tái khám: khỏi đánh giá bằng lâm sàng; không chụp lại, không kéo dài kháng sinh.",
+  "Thuốc ngủ không kê đơn phải được hỏi tên, liều, ai giữ thuốc.",
+  "Kết cục tốt không hợp thức hóa lượt khám ẩu."
+ ],
+ "diem_nho": [
+  "Trẻ trên 5 tuổi: ho, sốt kèm thở nhanh (≥ 30 l/p) HOẶC khám phổi bất thường là viêm phổi (QĐ 101 mục V.1; QĐ 3312 mục 1); QĐ 708 khuyến cáo 5.1 chỉ nêu thở nhanh và/hoặc rút lõm, nên luôn đếm nhịp thở.",
+  "Kháng sinh uống viêm phổi không nặng 13 tuổi: amoxicillin (QĐ 708, NICE NG250, WHO AWaRe) hoặc macrolid (QĐ 101, QĐ 3312); khám lại sau 2–3 ngày.",
+  "Đau ngực ở trẻ hiếm khi do tim (Saleeb 2011), nhưng phải trả lời đúng nỗi sợ.",
+  "Không chụp lại X-quang khi trẻ đã khỏi (QĐ 708 khuyến cáo 5.2)."
+ ],
+ "nguon": [
+  "TL-0243 · Bộ Y tế, QĐ 101/QĐ-KCB 2014 – Xử trí viêm phổi cộng đồng ở trẻ em – mục IV, V.1–V.2, VI, VII.1, VIII.3",
+  "TL-0037 · Bộ Y tế, QĐ 3312/QĐ-BYT 2015 – Viêm phổi do vi khuẩn (mục 1, 4) và Viêm phổi không điển hình ở trẻ em (mục 3–4)",
+  "TL-0015 · Bộ Y tế, QĐ 708/QĐ-BYT 2015 – Hướng dẫn sử dụng kháng sinh – mục 5.3c, Bảng II.5, Phụ lục 1 khuyến cáo 5.1–5.11",
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – chương 12, Bảng 12.1, 12.3, 12.5",
+  "NICE NG250 2025 – Pneumonia (kho cũ, 01 Hô hấp cấp tính/Quốc tế) – khuyến cáo 1.2.6, 1.10.2, 1.12.1, Bảng 2",
+  "TL-0035 · Bộ Y tế, QĐ 3610/QĐ-BYT 2015 – Ngộ độc rotundin",
+  "TL-0443 · Bộ Y tế, QĐ 2058/QĐ-BYT 2020 – Bài 27 Mất ngủ không thực tổn",
+  "TL-0596 · Canada 2014 – Anxiety, PTSD and OCD guidelines – phần trẻ em và vị thành niên",
+  "TL-0123 · Bộ Y tế, QĐ 162/QĐ-BYT 2024 – Bệnh lao – Phần II Bảng 1",
+  "TL-0089 · ESC/ERS 2019 – Acute pulmonary embolism – Bảng 3, mục 4.4",
+  "TL-0121 · Bộ Y tế, QĐ 2147/QĐ-BYT 2026 – mục 4.4 (người lớn, chỉ lưu ý QT của macrolid)",
+  "TL-0131 · Bộ Y tế, QĐ 4235/QĐ-BYT 2012 – Ho kéo dài, mục 3.2",
+  "TL-0320 · ESC/EAS 2019 – Dyslipidaemias – khung 4 (tiền sử gia đình bệnh tim sớm)",
+  "ESC 2018 – Syncope (kho cũ, 07 Thần kinh/Quốc tế) – đặc điểm gợi ý ngất do tim",
+  "TL-0136 · Liang 2026 – Clinical care of Mycoplasma pneumoniae infection – mục 3.3.3",
+  "TL-0141 · ATS 2025 – câu hỏi 1 (siêu âm phổi, người lớn)",
+  "CDC-ACIP 2025 – Seasonal influenza vaccines 2025–26 (kho cũ)",
+  "Nguồn bổ sung tự tìm (theo PubMed): Saleeb SF et al., Effectiveness of screening for life-threatening chest pain in children, Pediatrics 2011;128:e1062, https://doi.org/10.1542/peds.2011-0408",
+  "Nguồn bổ sung tự tìm (theo PubMed): Hennelly KE et al., Detection of pulmonary embolism in high-risk children, J Pediatr 2016;178:214, https://doi.org/10.1016/j.jpeds.2016.07.046",
+  "Không có trong tài liệu đã tải: liều rotundin cho trẻ em; mốc nghỉ thể dục sau viêm phổi; thang điểm thuyên tắc phổi đã kiểm định cho trẻ em trong hướng dẫn; trần liều amoxicillin cho trẻ 48 kg"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết ngày 2026-12-25. Đã đọc: TL-0243 toàn văn; TL-0037 (VP do virus, vi khuẩn, không điển hình); TL-0015 (VP trẻ em và Phụ lục 1); TL-0018 chương 12; NICE NG250; TL-0035 (rotundin); TL-0443 Bài 27; TL-0123 Bảng 1; TL-0089 Bảng 3, mục 4.4; hai bài PubMed chỉ đọc tóm tắt.",
+  "Mâu thuẫn đã có trong sổ, ghi cả hai: macrolid hay amoxicillin ở trẻ trên 5 tuổi (NH-0619 #1, HH-1450 #1); xử trí khi macrolid không đáp ứng (HH-1450 #2); thời gian amoxicillin; X-quang lượt đầu (NH-0619 #2); nơi điều trị (NH-0619 #3); hẹn 2/3 ngày; SpO₂ 92/90%.",
+  "Nhịp thở 32 l/p đặt để đạt cả tiêu chuẩn QĐ 101 lẫn QĐ 708 khuyến cáo 5.1 (ca điển hình). Liều rotundin 60 mg và mọi số liệu phụ (công thức máu, CRP, ECG) do người viết đặt cho khớp bệnh cảnh. Âm thanh: AT-PHOI-RAN-NO-01, AT-PHOI-BT-NL-01, AT-TIM-NHANH-01, AT-TIM-BT-NL-01."
+ ]
+}

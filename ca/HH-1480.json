@@ -1,0 +1,684 @@
+{
+ "ma_ca": "HH-1480",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "HH_ap_xe_phoi",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Áp xe phổi",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "Ung thư phổi hoại tử"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "loai_ket_cuc": "Chuyển tuyến kịp thời",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Tiểu thương chợ",
+  "yeu_to_khoi_phat": "Sau đi xa, ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Tái khám theo hẹn"
+ },
+ "benh_nhan": {
+  "ten": "Huỳnh Thị Lựu",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Bán rau, hàng khô ở sạp chợ xã",
+  "can_nang": 46,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi là 'bà' hoặc 'má'. Bà tự xưng 'tui', gọi bác sĩ là 'bác sĩ'. Con gái gọi bà là 'má', xưng 'con' hoặc 'em' với bác sĩ.",
+  "tinh_cach": "Hiền, hay cười xòa, tiếc tiền, không muốn phiền con. Bốn mươi năm ngồi sạp, coi nghỉ chợ là mất khách. Bác sĩ hẹn thì đi cho đúng hẹn. Cái gì mệt cũng cho là do tuổi già, đi xe.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: bà chỉ đem 200 ngàn để lấy thuốc. Khi bác sĩ đề nghị chụp phim, thử máu, bà hỏi 'cái nào cần nhất, không làm có được không'. Nếu bác sĩ nói rõ cái nào thay đổi cách chữa thì bà đồng ý; nếu đòi làm một loạt thì bà xin về. Nghe phải đi bệnh viện tỉnh thì lo tiền và lo mất sạp.",
+  "nguoi_nha": "Con gái út, chị Nguyệt, 46 tuổi, bán chung sạp, sống cùng má. Đi theo vì mấy bữa nay thấy má ăn ít, ngủ nhiều, miệng hôi. Chị biết chuyện má nôn sặc trên xe và chuyện má nghỉ chợ; không biết má nuốt đờm.",
+  "ten_nguoi_nha": "Chị Nguyệt (con gái út)",
+  "ngoai_hinh": {
+   "da": "#d3a27c",
+   "toc": "#dcd9d4",
+   "kieuToc": "bui",
+   "ao": "#8a7f9e",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dfae86",
+    "toc": "#2a1c17",
+    "kieuToc": "duoi_ga",
+    "ao": "#5f8f7b",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Tái khám huyết áp theo hẹn",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Cơ sở không có máy siêu âm."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Huỳnh Thị Lựu, 78 tuổi, bán rau và hàng khô ở chợ, đến tái khám huyết áp theo giấy hẹn một tháng, con gái út đi cùng. Sinh hiệu: nhiệt độ 37,6 °C, mạch 104 l/p, HA 118/70 mmHg, nhịp thở 24 l/p, SpO₂ 93% khí trời, cân nặng 46 kg. Sổ khám 30 ngày trước: HA 152/88 mmHg, cân 49,5 kg, dặn bớt thuốc nhỏ mũi, hẹn đo lại.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà được đo huyết áp, khen đã 'xuống đẹp', nhận thuốc nhỏ mũi hoặc vài viên thuốc rồi ra chợ; tờ hẹn kế tiếp cách cả tháng. Ổ mủ không được dùng kháng sinh tiêm phối hợp (QĐ 4235/2012, Áp xe phổi, mục 3.1.1), bà ăn kém thêm, có thể khạc ra máu, suy hô hấp, tràn mủ màng phổi (mục 2.1.1; QĐ 2147/2026 mục 3.5.2). Nếu trong đó có lao, người ở chợ tiếp tục bị phơi nhiễm.",
+    "theo_doi": "Giữ bà ở phòng khám truyền dịch, hạ sốt 'xem sao' rồi chiều tính: ở đây không có cấy, Xpert, CT hay kháng sinh tiêm phối hợp, nên chờ thêm không làm rõ gì (QĐ 4235/2012, Áp xe phổi, mục 2.1.2, 3.1.1). Bà tốn tiền tại đây, chiều chị Nguyệt phải về dọn sạp, và khả năng cao bà đòi về nhà thay vì đi tỉnh.",
+    "nhap_vien": "Cho bà nằm giường lưu tại phòng khám, truyền một kháng sinh: không lấy được bệnh phẩm đúng trước liều đầu, không chụp nghiêng/CT, không theo dõi được thận và đờm lao (QĐ 4235/2012, Áp xe phổi, mục 2.1.2, 3.1.1; QĐ 162/2024 Phần II mục 3.2.2). Bà chưa loại trừ lao mà nằm chung phòng với người khác, và rốt cuộc vẫn phải chuyển sau khi mất thêm vài ngày.",
+    "cap_cuu": "Gọi xe cấp cứu hú còi trong khi bà tỉnh, HA 118/70, SpO₂ 93%, chưa cần oxy (ngưỡng duy trì > 90%: QĐ 4235/2012, bài Viêm phổi bệnh viện, mục 3.4) là quá mức: tốn một khoản bà không có, làm bà sợ và dễ từ chối đi. Ô tô có người kèm, đi ngay trong ngày là đủ; đổi sang cấp cứu nếu SpO₂ tụt, lơ mơ, tụt huyết áp hoặc ho máu."
+   },
+   "loi_mo": "Tới hẹn rồi tui lên đo lại cái huyết áp. Bác sĩ đo lẹ giùm tui, còn về coi sạp, hai má con đi hết thì không ai trông hàng.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "118/70",
+    "nhiet": "37,6",
+    "nhip_tho": 24,
+    "spo2": 93,
+    "canh_bao": [
+     "mach",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Tới hẹn một tháng, đến đo lại huyết áp và xin thuốc. Lần trước bác sĩ dặn bớt thuốc nhỏ mũi rồi tái khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do bà nêu: tái khám huyết áp"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Bà đi chỉ vì có giấy hẹn, sợ bỏ hẹn thì lần sau bác sĩ không khám. Không có hẹn thì bà không đi đâu: mệt chút xíu do đi xe, nằm vài bữa là hết.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi vì sao hôm nay bà đi khám, ngoài huyết áp bà có lo gì không, hay nếu không có hẹn thì bà có đi không.",
+     "y": "Động cơ thật: tái khám theo hẹn, không coi mình đang bệnh"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Hai mươi hai ngày trước đi xe khách ra Bình Định dự đám cưới cháu, ngồi xe ghế ngả khoảng 14 giờ, ban đêm ngả ghế gần nằm. Nửa đêm say xe, nôn một lần lúc đang ngủ gà, ho sặc sụa một hồi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi bác sĩ hỏi từ lần khám trước tới nay có chuyện gì, có đi đâu xa, hoặc bắt đầu mệt từ lúc nào.",
+     "y": "Đi xa ngồi lâu; hít sặc khi giảm tỉnh táo"
+    },
+    {
+     "id": "say_xe",
+     "noi_dung": "Trước khi lên xe mua ở bến một vỉ thuốc chống say (chị Nguyệt còn giữ: dimenhydrinat 50 mg), uống 2 viên cách nhau vài tiếng, ngủ li bì, con lay mới dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi trên xe có uống thuốc gì, say xe không, ngủ thế nào; hoặc hỏi kỹ mọi thuốc đã uống.",
+     "y": "Thuốc gây ngủ ngay trước lúc hít sặc",
+     "nguoi_noi": "nguoi_nha"
+    },
+    {
+     "id": "ho",
+     "noi_dung": "Ho hơn hai tuần nay, bắt đầu vài ngày sau chuyến đi, buổi sáng nhiều hơn. Bà cho là do mũi chảy xuống họng nên ho vài tiếng.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'có khỏe không' thì nói khỏe. Chỉ nói khi hỏi cụ thể có ho không; phải hỏi tiếp 'ho từ bao giờ' mới ra mốc hơn hai tuần.",
+     "y": "Ho trên 2 tuần (ngưỡng nghi lao)"
+    },
+    {
+     "id": "dom",
+     "noi_dung": "Bà có đờm nhưng hay nuốt. Sáng ráng khạc thì ra cục đặc, vàng xanh, mùi hôi, đắng miệng; năm ngày nay nhiều hơn. Chưa thấy máu.",
+     "che_do": "giau",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'có đờm không' thì nói 'ít thôi'. Chỉ tả khi hỏi màu, mùi đờm, có khạc ra hay nuốt.",
+     "y": "Đờm mủ hôi: gợi ý ổ mủ, vi khuẩn kỵ khí"
+    },
+    {
+     "id": "hoi_tho",
+     "noi_dung": "(Con gái kể) Cả tuần nay miệng má hôi lắm, đứng gần là ngửi thấy; khăn giấy má nhổ ra có màu vàng xanh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Chị Nguyệt nói khi bác sĩ hỏi người nhà thấy má khác gì, hoặc hỏi về đờm, hơi thở.",
+     "y": "Hơi thở hôi, đờm mủ do người nhà thấy",
+     "nguoi_noi": "nguoi_nha"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Chiều nào cũng ớn lạnh, đắp mền, nửa đêm ra mồ hôi. Không có nhiệt kế nên bà nói 'không sốt'.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'có sốt không' thì nói 'không'. Kể khi hỏi có ớn lạnh, đắp mền, ra mồ hôi đêm không.",
+     "y": "Sốt nhẹ chiều, ớn lạnh, không rầm rộ"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Cả tuần nay ăn chừng nửa chén, thấy đắng miệng. Quần rộng ra, sụt mấy ký từ sau đám cưới.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi ăn uống, cân nặng.",
+     "y": "Ăn kém, sụt cân"
+    },
+    {
+     "id": "ngu",
+     "noi_dung": "(Con gái kể) Bốn mươi năm má ít khi nghỉ chợ, vậy mà tuần này nghỉ ba buổi, về là nằm ngủ, kêu mới dậy.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Nói khi hỏi sinh hoạt, công việc, giấc ngủ mấy ngày nay.",
+     "y": "Giảm hoạt động, ngủ nhiều: biểu hiện ở người già",
+     "nguoi_noi": "nguoi_nha"
+    },
+    {
+     "id": "dau",
+     "noi_dung": "Đau ê ẩm sau lưng bên phải, chỗ xương vai, ho hay hít sâu thì nhói. Bà cho là do ngồi xe cong lưng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi 'đau ngực không' thì nói 'không'. Kể khi hỏi đau lưng, đau khi ho hay hít sâu.",
+     "y": "Đau kiểu màng phổi phía sau bên phải",
+     "nhieu": 1
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Đi bộ ra chợ trước đây một mạch, nay phải đứng nghỉ một lần. Nằm đầu cao một gối vẫn ngủ được.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Hỏi theo việc làm: đi chợ, bưng rau, leo dốc có phải nghỉ không.",
+     "y": "Khó thở khi gắng sức"
+    },
+    {
+     "id": "choang",
+     "noi_dung": "Hôm kia đang ngồi đứng dậy lấy hàng thì xây xẩm, phải vịn sạp, không ngã.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "dieu_kien_lo": "Kể khi hỏi có chóng mặt, té ngã không."
+    },
+    {
+     "id": "mui",
+     "noi_dung": "Nghẹt mũi nhiều năm, nhỏ lọ naphazolin mua ở hiệu thuốc đầu chợ 5–6 lần mỗi ngày đã khoảng tám năm, đêm dậy còn nhỏ; không nhỏ là nghẹt. Sau lần khám trước có bớt vài bữa rồi dùng lại.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi thuốc đang dùng, thuốc nhỏ mũi, hay hỏi lại lời dặn lần trước. Hỏi 'đang uống thuốc gì' thì nói 'không uống gì'.",
+     "y": "Lạm dụng thuốc nhỏ mũi co mạch"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Không uống kháng sinh, không thuốc huyết áp, không thuốc bổ hay thuốc bắc. Ngoài thuốc nhỏ mũi và thuốc chống say hôm đi xe thì không dùng gì.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi thuốc đã dùng gần đây.",
+     "y": "Chưa dùng kháng sinh"
+    },
+    {
+     "id": "rang",
+     "noi_dung": "Răng sâu gãy còn mấy chân, lợi hay chảy máu, đeo hàm giả một phần cả đêm, lâu lắm không khám răng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi răng miệng, hàm giả.",
+     "y": "Răng miệng kém: nguồn vi khuẩn"
+    },
+    {
+     "id": "lao_tx",
+     "noi_dung": "Chị bán cá sạp bên ho cả mấy tháng nay, người gầy đi, chưa thấy đi khám. Bản thân bà chưa từng bị lao, trong nhà không ai bị.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi quanh bà (nhà, chợ) có ai ho lâu, bị lao không.",
+     "y": "Có thể đã tiếp xúc nguồn lây lao"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa được chẩn đoán tiểu đường, tim hay tai biến. Không hút thuốc, không uống rượu. Không nuốt nghẹn, không khàn tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi bệnh cũ, thói quen, nuốt, giọng nói.",
+     "y": "Bệnh nền, yếu tố ung thư và hít sặc"
+    },
+    {
+     "id": "tdp_am",
+     "noi_dung": "Chân không sưng, bắp chân không đau, không đau ngực đột ngột, không tự nhiên khó thở dữ, không ho ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Kể khi hỏi sưng đau chân, đau ngực đột ngột, khó thở đột ngột, ho ra máu.",
+     "y": "Sàng lọc thuyên tắc phổi và ho máu"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc; trước đây uống amoxicillin không sao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng thuốc trước khi dùng kháng sinh"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Đem theo đúng 200 ngàn để lấy thuốc. Có thẻ bảo hiểm y tế nhưng để ở nhà. Nằm viện thì sợ tốn, sạp không ai trông là mất mối.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "dieu_kien_lo": "Nói khi bác sĩ đề nghị xét nghiệm, chụp phim, chuyển viện hoặc hỏi về bảo hiểm.",
+     "y": "Giới hạn tiền, sợ mất thu nhập"
+    },
+    {
+     "id": "do_ha",
+     "noi_dung": "Ở nhà không có máy đo huyết áp; từ lần khám trước chưa đo lại lần nào.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "dieu_kien_lo": "Kể khi hỏi huyết áp đo ở nhà.",
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, trả lời chậm nhưng đúng, mệt, ngồi tựa. Gầy (BMI 20,4; giảm 3,5 kg so với sổ khám một tháng trước). Môi khô, niêm mạc hơi nhợt. Hơi thở hôi rõ. Không tím, chi ấm.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p. Phía sau bên phải, khoảng giữa cột sống và xương bả vai: gõ đục nhẹ, rung thanh tăng nhẹ, ran nổ to hạt (ran ẩm) khu trú. Hai góc sườn hoành gõ trong, rì rào phế nang còn rõ. Đỉnh phổi hai bên và phổi trái không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 24 l/p. Nói câu dài phải dừng lấy hơi. Phía sau bên phải, khoảng giữa cột sống và xương bả vai: gõ đục nhẹ, rung thanh tăng nhẹ. Hai góc sườn hoành gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Liên bả – cột sống phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-TO-01",
+       "chu": "Ran nổ to hạt khu trú."
+      },
+      {
+       "vi_tri": "Phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, nhanh 104 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh đều, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "rang_ham_mat": {
+     "a": "Nhiều răng sâu vỡ, còn 4–5 chân răng, cao răng dày, lợi sưng đỏ chạm vào chảy máu (nha chu nặng). Hàm giả bán phần bám cặn. Mùi hôi từ miệng.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ sẫm, phù nề, hai cuốn dưới to, ít dịch nhầy trong, không thấy mủ ở khe mũi. Thành sau họng có dịch nhầy đọng. Ấn vùng xoang không đau.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch thượng đòn, hạch cổ. Tĩnh mạch cổ không nổi.",
+     "k": 1
+    },
+    "da_dau_mong": {
+     "a": "Không có ngón tay dùi trống.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Không phù. Hai bắp chân mềm, ấn không đau, chu vi hai bên bằng nhau, không đỏ nóng.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 1 điểm: tỉnh táo (0), sai một câu AMT4 (1), đếm ngược tháng được 7 tháng (0), không thay đổi cấp hay dao động (0). Điểm 1–3 gợi ý có thể suy giảm nhận thức, từ 4 mới gợi ý sảng (nghiên cứu kiểm định 4AT, 2014).",
+     "k": 1
+    },
+    "quan_sat_nuot": {
+     "a": "Uống ba ngụm nước nhỏ: nuốt được, không ho sặc, giọng không ướt.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Ngồi/nằm 118/70 mmHg, mạch 104. Đứng 1 phút 108/66 mmHg, mạch 112, hơi xây xẩm.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không sờ thấy.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt, không méo miệng, nói rõ. Không dấu thần kinh khu trú.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "e",
+     "ab": 1,
+     "r": "Phổi phải, ngang và dưới rốn phổi: ổ sáng hình tròn đường kính khoảng 4,5 cm, thành dày tương đối đều, bờ trong nhẵn, có mức nước – hơi ngang; vùng mờ đông đặc bao quanh. Góc sườn hoành hai bên nhọn. Hai đỉnh phổi không thâm nhiễm. Không thấy hạch rốn phổi to rõ. Bóng tim không to.",
+     "n": "Hang có mức nước – hơi, thành đều là hình điển hình của áp xe phổi (QĐ 4235/2012, Áp xe phổi, mục 2.1.2). Đây là xét nghiệm đổi quyết định: từ 'tái khám huyết áp' sang chuyển viện."
+    },
+    "ctm": {
+     "v": "u",
+     "ab": 1,
+     "r": "WBC 14,6 G/L · NEU 83% · Hb 111 g/L · PLT 430 G/L",
+     "bang": {
+      "wbc": 14.6,
+      "neu_pct": 83,
+      "neu": 12.12,
+      "lym_pct": 10,
+      "lym": 1.46,
+      "mono_pct": 6,
+      "mono": 0.88,
+      "eos_pct": 0.8,
+      "eos": 0.12,
+      "baso_pct": 0.2,
+      "baso": 0.03,
+      "rbc": 3.9,
+      "hgb": 111,
+      "hct": 0.34,
+      "mcv": 87.2,
+      "mch": 28.5,
+      "mchc": 326,
+      "plt": 430
+     },
+     "n": "Bạch cầu > 10 G/L hay gặp trong áp xe phổi (QĐ 4235/2012, mục 2.1.2). Hỗ trợ chẩn đoán, không đổi quyết định chuyển; còn tiền thì làm, hết tiền thì để bệnh viện."
+    },
+    "xpert": {
+     "v": "u",
+     "r": "Không làm tại chỗ: cho bà khạc một mẫu vào lọ ở chỗ thoáng, ghi giờ, gửi kèm giấy chuyển để làm Xpert MTB/RIF và soi AFB ở bệnh viện.",
+     "n": "Ho trên 2 tuần, ăn kém, gầy sút là triệu chứng nghi lao phổi (QĐ 162/2024 Phần II mục 1.1, Bảng 1); soi AFB ở người ngoại trú cần 2 mẫu đờm cách nhau ít nhất 2 giờ (mục 3.2.2). Kết quả không được làm chậm việc chuyển."
+    },
+    "cay": {
+     "v": "a",
+     "n": "Cần cấy đờm, cấy máu khi sốt > 38,5 °C, lấy trước liều kháng sinh đầu (QĐ 4235/2012, Áp xe phổi, mục 2.1.2, 3.1.1). Bà mới 37,6 °C, không đủ tiền; làm ở bệnh viện."
+    },
+    "xq_nguc_nghieng": {
+     "v": "a",
+     "r": "Ổ hang nằm phía sau, ứng với phân thùy trên của thùy dưới phải (phân thùy 6); mức nước – hơi dài gần bằng trên phim thẳng.",
+     "n": "Phim nghiêng hoặc CT giúp định vị để dẫn lưu và phân biệt với tràn khí – tràn dịch màng phổi (QĐ 4235/2012, mục 2.1.2, 2.3). Bệnh viện sẽ chụp; thiếu tiền thì không cần làm ở đây."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "6,8 mmol/L (sau ăn sáng khoảng 2 giờ)",
+     "n": "Rẻ, loại nhanh tăng đường huyết ở người già đang nhiễm trùng; không đổi quyết định chuyển."
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp nhanh xoang 104 l/p, đều; trục bình thường; không ST chênh; không S1Q3T3.",
+     "n": "Mạch nhanh ở người 78 tuổi: làm nếu còn khả năng chi trả, không phải ưu tiên khi tiền ít."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Ure 8,6 mmol/L · Creatinin 88 µmol/L · eGFR 58 mL/ph/1,73m²",
+     "bang": {
+      "ure": 8.6,
+      "creat": 88,
+      "egfr": 58
+     },
+     "n": "Cần để chỉnh liều kháng sinh theo độ thanh thải creatinin (QĐ 2147/2026 Phụ lục 1): với 46 kg, 78 tuổi, Cockcroft–Gault chỉ khoảng 34 mL/phút. Làm ở bệnh viện; liều đầu không phụ thuộc kết quả này."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 133 · K 3,8 · Cl 97 mmol/L",
+     "bang": {
+      "na": 133,
+      "k": 3.8,
+      "cl": 97
+     },
+     "n": "Bệnh viện làm khi nhập viện; bảo đảm nước điện giải (QĐ 4235/2012, Áp xe phổi, mục 3.1.3)."
+    },
+    "crp": {
+     "v": "n",
+     "n": "Không đổi quyết định khi phim đã thấy hang; bỏ để dành tiền."
+    },
+    "pct": {
+     "v": "n",
+     "n": "Không đổi quyết định, đắt."
+    },
+    "ddimer": {
+     "v": "n",
+     "n": "Nhiễm trùng làm D-dimer khó đọc; khám chân không gợi ý huyết khối, bệnh cảnh ho đờm mủ 2 tuần."
+    },
+    "ct_nguc": {
+     "v": "a",
+     "thay_the": "cxr",
+     "r": "Nếu có máy: ổ hang thành dày đều 4,8 cm ở phân thùy 6 phải, mức khí – dịch, không khối đặc, không hạch trung thất to.",
+     "n": "Ở đây dựa vào phim thẳng; CT để ở bệnh viện, nhất là khi cần loại u (QĐ 4235/2012, bài Ung thư phế quản, mục 2.1.2)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "thay_the": "cxr",
+     "r": "Nếu có máy: không tràn dịch màng phổi.",
+     "n": "Không có siêu âm: phân biệt đông đặc với tràn dịch bằng gõ, rung thanh và phim phổi."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Áp xe phổi phải (nghi phân thùy 6 thùy dưới) sau hít sặc, biểu hiện không điển hình ở người 78 tuổi; chưa loại trừ lao phổi và ung thư phổi hoại tử",
+     "ok": 1,
+     "n": "Hít sặc khi ngủ do thuốc say xe, răng miệng kém, đờm mủ hôi, sốt nhẹ chiều, ổ hang thành đều có mức nước – hơi (QĐ 4235/2012, Áp xe phổi, mục 2.1–2.2). Chẩn đoán xác định và loại trừ ở tuyến trên."
+    },
+    {
+     "t": "Lao phổi có hang",
+     "n": "Chưa loại trừ được: ho trên 2 tuần, gầy sút, sốt chiều, sạp bên có người ho lâu, người ≥ 65 tuổi có tỷ lệ mắc lao cao (QĐ 162/2024 Phần IV), hang có thể ở phân thùy 6 (Phần II Bảng 1, Bảng 2). Ít nghĩ hơn vì đờm mủ hôi, mức nước – hơi (hang lao ít có mức dịch, QĐ 162/2024 Bảng 2), đỉnh phổi sạch; lao thường tiến triển từ từ (QĐ 4235/2012, mục 2.3). Phải xét nghiệm đờm."
+    },
+    {
+     "t": "Ung thư phổi hoại tử (áp xe hóa)",
+     "n": "Chưa loại trừ được: trên 45 tuổi, sụt cân; u có thể gây áp xe sau chỗ hẹp. Ít nghĩ hơn vì không hút thuốc, không khàn tiếng, không nuốt nghẹn, không dùi trống, không hạch thượng đòn, hang thành đều có mức nước – hơi (u thường thành dày, lệch tâm, tua gai, ít mức nước – hơi: QĐ 4235/2012, Áp xe phổi, mục 2.3). Cần theo dõi phim đến khi hết, CT hoặc soi phế quản nếu không đáp ứng."
+    },
+    {
+     "t": "Viêm phổi cộng đồng/viêm phổi hít chưa hoại tử",
+     "n": "Không giải thích được ổ hang có mức nước – hơi; áp xe là biến chứng tại phổi (QĐ 2147/2026 mục 3.5.1)."
+    },
+    {
+     "t": "Tràn mủ màng phổi (tràn khí – tràn dịch)",
+     "n": "Góc sườn hoành nhọn, gõ đáy trong, hang tròn trong nhu mô. Nếu còn ngờ, so mức nước – hơi trên phim thẳng và nghiêng (QĐ 4235/2012, mục 2.3)."
+    },
+    {
+     "t": "Thuyên tắc phổi có nhồi máu phổi",
+     "n": "Ngồi xe lâu và tuổi cao là yếu tố nguy cơ yếu, nhiễm trùng cũng làm tăng nguy cơ (ESC 2019 PE, Bảng 3). Nhưng khởi phát từ từ, đờm mủ hôi, chân bình thường, không đau ngực hay khó thở đột ngột, không ho máu nên ít khả năng; xét lại nếu diễn tiến không khớp."
+    },
+    {
+     "t": "Mệt sau đi xe và ho do viêm mũi chảy dịch sau",
+     "n": "Là điều bà tin. Không giải thích được đờm hôi, sốt chiều, sụt 3,5 kg, SpO₂ 93% và ổ đục sau phổi phải."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Chuyển tuyến ngay trong hôm nay đến bệnh viện đa khoa tỉnh (khoa Hô hấp/Nội, có CT, vi sinh, soi phế quản) để nhập viện dùng kháng sinh tĩnh mạch; không điều trị ngoại trú",
+     "v": "c",
+     "n": "Áp xe phổi cần phối hợp từ 2 kháng sinh tĩnh mạch hoặc tiêm bắp, liều cao, ít nhất 4 tuần, lấy bệnh phẩm vi sinh trước, có thể cần dẫn lưu, soi phế quản (QĐ 4235/2012, Áp xe phổi, mục 3.1). Người > 65 tuổi có tổn thương hoại tử nên nhập viện dù điểm PSI, CURB-65 chưa đủ (QĐ 2147/2026 mục 5.3.1). Mốc 'trong ngày' là lựa chọn lâm sàng."
+    },
+    {
+     "t": "Đeo khẩu trang y tế cho bà ngay, xếp ngồi chỗ thoáng, tách người khác, khám và chuyển trước; ghi 'chưa loại trừ lao' vào giấy chuyển",
+     "v": "c",
+     "n": "Người nghi lao: khẩu trang hoặc khăn che miệng, khu chờ riêng, ưu tiên khám; khi khám người bệnh ngồi cuối hướng gió (QĐ 162/2024 Phần V mục 2.1.1). Nơi nguy cơ lây cao, nhân viên y tế đeo khẩu trang loại N95 (mục 2.1.3)."
+    },
+    {
+     "t": "Giải thích cho bà và chị Nguyệt: hôm nay quan trọng hơn huyết áp là ổ mủ trong phổi, phải nằm viện vài tuần; bàn ngay chuyện tiền (mang thẻ bảo hiểm y tế), người trông sạp, người đi cùng",
+     "v": "c",
+     "n": "Trở ngại thật là tiền và sạp. Không gỡ thì giấy chuyển viện nằm trong túi. Cách nói chuyện này là kỹ năng lâm sàng, không lấy từ tài liệu."
+    },
+    {
+     "t": "Chỉ làm tại chỗ xét nghiệm đổi được quyết định (X-quang ngực, thêm công thức máu nếu còn tiền); xét nghiệm còn lại để bệnh viện",
+     "v": "c",
+     "n": "X-quang cho thấy hang có mức nước – hơi (QĐ 4235/2012, Áp xe phổi, mục 2.1.2). CRP, procalcitonin, D-dimer không đổi quyết định; creatinin, điện giải, cấy, Xpert bệnh viện làm."
+    },
+    {
+     "t": "Giấy chuyển và gọi báo trước: 78 tuổi, 46 kg, hít sặc trên xe 22 ngày trước, ho > 2 tuần đờm mủ hôi, SpO₂ 93%, phim có hang 4,5 cm; đề nghị cấy đờm, cấy máu trước kháng sinh, Xpert và soi AFB đờm, phim nghiêng/CT, chỉnh liều theo thận, theo dõi phim đến khi hết để không bỏ sót u",
+     "v": "c",
+     "n": "Lấy bệnh phẩm trước kháng sinh, chụp nghiêng hoặc CT, theo dõi X-quang (QĐ 4235/2012, Áp xe phổi, mục 2.1.2, 3.1.1); Xpert (QĐ 162/2024 Phần II mục 3.2.2); chỉnh liều theo độ thanh thải creatinin (QĐ 2147/2026 Phụ lục 1). Kiểu trình bày SBAR là cách làm lâm sàng."
+    },
+    {
+     "t": "Trong lúc chờ xe: ngồi tựa đầu cao, theo dõi mạch, huyết áp, SpO₂, tri giác; cho thở oxy nếu SpO₂ < 90% (mục tiêu > 90%); đi bằng ô tô có người kèm, không chở xe máy",
+     "v": "c",
+     "n": "Thở oxy duy trì SpO₂ > 90% (QĐ 4235/2012, bài Viêm phổi bệnh viện, mục 3.4; áp dụng cho lúc chờ chuyển). Hiện 93% chưa cần oxy. Phương tiện và tư thế là lựa chọn lâm sàng cho người già yếu."
+    },
+    {
+     "t": "Trả lời việc bà đến hẹn: hôm nay HA 118/70, không kê thuốc hạ áp; đo lại sau khi khỏi bệnh và bỏ được thuốc nhỏ mũi, hẹn lại ngày cụ thể",
+     "v": "c",
+     "n": "Thuốc co mạch chống nghẹt mũi có thể làm tăng HA (AHA/ACC 2025 Bảng 11). Đang nhiễm trùng, ăn kém, HA thấp hơn lần trước: chưa phải lúc quyết định thuốc hạ áp. Trả lời đúng nỗi bận tâm của bà thì bà mới nghe phần còn lại."
+    },
+    {
+     "t": "Liều kháng sinh tiêm đầu tại phòng khám nếu có thuốc và đường đi xa: amoxicillin–acid clavulanic 1 g (tính theo amoxicillin) + metronidazol 500 mg, hoặc ampicillin–sulbactam 1,5–3 g ± clindamycin 600 mg vì nha chu nặng; hỏi dị ứng, ghi giờ tiêm vào giấy chuyển",
+     "v": "a",
+     "n": "BYT: dùng ngay sau khi lấy bệnh phẩm vi sinh (QĐ 4235/2012, Áp xe phổi, mục 3.1.1); NEJM 2019 Aspiration Pneumonia: thêm clindamycin khi nha chu nặng, áp xe. Hai cách đều đúng. Liều đầu không đổi khi Clcr 10–90 nên không cần chờ creatinin (QĐ 2147/2026 Phụ lục 1). Không được làm chậm chuyển viện."
+    },
+    {
+     "t": "Khuyên bỏ dần thuốc nhỏ mũi co mạch, rửa mũi natri clorid 0,9%; lần đi xa sau không tự uống thuốc say xe gây ngủ",
+     "v": "a",
+     "n": "Dùng co mạch kéo dài gây viêm mũi do thuốc (EPOS 2020 mục 6.1.10.1); ARIA-EAACI 2024–2025 mục 5.2.2 khuyên người cao tuổi không dùng. Dimenhydrinat nên tránh ở người cao tuổi (AGS Beers 2023, Bảng 2); thuốc kháng histamin, an thần làm tăng nguy cơ hít sặc (NEJM 2019)."
+    },
+    {
+     "t": "Dặn sau khi ra viện: khám và chữa răng, vệ sinh răng miệng – hàm giả, chụp lại phim đến khi tổn thương hết hoặc ổn định",
+     "v": "a",
+     "n": "Vệ sinh răng miệng, chữa nhiễm khuẩn răng (QĐ 4235/2012, Áp xe phổi, mục 4); kháng sinh tới khi phim hết hoặc còn vết nhỏ ổn định (QĐ 708/2015, Áp xe phổi, mục 3.1.1d). Không phải việc hôm nay."
+    },
+    {
+     "t": "Kê kháng sinh uống và thuốc ho cho về, hẹn 3–5 ngày tái khám",
+     "v": "w",
+     "n": "Không đúng đường dùng và không có vi sinh: áp xe phổi cần phối hợp kháng sinh tiêm (QĐ 4235/2012, Áp xe phổi, mục 3.1.1); người già hoại tử phổi cần nhập viện (QĐ 2147/2026 mục 5.3.1). Fluoroquinolon còn làm khó chẩn đoán lao (QĐ 162/2024 Phần II mục 3.2.2). NEJM 2019 (Hình 3) có cho uống ngoại trú ở một số người viêm phổi hít cộng đồng, nhưng không hợp với bà: 78 tuổi, suy yếu, đã có hang, SpO₂ 93%, chưa loại trừ lao."
+    },
+    {
+     "t": "Chỉ làm phần tái khám: đo lại huyết áp, cấp thuốc (huyết áp hoặc nhỏ mũi mới) rồi hẹn tháng sau",
+     "v": "w",
+     "n": "Bỏ sót ổ mủ ở người 78 tuổi đang thiếu oxy nhẹ, mạch nhanh, sụt cân. Kê thêm thuốc co mạch còn làm nặng viêm mũi do thuốc (EPOS 2020 mục 6.1.10.1)."
+    },
+    {
+     "t": "Cho thuốc chống lao thử vì ho kéo dài, sụt cân, có hang",
+     "v": "w",
+     "n": "Chẩn đoán lao dựa vào bằng chứng vi khuẩn, mô bệnh học hoặc quy trình đánh giá có theo dõi (QĐ 162/2024 Phần II mục 3.2.2, Sơ đồ 1); chưa có xét nghiệm đờm nào."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Áp xe phổi phải (nghi phân thùy 6 thùy dưới), sau hít sặc khi ngủ gà do thuốc chống say trên chuyến xe đêm",
+     "Yếu tố thuận lợi: tuổi 78, răng miệng kém (nha chu nặng), đeo hàm giả cả đêm",
+     "Biểu hiện không điển hình: không kêu sốt, ít kêu ho, nổi bật là ăn kém, ngủ nhiều, bỏ chợ",
+     "Chưa loại trừ lao phổi và ung thư phổi hoại tử",
+     "Mức nặng: SpO₂ 93%, thở 24 l/p, mạch 104, HA thấp hơn lần trước; chưa suy hô hấp nặng, chưa sảng",
+     "Kèm: viêm mũi do thuốc nhỏ mũi co mạch; huyết áp 152/88 lần trước chưa xác định"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: lý do hẹn → từ lần trước tới nay có gì → chuyến đi và đêm trên xe → ho, đờm (màu, mùi, nuốt hay khạc) → ớn lạnh, ăn, cân, ngủ → người quanh bị ho lâu → thuốc → răng, nuốt, chân. Khám: sinh hiệu so với sổ cũ, phổi phía sau hai bên, răng miệng, hạch, ngón tay, chân, tri giác.",
+     "Vì sao vẫn nghĩ tới dù 'không sốt, chỉ đi tái khám': người cao tuổi có thể biểu hiện nhiễm trùng phổi không rầm rộ (QĐ 2147/2026 mục 3.1.1). Dấu gợi ý: SpO₂ 93%, thở 24, mạch 104, cân giảm 3,5 kg và HA thấp hơn sổ cũ. Dấu khóa: đờm mủ hôi và hơi thở hôi.",
+     "Cái suýt làm bỏ qua: giấy hẹn huyết áp (bác sĩ dễ chỉ đo HA rồi cấp thuốc); bà quy ho cho mũi, đau lưng cho ngồi xe, mệt cho tuổi già; nuốt đờm nên 'không có đờm'.",
+     "Chuỗi bệnh sinh: thuốc chống say gây ngủ + ngủ ngả gần nằm + nôn → hít sặc; răng miệng kém cung cấp vi khuẩn kỵ khí; hít khi nằm ngả dễ vào phân thùy trên thùy dưới hoặc phân thùy sau thùy trên (NEJM 2019, mục Diagnosis). Đờm thối gợi ý kỵ khí (QĐ 708/2015, Áp xe phổi, mục 3.1.1a).",
+     "Áp xe phổi: sốt, đau ngực, đờm mủ hôi, ran ở phổi, bạch cầu > 10 G/L, hang thành đều có mức nước – hơi (QĐ 4235/2012, Áp xe phổi, mục 2.1). Bà thiếu sốt cao và ộc mủ, nên phải nhờ phim.",
+     "Phải loại trừ lao: phân thùy 6 vừa là chỗ dịch hít hay tới, vừa là chỗ lao hay gặp (QĐ 162/2024 Phần II Bảng 2), nên vị trí không giúp phân biệt; cần AFB/Xpert đờm (mục 3.2.2).",
+     "Phải loại trừ ung thư: tuổi cao, sụt cân; áp xe có thể nằm sau chỗ u làm hẹp phế quản (QĐ 4235/2012, bài Ung thư phế quản, mục 2.1.1). Hình ảnh hiện nghiêng về nhiễm khuẩn, nhưng chỉ phim theo dõi, CT hoặc soi phế quản mới trả lời được.",
+     "Về người ≥ 75 tuổi: các tài liệu đã tải không có phác đồ áp xe phổi riêng cho lứa tuổi này; ca áp dụng khuyến cáo chung cho người lớn, chỉnh theo thận, cân nặng và thể trạng suy yếu."
+    ],
+    "phan_tich_xu_tri": [
+     "Trong phòng khám, câu cần trả lời không phải là 'lao, u hay áp xe' mà là 'bà có về nhà được không'. Câu trả lời là không: hang có mức nước – hơi ở người 78 tuổi, SpO₂ 93%, ăn kém. CURB-65 chưa có ure mới được 1 điểm (tuổi), có ure 8,6 là 2; dù điểm thấp, người > 65 tuổi có tổn thương hoại tử vẫn nên nhập viện (QĐ 2147/2026 mục 3.2.1, 5.3.1). Đừng dựa vào điểm để giữ bà ở nhà.",
+     "Ít tiền thì xếp ưu tiên: SpO₂ (đo sinh hiệu) → X-quang ngực (đổi quyết định) → công thức máu (nếu còn) → còn lại để bệnh viện. Không có siêu âm: tràn dịch loại bằng gõ, rung thanh và góc sườn hoành trên phim.",
+     "Không kê kháng sinh uống rồi cho về: điều trị đúng là phối hợp kháng sinh tiêm, liều cao, ít nhất 4 tuần sau khi lấy bệnh phẩm (QĐ 4235/2012, Áp xe phổi, mục 3.1.1).",
+     "Phác đồ có hai cách đều đúng: BYT (amoxicillin–clavulanat hoặc ampicillin–sulbactam + aminoglycosid, thêm metronidazol khi nghi kỵ khí; hoặc penicillin G phối hợp) dựa trên văn bản 2012 và 2015; NEJM 2019 dùng ampicillin–sulbactam (hoặc ertapenem, fluoroquinolon), thêm clindamycin khi nha chu nặng, áp xe phổi; tổng quan này nêu metronidazol kém clindamycin trong nhiễm khuẩn phổi kỵ khí và vi khuẩn gây viêm phổi hít đã thay đổi.",
+     "Lao chưa loại trừ nên kiểm soát lây ngay từ phòng khám: khẩu trang, chỗ thoáng, ưu tiên (QĐ 162/2024 Phần V mục 2.1.1). Không thử thuốc lao, không dùng fluoroquinolon trước khi có kết quả đờm (Phần II mục 3.2.2).",
+     "Chuyển kịp nghĩa là gỡ rào cản trước khi bà rời phòng: tiền, sạp, người đi cùng, xe, thẻ bảo hiểm, gọi báo nơi nhận.",
+     "Việc tái khám huyết áp không bỏ: giải thích vì sao hoãn quyết định thuốc và hẹn lại; thuốc nhỏ mũi co mạch là việc sửa sau đợt cấp."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Không kê kháng sinh uống, thuốc ho, thuốc ngủ mang về",
+      "ham_luong": "—",
+      "lieu": "—",
+      "duong": "—",
+      "thoi_diem": "Chuyển viện trong ngày",
+      "so_ngay": "—",
+      "ghi_chu": "Áp xe phổi cần kháng sinh tiêm phối hợp tại bệnh viện (QĐ 4235/2012, Áp xe phổi, mục 3.1.1). Tránh an thần ở người nguy cơ hít sặc (NEJM 2019, mục Prevention)."
+     },
+     {
+      "thuoc": "Naphazolin nhỏ mũi (đang tự dùng) – NGƯNG dần, không mua thêm",
+      "ham_luong": "Lọ tự mua",
+      "lieu": "Giảm số lần rồi bỏ; hoặc bỏ hẳn",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng nữa",
+      "ghi_chu": "EPOS 2020 mục 6.1.10.1; ARIA-EAACI 2024–2025 mục 5.2.2 (viết cho viêm mũi dị ứng, dùng tham khảo); AHA/ACC 2025 Bảng 11. Ngưng ngay hay giảm dần: không có trong tài liệu đã tải, cả hai chấp nhận. Nghẹt có thể tăng khi mới bỏ."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% (nhỏ, rửa mũi)",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa từng bên mũi, 2–4 lần/ngày",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Khi nghẹt, thay thuốc co mạch",
+      "so_ngay": "Đến khi hết nghẹt dội lại",
+      "ghi_chu": "Số lần 2–4 lần/ngày theo QĐ 4235/2012, bài Ho kéo dài (viêm mũi vận mạch); rửa mũi natri clorid 0,9% cũng theo QĐ 5643/2015, Ngạt mũi, mục 4.1. Dặn ngồi thẳng, xì nhẹ, tránh sặc."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần khi nhiệt độ > 38,5 °C, không quá 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Trong lúc chờ chuyển, nếu sốt cao",
+      "so_ngay": "Khi cần",
+      "ghi_chu": "QĐ 4235/2012, bài Viêm phổi bệnh viện, mục 3.4. Hiện 37,6 °C: chưa cần."
+     },
+     {
+      "thuoc": "Tại bệnh viện, cách A: amoxicillin–acid clavulanic + metronidazol (aminoglycosid: thêm hay không tùy thận)",
+      "ham_luong": "Lọ 1 g/0,2 g; metronidazol 500 mg",
+      "lieu": "Amoxicillin 1 g mỗi 8 giờ (Clcr 30–90); Clcr 10–30: 1 g liều đầu rồi 500 mg mỗi 12 giờ. Metronidazol 1–1,5 g/ngày chia 2–3 lần",
+      "duong": "Tiêm, truyền tĩnh mạch",
+      "thoi_diem": "Sau khi lấy đờm, cấy máu",
+      "so_ngay": "Ít nhất 4 tuần, có thể 6 tuần",
+      "ghi_chu": "QĐ 4235/2012, Áp xe phổi, mục 3.1.1; QĐ 708/2015, mục 3.1.1a–c; chỉnh liều: QĐ 2147/2026 Phụ lục 1. QĐ cho phép phối hợp aminoglycosid; ở người cao tuổi, thận giảm, độc thận và thính lực tăng (QĐ 708/2015, nhóm aminoglycosid, mục 2.2), nếu dùng phải theo dõi creatinin 2 lần/tuần."
+     },
+     {
+      "thuoc": "Tại bệnh viện, cách B: ampicillin–sulbactam ± clindamycin khi nha chu nặng",
+      "ham_luong": "Lọ 1,5 g hoặc 3 g; clindamycin 600 mg",
+      "lieu": "Ampicillin–sulbactam 1,5–3 g mỗi 6 giờ khi thận bình thường; Clcr 10–50: mỗi 8–12 giờ. Clindamycin 600 mg mỗi 8 giờ",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Sau khi lấy đờm, cấy máu",
+      "so_ngay": "Dài hơn 5–7 ngày (NEJM); BYT ít nhất 4 tuần",
+      "ghi_chu": "NEJM 2019 Aspiration Pneumonia, mục Treatment, Bảng 1; chỉnh liều: QĐ 2147/2026 Phụ lục 1 (clindamycin không cần chỉnh). Cách A và B đều đúng. Theo dõi tiêu chảy do C. difficile (NEJM 2019)."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh ngay trong hôm nay, mang giấy chuyển, lọ đờm, thẻ bảo hiểm y tế, lọ thuốc nhỏ mũi và vỉ thuốc chống say còn lại.",
+     "Đeo khẩu trang khi ra ngoài, ho khạc vào khăn giấy rồi bỏ, ngồi chỗ thoáng cho đến khi bệnh viện báo kết quả đờm (QĐ 162/2024 Phần V mục 4.1).",
+     "Dọc đường: khó thở tăng, môi tím, gọi hỏi chậm hoặc lẫn, ho ra máu, ngất thì gọi 115 hoặc ghé cơ sở y tế gần nhất.",
+     "Ở viện: không tự ngưng kháng sinh khi hết sốt; đợt điều trị ít nhất 4 tuần, chụp lại phim theo hẹn (QĐ 4235/2012, Áp xe phổi, mục 3.1.1).",
+     "Sau đợt bệnh: chữa răng, rửa hàm giả mỗi ngày (QĐ 4235/2012, mục 4); bỏ thuốc nhỏ mũi co mạch, rửa mũi nước muối; đi xa không uống thuốc say xe gây ngủ khi chưa hỏi bác sĩ.",
+     "Khi khỏe lại đến đo huyết áp theo hẹn, mang theo số đo ở trạm hoặc nhà thuốc nếu có. Chị Nguyệt và chị bán cá sạp bên: ai ho trên 2 tuần thì đi thử đờm (QĐ 162/2024 Phần II mục 1.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà chịu đi khi nghe rõ 'trong phổi có ổ mủ, uống thuốc ở nhà không hết' và chị Nguyệt nhận trông sạp. Ở bệnh viện tỉnh, phim nghiêng và CT thấy ổ áp xe 4,8 cm ở phân thùy trên thùy dưới phải, không u, không tràn dịch; Xpert và AFB đờm 2 mẫu âm tính; cấy đờm mọc vi khuẩn hỗn hợp vùng miệng. Bà được truyền ampicillin–sulbactam chỉnh theo thận kèm dẫn lưu tư thế, hết ớn lạnh, sốt chiều sau 6 ngày, ăn lại được, sau đó đủ đợt nhiều tuần và nhổ các chân răng hỏng. Phim sau 6 tuần chỉ còn vệt xơ nhỏ. Bà bỏ được thuốc nhỏ mũi sau gần một tháng; huyết áp khi khỏe được theo dõi lại ở trạm. Đây là chuyển tuyến kịp: chưa suy hô hấp, chưa vỡ mủ.",
+ "nhieu": [
+  "Giấy hẹn huyết áp: kéo sự chú ý về con số 118/70 'đẹp' thay vì SpO₂, mạch, cân nặng.",
+  "Ho được bà quy cho mũi chảy xuống họng: mũi nghẹt là thật, nhưng không giải thích đờm mủ hôi.",
+  "Đau lưng phải do 'ngồi xe cong lưng': thực ra đau khi ho và hít sâu, đúng bên tổn thương.",
+  "Chuyến đi ngồi lâu gợi ý huyết khối: chân bình thường, không khó thở đột ngột; ý nghĩa thật của chuyến đi là đêm hít sặc."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi, không điển hình: triệu chứng nổi bật là ăn kém, ngủ nhiều, bỏ chợ; sốt chỉ 37,6 °C. So với sổ cũ (cân, HA) cho thấy bà đang bệnh.",
+  "Tái khám theo hẹn: người đến vì hẹn không tự kể bệnh mới. Câu 'từ lần trước tới nay có gì khác' phải hỏi trước khi đo huyết áp.",
+  "Đi xa ngồi lâu: ngoài huyết khối còn phải hỏi say xe, thuốc ngủ gà, nôn sặc.",
+  "Thuốc nhỏ mũi kéo dài: bà không coi là thuốc; phải hỏi đích danh. Nó liên quan đến nghẹt mũi và huyết áp, không phải nguyên nhân ổ mủ.",
+  "Không đủ tiền: chọn xét nghiệm đổi quyết định, nói rõ vì sao bỏ cái khác.",
+  "Không có siêu âm: gõ, rung thanh và phim phổi đủ cho quyết định chuyển.",
+  "Tiểu thương chợ: đông người, sạp sát nhau – vừa là nguồn lây lao có thể có, vừa là nơi bà có thể lây cho người khác.",
+  "Chuyển tuyến kịp thời: chuyển khi chẩn đoán còn là 'nghi', kèm khẩu trang, lọ đờm, giấy chuyển đủ."
+ ],
+ "diem_nho": [
+  "Người già ăn kém, ngủ nhiều, sụt cân: nghĩ nhiễm trùng phổi dù không sốt cao (QĐ 2147/2026 mục 3.1.1).",
+  "Đờm, hơi thở hôi sau một lần hít sặc ở người răng miệng kém: tìm áp xe phổi (QĐ 4235/2012, Áp xe phổi, mục 2.1–2.2).",
+  "Hang phổi: đừng quên lao (đờm AFB/Xpert) và ung thư (theo dõi đến khi hết tổn thương) (QĐ 4235/2012, mục 2.3; QĐ 708/2015, mục 3.1.1d).",
+  "Áp xe phổi: kháng sinh tiêm phối hợp, ít nhất 4 tuần, sau khi lấy bệnh phẩm (QĐ 4235/2012, mục 3.1.1)."
+ ],
+ "nguon": [
+  "TL-0131 · BYT – QĐ 4235/QĐ-BYT 2012, Hướng dẫn chẩn đoán và điều trị bệnh hô hấp – bài Áp xe phổi mục 2.1–2.3, 3.1.1–3.1.3, 4; bài Ung thư phế quản nguyên phát mục 2.1.1, 2.1.2; bài Viêm phổi bệnh viện mục 3.4; bài Ho kéo dài (rửa mũi).",
+  "TL-0015 · BYT – QĐ 708/QĐ-BYT 2015, Hướng dẫn sử dụng kháng sinh – bài Áp xe phổi mục 3.1.1a–d; nhóm aminoglycosid mục 2.2.",
+  "TL-0121 · BYT – QĐ 2147/QĐ-BYT 2026, Viêm phổi mắc phải cộng đồng ở người lớn – mục 3.1.1, 3.2.1, 3.5.1, 3.5.2, 5.3.1; Phụ lục 1.",
+  "TL-0123 · BYT – QĐ 162/QĐ-BYT 2024, Bệnh lao – Phần II mục 1.1 (Bảng 1), 1.2 (Bảng 2), 3.2.2, Sơ đồ 1; Phần V mục 2.1.1, 4.1.",
+  "TL-0152 · NEJM 2019 – Aspiration Pneumonia (N Engl J Med 2019;380:651-63) – mục Diagnosis, Treatment, Prevention, Bảng 1.",
+  "TL-0022 · AGS Beers 2023 – Bảng 2 (kháng histamin thế hệ 1, dimenhydrinat).",
+  "TL-0087 · EPOS 2020 – mục 6.1.10.1.",
+  "TL-0546 · ARIA-EAACI 2024–2025 – mục 5.2.2.",
+  "TL-0297 · AHA/ACC 2025 High Blood Pressure – Bảng 11.",
+  "TL-0130 · BYT – QĐ 5643/QĐ-BYT 2015, Tai mũi họng – Ngạt mũi mục 4.1.",
+  "TL-0089 · ESC 2019 Acute Pulmonary Embolism – Bảng 3.",
+  "TL-0597 · Bellelli 2014, kiểm định 4AT (Age and Ageing)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2026-12-25 theo đặc tả sổ cái. Tài liệu đọc bằng rg và Read: TL-0131, TL-0015, TL-0152, TL-0121, TL-0123, TL-0022, TL-0087, TL-0546, TL-0297, TL-0130, TL-0089, TL-0597.",
+  "Mâu thuẫn kháng sinh áp xe phổi: theo mục đã có từ HH-1482; liều đầu trước chuyển chấm a như HH-1481, HH-1483. Thuốc nhỏ mũi co mạch là thuốc phụ nên chấm a (ghi nhận từ TH-0351).",
+  "Số liệu X-quang, xét nghiệm, ECG, diễn biến sau chuyển do người soạn dựng cho khớp bệnh cảnh, không trích từ tài liệu; liều cuối ở bệnh viện do nơi điều trị quyết định.",
+  "Không có trong tài liệu đã tải: tiêu chí chuyển tuyến riêng cho áp xe phổi; phác đồ áp xe phổi riêng cho người ≥ 75 tuổi; cách ngưng thuốc nhỏ mũi co mạch; SBAR, phương tiện vận chuyển; ngưỡng oxy riêng cho áp xe phổi (mượn bài Viêm phổi bệnh viện)."
+ ]
+}

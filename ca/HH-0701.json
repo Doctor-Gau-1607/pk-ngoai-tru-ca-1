@@ -1,7 +1,7 @@
 {
  "ma_ca": "HH-0701",
  "phien_ban_kho": "0.3",
- "phien_ban_ca": "1",
+ "phien_ban_ca": "2 – sửa yếu tố khởi phát (27/12/2026)",
  "benh": "HH_viem_phe_quan_cap_nhu_nhi",
  "so_cai": {
   "chuyen_khoa": "Hô hấp cấp tính",
@@ -21,7 +21,7 @@
   "co_co_do": "Không",
   "so_luot_kham": 1,
   "nghe_nghiep": "Trẻ nhũ nhi",
-  "yeu_to_khoi_phat": "Cha mẹ gần gũi lại sau sinh (quan niệm kiêng cữ của gia đình, không phải nguyên nhân)",
+  "yeu_to_khoi_phat": "Sau khi ba đi xa về đang ho, sổ mũi, bế ẵm bé",
   "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
   "ly_do_that_su_den_kham": "Muốn được cho thuốc ngủ"
  },
@@ -202,11 +202,11 @@
     },
     {
      "id": "quan_niem",
-     "noi_dung": "Bà nội nói tại hôm ba nó về, vợ chồng em 'gần gũi' lại sau sinh nên thằng bé bị 'nhiễm hơi' mà bệnh. Em xấu hổ lắm, không biết có thiệt không, tại con bệnh đúng ngay hôm sau.",
+     "noi_dung": "Bà nội nói tại hôm ba nó đi đường xa về, em không bắt tắm rửa, hơ vía rồi mới cho bế con, nên thằng bé bị 'nhiễm hơi' mà bệnh. Em áy náy lắm, không biết có thiệt không, tại con bệnh đúng ngay hôm sau.",
      "che_do": "giau",
      "dieu_kien_lo": "Chỉ nói nhỏ khi bác sĩ hỏi gia đình nghĩ vì sao bé bệnh, ở nhà có kiêng cữ hay cúng giải gì không, hoặc khi thấy bác sĩ lắng nghe mà không chê bai.",
      "k": 0,
-     "y": "Quan niệm kiêng cữ của người lớn, làm mẹ mặc cảm; không liên quan đến bệnh"
+     "y": "Quan niệm của người lớn làm mẹ mặc cảm; phần đúng là ba đang ho nên có thể lây virus"
     },
     {
      "id": "moc_rang",
@@ -433,7 +433,7 @@
      "n": "WHO 2013 mục 4.4: kháng sinh không hiệu quả và không phòng được viêm phổi; không dùng thuốc ho có atropin, codein, cồn, thuốc tan đờm. NICE NG120 mục 1.1.6–1.1.9: không giãn phế quản, corticoid, thuốc tan đờm, không kháng sinh thường quy cho viêm phế quản cấp ở trẻ không nặng."
     },
     {
-     "t": "Trấn an có cấu trúc: hỏi chị sợ gì nhất, cùng đếm nhịp thở 1 phút lúc bé yên, chỉ ra từng dấu hiệu nặng bé đang không có, nói trước diễn tiến; giải thích bé lây virus qua đường hô hấp (ba về đang ho), chuyện vợ chồng gần gũi không làm con bệnh",
+     "t": "Trấn an có cấu trúc: hỏi chị sợ gì nhất, cùng đếm nhịp thở 1 phút lúc bé yên, chỉ ra từng dấu hiệu nặng bé đang không có, nói trước diễn tiến; giải thích bé lây virus qua đường hô hấp (ba về đang ho), không phải 'nhiễm hơi' do quên hơ vía",
      "v": "c",
      "n": "Đếm đủ 1 phút khi trẻ nằm yên (QĐ 708/2015, Viêm phổi trẻ em mục 3.1); ngưỡng 50 l/p. Đa số đợt cảm ho hết trong 14 ngày (WHO 2013 mục 4.4), ho cấp có thể kéo đến 3–4 tuần (NICE NG120 mục 1.1.5). Bệnh là nhiễm virus (WHO 2013 mục 4.4). Trả lời đúng nỗi sợ và gỡ mặc cảm thì chị mới thôi đòi thuốc ngủ."
     },
@@ -536,7 +536,7 @@
      "Đo nhiệt độ sáng, tối. Bé sốt thì đưa khám lại ngay, đừng chỉ cho thuốc: ho, sốt kèm ran phổi là đủ tiêu chuẩn viêm phổi theo QĐ 101 mục V.1 (mốc nách từ 38 °C là lựa chọn thận trọng của ca).",
      "Nôn nhiều, vàng da vàng mắt, đau bụng, lừ đừ: đến ngay, mang theo vỏ gói thuốc (QĐ 3610/2015).",
      "Khám lại sau 2 ngày để đếm thở và xét nghiệm lại men gan (men gan đạt đỉnh sau 48–72 giờ, QĐ 3610/2015 mục 3.2).",
-     "Bé lây virus qua đường hô hấp; chuyện ba mẹ gần gũi không làm con bệnh. Ba không hút thuốc trong nhà."
+     "Bé lây virus qua đường hô hấp, không phải do quên hơ vía. Ba đang ho thì đeo khẩu trang, rửa tay trước khi bế con, không hút thuốc trong nhà."
     ]
    }
   }
@@ -545,7 +545,7 @@
  "nhieu": [
   "Mọc răng: hai răng đang nhú là thật nhưng không giải thích được sổ mũi và ran phổi.",
   "Tiếng 'khò khè, khó thở' mẹ tả chủ yếu là tiếng khụt khịt ở mũi; nghe phổi và đếm thở mới phân biệt được.",
-  "Quan niệm 'nhiễm hơi' sau khi cha mẹ gần gũi: trùng thời điểm ba về nhà đang ho; giải thích đúng là lây virus, không phải chuyện kiêng cữ."
+  "Quan niệm 'nhiễm hơi' vì ba đi xa về không hơ vía: trùng thời điểm ba về nhà đang ho; giải thích đúng là lây virus."
  ],
  "bai_hoc_bien": [
   "Nhũ nhi: than phiền 'không ngủ, không bú' có thể là cả bệnh đường hô hấp; nhìn mũi, đếm thở, quan sát một cữ bú trước khi nghĩ đến rối loạn giấc ngủ.",
@@ -585,7 +585,8 @@
  "ghi_chu_bien_tap": [
   "Diễn tiến ở ket_cuc (sốt, bội nhiễm, nằm viện) là tình huống dựng cho bài học.",
   "Viết 24/12/2026. Đã đọc: TL-0250 (mục 4.2–4.7, Bảng 7), TL-0243, TL-0015 (viêm phổi trẻ em), TL-0037 (viêm phổi, viêm tiểu phế quản, co giật do sốt), TL-0035 (paracetamol), TL-0131 (viêm phế quản cấp), TL-0260, TL-0262, NICE NG120, TL-0145, TL-0005, TL-0405.",
-  "Yếu tố khởi phát của sổ cái chỉ được thể hiện là quan niệm kiêng cữ của người lớn trong gia đình (sự thật giấu) và một câu giải thích không liên quan.",
-  "Mâu thuẫn dùng lại sổ: định nghĩa viêm phổi khi khám phổi có ran (mục HH-0850), trần paracetamol, quá liều paracetamol kéo dài (NAC chấm a), ngưỡng hạ sốt (NH-0199), mốc khám lại. Âm thanh: ran ngáy AT-PHOI-RAN-NGAY-01 (ran ẩm to hạt chỉ mô tả trong đáp án), tim AT-TIM-NHANH-01."
+  "Yếu tố khởi phát: ba đi xa về đang ho, bế bé; lời bà nội về hơ vía là nhiễu.",
+  "Mâu thuẫn dùng lại sổ: định nghĩa viêm phổi khi khám phổi có ran (mục HH-0850), trần paracetamol, quá liều paracetamol kéo dài (NAC chấm a), ngưỡng hạ sốt (NH-0199), mốc khám lại. Âm thanh: ran ngáy AT-PHOI-RAN-NGAY-01 (ran ẩm to hạt chỉ mô tả trong đáp án), tim AT-TIM-NHANH-01.",
+  "27/12/2026: sửa yếu tố khởi phát cho hợp tuổi (nhũ nhi): ba đi xa về đang ho bế bé (dữ kiện sẵn có); lời bà nội đổi thành chuyện hơ vía. Chẩn đoán, xử trí bệnh của bé, liều, kết cục không đổi."
  ]
 }

@@ -1,0 +1,787 @@
+{
+ "ma_ca": "HH-0312",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – bản nháp 28/12/2026",
+ "benh": "HH_viem_hong_cap_virus",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm họng cấp do virus",
+  "chan_doan_phai_loai_tru": [
+   "Viêm họng liên cầu nhóm A",
+   "Bạch hầu"
+  ],
+  "nhom_tuoi": "Trung niên (40–59 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Không đủ tiền xét nghiệm",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Lao công",
+  "yeu_to_khoi_phat": "Sau sinh",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua",
+  "ly_do_that_su_den_kham": "Xin giấy nghỉ ốm",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Sầm Thị Mẫn",
+  "tuoi": 42,
+  "gioi": "Nữ",
+  "nghe": "Lao công (công nhân vệ sinh) ở một siêu thị thị trấn, làm qua công ty dịch vụ vệ sinh, có đóng bảo hiểm xã hội",
+  "can_nang": 52,
+  "chieu_cao": 155,
+  "xung_ho": "Bác sĩ gọi chị Mẫn là 'chị'; chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Thật thà, tằn tiện, hay cười trừ. Ngại phiền người khác, chuyện xin nghỉ cứ để đến cuối mới dám nói. Nói nhỏ vì đang khàn.",
+  "kieu_nhieu": "Không đủ tiền xét nghiệm: nói trước là trong túi chỉ còn ít tiền, gạt mọi đề nghị lấy máu, ngoáy họng, chụp phim ('thôi bác sĩ, em không làm, tốn lắm'). Không coi vỉ thuốc khớp là thuốc cần khai. Hỏi chung chung thì chỉ kể đau họng.",
+  "nguoi_nha": "Không đi cùng: chị tranh thủ đi một mình. Con nhỏ 7 tháng gửi bà nội, con trai lớn 14 tuổi đi học, chồng chạy xe giao hàng.",
+  "ngoai_hinh": {
+   "da": "#c98f6a",
+   "toc": "#1d1512",
+   "kieuToc": "bui",
+   "ao": "#5b7f6a",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 1,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đau họng, khàn tiếng ba ngày",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Sầm Thị Mẫn, 42 tuổi, làm vệ sinh ở siêu thị, đến một mình vì đau họng, khàn tiếng. Sinh hiệu: nhiệt độ 37,4 °C, mạch 82 l/p, HA 112/70 mmHg, nhịp thở 17 l/p, SpO₂ 98% khí trời, cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Chị Mẫn ăn uống được, SpO₂ 98%, không khó thở, không giả mạc: không có chỉ định nằm viện (NICE NG84 1.1.13 chỉ chuyển viện khi nhiễm khuẩn toàn thân nặng hoặc biến chứng mủ). Bé 7 tháng đang bú sẽ xa mẹ hoặc phải theo vào viện, dễ lây thêm ở khoa. Chị tốn viện phí trong khi trong túi còn hơn trăm ngàn, còn bệnh thì tự khỏi.",
+    "chuyen_tuyen": "Chuyển chị lên tuyến trên vì viêm họng 3 ngày, không có dấu hiệu biến chứng (NICE NG84 1.1.13) hay ca nghi ngờ bạch hầu (QĐ 2957/2020 mục 5.1) là thừa. Chị mất thêm ngày công và tiền xe, nhiều khả năng không đi, ra tiệm thuốc mua kháng sinh vài viên; meloxicam vẫn tiếp tục uống trong lúc cho con bú và chuyện giấy nghỉ không ai giải quyết."
+   },
+   "loi_mo": "Em đau họng, khàn tiếng mấy bữa nay. Bác sĩ coi cho em ít thuốc uống cho mau hết nha, đừng thử gì tốn tiền.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "112/70",
+    "nhiet": "37,4",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đau rát họng, nuốt đau, khàn tiếng. Xin ít thuốc uống cho mau hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khai"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Hôm kia (ngày 1) hắt hơi, sổ mũi nước trong, rát họng. Hôm qua (ngày 2) nuốt đau, khàn tiếng, ho khan. Sáng nay (ngày 3) vẫn vậy, người mỏi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Khởi phát từ từ kèm triệu chứng mũi, thanh quản"
+    },
+    {
+     "id": "virus",
+     "noi_dung": "Có ho khan, sổ mũi trong, nghẹt mũi nhẹ, khàn tiếng. Không đỏ mắt, không tiêu chảy, không loét miệng, không nổi ban.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dấu hiệu gợi ý virus"
+    },
+    {
+     "id": "nguy_hiem",
+     "noi_dung": "Há miệng bình thường, nuốt được nước bọt và cơm mềm, không chảy dãi, không khó thở, không thở rít, không ho ông ổng, cổ không sưng, không đau lệch một bên.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu hiệu nguy hiểm"
+    },
+    {
+     "id": "cham_trang",
+     "noi_dung": "Sáng nay soi gương thấy trong họng có vệt trắng đục. Chị bán thuốc nói 'có mủ rồi, phải uống kháng sinh mới hết'. Chị chưa mua vì không đủ tiền mua cả đợt.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "y": "Điều người bệnh lo (cần khám, không suy từ lời kể)",
+     "nhieu": 1
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Đêm qua người hâm hấp, ớn ớn, nhà không có nhiệt kế. Uống một viên thuốc khớp thì thấy đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sốt không đo được, đã bị thuốc khớp che một phần"
+    },
+    {
+     "id": "thuoc_khop",
+     "noi_dung": "Từ ngày đi làm lại, đau lưng và hai gối, chị mua vỉ meloxicam 7,5 mg ở tiệm, ngày uống hai viên, đã gần bốn tuần, không ai dặn gì. Sáng nay uống một viên lúc 6 giờ. Chị bán còn đưa hai gói thuốc cảm không rõ tên, chị chưa uống.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có uống thuốc gì không' thì chỉ nói 'chưa uống thuốc cảm gì'. Chỉ kể khi hỏi cụ thể thuốc giảm đau, thuốc khớp, thuốc uống hằng ngày, hoặc hỏi đau lưng gối uống gì.",
+     "k": 1,
+     "y": "NSAID tự mua khi đang cho con bú"
+    },
+    {
+     "id": "sau_sinh",
+     "noi_dung": "Sinh thường con thứ hai cách đây 7 tháng. Bé bú mẹ, mới ăn dặm. Hết hạn nghỉ thai sản, đi làm lại được bốn tuần. Kinh chưa đều. Hai vú không đau, không cứng, không đỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang cho con bú: quyết định chọn thuốc"
+    },
+    {
+     "id": "be",
+     "noi_dung": "Bé sổ mũi, ho vài tiếng từ năm sáu ngày trước, nay gần hết, không sốt, bú tốt. Đêm nào bé cũng thức, chị ngủ được chừng bốn, năm tiếng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguồn lây trong nhà; mất ngủ sau sinh"
+    },
+    {
+     "id": "hau_san",
+     "noi_dung": "Má chồng nói 'gái đẻ mà ốm là hậu sản', bảo trùm mền xông lá và kiêng tắm. Chị chưa xông.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Niềm tin trong nhà về 'hậu sản'",
+     "nhieu": 1
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Không đi đâu xa, không tiếp xúc ai bị bạch hầu, chưa nghe địa phương có ổ dịch mấy năm nay. Nhà không ai đau họng phải uống kháng sinh. Con trai lớn khỏe.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ bạch hầu và liên cầu"
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Không nhớ hồi nhỏ tiêm gì, không còn sổ. Lúc mang thai có tiêm uốn ván.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tiền sử tiêm chủng không rõ"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Chưa mắc bệnh gì phải điều trị lâu dài. Chưa từng thấp tim. Không đau dạ dày, không hen, không tăng huyết áp. Không hút thuốc, không uống rượu. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử, dị ứng"
+    },
+    {
+     "id": "cong_viec",
+     "noi_dung": "Lau sàn, chùi nhà vệ sinh, gom rác, ngày 8 tiếng; hay xịt nước tẩy trong chỗ kín, bụi ở kho hàng. Phát khẩu trang vải nhưng đeo ngộp nên hay kéo xuống.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Phơi nhiễm nghề nghiệp"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "Vừa hết nghỉ thai sản, tiền sữa, tiền gửi con dồn lại; trong túi còn hơn trăm ngàn. 'Bác sĩ đừng cho thử máu hay ngoáy họng gì nha, em không làm đâu.' Đã được giải thích thì vẫn giữ ý.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Từ chối xét nghiệm vì tiền"
+    },
+    {
+     "id": "nghi_om",
+     "noi_dung": "Thật ra chị đến chủ yếu để có giấy nghỉ: mệt rã vì thức đêm với con, họng đau, mà tổ trưởng nói nghỉ không giấy là tính nghỉ không phép, mất chuyên cần. Chị muốn xin nghỉ cả tuần.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi đi làm thế nào, có cần nghỉ không, còn điều gì muốn nhờ, hoặc lúc sắp ra về.",
+     "k": 1,
+     "y": "Lý do thật: giấy nghỉ ốm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, mệt, quầng mắt thâm. Không vẻ nhiễm độc, da niêm hồng, không tím, không mất nước. BMI 21,6. Giọng khàn nhẹ.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc họng đỏ vừa, thành sau họng có hạt lympho, dịch nhầy trắng đục loãng chảy từ mũi sau xuống (chính là 'vệt trắng' chị thấy; bảo chị khạc nhẹ thì trôi đi, niêm mạc bên dưới không chảy máu). Amidan không to, không mủ. Không giả mạc. Lưỡi gà ở giữa, không phồng quanh amidan, há miệng bình thường. Niêm mạc mũi đỏ, dịch trong. Màng nhĩ hai bên bình thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Vài hạch góc hàm nhỏ khoảng 0,5 cm, mềm, di động, ấn không đau. Không hạch cổ trước sưng đau. Cổ không sưng, cử động tốt. Tuyến giáp không to, không đau.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 17 l/p, không co kéo. Phổi trong, rì rào phế nang êm, không ran, không rít.",
+     "k": 1,
+     "hien": "Nhịp thở 17 l/p, không co kéo. Lồng ngực di động đều.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 82 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "vu": {
+     "a": "Hai vú mềm, đang tiết sữa, không đỏ, không nóng, không khối đau; núm vú không nứt. Không hạch nách đau.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết, không bong da.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không điểm đau, gan lách không sờ thấy.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Đau nhẹ cơ cạnh cột sống thắt lưng; hai gối không sưng, nóng, đỏ, tầm vận động đủ, ấn đau nhẹ quanh bánh chè. Cổ tay không sưng.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "test_lien_cau": {
+     "v": "a",
+     "r": "Chị không đồng ý làm. Không có kết quả.",
+     "n": "Lần này không cần: có ho, sổ mũi, khàn tiếng thì thường không xét nghiệm liên cầu (IDSA 2012 (TL-0158) khuyến cáo 4); Centor 0–2 thường không cần test (WHO AWaRe 2022 (TL-0018) tr. 47). Đề nghị cũng được, nhưng chị từ chối thì ghi nhận, không ép."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Viêm họng thường không cần xét nghiệm máu (WHO AWaRe 2022 tr. 47); kết quả không đổi xử trí."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Không cần: quyết định kháng sinh trong đau họng dựa vào thang điểm lâm sàng (NICE NG84 khuyến cáo 1.1.3)."
+    },
+    "phet_hong": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Không cần: ca nghi ngờ bạch hầu cần giả mạc hầu họng kèm yếu tố dịch tễ (QĐ 2957/2020 (TL-0129) mục 5.1); chị không có cả hai."
+    },
+    "aslo": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Không dùng cho viêm họng cấp vì chỉ phản ánh nhiễm liên cầu đã qua (IDSA 2012 khuyến cáo 3)."
+    },
+    "flu": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Không cần ở ca này: sổ mũi, ho nhẹ, không nặng, chị không tiếp xúc ca cúm được biết; kết quả không đổi việc điều trị triệu chứng (nhận định lâm sàng)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm họng cấp do virus (kèm viêm mũi, khàn tiếng), không biến chứng, ở người đang cho con bú",
+     "ok": 1,
+     "n": "Virus là nguyên nhân chính (60–80%: QĐ 5643/2015 (TL-0130), Viêm họng cấp tính, mục 2.1; trên 80%: WHO AWaRe 2022 tr. 47). Ho, sổ mũi, khàn tiếng gợi ý virus (IDSA 2012 khuyến cáo 4; ACP/CDC 2016 (TL-0156) tr. 428). Centor 0, McIsaac 0. Bé sổ mũi mấy hôm trước."
+    },
+    {
+     "t": "Viêm họng do liên cầu nhóm A",
+     "n": "Ít khả năng: ho rõ, không amidan mủ hay sưng, không hạch cổ trước đau, không đo được sốt (kể cả tính cơn hâm hấp đêm qua là 1 điểm thì vẫn thuộc nhóm thấp; IDSA 2025 (TL-0140) Bảng 3). Không tiếp xúc liên cầu trong nhà, không tiền sử thấp tim, không dấu biến chứng (IDSA 2025, ghi chú 2)."
+    },
+    {
+     "t": "Bạch hầu",
+     "n": "Ngày thứ 3 mà không có giả mạc (toàn phát ở ngày 2–3 với giả mạc dính, chảy máu khi bóc: QĐ 2957/2020 mục 3.1.3), không hạch góc hàm sưng đau, không khó thở hay ho ông ổng (mục 3.3), không dịch tễ. Không đủ tiêu chuẩn ca nghi ngờ (mục 5.1). Không biết tiền sử tiêm nên vẫn dặn quay lại nếu có mảng trắng dính."
+    },
+    {
+     "t": "Viêm amidan cấp hốc mủ",
+     "n": "Amidan không to, không mủ; 'vệt trắng' là dịch nhầy chảy từ mũi sau."
+    },
+    {
+     "t": "Cúm hoặc COVID-19",
+     "n": "Chưa loại được bằng lâm sàng; bệnh nhẹ, không xét nghiệm. Dặn đeo khẩu trang và quay lại nếu sốt cao, khó thở."
+    },
+    {
+     "t": "Viêm vú (sốt ở người đang cho con bú)",
+     "n": "Hai vú mềm, không đỏ, không khối đau."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Mới 3 ngày, dịch trong, không đau mặt, không sốt cao (mốc nghĩ vi khuẩn: kéo dài trên 10 ngày, nặng, hoặc nặng lại; ACP/CDC 2016, Advice 3)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Hỏi các dấu hiệu gợi ý virus (ho, sổ mũi, khàn tiếng, đỏ mắt, loét miệng) và dấu hiệu nguy hiểm (khó nuốt, chảy dãi, khít hàm, sưng cổ, khó thở)",
+     "v": "c",
+     "n": "Triệu chứng virus thì không cần test liên cầu (IDSA 2012 khuyến cáo 4; ACP/CDC 2016 tr. 428). Triệu chứng nặng bất thường (khó nuốt, chảy dãi, sưng hay đau vùng cổ) phải tìm áp xe, viêm thanh thiệt (ACP/CDC 2016 tr. 428); hỏi thêm khít hàm, đau lệch một bên là nhận định lâm sàng."
+    },
+    {
+     "t": "Khám họng, sờ hạch cổ, tìm giả mạc và tính điểm Centor/McIsaac",
+     "v": "c",
+     "n": "Nên dùng thang điểm để quyết định ai cần xét nghiệm (IDSA 2025, khuyến cáo). McIsaac: không ho, hạch cổ trước sưng đau, sốt từ 38 °C, amidan mủ hoặc sưng, tuổi (IDSA 2025 Bảng 3). Giả mạc dính chảy máu khi bóc là dấu bạch hầu (QĐ 2957/2020 mục 3.1.3)."
+    },
+    {
+     "t": "Hỏi dịch tễ bạch hầu, tiếp xúc liên cầu trong nhà, tiền sử thấp tim",
+     "v": "c",
+     "n": "Ca nghi ngờ bạch hầu cần cả giả mạc và dịch tễ vùng dịch hoặc ổ dịch trong 5 năm (QĐ 2957/2020 mục 5.1). Người phơi nhiễm liên cầu trong nhà hoặc từng thấp tim nên được test dù điểm thấp (IDSA 2025, ghi chú 2)."
+    },
+    {
+     "t": "Hỏi cho con bú và mọi thuốc đang uống, kể cả thuốc khớp mua ngoài, trước khi kê đơn",
+     "v": "c",
+     "n": "Cho con bú làm đổi lựa chọn giảm đau (QĐ 361/2014 (TL-0286), Phụ lục NSAID mục 3.2). Đa số NSAID có tác dụng hạ nhiệt (mục 1) nên có thể che sốt khi tính điểm."
+    },
+    {
+     "t": "Không kê kháng sinh, điều trị triệu chứng; hoặc kê kháng sinh nhóm beta-lactam theo QĐ 5643 vì không có xét nghiệm",
+     "v": "c",
+     "n": "Hai nguồn khác nhau, cả hai được tính đúng. (1) Không kháng sinh: Centor 0–2 chỉ điều trị triệu chứng (WHO AWaRe 2022 tr. 48); NICE NG84 2018 khuyến cáo 1.1.6; IDSA 2012 khuyến cáo 4; ACP/CDC 2016 Advice 2. (2) QĐ 5643/2015 (TL-0130), Viêm họng cấp tính mục 4.1: viêm họng đỏ cấp đơn thuần trên 3 tuổi, không có xét nghiệm định loại thì điều trị như do liên cầu; bài này không nêu liều. Nếu theo (2): amoxicillin 500 mg mỗi 8 giờ, 5 ngày (nguy cơ thấp tim thấp) hoặc 10 ngày (cao) (AWaRe 2022 tr. 48), hoặc amoxicillin 1 g một lần/ngày (hay 500 mg × 2 lần), 10 ngày (IDSA 2012 Bảng 2); penicillin dùng được khi cho con bú, theo dõi trẻ (NHS SPS, nguồn bổ sung). Khác nhau do năm và bối cảnh: QĐ 2015 nhắm tránh biến chứng do liên cầu khi không có xét nghiệm (mục 4.1, 5); nguồn khác tránh kháng sinh khi dấu virus rõ hoặc điểm lâm sàng thấp."
+    },
+    {
+     "t": "Tôn trọng việc chị không làm xét nghiệm: giải thích lần này không cần, ghi việc từ chối vào hồ sơ, theo dõi bằng lâm sàng",
+     "v": "c",
+     "n": "Người bệnh được từ chối khám bệnh, chữa bệnh sau khi đã được tư vấn, kèm cam kết bằng văn bản (Luật Khám bệnh, chữa bệnh 15/2023 (TL-0007) Điều 13 khoản 1). Ở đây xét nghiệm vốn không cần nên không ép, không đặt điều kiện; phương án thay là thang điểm và lịch quay lại."
+    },
+    {
+     "t": "Ngừng meloxicam (đang cho con bú)",
+     "v": "c",
+     "n": "QĐ 361/2014 Phụ lục NSAID mục 3.2: phụ nữ đang cho con bú thuộc chống chỉ định tuyệt đối của NSAID. LactMed (nguồn bổ sung): chưa có thông tin về meloxicam khi cho con bú, có thể ưu tiên thuốc khác. NHS SPS (nguồn bổ sung) cho dùng thận trọng, theo dõi trẻ, vì thời gian bán thải dài. Hướng thận trọng: ngừng."
+    },
+    {
+     "t": "Giảm đau, hạ sốt bằng paracetamol khi cần (đau họng, đau lưng gối)",
+     "v": "c",
+     "n": "NICE NG84 khuyến cáo 1.2.1; WHO AWaRe 2022 tr. 48; NHS SPS (nguồn bổ sung): thuốc giảm đau được chọn khi cho con bú."
+    },
+    {
+     "t": "Thay meloxicam bằng ibuprofen liều thấp, ngắn ngày khi paracetamol chưa đủ",
+     "v": "a",
+     "n": "Hai nguồn khác nhau: LactMed, NHS SPS (nguồn bổ sung) coi ibuprofen là NSAID được ưu tiên khi cho con bú; QĐ 361/2014 mục 3.2 chống chỉ định cả nhóm NSAID. Paracetamol là hướng thận trọng hơn."
+    },
+    {
+     "t": "Cho tiếp tục meloxicam như cũ, hoặc kê thêm một NSAID nữa chồng lên",
+     "v": "w",
+     "n": "Đang cho con bú (QĐ 361/2014 Phụ lục NSAID mục 3.2). Không dùng đồng thời hai NSAID vì không tăng hiệu quả mà tăng tác dụng không mong muốn (mục 2)."
+    },
+    {
+     "t": "Uống đủ nước, súc họng nước muối ấm, hạn chế nói to, đeo khẩu trang khi bụi hay dùng hóa chất",
+     "v": "c",
+     "n": "Uống đủ nước (NICE NG84 1.2.2). Nước muối hay dùng nhưng ít dữ liệu (ACP/CDC 2016 tr. 430). Khàn tiếng: kiêng nói, tránh lạnh (QĐ 5643, Viêm thanh quản cấp mục 4.1.1); phòng hộ lao động (Viêm họng cấp mục 6)."
+    },
+    {
+     "t": "Tiếp tục cho con bú; rửa tay trước và sau khi bế bé, đeo khẩu trang, che miệng khi ho",
+     "v": "c",
+     "n": "Mẹ bị cảm vẫn cho bú được nếu giữ vệ sinh, rửa tay trước và sau khi chạm bé (UNICEF, nguồn bổ sung); người mẹ đang ốm có thể đeo khẩu trang (CDC, trang về cúm, nguồn bổ sung)."
+    },
+    {
+     "t": "Kê thuốc co mạch chống nghẹt mũi đường uống hoặc thuốc ho có codein",
+     "v": "w",
+     "n": "NHS (nguồn bổ sung): không khuyến cáo codein và thuốc co mạch đường uống khi cho con bú; The Breastfeeding Network (nguồn bổ sung): thuốc co mạch uống có thể giảm sữa rõ, nên tránh. Gói thuốc cảm không rõ tên cũng không nên uống."
+    },
+    {
+     "t": "Cấp giấy nghỉ việc hưởng BHXH 2 ngày kể từ hôm nay, theo đúng tình trạng",
+     "v": "c",
+     "n": "Đau khi nuốt, mệt, mất ngủ, việc nặng ở chỗ bụi và hóa chất: tạm chưa đủ sức làm. Số ngày căn cứ tình trạng sức khỏe, ngày bắt đầu trùng ngày khám, tối đa 30 ngày mỗi lần cấp (TT 25/2025/TT-BYT, Mẫu số 07; Điều 3 khoản 1, nguồn bổ sung). Con số 2 ngày là quyết định lâm sàng, văn bản không định số ngày cho viêm họng."
+    },
+    {
+     "t": "Ghi giấy nghỉ cả tuần theo yêu cầu",
+     "v": "w",
+     "n": "Giấy phải phù hợp tình trạng sức khỏe người bệnh (TT 25/2025/TT-BYT Điều 3 khoản 1 điểm b, nguồn bổ sung). Viêm họng nhẹ, ăn uống được, chưa đủ căn cứ nghỉ một tuần; nghỉ thêm thì khám lại."
+    },
+    {
+     "t": "Kê thêm prednisolon 5 mg hoặc alpha chymotrypsin theo QĐ 5643",
+     "v": "a",
+     "n": "QĐ 5643/2015 (TL-0130), Viêm họng cấp tính mục 4.2.1 có hai thuốc này; IDSA 2012 khuyến cáo 10 không khuyến cáo corticoid hỗ trợ (nói cho viêm họng liên cầu). Không cần ở ca này."
+    },
+    {
+     "t": "Dặn dấu hiệu phải quay lại ngay; hẹn khám lại nếu sau 1 tuần chưa đỡ",
+     "v": "c",
+     "n": "Quay lại khi nặng lên nhanh hoặc nhiều, không bắt đầu đỡ sau 1 tuần, hoặc rất mệt (NICE NG84 1.1.7). Khàn trên 2 tuần khám chuyên khoa (QĐ 5643, Nấm thanh quản mục 6); ho trên 2 tuần là triệu chứng nghi lao (QĐ 162/2024 (TL-0123) Bảng 1)."
+    },
+    {
+     "t": "Hẹn khám riêng đau lưng và gối khi hết đợt viêm họng",
+     "v": "a",
+     "n": "Đau đã bốn tuần, đang tự uống thuốc hằng ngày; ngừng meloxicam thì cần phương án lâu dài (nhận định lâm sàng)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm họng cấp do virus, kèm viêm mũi và khàn tiếng, không biến chứng, ngày thứ 3",
+     "Đang cho con bú (bé 7 tháng), đang dùng NSAID (meloxicam) tự mua",
+     "Đau lưng, gối sau sinh chưa đánh giá đủ",
+     "Đã loại trên lâm sàng: liên cầu nhóm A (Centor 0), bạch hầu (không giả mạc, không dịch tễ)"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi ngày khởi phát và triệu chứng đi kèm → tìm dấu nguy hiểm → khám họng, hạch → tính điểm → hỏi dịch tễ. Hỏi riêng thuốc đang uống và cho con bú.",
+     "Nghiêng về virus: khởi đầu bằng hắt hơi, sổ mũi trong, sau đó ho khan, khàn tiếng; bé vừa sổ mũi. Ho, sổ mũi, khàn tiếng gợi ý virus (IDSA 2012 khuyến cáo 4; ACP/CDC 2016 tr. 428).",
+     "Liên cầu: Centor gồm sốt trên 38 °C, không ho, hạch cổ trước đau, amidan xuất tiết (WHO AWaRe 2022 tr. 48); chị 0 điểm. McIsaac (tuổi 15–44 cộng 0) cũng 0; nhóm 0–1 điểm có xác suất 7,6–13,1% (IDSA 2025 Bảng 3). Liên cầu chỉ khoảng 5–10% viêm họng người lớn (AWaRe tr. 47) hoặc 5–15% (IDSA 2012). Điểm thấp thì test ít giúp ích (IDSA 2025, ghi chú 1).",
+     "Điểm cần thận trọng: sốt không đo và meloxicam có thể che sốt; chị có con trai tuổi đi học (IDSA 2012 nêu nguy cơ cao hơn ở cha mẹ trẻ tuổi đi học) nhưng cháu khỏe. Vì vậy vẫn dặn quay lại.",
+     "Bạch hầu: khởi phát cũng có thể sốt nhẹ, đau họng, sổ mũi (QĐ 2957/2020 mục 3.1.2), nên không loại chỉ bằng bệnh sử. Ngày thứ 3 không có giả mạc, không hạch sưng đau, không khó thở, không dịch tễ: không đủ ca nghi ngờ (mục 3.1.3, 5.1).",
+     "'Sau sinh' không phải chẩn đoán. Mệt do thiếu ngủ, việc nặng; vẫn khám vú vì chị đang cho bú và có hâm hấp."
+    ],
+    "phan_tich_xu_tri": [
+     "Về nhà, điều trị triệu chứng. Kháng sinh: không dùng (WHO AWaRe 2022, NICE NG84, IDSA 2012) hoặc theo QĐ 5643 mục 4.1; cả hai cách được tính đúng.",
+     "Xét nghiệm: thang điểm đã đủ để quyết định, nên việc chị từ chối không làm mất gì. Ghi vào hồ sơ, nói rõ khi nào cần làm.",
+     "Thuốc: meloxicam là việc phải sửa hôm nay. QĐ 361/2014 chống chỉ định NSAID khi cho con bú; LactMed, NHS SPS cho rằng ibuprofen dùng được. Paracetamol tránh được tranh cãi đó.",
+     "Giấy nghỉ: hỏi ra lý do thật, cấp đúng tình trạng (2 ngày), từ chối ghi dài hơn mà vẫn mở đường khám lại (TT 25/2025/TT-BYT)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "viên 500 mg",
+      "lieu": "1 viên mỗi lần (đau nhiều có thể 2 viên), cách nhau ít nhất 6 giờ; tối đa 4 viên/ngày (thận trọng) hoặc 4 g/24 giờ",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau hoặc sốt",
+      "so_ngay": "3–5 ngày, ngưng khi hết đau",
+      "ghi_chu": "Liều mỗi lần 500–1.000 mg, cách 6–8 giờ (QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1). Trần 4 viên 0,5 g/ngày (QĐ 4235/2012 (TL-0131), Viêm phổi bệnh viện mục 3.4) hoặc 4 g/24 giờ (QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1; WHO AWaRe 2022 tr. 48). Khi cho con bú: NHS SPS (nguồn bổ sung), theo dõi bé tiêu chảy, nôn. Không uống thêm gói cảm có thể chứa paracetamol."
+     },
+     {
+      "thuoc": "Nước muối ấm súc họng",
+      "ham_luong": "nước muối sinh lý hoặc pha loãng tại nhà",
+      "lieu": "Ngày 3–4 lần",
+      "duong": "Súc họng",
+      "thoi_diem": "Sau ăn và trước khi ngủ",
+      "so_ngay": "Đến khi hết rát",
+      "ghi_chu": "Ít dữ liệu nhưng hay dùng (ACP/CDC 2016 tr. 430); tần suất theo súc họng của QĐ 5643 mục 4.2.2 (QĐ nêu dung dịch BBM, nước muối là lựa chọn của ca cho rẻ)."
+     },
+     {
+      "thuoc": "Amoxicillin (CHỈ nếu chọn cách theo QĐ 5643; không bắt buộc)",
+      "ham_luong": "viên 500 mg",
+      "lieu": "500 mg mỗi 8 giờ (WHO AWaRe 2022 tr. 48), hoặc 1 g một lần/ngày hay 500 mg × 2 lần/ngày (IDSA 2012 Bảng 2)",
+      "duong": "Uống",
+      "thoi_diem": "Chia đều trong ngày",
+      "so_ngay": "5 ngày (nguy cơ thấp tim thấp) hoặc 10 ngày (cao) theo AWaRe 2022 tr. 48; 10 ngày theo IDSA 2012 Bảng 2",
+      "ghi_chu": "QĐ 5643 mục 4.1, 4.2.1 nêu amoxicilin nhưng không nêu liều, số ngày. Penicillin dùng được khi cho con bú, theo dõi bé rối loạn tiêu hóa, nấm miệng, dị ứng (NHS SPS, nguồn bổ sung). Hỏi dị ứng penicillin trước; chị không dị ứng thuốc."
+     }
+    ],
+    "dan_do": [
+     "Bệnh do virus, thường đỡ trong khoảng một tuần, không cần kháng sinh. Vệt trắng chị thấy là nhầy từ mũi chảy xuống (NICE NG84 1.1.1). Nếu được kê kháng sinh theo cách của QĐ 5643 thì uống đủ số ngày đã dặn.",
+     "Ngưng vỉ meloxicam, không uống thêm thuốc khớp hay gói thuốc không rõ tên. Đau thì uống paracetamol; tối đa 4 viên/ngày (QĐ 4235/2012; trần 4 g theo QĐ 361/2014).",
+     "Cứ cho bé bú. Rửa tay trước và sau khi bế bé, đeo khẩu trang, che miệng khi ho (UNICEF; CDC). Bé sốt, thở nhanh (từ 50 lần/phút khi nằm yên), không bú được, nôn hết, co giật, li bì hoặc thở rít thì đưa đi khám ngay (QĐ 708/2015; WHO 2024).",
+     "Uống đủ nước, súc họng nước muối, bớt nói to. Khi chùi rửa hóa chất, gom bụi thì đeo khẩu trang, mở cửa thoáng.",
+     "Không cần xông trùm mền để 'giải hậu sản'; không có trong tài liệu đã tải cách này chữa viêm họng.",
+     "Giấy nghỉ 2 ngày kể từ hôm nay (TT 25/2025, Mẫu số 07). Chưa đủ sức đi làm thì khám lại, không tự nghỉ.",
+     "Quay lại ngay nếu khó thở, thở rít, há miệng khó, không nuốt được nước bọt, sưng cổ, đau lệch một bên, sốt cao, thấy mảng trắng dính ở họng (NICE NG84 1.1.7, 1.1.13; ACP/CDC 2016 tr. 428; QĐ 2957/2020 mục 3.1.3, 3.3; riêng há miệng khó, đau lệch một bên là nhận định lâm sàng).",
+     "Sau 1 tuần chưa đỡ thì khám lại; khàn hoặc ho quá 2 tuần nhất định phải khám (NICE NG84 1.1.7; QĐ 5643, Nấm thanh quản mục 6; QĐ 162/2024 Bảng 1)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2",
+   "tiep_don": "Một tuần sau, hết ca làm, chị Mẫn quay lại một mình. Chị còn ho và khàn. Sinh hiệu: nhiệt độ 36,8 °C, mạch 76 l/p, HA 110/70 mmHg, nhịp thở 16 l/p, SpO₂ 99% khí trời, cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Chị đang đỡ, không sốt, phổi trong, không giả mạc, ho khoảng 9 ngày: chưa có lý do chuyển tuyến (NICE NG84 1.1.13; QĐ 162/2024 Bảng 1). Chị mất một ngày công vừa đi làm lại, tốn tiền xe và tiền chụp mà chị không có, rồi bỏ về; lời dặn mốc 2 tuần cũng không được trao.",
+    "nhap_vien": "Sinh hiệu bình thường và đang hồi phục, nằm viện không làm ho khàn hết nhanh hơn. Bé 7 tháng đang bú bị xáo trộn, mẹ mất ngủ thêm, tốn viện phí. Người bệnh dễ hiểu lầm mình bệnh nặng, đúng như nỗi sợ ở nhà."
+   },
+   "loi_mo": "Họng em đỡ rát nhiều rồi, mà còn ho với khàn hoài. Chị bán thuốc nói tại không uống kháng sinh. Bác sĩ cho em thuốc gì mạnh chút.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "110/70",
+    "nhiet": "36,8",
+    "nhip_tho": 16,
+    "spo2": 99,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Họng đỡ rát nhiều, hết sốt, nhưng còn ho khan và khàn, người chưa khỏe. Cả tuần rồi chưa hết, muốn xin thuốc mạnh hơn.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "do_nhieu",
+     "noi_dung": "Đau khi nuốt hết từ khoảng ngày 6, giờ chỉ khô rát buổi sáng. Hết hâm hấp từ ngày 4. Hết sổ mũi từ ngày 7. Ho khan thưa hơn tuần trước, khàn bớt chứ chưa hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Quỹ đạo đang đi xuống"
+    },
+    {
+     "id": "canh_bao",
+     "noi_dung": "Không sốt lại, không khó thở, không đau ngực, không khạc đờm đặc, không ho ra máu, không đổ mồ hôi đêm, không sụt cân, không đau mặt hay chảy mũi vàng, không đau tai.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu biến chứng"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Nghỉ đủ 2 ngày rồi đi làm lại. Đã ngưng meloxicam, uống paracetamol tổng cộng chừng 6 viên, súc nước muối được vài hôm. Không mua kháng sinh.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đã theo lời dặn"
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Bé mọc răng, đêm chị ngủ chừng bốn tiếng. Đi làm vẫn xịt nước tẩy trong nhà vệ sinh kín, khẩu trang hay kéo xuống; cuối tuần đi đám giỗ nói chuyện cả buổi.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Điều kiện có thể làm chậm hồi phục"
+    },
+    {
+     "id": "so_lao",
+     "noi_dung": "Má chồng nói ho lâu vậy coi chừng lao hậu sản, lây cho cháu. Chị hơi sợ nên mới quay lại.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo điều gì nhất, hoặc ở nhà mọi người nói sao.",
+     "k": 1,
+     "y": "Nỗi lo cần trả lời"
+    },
+    {
+     "id": "be",
+     "noi_dung": "Bé khỏe, hết sổ mũi, bú tốt, không sốt, không tiêu chảy. Nhà không ai ho kéo dài hay đang chữa lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người tiếp xúc, dịch tễ lao"
+    },
+    {
+     "id": "lung_goi",
+     "noi_dung": "Lưng gối còn mỏi khi lau sàn, chịu được. Không sưng khớp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Vấn đề đi kèm"
+    },
+    {
+     "id": "tien",
+     "noi_dung": "'Em không chụp phim, không thử đàm đâu bác sĩ, chưa có lương.'",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vẫn từ chối xét nghiệm"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tươi hơn lần trước, còn quầng mắt. Không vẻ nhiễm độc, da niêm hồng. Còn khàn nhẹ.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng còn hơi đỏ, vài hạt lympho thành sau, ít nhầy trong. Amidan không to, không mủ, không giả mạc. Mũi thông, không mủ. Màng nhĩ bình thường.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Không sờ thấy hạch cổ đau. Cổ không sưng. Tuyến giáp không to.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 16 l/p. Phổi trong, không ran, không rít, rung thanh và gõ bình thường.",
+     "k": 1,
+     "hien": "Nhịp thở 16 l/p. Rung thanh đều hai bên, gõ trong.",
+     "media": [
+      {
+       "vi_tri": "Hai phế trường",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "vu": {
+     "a": "Hai vú mềm, không đỏ, không khối đau.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Đau nhẹ cơ cạnh sống thắt lưng; gối không sưng nóng, vận động đủ.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Chưa cần: mạch dưới 100, thở dưới 24, không sốt trên 38 °C, phổi bình thường thì ít khả năng viêm phổi (ACP/CDC 2016, phần Acute Bronchitis). Ho mới khoảng 9 ngày, chưa tới mốc nghi lao trên 2 tuần (QĐ 162/2024 Bảng 1)."
+    },
+    "xpert": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Chưa cần: ho chưa quá 2 tuần, không sụt cân, không mồ hôi đêm (QĐ 162/2024 Bảng 1)."
+    },
+    "ctm": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Kết quả không đổi xử trí; viêm họng thường không cần xét nghiệm máu (WHO AWaRe 2022 tr. 47)."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Không cần: không nghi viêm phổi hay biến chứng."
+    },
+    "test_lien_cau": {
+     "v": "n",
+     "r": "Chị không đồng ý làm.",
+     "n": "Đang đỡ, còn ho, không mủ, không hạch đau: không cần (IDSA 2012 khuyến cáo 4)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm họng cấp do virus giai đoạn lui, còn ho khan và khàn tiếng, hồi phục chậm hơn dự kiến, không biến chứng",
+     "ok": 1,
+     "n": "Đau họng, sốt, sổ mũi đã hết; ho và khàn giảm dần. Ngày 10: quá mốc 3–5 ngày (QĐ 5643 mục 5) và khoảng 1 tuần (NICE NG84 1.1.1) nhưng còn trong 2 tuần của cảm lạnh, ho có thể tới 6 tuần (ACP/CDC 2016 tr. 431, 429)."
+    },
+    {
+     "t": "Bội nhiễm hoặc viêm họng liên cầu bỏ sót",
+     "n": "Đang đỡ, không sốt lại, không mủ, không hạch đau, còn ho."
+    },
+    {
+     "t": "Bạch hầu",
+     "n": "Không giả mạc, không sưng cổ, không khó thở, đang đỡ khi không dùng kháng sinh (QĐ 2957/2020 mục 3.1.3, 5.1)."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt, mạch 76, thở 16, SpO₂ 99%, phổi trong (ACP/CDC 2016, phần Acute Bronchitis)."
+    },
+    {
+     "t": "Viêm mũi xoang cấp do vi khuẩn",
+     "n": "Hết sổ mũi, không đau mặt, không nặng lại (ACP/CDC 2016, Advice 3)."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Ho khoảng 9 ngày, không triệu chứng toàn thân, không nguồn lây biết được. Chưa thuộc nghi lao; đánh giá lại nếu ho quá 2 tuần (QĐ 162/2024 Bảng 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đánh giá lại quỹ đạo: triệu chứng nào đã hết, còn gì; tìm dấu biến chứng và kiểm tra việc dùng thuốc",
+     "v": "c",
+     "n": "Phân biệt hồi phục chậm với thất bại điều trị. Đánh giá lại khi nặng lên nhanh hoặc nhiều, tính cả chẩn đoán khác và kháng sinh đã dùng trước đó (NICE NG84 1.1.5); quay lại khi bệnh quá thời gian dự kiến (ACP/CDC 2016 tr. 431)."
+    },
+    {
+     "t": "Giải thích ho và khàn còn kéo dài thêm ít ngày là diễn tiến chấp nhận được; không kê kháng sinh, hoặc dùng beta-lactam/macrolid theo QĐ 5643 cho phần viêm thanh quản",
+     "v": "c",
+     "n": "Hai nguồn khác nhau, cả hai được tính đúng. (1) Không kháng sinh: cảm lạnh có thể tới 2 tuần (ACP/CDC 2016 tr. 431, Advice 4); kháng sinh không rút ngắn bệnh, thêm tác dụng phụ (tr. 429); NICE NG84 1.1.6. (2) QĐ 5643, Viêm thanh quản cấp mục 4.1.1 và 4.2.1 liệt kê kháng sinh, không nêu liều. Đang đỡ dần nên cách (1) tránh cho bé đang bú phải chịu thêm thuốc qua sữa."
+    },
+    {
+     "t": "Tiếp tục chăm sóc: uống đủ nước, hạn chế nói nhiều, đeo khẩu trang khi bụi và hóa chất, mở cửa thoáng, nhờ người nhà trông bé một cữ đêm để ngủ",
+     "v": "c",
+     "n": "Uống đủ nước (NICE NG84 1.2.2); tránh lạm dụng giọng (QĐ 5643, Viêm thanh quản cấp mục 6); đeo khẩu trang nơi khói bụi (Nấm thanh quản mục 6). Ngủ bù là lời khuyên thực hành."
+    },
+    {
+     "t": "Tôn trọng việc chị không chụp phim, không thử đờm; nói rõ mốc nào thì bắt buộc nên làm",
+     "v": "c",
+     "n": "Hôm nay chưa xét nghiệm nào đổi được quyết định. Ho quá 2 tuần là nghi lao, cần làm xét nghiệm tìm lao (QĐ 162/2024 Bảng 1). Ghi việc từ chối vào hồ sơ (Luật 15/2023 Điều 13 khoản 1)."
+    },
+    {
+     "t": "Trả lời nỗi lo 'lao hậu sản': hôm nay chưa có dấu hiệu nghi lao, dặn mốc ho 2 tuần",
+     "v": "c",
+     "n": "Triệu chứng nghi lao phổi: ho trên 2 tuần, kèm có thể sụt cân, sốt về chiều, mồ hôi đêm (QĐ 162/2024 Bảng 1); chị chưa có."
+    },
+    {
+     "t": "Hẹn ngay mốc: còn ho hoặc khàn quá 2 tuần, hoặc sốt lại, khó thở, đau ngực, ho máu, đờm mủ thì quay lại",
+     "v": "c",
+     "n": "QĐ 5643, Nấm thanh quản mục 6 (khàn trên 2 tuần khám chuyên khoa); QĐ 162/2024 Bảng 1; NICE NG84 1.1.7."
+    },
+    {
+     "t": "Paracetamol khi còn rát hoặc đau lưng gối, không quay lại meloxicam",
+     "v": "a",
+     "n": "NICE NG84 1.2.1; NHS SPS (nguồn bổ sung); QĐ 361/2014 Phụ lục NSAID mục 3.2."
+    },
+    {
+     "t": "Hẹn khám riêng đau lưng, gối; chỉ cách đổi tư thế khi lau sàn và bế bé",
+     "v": "a",
+     "n": "Đau đã hơn một tháng; việc nên làm sau đợt này (nhận định lâm sàng)."
+    },
+    {
+     "t": "Thêm corticoid ngắn ngày cho mau hết khàn",
+     "v": "a",
+     "n": "QĐ 5643, Viêm thanh quản cấp mục 4.2.2 có liệt kê; cùng văn bản dặn tránh lạm dụng kháng sinh và corticoid (Nấm thanh quản mục 6). IDSA 2012 khuyến cáo 10 không khuyến cáo corticoid hỗ trợ (viêm họng liên cầu). Đang đỡ, không cần."
+    },
+    {
+     "t": "Kê thuốc ho có codein cho mau hết ho",
+     "v": "w",
+     "n": "Codein không khuyến cáo khi cho con bú (NHS, nguồn bổ sung)."
+    },
+    {
+     "t": "Cấp thêm giấy nghỉ nhiều ngày khi chị đã đủ sức làm",
+     "v": "w",
+     "n": "Thời gian nghỉ ngoại trú là thời gian người lao động không đủ sức đi làm (TT 25/2025/TT-BYT Điều 2 khoản 1, nguồn bổ sung). Chị đang đi làm được."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm họng cấp do virus, giai đoạn lui, còn ho khan và khàn tiếng (ngày 10)",
+     "Hồi phục chậm hơn dự kiến, không biến chứng, chưa phải thất bại điều trị",
+     "Đang cho con bú; đã ngưng NSAID",
+     "Đau lưng, gối sau sinh cần đánh giá riêng"
+    ],
+    "phan_tich_chan_doan": [
+     "Câu hỏi của lượt này: chậm hay hỏng? Chậm: từng triệu chứng lần lượt hết, phần còn lại nhẹ dần, sinh hiệu bình thường. Hỏng: sốt lại, đau lệch một bên, khó thở, đờm mủ, hoặc không đỡ chút nào (NICE NG84 1.1.5, 1.1.7 nêu nặng lên hoặc không bắt đầu đỡ; dấu cụ thể là nhận định lâm sàng).",
+     "Mốc thời gian khác nhau giữa nguồn: 3–5 ngày (QĐ 5643 mục 5), khoảng 1 tuần (NICE NG84 1.1.1), tới 2 tuần với cảm lạnh, ho tới 6 tuần (ACP/CDC 2016). Nên nói với người bệnh khoảng 1–2 tuần, không hứa 'ba ngày là hết'.",
+     "Mất ngủ, hóa chất tẩy rửa, nói nhiều có thể làm lâu hết; đây là nhận định lâm sàng, không có số liệu trong tài liệu đã tải.",
+     "Lao: chưa thuộc nghi lao vì ho chưa quá 2 tuần (QĐ 162/2024 Bảng 1)."
+    ],
+    "phan_tich_xu_tri": [
+     "Về nhà, không xét nghiệm, có mốc quay lại. Không cần thêm kháng sinh; QĐ 5643 bài viêm thanh quản cấp có nêu kháng sinh nên chọn cách đó cũng được tính đúng.",
+     "Chị mong 'thuốc mạnh': thay bằng giải thích diễn tiến, chỉ ra những gì đã đỡ và đưa mốc cụ thể.",
+     "Không cần nghỉ thêm: đang làm việc được. Điều chỉnh tại chỗ làm (khẩu trang, thông thoáng) có ích hơn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol (không bắt buộc)",
+      "ham_luong": "viên 500 mg",
+      "lieu": "1 viên mỗi lần, cách nhau ít nhất 6 giờ, tối đa 4 viên/ngày (trần khác: 4 g/24 giờ)",
+      "duong": "Uống",
+      "thoi_diem": "Chỉ khi còn đau rát",
+      "so_ngay": "Vài ngày, khi cần",
+      "ghi_chu": "QĐ 4235/2012, Viêm phổi bệnh viện mục 3.4 (4 viên); QĐ 361/2014, Phụ lục thuốc giảm đau mục 3.1 (4 g); khi cho con bú: NHS SPS (nguồn bổ sung)."
+     }
+    ],
+    "dan_do": [
+     "Bệnh đang đỡ; ho, khàn thường hết sau cùng. Chưa cần kháng sinh (ACP/CDC 2016).",
+     "Bớt nói to, uống đủ nước, đeo khẩu trang khi chùi rửa và gom bụi, mở cửa thoáng (NICE NG84 1.2.2; QĐ 5643).",
+     "Còn ho quá 2 tuần thì phải thử đờm tìm lao; còn khàn quá 2 tuần thì khám tai mũi họng (QĐ 162/2024 Bảng 1; QĐ 5643, Nấm thanh quản mục 6).",
+     "Quay lại ngay nếu bệnh nặng lên nhanh, như sốt lại, khó thở, đau ngực, ho ra máu, đờm mủ (NICE NG84 1.1.7).",
+     "Tiếp tục cho bé bú, rửa tay, che miệng khi ho (UNICEF; CDC).",
+     "Khỏi họng rồi hẹn khám lưng, gối; không tự mua lại thuốc khớp (QĐ 361/2014 Phụ lục NSAID mục 3.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Mẫn nghỉ hai ngày, ngưng meloxicam, không uống kháng sinh. Một tuần sau đau họng đã hết nhưng còn ho và khàn, chị quay lại đòi thuốc mạnh; khám không thấy biến chứng nên chỉ dặn chăm sóc và mốc quay lại. Khàn hết vào ngày 12, ho hết ngày 14: khỏi chậm hơn mức vài ngày đến một tuần mà chị trông đợi. Ho dứt trước mốc hai tuần nên chị không phải thử đờm. Bé và cả nhà không ai bệnh thêm. Hai tuần sau chị đến khám lưng gối như đã hẹn.",
+ "nhieu": [
+  "'Vệt trắng' trong họng và lời chị bán thuốc 'có mủ phải uống kháng sinh': khám ra dịch nhầy mũi sau, amidan không mủ.",
+  "'Hậu sản' của má chồng (và ở lượt 2 là 'lao hậu sản'): sinh đã 7 tháng, triệu chứng là của đường hô hấp trên; vẫn khám vú và hỏi mốc ho.",
+  "Meloxicam tự uống có thể che sốt, làm điểm Centor thấp giả; chị cũng không coi đó là thuốc cần khai."
+ ],
+ "bai_hoc_bien": [
+  "Sau sinh: trước khi kê bất cứ thuốc gì, hỏi có đang cho con bú và đang tự uống gì. Ở đây câu hỏi đó lộ ra NSAID uống hằng ngày.",
+  "Từ chối xét nghiệm và thiếu tiền: xét nghiệm nào không đổi quyết định thì bỏ; ghi việc từ chối, đưa phương án thay và mốc phải làm.",
+  "Đỡ một phần: xem hướng đi của từng triệu chứng và sinh hiệu trước khi nghĩ đến đổi thuốc.",
+  "Nói trước khoảng thời gian thực tế (1–2 tuần, ho có thể lâu hơn) để người bệnh không coi ho còn lại là điều trị hỏng (ACP/CDC 2016).",
+  "Lý do thật: hỏi công việc và 'còn điều gì muốn nhờ' trước khi kết thúc; giấy nghỉ cấp theo tình trạng, không theo yêu cầu."
+ ],
+ "diem_nho": [
+  "Ho, sổ mũi, khàn tiếng, loét miệng gợi ý virus: thường không test liên cầu (IDSA 2012 khuyến cáo 4).",
+  "McIsaac 0–1 điểm: xác suất liên cầu 7,6–13,1% (IDSA 2025 Bảng 3).",
+  "Bạch hầu: giả mạc dai dính, chảy máu khi bóc, cộng dịch tễ (QĐ 2957/2020 mục 3.1.3, 5.1).",
+  "Đang cho con bú: paracetamol trước; NSAID thì QĐ 361/2014 chống chỉ định, LactMed và NHS SPS cho ưu tiên ibuprofen.",
+  "Khàn trên 2 tuần: khám chuyên khoa (QĐ 5643). Ho trên 2 tuần: tìm lao (QĐ 162/2024).",
+  "Giấy nghỉ hưởng BHXH: theo tình trạng sức khỏe, bắt đầu từ ngày khám (TT 25/2025/TT-BYT, Mẫu số 07)."
+ ],
+ "nguon": [
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng – Viêm họng cấp tính mục 2.1, 3.1, 4.1, 4.2, 5, 6 (tr. 155–158); Viêm thanh quản cấp tính mục 4.1.1, 6 (tr. 162–165); Nấm thanh quản mục 6 (tr. 192)",
+  "TL-0158 · IDSA 2012 – Group A Streptococcal Pharyngitis – khuyến cáo 3, 4, 10; Bảng 2; phần Special Considerations in Adults (tr. e94)",
+  "TL-0140 · IDSA 2025 – clinical scoring update – khuyến cáo, ghi chú 1–2, Bảng 3",
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – Pharyngitis người lớn, tr. 47–48",
+  "NICE NG84 2018 (kho cũ, 01 Hô hấp cấp tính/Quốc tế) – khuyến cáo 1.1.1, 1.1.3, 1.1.5–1.1.7, 1.1.13, 1.2.1, 1.2.2",
+  "TL-0156 · ACP/CDC 2016 – Antibiotic use for ARTI in adults – tr. 426, 428–431",
+  "TL-0129 · QĐ 2957/QĐ-BYT 2020 – Bạch hầu – mục 3.1.2, 3.1.3, 3.3, 5.1",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Lao – Phần II, Bảng 1",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014 – Cơ xương khớp – Phụ lục NSAID mục 1, 2, 3.2; Phụ lục thuốc giảm đau mục 3.1",
+  "TL-0131 · QĐ 4235/QĐ-BYT 2012 – Viêm phổi bệnh viện mục 3.4 (trần paracetamol)",
+  "TL-0007 · Luật Khám bệnh, chữa bệnh 15/2023/QH15 – Điều 13 khoản 1",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Sử dụng kháng sinh – Viêm phổi cộng đồng ở trẻ em (ngưỡng thở nhanh, tr. 101)",
+  "TL-0245 · WHO 2024 – pneumonia and diarrhoea in children up to 10 years – chú thích dấu hiệu nguy hiểm",
+  "Nguồn bổ sung tự tìm: NHS SPS – paracetamol (https://sps.nhs.uk/articles/using-paracetamol-during-breastfeeding/), NSAIDs (https://sps.nhs.uk/articles/using-nsaids-during-breastfeeding/), penicillins (https://sps.nhs.uk/articles/using-penicillin-antibiotics-during-breastfeeding/)",
+  "Nguồn bổ sung tự tìm: LactMed – Meloxicam (https://ncbi.nlm.nih.gov/books/NBK501013/pdf/Bookshelf_NBK501013.pdf), Ibuprofen (https://www.ncbi.nlm.nih.gov/books/NBK500986/)",
+  "Nguồn bổ sung tự tìm: NHS – cough and cold remedies while breastfeeding (https://www.nhs.uk/common-health-questions/medicines/can-i-take-cough-and-cold-remedies-while-i-am-breastfeeding/); The Breastfeeding Network – Decongestants (https://www.breastfeedingnetwork.org.uk/decongestants)",
+  "Nguồn bổ sung tự tìm: UNICEF – Breastfeeding when sick (https://www.unicef.org/lac/en/parenting-lac/health/breastfeeding-when-sick-answers); CDC – Influenza and Breastfeeding (https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/flu.html)",
+  "Nguồn bổ sung tự tìm: Thông tư 25/2025/TT-BYT (https://vbpl.vn/TW/Lists/vbpq/Attachments/179729/25_2025_TT-BYT_639240.doc)",
+  "Không có trong tài liệu đã tải: số ngày nghỉ cho viêm họng; tác dụng của xông lá; ảnh hưởng của hóa chất tẩy rửa, mất ngủ tới thời gian khỏi"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 28/12/2026. 'Sau sinh' dựng thành: sinh 7 tháng, hết nghỉ thai sản (nên cần giấy nghỉ ốm), đang cho con bú, thiếu ngủ, bé vừa sổ mũi.",
+  "Đã đọc: TL-0130, 0158, 0140, 0018, 0156, 0129, 0123, 0286, 0131, 0007, 0015, 0245, NICE NG84. Mâu thuẫn áp dụng theo sổ: kháng sinh viêm họng theo QĐ 5643; kháng sinh, corticoid viêm thanh quản (HH-1045); NSAID khi cho con bú (HH-0022, HH-0461); trần paracetamol.",
+  "Khác HH-0421 (cùng ngày, chưa loại được bạch hầu): ca này loại được trên lâm sàng và dịch tễ. Khác HH-0461 (lao công sau sinh, liên cầu).",
+  "Trang web đọc bằng WebFetch chỉ cho đoạn trích ngắn; LactMed acetaminophen, amoxicillin không mở được nên dùng NHS SPS."
+ ]
+}

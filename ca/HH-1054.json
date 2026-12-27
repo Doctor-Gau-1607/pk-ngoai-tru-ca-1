@@ -1,0 +1,832 @@
+{
+ "ma_ca": "HH-1054",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 (2026-12-27)",
+ "benh": "HH_viem_thanh_quan_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm thanh quản cấp",
+  "chan_doan_phai_loai_tru": [
+   "Bạch hầu",
+   "Dị vật đường thở"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Đỡ hoàn toàn khi tái khám",
+  "nhieu_benh_nhan": "Thân nhân trả lời thay",
+  "rang_buoc_nguon_luc": "Chỉ có xét nghiệm cơ bản",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh",
+  "gioi": "Nam",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau quan hệ tình dục",
+  "thuoc_dang_dung": "Paracetamol liều cao kéo dài",
+  "ly_do_that_su_den_kham": "Sợ lây bệnh cho người thân"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Văn Khuyến",
+  "tuoi": 77,
+  "gioi": "Nam",
+  "nghe": "Bán nón lá, chiếu, chổi đót ở sạp nhỏ trước cổng chợ huyện",
+  "can_nang": 55,
+  "chieu_cao": 162,
+  "xung_ho": "Bác sĩ gọi ông là 'ông' hoặc 'bác'. Ông xưng 'tui', gọi bác sĩ là 'bác sĩ'. Con gái gọi ông là 'ba', xưng 'con' với ba và 'em' hoặc 'tôi' với bác sĩ.",
+  "tinh_cach": "Hiền, kỹ tính, hơi cả thẹn. Đang khàn nên nói thều thào, câu rất ngắn. Quen để con gái nói thay ở chỗ đông người. Chuyện riêng của hai vợ chồng già thì chỉ nói khi không có con ngồi đó. Thương thằng chắt, tối nào cũng bồng.",
+  "kieu_nhieu": "Thân nhân trả lời thay: hỏi gì con gái cũng đáp trước, có chỗ đáp theo phỏng đoán (bảo ba không uống thuốc gì). Ông gật theo. Ông chỉ tự nói khi bác sĩ hỏi thẳng ông, đề nghị để ông tự trả lời hoặc mời con gái ra ngoài.",
+  "nguoi_nha": "Con gái út, chị Thắm, 45 tuổi, bán bánh canh buổi sáng, chở ba đi khám. Nhanh miệng, thương ba, sợ ba bị ung thư vì hồi trước hút thuốc rê. Chị biết: ba khàn từ thứ Hai, má bị cảm, tối thứ Bảy cả nhà ăn cá rô kho, sáng nay chị mua gói thuốc cảm cho ba nhưng chưa cho uống. Chị KHÔNG biết ba uống thuốc giảm đau mỗi ngày, không biết ba sợ lây cho thằng chắt, không biết chuyện riêng của ba má. Khi bác sĩ hỏi chung, chị trả lời (nguoi_noi = nguoi_nha); khi bác sĩ mời chị ra ngoài hoặc yêu cầu để ông tự nói thì ông trả lời.",
+  "ten_nguoi_nha": "Chị Thắm (con gái)",
+  "ngoai_hinh": {
+   "da": "#c48e68",
+   "toc": "#d8d5ce",
+   "kieuToc": "ngan",
+   "ao": "#8a9478",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#d09c77",
+    "toc": "#241b16",
+    "kieuToc": "bui",
+    "ao": "#b06a58",
+    "aoKieu": "thun",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Khàn tiếng 3 ngày, con gái nói thay",
+ "khoa_cls": {
+  "nhom": [
+   "xquang",
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám chỉ làm xét nghiệm cơ bản: công thức máu, đường huyết, ure–creatinin, điện giải, AST/ALT, tổng phân tích nước tiểu, và điện tim. Không X-quang, siêu âm, CT, nội soi; không xét nghiệm vi sinh hay chuyên sâu. Có gương soi thanh quản (soi gián tiếp), không có ống soi mềm. Bệnh viện đa khoa tỉnh có khoa Tai Mũi Họng cách 30 km."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Ông Đinh Văn Khuyến, 77 tuổi, bán nón chiếu trước cổng chợ, con gái chở đến vì khàn tiếng 3 ngày. Sinh hiệu: nhiệt độ 37,1 °C, mạch 78 l/p, HA 136/80 mmHg, nhịp thở 18 l/p, SpO₂ 97% khí trời, cân nặng 55 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Ông Khuyến nhập viện dù không khó thở, ăn uống được, không có giả mạc. Viêm thanh quản không khó thở điều trị nội khoa tại nhà (QĐ 5643/2015, mục 4.1.1–4.1.2); chỉ ca nghi bạch hầu mới phải vào viện cách ly (QĐ 2957/2020, mục 7). Ông nằm viện xa nhà, nghỉ sạp, dễ lây chéo, mà thuốc giảm đau ông uống hằng ngày và nỗi lo về thằng chắt có thể vẫn không ai hỏi tới.",
+    "chuyen_tuyen": "Ông Khuyến được gửi lên bệnh viện tỉnh cách 30 km để soi ống mềm, chụp CT. Khàn mới 3 ngày, soi gương đã thấy rõ dây thanh viêm cấp, không khối; soi chuyên khoa khi khàn không hết sau 4 tuần hoặc nghi nguyên nhân nặng, và không chụp CT trước khi nhìn thanh quản (AAO-HNSF 2018). Cha con mất một ngày, tốn tiền, ông nói nhiều và lo thêm, còn việc cần làm tại chỗ bị bỏ lại."
+   },
+   "loi_mo": "Dạ… bác sĩ. Tui… mất tiếng. Con Thắm nó nói giùm tui.",
+   "sinh_hieu": {
+    "mach": 78,
+    "ha": "136/80",
+    "nhiet": "37,1",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Khàn tiếng 3 ngày, nay nói gần như không ra hơi, rát cổ, ho khan ít. Con gái chở đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "dien_bien",
+     "noi_dung": "Chủ nhật rát cổ, sổ mũi trong, mệt, người hâm hấp. Thứ Hai bắt đầu khàn, mỗi ngày một nặng, hôm nay (thứ Tư) gần mất tiếng. Ho khan ít, không đờm. Vẫn ráng rao mời khách.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Diễn tiến cấp: viêm đường hô hấp trên rồi khàn tiếng tăng"
+    },
+    {
+     "id": "khong_kho_tho",
+     "noi_dung": "Không khó thở, không thở rít, nằm ngủ được. Nuốt hơi rát nhưng ăn cơm uống nước được, không chảy nước dãi. Không ho ra máu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không dấu hiệu tắc nghẽn đường thở, không ho ra máu"
+    },
+    {
+     "id": "xam_nhap",
+     "noi_dung": "Tối thứ Bảy ăn cá rô kho nhưng không hóc, không sặc, không có cơn ho sặc sụa hay tím. Hàm giả hàm trên vẫn còn nguyên, không nuốt phải gì.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Con gái tự nhắc 'hôm đó có ăn cá' nếu hỏi chung về ăn uống. Chỉ khẳng định không hóc, không sặc khi bác sĩ hỏi thẳng ông có bị hóc, nghẹn, ho sặc hay mất răng giả không.",
+     "k": 1,
+     "y": "Không có hội chứng xâm nhập; hàm giả còn đủ"
+    },
+    {
+     "id": "vo_cam",
+     "noi_dung": "Bà nhà sổ mũi, ho từ thứ Năm tuần trước, nay đỡ. Trong nhà không ai đau họng có màng trắng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Vợ đang bị cảm: nguồn lây gần"
+    },
+    {
+     "id": "dich_te",
+     "noi_dung": "Không đi đâu xa, trong xóm chưa nghe ai bị bạch hầu. Không nhớ đã tiêm ngừa bạch hầu bao giờ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dịch tễ và tiêm chủng bạch hầu"
+    },
+    {
+     "id": "paracetamol",
+     "noi_dung": "Đau hai đầu gối gần 8 tháng, tự mua paracetamol 500 mg ở tiệm, mỗi lần 2 viên, ngày 4 lần (sáng, trưa, chiều, trước ngủ), ngày nào cũng uống. Sáng nay uống 2 viên lúc 6 giờ.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nếu hỏi chung trước mặt con gái thì chị Thắm đáp 'ba con đâu có uống thuốc gì', ông im. Chỉ nói khi bác sĩ hỏi thẳng ông (không để con trả lời thay) về thuốc uống hằng ngày, thuốc giảm đau, đau khớp, hoặc xin xem thuốc trong túi.",
+     "k": 1,
+     "y": "Paracetamol 4 g/ngày kéo dài, con gái không biết; thuốc có thể che sốt"
+    },
+    {
+     "id": "goi_thuoc_cam",
+     "noi_dung": "(Con gái kể) Sáng nay chị mua mấy gói thuốc cảm ở tiệm, chưa cho ba uống, còn trong giỏ. Vỏ gói ghi paracetamol và clorpheniramin. Ông chưa uống kháng sinh.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi đợt này đã uống hoặc mua thuốc gì.",
+     "k": 1,
+     "y": "Gói thuốc cảm trùng paracetamol, có kháng histamin thế hệ 1"
+    },
+    {
+     "id": "gan_ruou",
+     "noi_dung": "Bỏ rượu hơn chục năm. Chưa từng được nói bị bệnh gan. Ăn ngày ba bữa, không vàng da, không đau tức bụng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ độc gan: rượu, bệnh gan, nhịn đói"
+    },
+    {
+     "id": "hut_thuoc",
+     "noi_dung": "Hút thuốc rê khoảng 40 năm, bỏ được 9 năm nay.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tiền sử hút thuốc lâu năm"
+    },
+    {
+     "id": "giong_truoc",
+     "noi_dung": "Trước đợt này giọng bình thường, chưa bao giờ khàn kéo dài. Không sụt cân, không nuốt nghẹn, không sờ thấy cục gì ở cổ. Ngồi sạp rao mời khách từ sáng tới chiều.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không khàn kéo dài tăng dần; dùng giọng nhiều"
+    },
+    {
+     "id": "benh_nen",
+     "noi_dung": "Không biết bị tiểu đường, cao huyết áp hay tim phổi gì. Không ợ nóng, ợ chua. Không dị ứng thuốc.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "sinh_hoat",
+     "noi_dung": "Tự đạp xe ra chợ, tự dọn sạp, tắm rửa ăn uống tự làm. Chỉ leo cầu thang thì đau gối.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "rieng_tu",
+     "noi_dung": "Tối thứ Bảy hai vợ chồng gần gũi, lúc đó bà đang sổ mũi. Khuya ông dội nước lạnh rồi nằm quạt, sáng ra rát cổ. Ông ngại, lo 'già rồi còn chuyện đó nên đổ bệnh'. Lúc đó và sau đó không đau ngực, không mệt thở.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi con gái đã ra ngoài (hoặc bác sĩ nói rõ sẽ hỏi riêng) và bác sĩ hỏi nhẹ nhàng trước hôm khàn có chuyện gì khác thường, có tiếp xúc gần với người đang bệnh không, ông nghĩ vì đâu mà bị.",
+     "k": 0,
+     "y": "Bối cảnh khởi phát (hỏi riêng)"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Nghe tivi nói bạch hầu lây, con nít bị thì nguy. Tối nào ông cũng bồng thằng chắt 4 tháng, sợ mình bị bạch hầu lây cho nó. Đó là lý do ông chịu đi khám.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi thẳng ông điều gì làm ông lo nhất, ông sợ bị bệnh gì, hoặc nhà có con nít, người yếu không.",
+     "k": 1,
+     "y": "Động cơ thật: sợ lây bạch hầu cho chắt"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, định hướng tốt, nói khàn thều thào, câu ngắn. Da niêm hồng, không tím, không vàng da. Cân nặng 55 kg, BMI 21. Tự đi lại, hơi khập khiễng do gối; tự sinh hoạt, không sụt cân. Sàng lọc suy yếu nhanh: chỉ vướng leo cầu thang vì đau gối.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Họng đỏ nhẹ, amiđan nhỏ, không mủ, không giả mạc. Mũi còn ít dịch trong. Hàm giả bán phần hàm trên nguyên vẹn, đủ móc. Hai tai bình thường.",
+     "k": 1
+    },
+    "soi_thanh_quan": {
+     "a": "Soi gián tiếp bằng gương, quan sát được cả hai dây thanh: niêm mạc thanh quản đỏ; hai dây thanh sung huyết, phù nhẹ, khép không kín khi phát âm, ít nhầy. Di động đối xứng. Không u, không loét, không giả mạc, không dị vật. Nắp thanh môn không phù, khe thanh môn thoáng.",
+     "k": 1,
+     "hien": "Soi gương: hai dây thanh đỏ, phù nhẹ, khép không kín khi phát âm, có ít nhầy; di động đối xứng."
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, cổ không bạnh. Vùng trước thanh quản không sưng, không đau. Tuyến giáp không to.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p, không co kéo, không thở rít. Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p, lồng ngực cân đối, không co kéo cơ hô hấp phụ, đứng cạnh không nghe thở rít. Rung thanh, gõ hai bên bình thường.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 78 l/p, T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 78 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "bung": {
+     "a": "Bụng mềm, gan không sờ thấy, không đau hạ sườn phải.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gấp duỗi, không sưng nóng đỏ, không tràn dịch, gấp tối đa hơi đau.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "e",
+     "r": "AST 31 U/L · ALT 27 U/L (bình thường)",
+     "n": "Uống paracetamol 4 g/ngày nhiều tháng. Tăng men gan là chống chỉ định paracetamol (QĐ 361/2014, Phụ lục thuốc giảm đau, mục 3.1). AST, ALT < 50 U/L là tiên lượng tốt trong đánh giá dùng quá liều nhiều lần (QĐ 3610/2015, Ngộ độc paracetamol, dùng quá liều điều trị nhiều lần)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 7,4 G/L · Neutrophil 60% · Lympho 30% · Hb 132 g/L · TC 228 G/L",
+     "bang": {
+      "wbc": 7.4,
+      "neu_pct": 60.0,
+      "neu": 4.4,
+      "lym_pct": 30.0,
+      "lym": 2.2,
+      "mono_pct": 8.0,
+      "mono": 0.59,
+      "eos_pct": 1.5,
+      "eos": 0.11,
+      "baso_pct": 0.5,
+      "baso": 0.04,
+      "rbc": 4.4,
+      "hgb": 132,
+      "hct": 0.4,
+      "mcv": 90.9,
+      "mch": 30.0,
+      "mchc": 330,
+      "rdw": 13.3,
+      "plt": 228
+     },
+     "n": "QĐ 5643/2015, Viêm thanh quản cấp tính, mục 3.2: bạch cầu có thể tăng. Bình thường, không gợi ý bội nhiễm."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Ure 5,8 mmol/L · Creatinin 86 µmol/L · eGFR 80 mL/ph/1,73m²",
+     "bang": {
+      "ure": 5.8,
+      "creat": 86,
+      "egfr": 80
+     },
+     "n": "Cần khi rà thuốc ở người 77 tuổi. Cockcroft–Gault khoảng 49 mL/ph (55 kg), thấp hơn eGFR nhiều."
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,6 mmol/L (chưa ăn sáng)",
+     "bang": {
+      "glu": 5.6
+     },
+     "n": "Đái tháo đường ở người lớn tuổi là điều kiện thuận lợi (QĐ 5643/2015, Viêm thanh quản cấp tính, mục 2.2); cũng cần biết trước nếu định dùng corticoid."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Na 139 · K 4,1 · Cl 102 mmol/L",
+     "bang": {
+      "na": 139,
+      "k": 4.1,
+      "cl": 102
+     }
+    },
+    "ua": {
+     "v": "a",
+     "r": "Không protein, không glucose, không hồng cầu, không bạch cầu"
+    },
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 78 l/p, không biến đổi ST–T",
+     "n": "Không có triệu chứng tim; ghi làm nền cũng được."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Phòng khám không có test nhanh cúm/COVID-19.",
+     "n": "Ngày thứ 4, không sốt cao, không đau mỏi rõ; không thay đổi xử trí hôm nay."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Phòng khám không làm CRP.",
+     "n": "Không cần cho viêm thanh quản không khó thở, khám phổi bình thường."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Phòng khám không có X-quang.",
+     "n": "QĐ 5643/2015, Viêm thanh quản cấp tính, mục 3.2 có nêu chụp X-quang tim phổi để loại bệnh phế quản phổi kèm theo. Ông không sốt, SpO₂ 97%, phổi không ran: chưa cần gửi đi chụp; khám phổi và theo dõi thay thế (phán đoán lâm sàng)."
+    },
+    "phet_hong": {
+     "v": "n",
+     "r": "Phòng khám không lấy, cấy được bệnh phẩm bạch hầu.",
+     "n": "Ca nghi ngờ cần bệnh cảnh, giả mạc vùng tổn thương và yếu tố dịch tễ (QĐ 2957/2020, mục 5.1). Soi không giả mạc, không dịch tễ: không có chỉ định."
+    },
+    "ct_co": {
+     "v": "n",
+     "r": "Phòng khám không có CT.",
+     "n": "Không chụp CT, MRI cho than phiền về giọng trước khi nhìn thanh quản (AAO-HNSF 2018); ở đây đã soi, không có khối."
+    },
+    "paracetamol_mau": {
+     "v": "n",
+     "r": "Phòng khám không định lượng được.",
+     "n": "4 g/ngày chưa vượt ngưỡng dùng quá liều nhiều lần (> 4 g/ngày ở người lớn, QĐ 3610/2015), men gan bình thường."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thanh quản cấp không khó thở, nhiều khả năng do virus, ở người 77 tuổi; kèm đau hai gối đang tự dùng paracetamol 4 g/ngày",
+     "ok": 1,
+     "n": "Khàn 3 ngày sau rát họng, sổ mũi; dây thanh đỏ, phù, khép không kín; không khó thở (QĐ 5643/2015, Viêm thanh quản cấp tính, mục 1, 3.3)."
+    },
+    {
+     "t": "Bạch hầu thanh quản",
+     "n": "Không giả mạc ở họng và thanh quản, không hạch góc hàm, không cổ bạnh, không dịch tễ (QĐ 2957/2020, mục 3.1.3, 3.3, 5.1). Tiêm chủng không rõ nên vẫn phải hỏi và nhìn kỹ."
+    },
+    {
+     "t": "Dị vật đường thở (thanh quản)",
+     "n": "Không có hội chứng xâm nhập, không khó thở, không ho từng cơn; soi không thấy dị vật; hàm giả còn nguyên (QĐ 5643/2015, Dị vật đường thở, mục 2, 3.1.1, 3.3). Bữa cá kho là dữ kiện gây nhiễu."
+    },
+    {
+     "t": "Ung thư thanh quản",
+     "n": "Khàn mới 3 ngày, khởi phát cùng đợt viêm họng, soi không u. Ung thư gợi ý bởi khàn kéo dài, tăng dần, điều trị nội khoa không đỡ (QĐ 5643/2015, Ung thư thanh quản, mục 3.1.1). Hút thuốc lâu năm nên phải nhìn thanh quản ngay lượt này (AAO-HNSF 2018) và hẹn theo dõi."
+    },
+    {
+     "t": "Viêm thanh quản mạn do lạm dụng giọng",
+     "n": "Mạn tính là trên 3 tuần (QĐ 5643/2015, Viêm thanh quản mạn tính, mục 1); trước đợt này giọng bình thường."
+    },
+    {
+     "t": "Viêm phổi ở người cao tuổi",
+     "n": "Phổi không ran, SpO₂ 97%, nhịp thở 18, bạch cầu bình thường. Viêm thanh quản hiếm khi tiến triển thành viêm phổi (QĐ 5643/2015, mục 5)."
+    },
+    {
+     "t": "Viêm nắp thanh môn cấp",
+     "n": "Không nuốt đau nhiều, không chảy dãi, không khó thở, nắp thanh môn không phù."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kiêng nói, nghỉ giọng: ngưng rao hàng vài ngày, giữ ấm, tránh lạnh (không dội nước lạnh ban đêm)",
+     "v": "c",
+     "n": "QĐ 5643/2015, Viêm thanh quản cấp tính, mục 4.1.1: quan trọng nhất là kiêng nói, tránh lạnh; mục 6: tránh lạm dụng giọng."
+    },
+    {
+     "t": "Không kê kháng sinh (AAO-HNSF 2018), hoặc dùng kháng sinh beta-lactam/macrolid theo QĐ 5643",
+     "v": "c",
+     "n": "Hai cách đều được: AAO-HNSF 2018 khuyến cáo mạnh không kê kháng sinh thường quy để trị khàn tiếng; QĐ 5643/2015, mục 4.1.1 và 4.2.1 liệt kê kháng sinh trong điều trị. Khác nhau vì năm và cách dựa bằng chứng."
+    },
+    {
+     "t": "Giảm paracetamol từ 4 g xuống dưới 3 g/ngày: 500 mg mỗi lần 1 viên khi đau, tối đa 4 lần",
+     "v": "c",
+     "n": "QĐ 361/2014, Phụ lục NSAID mục 3.3: người cao tuổi, gầy yếu dùng acetaminophen < 3 g/ngày; thoái hóa gối mục 4.2.2: 1–2 g/ngày. AHA/ACC 2025 Bảng 11 (thuốc làm tăng huyết áp): dưới 4 g/ngày. Con số dưới 3 g thận trọng hơn."
+    },
+    {
+     "t": "Đau gối: thêm thuốc chống viêm bôi tại chỗ (diclofenac gel)",
+     "v": "c",
+     "n": "QĐ 361/2014, Thoái hóa khớp gối, mục 4.2.2: gel bôi khớp đau 2–3 lần/ngày, rất ít tác dụng phụ; AHA/ACC 2025 Bảng 11 gợi ý NSAID bôi tại chỗ thay thế."
+    },
+    {
+     "t": "Dặn không uống gói thuốc cảm mới mua (trùng paracetamol, có clorpheniramin), không tự mua thêm thuốc",
+     "v": "c",
+     "n": "Phối hợp nhiều thuốc chứa paracetamol là một đường ngộ độc (QĐ 3610/2015, Ngộ độc paracetamol, mục 2). Clorpheniramin: tránh ở người cao tuổi (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Giữ cho chắt và người nhà: đeo khẩu trang, rửa tay, không bồng, hôn thằng chắt cho tới khi hết triệu chứng",
+     "v": "c",
+     "n": "QĐ 5643/2015, Viêm thanh quản cấp tính, mục 6: tránh tiếp xúc trực tiếp với người đang viêm đường hô hấp trên, cúm. Khẩu trang, rửa tay là phán đoán lâm sàng."
+    },
+    {
+     "t": "Nói chuyện riêng với ông: giải thích đã soi không thấy giả mạc, chưa nghĩ bạch hầu, chưa thấy u; khàn do viêm, lây qua tiếp xúc gần",
+     "v": "c",
+     "n": "Trả lời đúng nỗi lo thật (sợ lây bạch hầu cho chắt) và nỗi ngại chuyện vợ chồng; nguồn lây khả dĩ là bà nhà đang cảm (QĐ 5643/2015, mục 2.2, 6)."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay nếu khó thở, thở rít, không nuốt được, chảy nước dãi, ho ra máu",
+     "v": "c",
+     "n": "Khó thở thanh quản độ II trở lên phải xử trí cấp cứu (QĐ 5643/2015, Viêm thanh quản cấp tính, mục 4.1.2); thở rít, suy hô hấp là lý do soi sớm (AAO-HNSF 2018)."
+    },
+    {
+     "t": "Hẹn tái khám sau khoảng 1 tuần để soi lại; khàn quá 3 tuần hoặc không hết sau 4 tuần thì chuyển Tai Mũi Họng soi ống mềm",
+     "v": "c",
+     "n": "Viêm thanh quản cấp kéo dài dưới 3 tuần (QĐ 5643/2015, mục 1); AAO-HNSF 2018: soi khi khàn không hết hoặc không đỡ trong 4 tuần, hoặc bất kỳ lúc nào nghi nguyên nhân nặng. Mốc 1 tuần là phán đoán lâm sàng."
+    },
+    {
+     "t": "Corticoid uống ngắn ngày",
+     "v": "a",
+     "n": "QĐ 5643/2015, mục 4.2.2 có liệt kê; AAO-HNSF 2018 khuyên không dùng thường quy trước khi nhìn thanh quản. Đã soi, không khó thở: không bắt buộc; 77 tuổi nếu dùng thì theo dõi đường huyết (phán đoán)."
+    },
+    {
+     "t": "Khí dung hoặc bơm thuốc thanh quản (corticoid, alpha chymotrypsin)",
+     "v": "a",
+     "n": "QĐ 5643/2015, Viêm thanh quản cấp tính, mục 4.2.3; phòng khám làm được thì dùng, không bắt buộc."
+    },
+    {
+     "t": "Súc họng bằng dung dịch sát khuẩn, giảm viêm tại chỗ",
+     "v": "a",
+     "n": "QĐ 5643/2015, mục 4.2.3."
+    },
+    {
+     "t": "Cho uống gói thuốc cảm con gái mua cho mau khỏi",
+     "v": "w",
+     "n": "Cộng thêm paracetamol vào liều 4 g/ngày sẵn có; clorpheniramin: tránh ở người cao tuổi (AGS Beers 2023, Bảng 2). QĐ 5643 mục 4.1.1 có nêu kháng histamin H1 nhưng không chỉ định thế hệ 1 cho người già."
+    },
+    {
+     "t": "Đổi sang NSAID uống (diclofenac, meloxicam) hoặc aspirin để giảm đau, hạ sốt",
+     "v": "w",
+     "n": "Người cao tuổi: tránh NSAID nếu có thể (QĐ 361/2014, Phụ lục NSAID mục 3.3). QĐ 5643 mục 4.2.4 có nêu aspirin cho người bệnh nói chung, không phải cho người 77 tuổi."
+    },
+    {
+     "t": "Kê thuốc ức chế bơm proton để trị khàn tiếng",
+     "v": "w",
+     "n": "Không ợ nóng, ợ chua. AAO-HNSF 2018: không kê thuốc chống trào ngược cho khàn tiếng đơn độc chỉ dựa vào triệu chứng khi chưa nhìn thanh quản; soi ở đây không gợi ý trào ngược."
+    },
+    {
+     "t": "Chuyển tuyến ngay để soi ống mềm và chụp CT cổ",
+     "v": "w",
+     "n": "Khàn mới 3 ngày. Tiền sử hút thuốc là lý do đánh giá thanh quản sớm (AAO-HNSF 2018): đã làm bằng gương, thấy rõ hai dây thanh viêm cấp, không u. Không CT trước khi nhìn thanh quản."
+    },
+    {
+     "t": "Chẩn đoán theo dõi bạch hầu, tiêm kháng độc tố bạch hầu cho chắc vì nhà có trẻ nhỏ",
+     "v": "h",
+     "n": "SAD dùng khi nghi ngờ mắc bệnh và phải thử trước khi tiêm (QĐ 2957/2020, mục 6.2.1); ca nghi ngờ cần giả mạc và dịch tễ (mục 5.1). Ông không có cả hai: tiêm huyết thanh chỉ thêm nguy cơ phản vệ."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thanh quản cấp (ngày thứ 4 của đợt bệnh, khàn 3 ngày)",
+     "Không khó thở thanh quản",
+     "Nhiều khả năng do virus, lây qua tiếp xúc gần (vợ đang cảm)",
+     "Cơ địa: 77 tuổi, hút thuốc rê 40 năm đã bỏ, dùng giọng nhiều",
+     "Vấn đề kèm: đau hai gối, tự dùng paracetamol 4 g/ngày khoảng 8 tháng, men gan còn bình thường",
+     "Đã loại: bạch hầu, dị vật đường thở"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự làm: hỏi (hỏi thẳng ông, tách riêng khi cần) → khám họng, soi thanh quản, cổ, phổi → xét nghiệm cơ bản → chẩn đoán → xử trí và trả lời nỗi lo.",
+     "Viêm thanh quản cấp: khàn tiếng, ho khan khởi phát đột ngột, niêm mạc và dây thanh sung huyết đỏ (QĐ 5643/2015, mục 3.3), dưới 3 tuần (mục 1). Điều kiện thuận lợi: sau viêm đường hô hấp trên, dùng giọng gắng sức (mục 2.2).",
+     "Bạch hầu thanh quản thường đi cùng bạch hầu họng, biểu hiện như viêm thanh quản cấp nên không thể loại chỉ bằng bệnh sử (QĐ 2957/2020, mục 3.3): phải nhìn họng, thanh quản tìm giả mạc dai dính, sờ hạch cổ, hỏi dịch tễ và tiêm chủng (mục 3.1.3, 5.1).",
+     "Dị vật: người già có thể rối loạn phản xạ họng, thanh quản (QĐ 5643/2015, Dị vật đường thở, mục 2), nên hỏi hội chứng xâm nhập và hàm giả dù có vẻ rõ là cảm. Khàn tiếng kèm khó thở thanh quản gợi ý dị vật ở thanh quản (mục 3.3); ông không khó thở.",
+     "Ung thư thanh quản: thuốc lá là yếu tố nguy cơ quan trọng nhất; khàn là triệu chứng sớm, kéo dài, tăng dần, điều trị không đỡ (QĐ 5643/2015, Ung thư thanh quản, mục 2, 3.1.1). Khàn mới 3 ngày chưa đủ nghi, nhưng tiền sử hút thuốc khiến AAO-HNSF 2018 yêu cầu đánh giá thanh quản sớm: soi gương ngay, rồi theo tới khi giọng trở lại.",
+     "Sinh hiệu nhiệt 37,1 đo vài giờ sau khi uống 1 g paracetamol: không vội kết luận không sốt, phải hỏi giờ uống thuốc (phán đoán lâm sàng, không có nguồn riêng).",
+     "≥ 75 tuổi: sàng lọc suy yếu bằng công cụ nhanh được khuyến cáo cho mọi người từ 65 tuổi (ICFSR 2019, khuyến cáo 1). Ông còn tự chủ, điều trị ngoại trú được. Bằng chứng riêng cho viêm thanh quản ở người ≥ 75 tuổi không có trong tài liệu đã tải: suy ra từ khuyến cáo người lớn, liều thuốc theo người cao tuổi."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về, hẹn tái khám: không khó thở thì điều trị nội khoa (QĐ 5643/2015, mục 4.1.1–4.1.2); người lớn thường hồi phục tốt (mục 5). Chưa tới mức nghi bạch hầu nên không cách ly, không chuyển.",
+     "Nghỉ giọng và tránh lạnh là việc chính (mục 4.1.1). Với người buôn bán, nói cụ thể: mấy ngày không rao, dùng bảng giá, nhờ con trông sạp.",
+     "Kháng sinh: AAO-HNSF 2018 khuyến cáo mạnh không kê thường quy; QĐ 5643/2015 (mục 4.2.1) nêu beta-lactam (amoxicilin, cephalosporin thế hệ 1, 2) hoặc macrolid nhưng không ghi liều, số ngày cho bài này. Chọn cách nào cũng chấm đúng.",
+     "Paracetamol: 4 g/ngày là trần của người lớn nói chung (QĐ 361/2014, Phụ lục thuốc giảm đau, mục 3.1), vượt mức cho người cao tuổi dưới 3 g/ngày (Phụ lục NSAID mục 3.3). Men gan bình thường nên chỉ cần giảm liều, không cần NAC; NAC đặt ra khi dùng quá liều kèm men gan trên 50 U/L hoặc nồng độ thuốc cao (QĐ 3610/2015).",
+     "Cắt paracetamol mà không lo cái gối thì ông sẽ uống lại: thêm gel bôi (QĐ 361/2014, Thoái hóa khớp gối, mục 4.2.2), không chuyển sang NSAID uống.",
+     "Thân nhân trả lời thay: chị Thắm nói ba không uống thuốc gì, trong khi ông uống 8 viên mỗi ngày. Hỏi thẳng người bệnh, xin xem thuốc, và mời người nhà ra ngoài khi hỏi chuyện riêng.",
+     "Chuyện khởi phát sau khi vợ chồng gần gũi: ghi nhận kín đáo như một mốc thời gian. Điều liên quan là tiếp xúc gần với người đang cảm và bị lạnh; không phán xét."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên (500 mg) mỗi lần, tối đa 4 lần/ngày (2 g/ngày)",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối, đau họng hoặc sốt; cách nhau ít nhất 6 giờ",
+      "so_ngay": "1 tuần, đánh giá lại khi tái khám",
+      "ghi_chu": "Giảm từ 4 g/ngày. QĐ 361/2014: người cao tuổi < 3 g/ngày (Phụ lục NSAID mục 3.3), thoái hóa gối 1–2 g/ngày (mục 4.2.2), cách nhau 6–8 giờ (Phụ lục thuốc giảm đau mục 3.1). AHA/ACC 2025 Bảng 11 cho dưới 4 g; lấy mức thấp hơn. Không dùng thêm thuốc khác có paracetamol."
+     },
+     {
+      "thuoc": "Diclofenac gel",
+      "ham_luong": "Gel bôi (nồng độ theo chế phẩm; không có trong tài liệu đã tải)",
+      "lieu": "Bôi một lớp mỏng lên gối đau, 2–3 lần/ngày",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Sáng, chiều, trước ngủ",
+      "so_ngay": "Trong đợt đau, đánh giá lại khi tái khám",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối, mục 4.2.2 (bôi tại khớp đau 2–3 lần/ngày). Không bôi lên da trầy, không uống kèm NSAID."
+     }
+    ],
+    "dan_do": [
+     "Mấy ngày này nói ít, không rao, không hát hò; giữ ấm cổ ngực, không dội nước lạnh ban đêm (QĐ 5643/2015, mục 4.1.1, 6).",
+     "Paracetamol mỗi lần 1 viên, cả ngày không quá 4 viên; cất gói thuốc cảm, không tự mua thêm thuốc cảm, thuốc giảm đau (QĐ 361/2014, Phụ lục NSAID mục 3.3; QĐ 3610/2015).",
+     "Đeo khẩu trang, rửa tay, tạm không bồng hôn thằng chắt tới khi hết triệu chứng; bà còn ho thì cũng vậy (QĐ 5643/2015, mục 6).",
+     "Đi cấp cứu ngay khi khó thở, thở rít, nuốt không được, chảy nước dãi, ho ra máu (QĐ 5643/2015, mục 4.1.2).",
+     "Trẻ trong nhà tiêm vắc xin theo lịch; nhà có người họng nổi màng trắng thì đi viện ngay (QĐ 2957/2020, mục 7).",
+     "Tái khám sau khoảng 1 tuần, mang theo tất cả thuốc đang dùng (mốc hẹn là phán đoán, không có nguồn riêng)."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · sau 9 ngày",
+   "tiep_don": "Ông Khuyến tái khám theo hẹn, con gái chở đến. Ông tự nói được, giọng rõ. Sinh hiệu: nhiệt độ 36,7 °C, mạch 76 l/p, HA 134/78 mmHg, nhịp thở 17 l/p, SpO₂ 98% khí trời, cân nặng 55 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Ông Khuyến được chuyển bệnh viện tỉnh soi ống mềm và chụp CT dù giọng đã trở lại, soi gương bình thường. Không còn triệu chứng nào đòi hỏi thăm dò (AAO-HNSF 2018: soi chuyên khoa khi khàn không hết sau 4 tuần hoặc nghi nguyên nhân nặng). Cha con đi xa, tốn tiền, ông lại nghĩ mình bị ung thư và tiếp tục không dám bồng chắt.",
+    "theo_doi": "Giữ ông lại theo dõi hoặc hẹn khám dày dù đã hết bệnh: không thêm được thông tin, ông mất buổi chợ, dễ nghĩ còn mầm bệnh. Việc cần là xác nhận khỏi, chốt liều thuốc giảm đau và mốc quay lại (QĐ 5643/2015, mục 1, 5)."
+   },
+   "loi_mo": "Bác sĩ, tiếng tui về rồi nè. Rao được lại rồi.",
+   "sinh_hieu": {
+    "mach": 76,
+    "ha": "134/78",
+    "nhiet": "36,7",
+    "nhip_tho": 17,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "giong",
+     "noi_dung": "Tiếng trở lại như cũ khoảng 5 ngày nay, hết rát cổ, hết ho, rao hàng lại được.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Giọng trở lại hoàn toàn"
+    },
+    {
+     "id": "het_trieu_chung",
+     "noi_dung": "Không sốt, không khó thở, nuốt bình thường, không ho ra máu, không sờ thấy cục ở cổ, ăn ngủ được, không sụt cân.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không còn triệu chứng, không dấu hiệu báo động"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Uống paracetamol mỗi lần 1 viên, ngày 3 lần; hôm chợ phiên đau quá uống 2 viên một lần, cả ngày hôm đó 4 viên. Bôi gel ngày 3 lần, gối đỡ nhiều. Gói thuốc cảm chị Thắm cất, không uống.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Trả lời khi bác sĩ hỏi thẳng ông uống mỗi lần mấy viên, ngày mấy lần, có uống thêm gì không; hỏi chung 'thuốc sao rồi' thì con gái đáp 'ba uống ít rồi'.",
+     "k": 1,
+     "y": "Liều paracetamol thực tế sau giảm, tối đa 2 g/ngày"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Bà nhà hết cảm. Thằng chắt vẫn khỏe, không ho, không sốt. Mấy người trong nhà không ai đau họng.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Người thân không mắc bệnh"
+    },
+    {
+     "id": "lo_con_lai",
+     "noi_dung": "Điều ông muốn biết nhất: bồng thằng chắt lại được chưa, có còn mầm bạch hầu trong cổ không.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi ông còn lo điều gì, muốn hỏi thêm gì.",
+     "k": 1,
+     "y": "Nỗi lo còn lại: bồng chắt được chưa"
+    },
+    {
+     "id": "rieng_tu_2",
+     "noi_dung": "Ngại nhưng muốn hỏi: vợ chồng gần nhau có làm bị lại không.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ hỏi khi con gái không ngồi đó và bác sĩ hỏi còn chuyện riêng gì muốn hỏi không.",
+     "k": 0,
+     "y": "Câu hỏi riêng về sinh hoạt vợ chồng"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, giọng rõ, hơi trầm như mọi khi. Đi lại nhanh hơn lần trước. Cân 55 kg.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ, không giả mạc.",
+     "k": 1
+    },
+    "soi_thanh_quan": {
+     "a": "Soi gương: hai dây thanh trắng ngà, nhẵn, khép kín khi phát âm, di động đều. Không u, không loét, không bạch sản hay hồng sản nhìn thấy được, không giả mạc.",
+     "k": 1,
+     "hien": "Soi gương: hai dây thanh trắng ngà, nhẵn, khép kín, di động đều."
+    },
+    "dau_mat_co": {
+     "a": "Không hạch cổ, tuyến giáp không to.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 17 l/p. Rì rào phế nang êm dịu hai bên, không ran.",
+     "k": 0,
+     "hien": "Nhịp thở 17 l/p, lồng ngực cân đối, thở êm.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 76 l/p, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 76 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo nhẹ, không sưng, không tràn dịch.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "liver": {
+     "v": "a",
+     "r": "AST 29 U/L · ALT 25 U/L",
+     "n": "Không bắt buộc: lần trước bình thường và liều đã giảm. Còn dùng kéo dài thì kiểm định kỳ (khoảng cách không có trong tài liệu đã tải)."
+    },
+    "ctm": {
+     "v": "n",
+     "n": "Đã hết triệu chứng, không cần xét nghiệm để xác nhận khỏi."
+    },
+    "creat": {
+     "v": "n",
+     "n": "Không có thuốc mới hay dấu hiệu cần kiểm lại."
+    },
+    "phet_hong": {
+     "v": "n",
+     "r": "Phòng khám không lấy, cấy được bệnh phẩm bạch hầu.",
+     "n": "Chưa từng là ca nghi ngờ (QĐ 2957/2020, mục 5.1); cấy không có chỉ định."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "Phòng khám không có X-quang.",
+     "n": "Không sốt, không ho, phổi bình thường."
+    },
+    "ct_co": {
+     "v": "n",
+     "r": "Phòng khám không có CT.",
+     "n": "Giọng và thanh quản đã bình thường; CT không thay được việc nhìn thanh quản (AAO-HNSF 2018)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm thanh quản cấp đã khỏi hoàn toàn; đau hai gối đang dùng paracetamol liều an toàn hơn",
+     "ok": 1,
+     "n": "Giọng trở lại, hết triệu chứng, dây thanh bình thường, trong vòng dưới 3 tuần (QĐ 5643/2015, mục 1)."
+    },
+    {
+     "t": "Viêm thanh quản mạn",
+     "n": "Chưa tới 3 tuần và đã hết (QĐ 5643/2015, Viêm thanh quản mạn tính, mục 1, 3.3)."
+    },
+    {
+     "t": "Ung thư thanh quản hoặc tổn thương tiền ung thư",
+     "n": "Không còn khàn, soi không u, không bạch sản, không hạch (QĐ 5643/2015, Ung thư thanh quản, mục 2, 3.1)."
+    },
+    {
+     "t": "Bạch hầu còn mang mầm, lây cho chắt",
+     "n": "Chưa từng có bệnh cảnh bạch hầu (QĐ 2957/2020, mục 5.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Xác nhận đã khỏi: ngừng các biện pháp điều trị viêm thanh quản, nói và rao lại bình thường nhưng không gắng giọng, ghi hồ sơ giọng đã hồi phục",
+     "v": "c",
+     "n": "AAO-HNSF 2018: ghi nhận khàn đã hết, đỡ hay nặng hơn sau điều trị hoặc theo dõi; QĐ 5643/2015, mục 6: tránh lạm dụng giọng."
+    },
+    {
+     "t": "Nói rõ cho ông: bồng chắt lại được, không cần cấy hay chụp gì thêm; khi ai trong nhà đang cảm thì tránh tiếp xúc gần",
+     "v": "c",
+     "n": "Đã hết triệu chứng và chưa từng là ca nghi bạch hầu (QĐ 2957/2020, mục 5.1); phòng lây theo QĐ 5643/2015, mục 6."
+    },
+    {
+     "t": "Dặn mốc phải soi lại: khàn trở lại quá 3 tuần hoặc không hết sau 4 tuần; sớm hơn nếu khàn tăng dần, nuốt nghẹn, ho ra máu, nổi hạch cổ, khó thở",
+     "v": "c",
+     "n": "QĐ 5643/2015, mục 1 và Ung thư thanh quản mục 3.1.1–3.1.2; AAO-HNSF 2018: soi khi không hết sau 4 tuần hoặc nghi nguyên nhân nặng, người có tiền sử hút thuốc cần đánh giá thanh quản sớm."
+    },
+    {
+     "t": "Duy trì paracetamol dưới 3 g/ngày (thực tế tối đa 2 g) kèm gel bôi gối; khám lại khớp gối, tập nhẹ",
+     "v": "c",
+     "n": "QĐ 361/2014, Phụ lục NSAID mục 3.3 (< 3 g/ngày); Thoái hóa khớp gối mục 4.2.2 (1–2 g/ngày, gel bôi)."
+    },
+    {
+     "t": "Khuyên tiêm vắc xin cúm hằng năm, phế cầu, và nhắc Tdap (bạch hầu – ho gà – uốn ván)",
+     "v": "c",
+     "n": "Hội Hô hấp VN 2025, Viêm phổi mắc phải cộng đồng, mục 6.2: cúm cho người > 65 tuổi (mục 6.2.1), phế cầu cho người ≥ 65 tuổi (mục 6.2.2), Tdap cho người lớn và người cao tuổi, nhắc mỗi 10 năm (mục 6.2.5). Tdap cũng trả lời đúng nỗi lo bạch hầu."
+    },
+    {
+     "t": "Trả lời riêng: sinh hoạt vợ chồng tự nó không gây viêm thanh quản; tạm hoãn khi một người đang cảm",
+     "v": "a",
+     "n": "Phần phòng lây theo QĐ 5643/2015, mục 6; câu trả lời còn lại là phán đoán lâm sàng."
+    },
+    {
+     "t": "Kê thêm một đợt kháng sinh cho dứt điểm",
+     "v": "w",
+     "n": "Đã khỏi; AAO-HNSF 2018 khuyến cáo mạnh không kê kháng sinh thường quy cho khàn tiếng, và QĐ 5643 không nêu dùng kháng sinh sau khi khỏi."
+    },
+    {
+     "t": "Chuyển tuyến soi ống mềm, chụp CT cổ để chắc không ung thư",
+     "v": "w",
+     "n": "Giọng đã trở lại, soi gương bình thường; không còn lý do (AAO-HNSF 2018: soi chuyên khoa khi khàn không hết sau 4 tuần hoặc nghi nguyên nhân nặng)."
+    },
+    {
+     "t": "Gửi đi cấy họng tìm bạch hầu trước khi cho bồng chắt",
+     "v": "w",
+     "n": "Không phải ca nghi ngờ (QĐ 2957/2020, mục 5.1); làm ông lo thêm và hoãn vô cớ."
+    },
+    {
+     "t": "Cho uống lại paracetamol 2 viên, ngày 4 lần vì ông đã quen",
+     "v": "w",
+     "n": "4 g/ngày vượt mức cho người cao tuổi (< 3 g/ngày, QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm thanh quản cấp đã khỏi hoàn toàn",
+     "Thanh quản soi lại bình thường",
+     "Đau hai gối, paracetamol đã giảm còn tối đa 2 g/ngày",
+     "Yếu tố phải theo dõi lâu dài: tiền sử hút thuốc 40 năm, nghề dùng giọng"
+    ],
+    "phan_tich_chan_doan": [
+     "Tiêu chí xác nhận khỏi dùng trong ca: giọng trở lại như trước đợt bệnh, hết ho, rát họng, không sốt, khám họng, cổ, phổi bình thường, dây thanh trắng, khép kín, di động đều. Đây là tổng hợp lâm sàng; tài liệu đã tải không có bộ tiêu chuẩn khỏi riêng.",
+     "Thời gian cả đợt dưới 3 tuần, đúng khung viêm thanh quản cấp (QĐ 5643/2015, mục 1).",
+     "Khỏi rồi vẫn phải soi hay thăm dò tiếp khi: khàn không hết, tái lại và kéo dài, tăng dần, kèm nuốt vướng, ho đờm máu, hạch cổ (QĐ 5643/2015, Ung thư thanh quản, mục 3.1.1–3.1.2). Ở ông hiện không có dấu nào."
+    ],
+    "phan_tich_xu_tri": [
+     "Khỏi thì dừng: không kê thêm kháng sinh, không xét nghiệm để chứng minh khỏi, không CT (AAO-HNSF 2018).",
+     "Hỏi lại liều paracetamol bằng con số cụ thể, hỏi chính người uống. Câu 'ba uống ít rồi' của con gái không đủ.",
+     "Trả lời đúng câu ông mang tới: bồng chắt được chưa. Trả lời mơ hồ thì ông còn kiêng và lo.",
+     "Người cao tuổi: nhân lần tái khám đã ổn để khuyên tiêm cúm, phế cầu, Tdap (Hội Hô hấp VN 2025, mục 6.2).",
+     "Mốc quay lại ghi rõ cho cả hai cha con: 3 tuần (QĐ 5643/2015, mục 1) hoặc 4 tuần (AAO-HNSF 2018), dấu báo động thì đi ngay."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "1 viên (500 mg) mỗi lần khi đau, tối đa 4 viên/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau gối, cách nhau ít nhất 6 giờ",
+      "so_ngay": "Khi cần; xem lại mỗi lần khám khớp",
+      "ghi_chu": "Giữ liều đang dùng, không quay về 4 g: người cao tuổi < 3 g/ngày (QĐ 361/2014, Phụ lục NSAID mục 3.3)."
+     },
+     {
+      "thuoc": "Diclofenac gel",
+      "ham_luong": "Gel bôi (nồng độ theo chế phẩm; không có trong tài liệu đã tải)",
+      "lieu": "2–3 lần/ngày lên gối đau",
+      "duong": "Bôi ngoài da",
+      "thoi_diem": "Khi còn đau",
+      "so_ngay": "Theo đợt đau",
+      "ghi_chu": "QĐ 361/2014, Thoái hóa khớp gối, mục 4.2.2."
+     }
+    ],
+    "dan_do": [
+     "Được bồng chắt trở lại; rửa tay; ai trong nhà đang cảm ho thì đeo khẩu trang, tránh gần bé (QĐ 5643/2015, mục 6).",
+     "Rao hàng vừa sức, uống đủ nước, giữ ấm; không gắng giọng khi đang cảm.",
+     "Khàn trở lại quá 3 tuần, khàn tăng dần, nuốt nghẹn, ho ra máu, nổi cục ở cổ: đi soi thanh quản, không tự mua thuốc (QĐ 5643/2015, Ung thư thanh quản, mục 3.1).",
+     "Paracetamol không quá 4 viên mỗi ngày, mỗi lần khám đưa hết thuốc cho bác sĩ xem (QĐ 361/2014, Phụ lục NSAID mục 3.3).",
+     "Sắp xếp tiêm vắc xin cúm hằng năm, phế cầu, và mũi nhắc bạch hầu – ho gà – uốn ván (Hội Hô hấp VN 2025, mục 6.2)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông khỏi hẳn, rao bán lại như cũ, thằng chắt không bệnh. Paracetamol giữ ở mức tối đa 4 viên mỗi ngày kèm gel bôi gối, chị Thắm giữ một tờ ghi liều dán ở tủ thuốc. Ông đã đăng ký tiêm cúm và mũi nhắc bạch hầu – ho gà – uốn ván.",
+ "nhieu": [
+  "Bữa cá rô kho tối thứ Bảy làm nghĩ hóc xương: không có hội chứng xâm nhập, soi không thấy dị vật.",
+  "Con gái sợ ung thư vì ba từng hút thuốc rê: khàn mới 3 ngày sau viêm họng, soi không u; chỉ cần theo tới khi hết.",
+  "Ông nghĩ 'già còn chuyện vợ chồng nên đổ bệnh': điều liên quan là bà đang cảm (tiếp xúc gần) và khuya bị lạnh."
+ ],
+ "bai_hoc_bien": [
+  "Thân nhân trả lời thay: câu 'ba con đâu uống thuốc gì' sai hoàn toàn. Hỏi thẳng người bệnh còn tỉnh táo, xin xem thuốc, mời người nhà ra khi hỏi chuyện riêng.",
+  "Rất cao tuổi: đo nhiệt sau khi uống paracetamol có thể thấp giả; sàng lọc suy yếu (ICFSR 2019, khuyến cáo 1); bằng chứng riêng cho ≥ 75 tuổi ở viêm thanh quản không có trong tài liệu đã tải, phải nói rõ mình đang suy ra từ người lớn.",
+  "Chỉ có xét nghiệm cơ bản: chẩn đoán đứng trên hỏi bệnh và soi gương; men gan, công thức máu là đủ; X-quang, cấy bạch hầu chỉ đáng chuyển đi khi lâm sàng đòi hỏi.",
+  "Đỡ hoàn toàn khi tái khám: xác nhận bằng giọng, triệu chứng và nhìn lại dây thanh; rồi dừng thuốc, không xét nghiệm kiểm tra, nhưng ghi rõ mốc quay lại.",
+  "Buôn bán nhỏ: lời dặn nghỉ giọng phải gắn với việc bán hàng (bảng giá, người trông sạp), không thì không làm được.",
+  "Khởi phát sau quan hệ: ghi nhận kín đáo, không phán xét, không để người nhà nghe nếu người bệnh chưa muốn.",
+  "Lý do thật là sợ lây cho chắt: không hỏi ra thì ông về vẫn lo, dù kê đúng."
+ ],
+ "diem_nho": [
+  "Viêm thanh quản cấp: viêm niêm mạc thanh quản dưới 3 tuần (QĐ 5643/2015, mục 1); không khó thở thì kiêng nói, tránh lạnh là chính (mục 4.1.1).",
+  "Khàn không hết sau 4 tuần (AAO-HNSF 2018) hoặc quá 3 tuần, tức không còn là cấp (QĐ 5643/2015): soi thanh quản; khàn kéo dài tăng dần ở người hút thuốc nghĩ ung thư thanh quản.",
+  "Người cao tuổi, gầy yếu: acetaminophen < 3 g/ngày, tránh NSAID uống (QĐ 361/2014, Phụ lục NSAID mục 3.3).",
+  "Bạch hầu thanh quản biểu hiện như viêm thanh quản cấp (QĐ 2957/2020, mục 3.3): nhìn họng, thanh quản tìm giả mạc và hỏi dịch tễ (mục 5.1).",
+  "Dị vật đường thở: hỏi hội chứng xâm nhập, người già có thể rối loạn phản xạ thanh quản (QĐ 5643/2015, Dị vật đường thở, mục 2, 3.1.1)."
+ ],
+ "nguon": [
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 · Hướng dẫn chẩn đoán và điều trị một số bệnh về Tai Mũi Họng · Viêm thanh quản cấp tính mục 1–6; Viêm thanh quản mạn tính mục 1, 3.3; Dị vật đường thở mục 2, 3.1.1, 3.3; Ung thư thanh quản mục 2, 3.1",
+  "TL-0129 · QĐ 2957/QĐ-BYT 2020 · Hướng dẫn chẩn đoán, điều trị bệnh bạch hầu · mục 3.1.3, 3.3, 5.1, 6.2.1, 7",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014 · Bệnh cơ xương khớp · Thoái hóa khớp gối mục 4.2.2; Phụ lục thuốc giảm đau mục 3.1; Phụ lục NSAID mục 3.3",
+  "TL-0035 · QĐ 3610/QĐ-BYT 2015 · Chẩn đoán và xử trí ngộ độc · Ngộ độc paracetamol (mục 2, dùng quá liều điều trị nhiều lần)",
+  "TL-0022 · AGS Beers Criteria 2023 · Bảng 2 (kháng histamin thế hệ 1)",
+  "TL-0297 · AHA/ACC 2025 · Guideline for high blood pressure · Bảng 11 (acetaminophen, NSAID bôi tại chỗ)",
+  "TL-0026 · ICFSR 2019 · Physical frailty guidelines · khuyến cáo 1",
+  "Hội Hô hấp Việt Nam 2025 · Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng người lớn (kho cũ, 01 Hô hấp cấp tính/Hội VN) · mục 6.2.1, 6.2.2, 6.2.5",
+  "Nguồn bổ sung tự tìm: AAO-HNSF 2018, Clinical practice guideline: hoarseness (dysphonia) (update), Stachler và cs., Otolaryngol Head Neck Surg 2018;158(1_suppl):S1–S42, https://doi.org/10.1177/0194599817751030 (đọc bản tóm tắt trên PubMed, PMID 29494321; không đọc toàn văn)"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 27/12/2026. Đã mở: TL-0130 (viêm thanh quản cấp, mạn, dị vật, ung thư thanh quản), TL-0129, TL-0286 (gối, phụ lục giảm đau, NSAID), TL-0035 (paracetamol), TL-0022 Bảng 2, TL-0297 Bảng 11, TL-0026, Hội Hô hấp VN 2025 mục 6.2, tóm tắt AAO-HNSF 2018 trên PubMed.",
+  "Yếu tố khởi phát 'sau quan hệ tình dục' viết kín đáo: chỉ là mốc thời gian và bối cảnh tiếp xúc gần với vợ đang cảm; chấm k:0.",
+  "Chỗ thiếu tài liệu: liều, số ngày kháng sinh cho viêm thanh quản người lớn; bằng chứng riêng cho người ≥ 75 tuổi; tiêu chuẩn xác nhận khỏi; khoảng cách theo dõi men gan; mốc tái khám 1 tuần là phán đoán. Chưa đối chiếu được NICE NG12 (trang không mở được).",
+  "Mâu thuẫn dùng lại: kháng sinh/corticoid viêm thanh quản (HH-1045), trần paracetamol người cao tuổi, mốc soi 3 hay 4 tuần (HH-0287)."
+ ]
+}

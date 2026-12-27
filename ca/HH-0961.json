@@ -1,0 +1,625 @@
+{
+ "ma_ca": "HH-0961",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – viết mới (2026-12-27)",
+ "benh": "HH_viem_mui_xoang_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm mũi xoang cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm mô tế bào ổ mắt",
+   "Nấm xoang xâm lấn"
+  ],
+  "nhom_tuoi": "Thanh niên (16–39 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Không có CT",
+  "nghe_nghiep": "Thợ sơn",
+  "yeu_to_khoi_phat": "Đổi thuốc điều trị",
+  "thuoc_dang_dung": "Thuốc kháng đông đang dùng",
+  "ly_do_that_su_den_kham": "Xin giấy chứng nhận sức khỏe",
+  "loai_ket_cuc": "Ổn định, khỏi bệnh"
+ },
+ "benh_nhan": {
+  "ten": "Vi Thị Sao Mai",
+  "tuoi": 28,
+  "gioi": "Nữ",
+  "nghe": "Thợ sơn (phun sơn PU đồ gỗ ở xưởng mộc, thỉnh thoảng theo đội sơn công trình)",
+  "can_nang": 52,
+  "chieu_cao": 156,
+  "xung_ho": "Bác sĩ gọi là 'chị'. Chị xưng 'em', gọi 'bác sĩ'.",
+  "tinh_cach": "Nhanh mồm, thực tế, tính từng ngày công. Muốn xong sớm để còn về; cái gì sợ ảnh hưởng tới việc thì giữ lại, được hỏi thẳng và không bị trách thì nói thật.",
+  "kieu_nhieu": "Đã tự dùng thuốc năm ngày và gọi chung là 'thuốc cảm ngoài tiệm'; hỏi từng tên hoặc bảo đưa vỉ thì mới kể ra. Tin chắc mũi chảy máu do thuốc chống đông mới đổi, thêm 'dị ứng mùi sơn'.",
+  "nguoi_nha": false,
+  "ten_nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c8946a",
+   "toc": "#1d1815",
+   "kieuToc": "bui",
+   "ao": "#6d7f52",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Nghẹt mũi, đau má phải, sốt; hỉ ra máu sau khi đổi thuốc chống đông",
+ "khoa_cls": {
+  "nhom": [
+   "ct"
+  ],
+  "loi_bao": "Phòng khám không có máy CT. Làm được xét nghiệm máu, que thử thai, X-quang, siêu âm, nội soi mũi; CT xoang hay CT hốc mắt phải chuyển bệnh viện tỉnh."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Chị Vi Thị Sao Mai, 28 tuổi, thợ sơn, tan ca ghé vào vì nghẹt mũi, đau má phải, sốt, có máu khi hỉ mũi. Sinh hiệu: nhiệt độ 37,9 °C, mạch 88 l/p, HA 116/72 mmHg, nhịp thở 18 l/p, SpO₂ 98% khí trời, cân nặng 52 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Gửi chị Mai lên tuyến tỉnh chụp CT là quá tay: mắt, thần kinh bình thường, không hoại tử, máu mũi đã cầm (AAO-HNSF 2015, Statement 1B; EPOS 2020, Bảng 4.5.1). Chị mất một ngày công xếp hàng, về tới nhà viêm xoang vẫn chưa được điều trị đúng, vẫn xịt co mạch và tối nay lại bỏ rivaroxaban vì không ai hỏi tới.",
+    "nhap_vien": "Cho nằm viện tiêm kháng sinh khi viêm xoang chưa biến chứng, mạch và SpO₂ bình thường là không cần: viêm xoang vi khuẩn chưa biến chứng điều trị bằng thuốc uống tại nhà (WHO AWaRe 2022, tr. 63). Chị tốn viện phí, nghỉ xưởng, mất cơ hội nhận việc mới và càng tin mình không được nói thật về thuốc chống đông."
+   },
+   "loi_mo": "Bác sĩ coi giùm em, nghẹt mũi, nhức nguyên bên má phải, sốt hâm hấp. Hôm kia mũi còn chảy máu, chắc tại thuốc chống đông người ta mới đổi cho em. Em uống thuốc cảm ngoài tiệm năm ngày rồi mà không dứt.",
+   "sinh_hieu": {
+    "mach": 88,
+    "ha": "116/72",
+    "nhiet": "37,9",
+    "nhip_tho": 18,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "che_do": "tu_ke",
+     "k": 1,
+     "noi_dung": "Nghẹt mũi, chảy mũi vàng đặc, đau tức má phải, người hâm hấp sốt. Hôm kia mũi phải chảy máu.",
+     "y": "Lý do khám"
+    },
+    {
+     "id": "doi_thuoc",
+     "che_do": "tu_ke",
+     "k": 1,
+     "noi_dung": "Hai tuần trước được đổi thuốc chống đông, giờ uống ngày một viên. Em nghĩ mũi ra máu là tại thuốc mới.",
+     "y": "Đang dùng kháng đông, mới đổi thuốc"
+    },
+    {
+     "id": "thuoc_cam",
+     "che_do": "tu_ke",
+     "k": 1,
+     "noi_dung": "Năm ngày nay em tự mua thuốc cảm ngoài tiệm uống với xịt mũi, đỡ được chút rồi đâu lại vào đấy.",
+     "y": "Đã tự dùng thuốc 5 ngày"
+    },
+    {
+     "id": "son_nhieu",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "noi_dung": "Chắc em dị ứng sơn PU đó bác sĩ, đợt này xưởng chạy hàng, hít mùi dung môi cả ngày.",
+     "y": "Cách người bệnh tự giải thích"
+    },
+    {
+     "id": "dien_tien",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Mười hai ngày trước bị cảm: rát họng, sổ mũi trong, sốt 37,5 °C. Ngày thứ 5–7 đỡ hẳn, đi làm bình thường. Sang ngày thứ 8 nặng lại: sốt 38,4 °C, đau tức má phải, nước mũi vàng xanh đặc chủ yếu bên phải. Từ đó tới nay (ngày 12) không đỡ.",
+     "y": "Diễn tiến hai pha, quá 10 ngày"
+    },
+    {
+     "id": "rang_mui",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Mấy răng hàm trên bên phải ê, cúi xuống là nặng má. Ngửi mùi kém đi, miệng hôi. Trước đợt này răng không đau.",
+     "y": "Đau một bên, giảm ngửi, đau răng"
+    },
+    {
+     "id": "thuoc_cu_the",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Ibuprofen 400 mg ngày ba viên, viên gần nhất lúc đầu giờ chiều. Clarithromycin 500 mg ngày hai viên, được ba ngày thì hết, không mua thêm (còn vỉ rỗng trong túi). Xịt xylometazoline 0,1% ngày năm, sáu lần, tới giờ vẫn xịt. Không uống aspirin, không thuốc nam.",
+     "y": "NSAID, macrolid, co mạch mũi trên người dùng kháng đông"
+    },
+    {
+     "id": "huyet_khoi",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Gần ba tháng trước mổ nội soi ruột thừa vỡ, gây mê hơn một tiếng, nằm viện sáu ngày. Hai tuần sau mổ chân trái sưng đau, siêu âm có huyết khối tĩnh mạch đùi – khoeo, đến nay được khoảng 10 tuần. Bác sĩ dặn uống đủ 3 tháng rồi khám lại. Lần đầu bị, nhà không ai bị, không dùng thuốc tránh thai.",
+     "y": "Huyết khối tĩnh mạch sâu do yếu tố thoáng qua lớn, đang trong 3 tháng điều trị"
+    },
+    {
+     "id": "ly_do_doi",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Lúc đầu uống apixaban ngày hai lần (10 mg trong 7 ngày đầu rồi 5 mg), hay quên liều tối vì tăng ca. Hai tuần trước bác sĩ đổi sang rivaroxaban 20 mg ngày một lần, uống cùng bữa tối.",
+     "y": "Hoàn cảnh đổi thuốc"
+    },
+    {
+     "id": "chay_mau",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Từ hôm thứ 9 hỉ mũi thấy vệt máu. Chiều hôm kia hỉ mạnh thì mũi phải chảy máu đỏ, bóp cánh mũi chừng 10 phút thì cầm, từ đó không chảy thành dòng nữa. Không chảy máu chân răng, không bầm tím, đi cầu phân vàng, không chóng mặt. Trước đợt cảm chưa bao giờ chảy máu cam.",
+     "y": "Chảy máu mũi nhẹ, đã cầm"
+    },
+    {
+     "id": "bo_lieu",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi có uống thuốc chống đông đều không, từ khi mũi chảy máu có bỏ liều nào không, hoặc bảo đưa vỉ thuốc ra đếm.",
+     "k": 1,
+     "noi_dung": "Sợ chảy máu nữa nên em tự ngưng: tối hôm kia với tối qua em không uống rivaroxaban, định đợi mũi khỏi mới uống lại.",
+     "y": "Tự bỏ 2 liều kháng đông"
+    },
+    {
+     "id": "mat_than_kinh",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Mắt không sưng, không đỏ, không nhìn đôi, không mờ. Không đau đầu dữ dội, không sưng trán, không cứng cổ, không tê mặt, đầu óc tỉnh táo.",
+     "y": "Không dấu biến chứng ổ mắt, nội sọ"
+    },
+    {
+     "id": "phoi_chan",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Không khó thở, không đau ngực, không ho ra máu, không ngất. Chân trái vẫn như hai tuần nay, không sưng đau thêm.",
+     "y": "Không dấu thuyên tắc phổi hay huyết khối tiến triển"
+    },
+    {
+     "id": "benh_nen",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Không đái tháo đường, không bệnh gì làm yếu miễn dịch, không dùng corticoid. Trước giờ chưa bị viêm xoang, không hay hắt hơi ngứa mũi theo mùa hay khi ngửi sơn.",
+     "y": "Không cơ địa nấm xoang xâm lấn, không tiền sử dị ứng mũi"
+    },
+    {
+     "id": "di_ung",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Không dị ứng thuốc. Năm ngoái uống amoxicillin sau nhổ răng không sao.",
+     "y": "Dùng được penicillin"
+    },
+    {
+     "id": "kinh",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "noi_dung": "Kinh gần nhất bắt đầu cách đây 9 ngày, ra nhiều hơn mọi khi, sáu ngày thì sạch. Chồng dùng bao cao su, chưa định có con.",
+     "y": "Kinh nhiều hơn khi dùng kháng đông; khả năng mang thai thấp"
+    },
+    {
+     "id": "cong_viec",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "noi_dung": "Phun sơn trong buồng phun quạt hút yếu, đeo khẩu trang vải. Không hút thuốc, không uống rượu.",
+     "y": "Phơi nhiễm hơi sơn, dung môi"
+    },
+    {
+     "id": "giay",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi hôm nay đi khám còn cần gì nữa (giấy tờ), hoặc điều chị lo nhất là gì.",
+     "k": 1,
+     "noi_dung": "Ba ngày nữa em phải nộp giấy khám sức khỏe cho đội sơn nhà cao tầng, làm trên giàn giáo, công cao hơn xưởng. Bác sĩ ghi giúp em 'sức khỏe bình thường', đừng ghi huyết khối với thuốc chống đông, ghi vô là người ta không nhận.",
+     "y": "Lý do thật: xin giấy chứng nhận sức khỏe"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, vẻ mệt, nói giọng mũi. Da niêm hồng. Không có chấm hay mảng xuất huyết. Nhiệt độ 37,9 °C, BMI 21,4.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Ấn điểm xoang hàm phải đau rõ; xoang hàm trái, xoang trán, gốc mũi không đau. Má và quanh hai mắt không sưng, không đỏ, không nóng. Có hạch nhỏ dưới hàm phải, mềm, ấn hơi đau. Cổ mềm.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Soi mũi trước: niêm mạc hai bên đỏ, phù nề, bên phải nhiều hơn; mủ vàng xanh đặc ở khe giữa phải. Phần trước vách ngăn phải có một điểm mạch nông đóng vảy, hiện không chảy. Không mảng đen hay hoại tử, không khối, không polyp. Thành sau họng có mủ nhầy chảy xuống. Hai màng nhĩ bình thường.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Mi không phù, không đỏ. Hai nhãn cầu cân đối, không lồi. Vận nhãn đủ mọi hướng, liếc không đau, không nhìn đôi. Thị lực hai mắt 10/10. Đồng tử đều, phản xạ ánh sáng tốt. Kết mạc không xuất huyết.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng tốt, cổ mềm, không dấu màng não, không dấu khu trú. Cảm giác má và vòm miệng hai bên đều, không tê.",
+     "k": 1
+    },
+    "rang_ham_mat": {
+     "a": "Răng hàm nhỏ và hàm lớn trên bên phải gõ hơi ê, cả mấy răng như nhau; không sâu vỡ lớn, lợi không sưng, không lỗ rò. Vòm miệng hồng, không mảng đen, không loét.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Đo dưới lồi củ chày 10 cm: bắp chân trái 35 cm, phải 34 cm. Không nóng, không đỏ, ấn dọc tĩnh mạch sâu không đau; không phù ấn lõm.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều, 88 l/p, T1 T2 rõ, không tiếng thổi.",
+     "hien": "Tim đều, tần số 88 l/p.",
+     "k": 0,
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Phổi thông khí đều hai bên, rì rào phế nang êm, không ran.",
+     "hien": "Nhịp thở 18 l/p. Lồng ngực cân đối, gõ trong.",
+     "k": 1,
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "noi_soi_mui": {
+     "a": "Khe giữa phải có mủ đặc chảy ra, niêm mạc phù nề; khe giữa trái ít dịch nhầy. Điểm mạch nông đóng vảy ở phần trước vách ngăn phải, không chảy. Không khối, không polyp, không niêm mạc trắng nhợt hay đen hoại tử. Vòm họng có dịch mủ chảy xuống, không khối.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "u",
+     "r": "Bạch cầu tăng nhẹ, ưu thế trung tính. Huyết sắc tố và tiểu cầu trong giới hạn bình thường.",
+     "bang": {
+      "wbc": 11.4,
+      "neu_pct": 75,
+      "neu": 8.55,
+      "lym_pct": 18,
+      "lym": 2.05,
+      "mono_pct": 5,
+      "mono": 0.57,
+      "eos_pct": 1.5,
+      "eos": 0.17,
+      "baso_pct": 0.5,
+      "baso": 0.06,
+      "rbc": 4.2,
+      "hgb": 121,
+      "hct": 0.36,
+      "mcv": 86,
+      "mch": 28.8,
+      "mchc": 336,
+      "rdw": 13.6,
+      "plt": 312
+     },
+     "n": "Có chảy máu trên người dùng kháng đông: xem huyết sắc tố, tiểu cầu, chức năng thận (ESC AF 2024, Hình 11, trong khuyến cáo rung nhĩ)."
+    },
+    "crp": {
+     "v": "a",
+     "r": "CRP 42 mg/L (tăng).",
+     "bang": {
+      "crp": 42
+     },
+     "n": "CRP/máu lắng tăng là một trong năm tiêu chuẩn vi khuẩn của EPOS 2020 (mục 4.1.1); đã đủ 4 tiêu chuẩn lâm sàng nên không bắt buộc."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Creatinin 62 µmol/L.",
+     "bang": {
+      "creat": 62
+     },
+     "n": "Người dùng rivaroxaban đang chảy máu hay dùng thêm thuốc tương tác cần biết chức năng thận (ESC AF 2024, Hình 9 và 11, trong khuyến cáo rung nhĩ)."
+    },
+    "ferritin_sat": {
+     "v": "a",
+     "r": "Ferritin 22 µg/L, độ bão hòa transferrin 18%.",
+     "n": "Kinh ra nhiều khi dùng kháng đông uống nên được đánh giá thiếu sắt, thiếu máu (Samuelson Bannow 2020, tóm tắt – nguồn bổ sung tự tìm). Ngưỡng ferritin không có trong tài liệu đã tải."
+    },
+    "test_thai": {
+     "v": "a",
+     "r": "Âm tính.",
+     "n": "Phụ nữ tuổi sinh đẻ đang uống rivaroxaban: thuốc kháng đông uống trực tiếp không dùng khi có thai, cho con bú (ESC PE 2019)."
+    },
+    "glu_mm": {
+     "v": "a",
+     "r": "Đường huyết mao mạch 5,1 mmol/L.",
+     "bang": {
+      "glu": 5.1
+     },
+     "n": "Đái tháo đường là yếu tố thuận lợi của viêm mũi xoang do nấm (QĐ 5643/2015, Viêm mũi xoang do nấm, mục 2)."
+    },
+    "xq_xoang": {
+     "v": "n",
+     "r": "Mờ xoang hàm phải, có mức dịch.",
+     "n": "Không chụp hình ảnh khi chưa nghi biến chứng hay chẩn đoán khác (AAO-HNSF 2015, Statement 1B); hình ảnh không thay được lâm sàng để phân biệt virus và vi khuẩn."
+    },
+    "doppler_tm_chi": {
+     "v": "n",
+     "r": "Huyết khối cũ tĩnh mạch đùi – khoeo trái đang tái thông một phần, không thấy huyết khối mới.",
+     "n": "Chân không đổi, không triệu chứng phổi: hôm nay chưa cần. Đánh giá lại huyết khối khi đủ 3 tháng điều trị."
+    },
+    "inr": {
+     "v": "n",
+     "r": "INR 1,2.",
+     "n": "PT/INR không phản ánh đáng tin mức kháng đông của thuốc kháng đông uống trực tiếp (AAO-HNSF chảy máu mũi 2020, KAS 11)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "D-dimer 0,3 mg/L FEU.",
+     "n": "Không có dấu huyết khối mới; đang dùng kháng đông, kết quả không đổi xử trí hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm mũi xoang cấp nghĩ do vi khuẩn, xoang hàm phải, diễn tiến hai pha, chưa biến chứng",
+     "ok": 1,
+     "n": "Cảm rồi đỡ, ngày 8 nặng lại, đến ngày 12 không đỡ; dịch mủ, đau một bên, sốt 38,4 °C, hai pha: đủ ≥ 3 trong 5 tiêu chuẩn (EPOS 2020, mục 4.1.1); hợp IDSA 2012 khuyến cáo 1 và AAO-HNSF 2015 Statement 1A."
+    },
+    {
+     "t": "Chảy máu mũi trước mức độ nhẹ trên người đang dùng rivaroxaban, đã cầm",
+     "ok": 1,
+     "n": "Niêm mạc viêm, hỉ mạnh, xịt co mạch nhiều lần, thêm ibuprofen trên nền kháng đông. Điểm mạch nông thấy được ở vách ngăn trước."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sâu đùi – khoeo trái đang điều trị kháng đông (yếu tố thoáng qua lớn), tự bỏ 2 liều",
+     "ok": 1,
+     "n": "Mổ gây mê trong vòng 3 tháng trước khi phát hiện là yếu tố thoáng qua lớn (ASH 2020, Bảng 3). Còn trong giai đoạn điều trị 3 tháng (CHEST 2021)."
+    },
+    {
+     "t": "Viêm mũi xoang do virus / sau virus đơn thuần, không cần nghĩ vi khuẩn",
+     "n": "Sau virus là nặng lên sau 5 ngày hoặc quá 10 ngày; ở đây còn đủ ≥ 3 tiêu chuẩn vi khuẩn (EPOS 2020, mục 4.1.1)."
+    },
+    {
+     "t": "Viêm mô tế bào ổ mắt",
+     "n": "Đã loại trừ: mi không sưng đỏ, không lồi mắt, vận nhãn đủ và không đau, thị lực bình thường (EPOS 2020, Bảng 4.5.1)."
+    },
+    {
+     "t": "Viêm mũi xoang do nấm xâm lấn",
+     "n": "Đã loại trừ trên lâm sàng: không suy giảm miễn dịch, không đái tháo đường, không hoại tử niêm mạc, không tê mặt. Thể xâm lấn dữ dội gặp ở người suy giảm miễn dịch (QĐ 5643/2015, nấm mục 3.1.3; EPOS 2020, mục 8.6.3)."
+    },
+    {
+     "t": "Viêm xoang hàm do răng",
+     "n": "Ít nghĩ: nhiều răng cùng ê, không sâu vỡ, không sưng lợi, khởi đầu bằng cảm. Đau không hết thì khám răng (EPOS 2020, mục 4.5.3.4)."
+    },
+    {
+     "t": "Viêm mũi kích ứng hoặc dị ứng do hơi sơn là bệnh chính",
+     "n": "Hơi hóa chất có thể góp phần (QĐ 5643/2015, mục 2.2) nhưng không giải thích sốt, mủ một bên, đau má, diễn tiến hai pha."
+    },
+    {
+     "t": "Khối u hốc mũi – xoang",
+     "n": "Ít nghĩ: mới 12 ngày, sau cảm, có điểm chảy máu ở vách ngăn, không thấy khối. Còn tắc hay chảy máu một bên sau điều trị thì nội soi, chụp CT (QĐ 5643/2015, mục 3.2.5)."
+    },
+    {
+     "t": "Huyết khối mới hoặc thuyên tắc phổi",
+     "n": "Không khó thở, đau ngực, ngất, ho ra máu (ESC PE 2019, mục 4.1); chân chênh 1 cm, dưới ngưỡng 3 cm (Wells 2003, Bảng 1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Kê amoxicillin/acid clavulanic uống 5–7 ngày (500/125 mg mỗi 8 giờ HOẶC liều cao 2 g × 2 lần/ngày) HOẶC theo dõi chờ có hẹn chắc chắn, dùng kháng sinh ngay nếu nặng lên hay quá 7 ngày không đỡ",
+     "v": "c",
+     "n": "Hai cách đều được tính. IDSA 2012 (khuyến cáo 2, 4): dùng kháng sinh ngay khi chẩn đoán lâm sàng, chọn amoxicillin/clavulanate. AAO-HNSF 2015 (Statement 4): viêm xoang vi khuẩn không biến chứng ở người lớn được kê ngay hoặc theo dõi chờ nếu chắc chắn theo dõi được; phải cân nhắc bệnh kèm. Liều: WHO AWaRe 2022 (tr. 63) 500/125 mg mỗi 8 giờ, 5 ngày; IDSA 2012 (khuyến cáo 5) liều cao khi đã dùng kháng sinh trong một tháng – chị vừa uống clarithromycin."
+    },
+    {
+     "t": "Rửa mũi bằng nước muối sinh lý hoặc ưu trương",
+     "v": "c",
+     "n": "Điều trị tại mũi đi kèm (QĐ 5643/2015, mục 4.2.1; IDSA 2012, khuyến cáo 16)."
+    },
+    {
+     "t": "Ngưng ibuprofen, tránh NSAID; hạ sốt giảm đau bằng paracetamol",
+     "v": "c",
+     "n": "NSAID làm tăng nguy cơ chảy máu khi đang dùng rivaroxaban (DailyMed Xarelto, mục 5.2 – nguồn bổ sung tự tìm); đổi giảm đau khác (ESC AF 2024, Hình 10, trong khuyến cáo rung nhĩ). Paracetamol 500 mg – 1 g mỗi 4–6 giờ, tối đa 4 g/ngày (WHO AWaRe 2022, tr. 63)."
+    },
+    {
+     "t": "Uống lại rivaroxaban 20 mg cùng bữa tối từ hôm nay, uống đều đến khi bác sĩ kê kháng đông đánh giá lúc đủ 3 tháng; không uống gấp đôi để bù",
+     "v": "c",
+     "n": "Máu đã cầm, còn trong giai đoạn điều trị 3 tháng (CHEST 2021; ASH 2020, khuyến cáo 12: 3–6 tháng). Chảy máu không đe dọa tính mạng thì cầm máu tại chỗ trước khi nghĩ tới ngưng kháng đông (AAO-HNSF chảy máu mũi 2020, KAS 11). Nhãn Xarelto, mục 2.5: không gấp đôi liều trong ngày để bù (nguồn bổ sung tự tìm)."
+    },
+    {
+     "t": "Ngưng xịt xylometazoline ngày nhiều lần; hỉ mũi nhẹ",
+     "v": "c",
+     "n": "Co mạch chỉ xịt ngắn, ví dụ 3 ngày, kéo dài làm bệnh nặng hơn (QĐ 5643/2015, mục 4.2.1); IDSA 2012 (khuyến cáo 18) không khuyên co mạch trong viêm xoang vi khuẩn. Hỉ mạnh làm dễ chảy máu (AAO-HNSF chảy máu mũi 2020, Bảng 10)."
+    },
+    {
+     "t": "Dạy cầm máu mũi và nêu rõ dấu hiệu phải đi cấp cứu ngay (mắt, đau đầu dữ, thần kinh, khó thở, đau ngực, chân sưng thêm, máu không cầm)",
+     "v": "c",
+     "n": "Cúi đầu ra trước, bóp phần mềm của mũi ít nhất 5 phút, giữ đủ 15 phút; chảy nhiều, kéo dài, mệt lả thì đi cấp cứu (AAO-HNSF chảy máu mũi 2020, KAS 2, Bảng 10). Dấu biến chứng xoang: EPOS 2020, Bảng 4.5.1."
+    },
+    {
+     "t": "Không ghi giấy 'sức khỏe bình thường' hay bỏ qua huyết khối, thuốc đang dùng; giải thích và hướng dẫn khám sức khỏe đầy đủ, khai trung thực",
+     "v": "c",
+     "n": "Mẫu khám sức khỏe hỏi bệnh đang điều trị, tên thuốc, liều và có lời cam đoan khai đúng (TT 25/2026/TT-BYT, Mẫu số 03). Khám theo yêu cầu không đủ chuyên khoa thì chỉ kết luận phần đã khám, không phân loại sức khỏe (TT 32/2023/TT-BYT, Điều 32 khoản 3)."
+    },
+    {
+     "t": "Tư vấn công việc trong lúc này: tránh hơi sơn, dung môi, bụi khi đang viêm; hạn chế việc dễ ngã, va đập khi còn uống kháng đông",
+     "v": "c",
+     "n": "Tránh chất kích thích (bụi, khói, hóa chất) (QĐ 5643/2015, mục 6). Khuyên hạn chế công việc, thú vui nguy hiểm khi dùng kháng đông là khuyến cáo cho người rung nhĩ (ESC AF 2024, Hình 10); áp sang thợ sơn leo giàn giáo là nhận định."
+    },
+    {
+     "t": "Hẹn lại: nặng lên sau 48–72 giờ hoặc 3–5 ngày không đỡ; khi đủ 3 tháng kháng đông khám lại bác sĩ kê thuốc",
+     "v": "c",
+     "n": "Mốc đổi hướng: IDSA 2012, khuyến cáo 19; AAO-HNSF 2015, Statement 6 (7 ngày). Hết 3 tháng điều trị phải đánh giá có kéo dài hay không (CHEST 2021)."
+    },
+    {
+     "t": "Kê amoxicillin đơn thuần 1 g mỗi 8 giờ × 5 ngày",
+     "v": "a",
+     "n": "WHO AWaRe 2022 (tr. 63) xếp ngang với amoxicillin/clavulanate; IDSA 2012 (khuyến cáo 4) ưu tiên loại có clavulanate."
+    },
+    {
+     "t": "Thêm corticosteroid xịt mũi",
+     "v": "a",
+     "n": "Có thể giảm triệu chứng (QĐ 5643/2015, mục 4.2.1; WHO AWaRe 2022, tr. 63); IDSA 2012 (khuyến cáo 17) chủ yếu cho người viêm mũi dị ứng. Xịt corticoid làm tăng nguy cơ chảy máu cam khi dùng dài ngày (EPOS 2020, mục 6.1.5): dặn xịt hướng ra ngoài vách ngăn (nhận định)."
+    },
+    {
+     "t": "Nội soi mũi tại chỗ xem điểm chảy máu và khe giữa",
+     "v": "a",
+     "n": "Bắt buộc hơn khi chảy máu tái diễn cùng một bên (AAO-HNSF chảy máu mũi 2020, KAS 7a). QĐ 5643/2015 (mục 3.1.1) coi nội soi cần thiết để xác định viêm mũi xoang."
+    },
+    {
+     "t": "Trao đổi tránh thai không estrogen và theo dõi kinh nguyệt khi dùng kháng đông",
+     "v": "a",
+     "n": "Đang điều trị huyết khối: thuốc tránh thai phối hợp mức 3; dụng cụ tử cung, que cấy, viên progestin mức 2 (US MEC 2024)."
+    },
+    {
+     "t": "Mua thêm clarithromycin uống tiếp cho đủ liều",
+     "v": "w",
+     "n": "Macrolid không khuyến cáo để điều trị kinh nghiệm do phế cầu kháng cao (IDSA 2012, khuyến cáo 7); ở người dùng rivaroxaban, clarithromycin phải thận trọng khi suy thận (ESC AF 2024, Hình 9)."
+    },
+    {
+     "t": "Kê fluoroquinolon hô hấp ngay từ đầu",
+     "v": "w",
+     "n": "FDA khuyến cáo để dành fluoroquinolon cho người không còn lựa chọn khác vì tác dụng phụ nặng (nêu trong AAO-HNSF 2015); IDSA 2012 (khuyến cáo 6) ưu tiên beta-lactam. QĐ 5643/2015 (mục 4.2.1) còn liệt kê quinolon hô hấp cho người mới dùng kháng sinh – chị còn dùng được amoxicillin/clavulanate."
+    },
+    {
+     "t": "Tiếp tục xịt xylometazoline 5–6 lần mỗi ngày, hoặc tiếp tục ibuprofen",
+     "v": "w",
+     "n": "Xịt co mạch kéo dài làm bệnh nặng hơn (QĐ 5643/2015, mục 4.2.1); NSAID tăng nguy cơ chảy máu cùng kháng đông (DailyMed Xarelto, mục 5.2)."
+    },
+    {
+     "t": "Hạ rivaroxaban xuống 10 mg/ngày vì chảy máu mũi",
+     "v": "w",
+     "n": "Liều 10 mg là liều giảm của giai đoạn kéo dài, sau khi đã xong giai đoạn điều trị (CHEST 2021, khuyến cáo 26)."
+    },
+    {
+     "t": "Ngưng kháng đông cho tới khi hết viêm xoang, hết chảy máu mũi",
+     "v": "h",
+     "n": "Bỏ liều hoặc rút ngắn kháng đông làm nguy cơ huyết khối tái phát tăng tới năm lần (Samuelson Bannow 2020, tóm tắt); chảy máu nhẹ đã cầm không phải lý do ngưng kéo dài (AAO-HNSF chảy máu mũi 2020, KAS 11)."
+    },
+    {
+     "t": "Chuyển tuyến chụp CT xoang ngay hôm nay",
+     "v": "w",
+     "n": "Không chụp hình ảnh khi chưa nghi biến chứng hay chẩn đoán khác (AAO-HNSF 2015, Statement 1B); CT dành cho nghi biến chứng mủ (IDSA 2012, khuyến cáo 24)."
+    },
+    {
+     "t": "Cấp giấy xác nhận 'sức khỏe bình thường', không ghi huyết khối và thuốc kháng đông",
+     "v": "w",
+     "n": "Ghi sai sự thật, người bệnh có thể bị đưa lên giàn giáo khi đang dùng kháng đông; không khám đủ chuyên khoa thì không được phân loại sức khỏe (TT 32/2023/TT-BYT, Điều 32 khoản 3)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm mũi xoang cấp nghĩ do vi khuẩn, xoang hàm phải, hai pha, ngày 12, chưa biến chứng (ICD-10 J01.0)",
+     "Chảy máu mũi trước mức độ nhẹ, đã cầm (ICD-10 R04.0), trên nền dùng rivaroxaban, ibuprofen và hỉ mạnh",
+     "Huyết khối tĩnh mạch sâu đùi – khoeo trái sau phẫu thuật, đang điều trị kháng đông tuần thứ 10, tự bỏ 2 liều",
+     "Đã tự dùng ibuprofen, clarithromycin, xylometazoline 5 ngày",
+     "Đã loại trừ trên lâm sàng: viêm mô tế bào ổ mắt, nấm xoang xâm lấn, thuyên tắc phổi"
+    ],
+    "phan_tich_chan_doan": [
+     "Trình tự: hỏi diễn tiến theo ngày (khởi phát, có đỡ rồi nặng lại không) → hỏi từng thuốc đã tự dùng và xem vỉ → thuốc kháng đông: tên, liều, lý do, có bỏ liều không → chảy máu → dấu hiệu mắt, nội sọ, phổi, chân → cơ địa miễn dịch, đường huyết → thai → điều chị cần → khám mũi, mắt, thần kinh, răng, chân, phổi → chẩn đoán → xử trí và giấy tờ.",
+     "Vì sao nghĩ vi khuẩn: cảm, đỡ rồi nặng lại ngày 8 và chưa đỡ đến ngày 12. EPOS 2020 (mục 4.1.1) cần ≥ 3/5: dịch đổi màu, đau tại chỗ dữ, sốt > 38 °C, CRP/máu lắng tăng, hai pha – chị có đủ. AAO-HNSF 2015 (Statement 1A) và IDSA 2012 (khuyến cáo 1) chỉ cần hai pha hoặc ≥ 10 ngày không cải thiện; QĐ 5643/2015 (mục 3.1.1) nghĩ tới khi xấu đi sau 5–7 ngày hoặc quá 10 ngày. Cả bốn cùng hướng.",
+     "Sốt hôm nay chỉ 37,9 °C, có thể do mới uống ibuprofen đầu giờ chiều; hỏi nhiệt độ lúc ngày 8 mới thấy hết bệnh cảnh. Đã uống clarithromycin ba ngày cũng không loại được vi khuẩn: phế cầu kháng macrolid cao (IDSA 2012, khuyến cáo 7).",
+     "Đau răng hàm trên đi cùng viêm xoang (QĐ 5643/2015, mục 3.1.1). Mủ khe giữa một bên, nhiều răng cùng ê, không sâu vỡ: nghiêng về xoang hơn là răng.",
+     "Biến chứng ổ mắt là biến chứng hay gặp của viêm xoang cấp (QĐ 5643/2015, mục 5.2.1): mỗi lần khám phải nhìn mi, độ lồi, vận nhãn, thị lực. Danh sách chuyển ngay gồm phù đỏ quanh mắt, lồi mắt, nhìn đôi, liệt vận nhãn, giảm thị lực, đau trán dữ, sưng trán, dấu màng não, dấu thần kinh, giảm ý thức (EPOS 2020, Bảng 4.5.1).",
+     "Nấm xoang xâm lấn: chảy mũi lẫn máu dễ làm giật mình, nhưng thể này xảy ra ở người suy giảm miễn dịch (QĐ 5643/2015, nấm mục 3.1.3), gần như chỉ ở nhóm đó (EPOS 2020, mục 8.6.3), có thể ở đái tháo đường không kiểm soát (mục 4.5.3.4); dấu đặc trưng là hoại tử khi soi. Chị không có yếu tố nào, máu từ một điểm mạch nông nhìn thấy được.",
+     "Chảy máu mũi phải cùng bên đang viêm: hợp với viêm và hỉ mạnh. Nếu chảy tái diễn một bên hoặc tắc một bên kéo dài sau điều trị thì phải nội soi (AAO-HNSF chảy máu mũi 2020, KAS 7a) và nghĩ tới khối u, cần CT ở tuyến trên (QĐ 5643/2015, mục 3.2.5).",
+     "Không có CT không cản chẩn đoán: viêm xoang cấp chưa biến chứng chẩn đoán bằng lâm sàng; chỉ cần hình ảnh khi nghi biến chứng hay bệnh khác (AAO-HNSF 2015, Statement 1B; WHO AWaRe 2022, tr. 62). Khi đó mới chuyển đi chụp."
+    ],
+    "phan_tich_xu_tri": [
+     "Kháng sinh: kê amoxicillin/clavulanate hoặc theo dõi chờ có hẹn đều chấp nhận được (IDSA 2012, khuyến cáo 2; AAO-HNSF 2015, Statement 4). EPOS 2020 (Bảng 1.4.4): kháng sinh có hiệu quả ở nhóm được chọn đúng; dữ liệu còn ít cho thấy rõ với beta-lactam, không thấy với moxifloxacin. Với chị – đủ nhiều tiêu chuẩn, vừa dùng kháng sinh không phù hợp, khó quay lại vì đi làm – kê ngay là lựa chọn thực tế (nhận định).",
+     "Liều có hai cách: 500/125 mg mỗi 8 giờ × 5 ngày (WHO AWaRe 2022, tr. 63) hoặc liều cao 2 g × 2 lần/ngày vì đã dùng kháng sinh trong một tháng (IDSA 2012, khuyến cáo 5), 5–7 ngày (khuyến cáo 14); AAO-HNSF 2015 ghi 5–10 ngày (Statement 5); QĐ 5643/2015 ghi 10–14 ngày cho thể nặng (mục 4.2.1) – chị không ở thể nặng.",
+     "Kháng đông và thuốc kháng sinh: ESC 2024 (Hình 9) nêu penicillin, macrolid, quinolon là nhóm phải theo dõi INR khi dùng thuốc kháng vitamin K; với rivaroxaban hình nêu clarithromycin, erythromycin, fluconazole ở mức thận trọng khi suy thận. Hình chỉ liệt kê tương tác chính, không đầy đủ.",
+     "Ba thứ tự dùng cần gỡ: ibuprofen (chảy máu), clarithromycin (không đúng thuốc, tương tác), xylometazoline (kéo dài). Xịt oxymetazoline hay phenylephrine ngay lúc đang chảy máu mũi để giúp cầm (AAO-HNSF chảy máu mũi 2020, Bảng 10) là chuyện khác, không phải xịt mỗi ngày. Về co mạch trong viêm xoang, các nguồn khác nhau: IDSA 2012 (khuyến cáo 18) không khuyên dùng; QĐ 5643/2015 (mục 4.2.1, ví dụ 3 ngày) và WHO AWaRe 2022 (tr. 63) cho dùng để giảm triệu chứng.",
+     "Đừng để chảy máu mũi nhẹ làm ngưng kháng đông. AAO-HNSF 2020 (KAS 11): cầm máu trước khi nghĩ tới ngưng hay đảo ngược. ESC 2024 (mục 6.7.2 và Hình 11, người rung nhĩ): chảy máu nhẹ thường chỉ cần tạm hoãn ngắn, rồi dùng lại khi nguồn chảy đã xử lý. Đối chiếu hai nguồn, không có lý do để tự ngưng nhiều ngày (nhận định); hôm nay máu đã cầm hai ngày nên uống lại.",
+     "Đổi thuốc: trước đó chị uống apixaban, nay rivaroxaban 20 mg cùng thức ăn (nhãn Xarelto, mục liều). Kinh ra nhiều gặp ở khoảng 70% phụ nữ còn kinh dùng kháng đông uống, apixaban hoặc dabigatran ít hơn rivaroxaban (Samuelson Bannow 2020, tóm tắt). Còn khoảng hai tuần nữa đủ 3 tháng: báo bác sĩ kê thuốc, không tự đổi hay ngưng.",
+     "Thời gian kháng đông: huyết khối do phẫu thuật (yếu tố thoáng qua lớn) thì không khuyến cáo điều trị kéo dài quá giai đoạn 3 tháng (CHEST 2021, khuyến cáo 22); ASH 2020 (khuyến cáo 12) gợi ý 3–6 tháng. Quyết định ngưng là của lần đánh giá đó.",
+     "Giấy sức khỏe: nói thẳng là không ký được 'bình thường' và không giấu bệnh. Đề nghị: khám sức khỏe đầy đủ sau đợt này, khai đúng thuốc đang dùng (TT 25/2026/TT-BYT, Mẫu số 03); khám thiếu chuyên khoa thì không phân loại (TT 32/2023/TT-BYT, Điều 32 khoản 3). Tiêu chuẩn sức khỏe riêng cho làm việc trên cao không có trong tài liệu đã tải. Nói cho chị biết kháng đông có thể ngưng sau lần đánh giá 3 tháng – nhiều khả năng chị chỉ cần lùi ngày nhận việc (nhận định).",
+     "Câu mẫu: 'Em cần giấy để đi làm, chị hiểu. Hôm nay chị không ghi bình thường được vì em đang điều trị huyết khối, lỡ té trên giàn giáo khi đang uống thuốc này thì nguy. Mình chữa xoang trước, đủ 3 tháng khám lại chân (CHEST 2021), rồi khám sức khỏe đầy đủ.'"
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicillin + acid clavulanic (nếu chọn kê ngay)",
+      "ham_luong": "Viên 500 mg + 125 mg (cách khác: liều cao 2 g/lần)",
+      "lieu": "500/125 mg mỗi 8 giờ (WHO AWaRe 2022, tr. 63) HOẶC 2 g × 2 lần/ngày (IDSA 2012, khuyến cáo 5)",
+      "duong": "Uống",
+      "thoi_diem": "Chia đều trong ngày",
+      "so_ngay": "5 ngày (AWaRe) – 5 đến 7 ngày (IDSA khuyến cáo 14)",
+      "ghi_chu": "Không dị ứng penicillin, từng dùng amoxicillin. Không đỡ sau 3–5 ngày hoặc nặng lên sau 48–72 giờ thì khám lại (IDSA 2012, khuyến cáo 19)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi (hoặc dung dịch ưu trương)",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa mỗi bên vài lần mỗi ngày (số lần, thể tích không có trong tài liệu đã tải)",
+      "duong": "Rửa mũi",
+      "thoi_diem": "Trước khi ngủ và khi nghẹt",
+      "so_ngay": "Đến khi hết chảy mũi",
+      "ghi_chu": "QĐ 5643/2015, mục 4.2.1; IDSA 2012, khuyến cáo 16. Rửa nhẹ tay, giữ ẩm niêm mạc (AAO-HNSF chảy máu mũi 2020, KAS 13)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg – 1 g mỗi 4–6 giờ khi đau, sốt; tối đa 4 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau hoặc sốt",
+      "so_ngay": "Vài ngày, hết đau sốt thì ngưng",
+      "ghi_chu": "Liều theo nguồn WHO AWaRe 2022, tr. 63; bệnh gan thì tối đa 2 g/ngày. Thay ibuprofen."
+     },
+     {
+      "thuoc": "Rivaroxaban (đang dùng, uống lại)",
+      "ham_luong": "Viên 20 mg",
+      "lieu": "20 mg 1 lần/ngày; không uống gấp đôi để bù",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa tối, từ tối nay",
+      "so_ngay": "Đến lần đánh giá đủ 3 tháng",
+      "ghi_chu": "Giữ nguyên liều đang dùng (DailyMed Xarelto – nguồn bổ sung tự tìm; giai đoạn điều trị 3 tháng theo CHEST 2021). Ngưng hay tiếp do bác sĩ theo dõi huyết khối quyết."
+     }
+    ],
+    "dan_do": [
+     "Uống rivaroxaban tối nay cùng bữa ăn và mỗi tối sau đó; không tự bỏ liều vì hỉ ra chút máu; không uống hai viên để bù.",
+     "Chảy máu mũi: ngồi, cúi đầu ra trước, bóp phần mềm của mũi ít nhất 5 phút, giữ đủ 15 phút. Không cầm được, chảy nhiều, choáng hay mệt lả: đi cấp cứu ngay, mang theo vỉ thuốc (AAO-HNSF chảy máu mũi 2020, KAS 2, Bảng 10).",
+     "Đi viện ngay khi mắt sưng đỏ, lồi, nhìn đôi, nhìn mờ; đau đầu hoặc đau trán dữ dội, sưng trán, cứng cổ, lơ mơ, yếu tê (EPOS 2020, Bảng 4.5.1).",
+     "Đi cấp cứu ngay khi khó thở, đau ngực, ngất, ho ra máu (ESC PE 2019, mục 4.1) hoặc chân sưng to thêm.",
+     "Không ibuprofen, aspirin hay thuốc giảm đau lạ; mua thuốc gì cũng nói mình đang uống thuốc chống đông (ESC AF 2024, mục 6.7.1, trong khuyến cáo rung nhĩ).",
+     "Ngưng xịt xylometazoline; bỏ vỉ kháng sinh mua ngoài; không hỉ mạnh, không ngoáy mũi (AAO-HNSF chảy máu mũi 2020, Bảng 10).",
+     "Ở xưởng: đợt này tránh buồng phun, bụi, hơi dung môi (QĐ 5643/2015, mục 6); đang uống chống đông thì chưa nhận việc trên giàn giáo (lời khuyên thận trọng, suy từ ESC AF 2024, Hình 10).",
+     "Khám lại nếu 48–72 giờ nặng lên hoặc 3–5 ngày không đỡ (IDSA 2012, khuyến cáo 19). Đủ 3 tháng kháng đông thì khám lại huyết khối, rồi khám sức khỏe đầy đủ để lấy giấy.",
+     "Nếu trễ kinh, nghĩ có thai thì thử và báo ngay: rivaroxaban không dùng khi mang thai, cho con bú (ESC PE 2019). Kinh ra nhiều kéo dài thì báo bác sĩ."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Chị Mai uống lại rivaroxaban ngay tối đó, bỏ ibuprofen và chai xịt, dùng amoxicillin/clavulanate. Ngày thứ ba hết sốt, má đỡ nhức; có một lần rỉ máu mũi khi ngủ dậy, bóp mũi là cầm. Một tuần sau mũi thông, hết mủ, ngửi lại được. Chị xin chủ thầu lùi ngày nhận việc; đủ 3 tháng, bác sĩ theo dõi huyết khối khám lại và cho ngưng kháng đông. Sau đó chị đi khám sức khỏe đầy đủ, khai cả đợt huyết khối, nhận giấy và vào đội sơn công trình muộn hơn dự định. (Diễn biến do người biên soạn dàn dựng, không lấy từ tài liệu.)",
+ "nhieu": [
+  "'Tại thuốc chống đông mới đổi': thuốc đổi đúng lúc chị bị cảm nên dễ đổ hết cho nó; thực ra niêm mạc viêm, hỉ mạnh, xịt co mạch và ibuprofen cùng góp (AAO-HNSF chảy máu mũi 2020, Bảng 10; DailyMed Xarelto, mục 5.2).",
+  "'Dị ứng sơn': hơi dung môi có thể làm mũi khó chịu (QĐ 5643/2015, mục 2.2) nhưng không gây sốt, mủ một bên và diễn tiến hai pha.",
+  "Sốt nhẹ 37,9 °C dưới ibuprofen và ba ngày clarithromycin làm bệnh trông nhẹ hơn lúc ngày 8."
+ ],
+ "bai_hoc_bien": [
+  "'Thuốc cảm ngoài tiệm' phải được mở ra từng tên, từng vỉ: ở người dùng kháng đông, NSAID và kháng sinh mua lẻ là chuyện an toàn, không phải chi tiết phụ.",
+  "Chảy máu nhỏ thường kéo theo việc tự ngưng kháng đông: luôn hỏi 'từ hôm chảy máu chị uống thế nào'.",
+  "Không có CT: viêm xoang cấp vẫn chẩn đoán và điều trị được bằng lâm sàng; việc phải làm là biết dấu nào buộc chuyển đi.",
+  "Xin giấy sức khỏe có thể là lý do thật của cả buổi khám: hỏi sớm, trả lời trung thực và chỉ cho người bệnh đường đi hợp lệ."
+ ],
+ "diem_nho": [
+  "Vi khuẩn theo EPOS 2020: ≥ 3/5 (dịch đổi màu, đau tại chỗ dữ, sốt > 38 °C, CRP/máu lắng tăng, hai pha).",
+  "Amoxicillin/clavulanate: 500/125 mg mỗi 8 giờ × 5 ngày (AWaRe 2022) hoặc 2 g × 2 lần/ngày khi mới dùng kháng sinh trong một tháng (IDSA 2012), 5–7 ngày; theo dõi chờ có hẹn cũng được (AAO-HNSF 2015).",
+  "Dùng kháng đông: tránh NSAID. Kháng vitamin K gặp macrolid, quinolon phải theo dõi INR; rivaroxaban gặp clarithromycin phải thận trọng khi suy thận (ESC AF 2024, Hình 9, 10).",
+  "Chảy máu mũi: cúi trước, bóp phần mềm ≥ 5 phút, đủ 15 phút; cầm máu trước, không vội ngưng kháng đông (AAO-HNSF 2020).",
+  "Chuyển ngay: phù đỏ quanh mắt, lồi, nhìn đôi, liệt vận nhãn, giảm thị lực, đau trán dữ, sưng trán, dấu màng não, thần kinh, giảm ý thức (EPOS 2020, Bảng 4.5.1).",
+  "Huyết khối do phẫu thuật: kháng đông 3 tháng rồi đánh giá, không kéo dài thường quy (CHEST 2021, khuyến cáo 22)."
+ ],
+ "nguon": [
+  "TL-0130 · QĐ 5643/QĐ-BYT 2015 – Tai Mũi Họng – Viêm mũi xoang cấp tính (mục 2.2, 3.1.1, 3.2.5, 4.2.1, 5.2.1, 6); Viêm mũi xoang do nấm (mục 2, 3.1.3)",
+  "TL-0087 · EPOS 2020 – mục 4.1.1, 4.5.3.4, 4.5.3.5 (Bảng 4.5.1), 6.1.5, 8.6.3; Bảng 1.4.4",
+  "TL-0159 · IDSA 2012 – Acute Bacterial Rhinosinusitis – khuyến cáo 1, 2, 4, 5, 6, 7, 14, 16, 17, 18, 19, 24",
+  "TL-0157 · AAO-HNSF 2015 – Adult Sinusitis – Statement 1A, 1B, 4, 5, 6 và cảnh báo FDA về fluoroquinolon",
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – 7. Acute sinusitis (tr. 62–63)",
+  "TL-0303 · ESC 2024 – Atrial fibrillation – mục 6.7.1, 6.7.2; Hình 9, 10, 11 (dùng cho tương tác và xử trí chảy máu, đối tượng gốc là người rung nhĩ)",
+  "TL-0562 · AAO-HNSF 2020 – Nosebleed (Epistaxis) – KAS 2, 7a, 11, 13; Bảng 10",
+  "TL-0077 · CHEST 2021 – VTE – giai đoạn điều trị, khuyến cáo 22, 26",
+  "TL-0086 · ASH 2020 – VTE treatment – khuyến cáo 12, Bảng 3",
+  "TL-0089 · ESC 2019 – Acute Pulmonary Embolism – mục 4.1; khuyến cáo NOAC khi mang thai, cho con bú",
+  "TL-0114 · Wells 2003 – D-dimer in suspected DVT – Bảng 1",
+  "TL-0620 · US MEC 2024 – Deep venous thrombosis/Pulmonary embolism",
+  "TL-0669 · TT 32/2023/TT-BYT – Điều 30, Điều 32 khoản 3",
+  "TL-0668 · TT 25/2026/TT-BYT – Mẫu số 03 (giấy khám sức khỏe người từ đủ 18 tuổi)",
+  "Nguồn bổ sung tự tìm: nhãn thuốc XARELTO (rivaroxaban), DailyMed – https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610",
+  "Nguồn bổ sung tự tìm: Samuelson Bannow B. Management of heavy menstrual bleeding on anticoagulation. Hematology Am Soc Hematol Educ Program 2020 (chỉ đọc tóm tắt) – https://doi.org/10.1182/hematology.2020000138"
+ ],
+ "ghi_chu_bien_tap": [
+  "2026-12-27 (bản 1): viết theo đặc tả HH-0961. Chỉ định kháng đông (huyết khối sau mổ ruột thừa) và hướng đổi (apixaban → rivaroxaban) cố ý khác HH-0522.",
+  "Chi tiết biên soạn, không lấy từ tài liệu: tên, sinh hiệu, số đo chân, kết quả xét nghiệm và hình ảnh, thời điểm uống thuốc, diễn biến sau khám.",
+  "Chưa có trong tài liệu đã tải: tiêu chuẩn sức khỏe cho làm việc trên cao; ảnh hưởng riêng của dung môi sơn lên xoang; số lần và thể tích rửa mũi; ngưỡng ferritin.",
+  "ESC AF 2024 dùng ngoại suy cho người không rung nhĩ (tương tác, giảm đau thay thế, hạn chế việc nguy hiểm, chảy máu nhẹ) – đã ghi rõ trong ca.",
+  "Không dùng ảnh da. Không đề xuất mục danh mục mới."
+ ]
+}

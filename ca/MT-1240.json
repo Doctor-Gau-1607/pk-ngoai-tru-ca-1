@@ -1,0 +1,694 @@
+{
+ "ma_ca": "MT-1240",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_tha_khang_tri_kiem_soat_kem",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "THA kháng trị / kiểm soát kém",
+  "chan_doan_phai_loai_tru": [
+   "THA thứ phát",
+   "Tuân thủ kém"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nam",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Tự uống thuốc trước 5 ngày",
+  "rang_buoc_nguon_luc": "Nguồn lực đầy đủ",
+  "nghe_nghiep": "Bảo vệ",
+  "yeu_to_khoi_phat": "Tiếp xúc hóa chất",
+  "thuoc_dang_dung": "Vitamin, thực phẩm chức năng",
+  "ly_do_that_su_den_kham": "Nghi ngờ tác dụng phụ của thuốc",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Ngô Văn Quới",
+  "tuoi": 78,
+  "gioi": "Nam",
+  "nghe": "Bảo vệ gác đêm ở vựa vật tư nuôi tôm (kho thức ăn, hóa chất xử lý ao)",
+  "can_nang": 58,
+  "chieu_cao": 163,
+  "xung_ho": "Bác sĩ gọi là 'ông'. Ông tự xưng 'tui', gọi 'bác sĩ'. Con gái gọi ông là 'ba'.",
+  "tinh_cach": "Ít nói, thật thà nhưng sĩ diện; sợ chủ vựa cho nghỉ vì già yếu nên nói nhẹ chuyện xây xẩm. Tin chuyện hàng xóm, dè chừng thuốc mới.",
+  "kieu_nhieu": "Tự uống thuốc trước khám: không coi thuốc cảm và thuốc sủi mua ở tiệm là 'thuốc', đổ hết cho hóa chất. Chỉ kể đúng khi được hỏi cụ thể mấy ngày nay uống gì, từ hôm nào, ngày mấy viên.",
+  "nguoi_nha": "Con gái út, chị Thắm, 46 tuổi, bán hàng ở chợ, đưa ba đi khám. Chị giữ sổ đo huyết áp, coi ba uống thuốc buổi sáng; không biết ba tự mua thuốc ở tiệm gần vựa.",
+  "ten_nguoi_nha": "Chị Thắm (con gái)",
+  "ngoai_hinh": {
+   "da": "#c68e6a",
+   "toc": "#cfcfcf",
+   "kieuToc": "ngan",
+   "ao": "#5b6b52",
+   "aoKieu": "so_mi",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "lo",
+   "nguoiNha": {
+    "da": "#d9a47e",
+    "toc": "#241a16",
+    "kieuToc": "bui",
+    "ao": "#a4667a",
+    "aoKieu": "baba",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Nặng đầu, xây xẩm khi đứng dậy mấy ngày sau khi hít bột hóa chất ở kho",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Nam 78 tuổi, bảo vệ gác đêm, con gái đưa đến buổi sáng sau ca trực. Nặng đầu, choáng khi đứng dậy mấy ngày nay; kể sáu ngày trước hít phải bột hóa chất trong kho. Đang điều trị tăng huyết áp tại trạm y tế. Sinh hiệu lúc tiếp đón: HA 178/76 mmHg, mạch 84 l/p, SpO₂ 97%.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "cap_cuu": "Ông Quới bị chuyển cấp cứu vì 178/76 và choáng, trong khi không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1). Nếu bị hạ áp gấp, người đang tụt huyết áp khi đứng dễ choáng nặng và té. Ông mất một đêm gác, còn hai loại thuốc mua ở tiệm có thể vẫn nằm trong túi áo và uống tiếp sau khi về.",
+    "chuyen_tuyen": "Ông được gửi lên chuyên khoa tim mạch với nhãn 'tăng huyết áp kháng trị' dù mới dùng hai thuốc, chưa có lợi tiểu (QĐ 5904 Phần 1 Bước 4 mục A). Trong lúc chờ khám ông vẫn uống thuốc cảm, thuốc sủi, vẫn xây xẩm khi đi tuần quanh ao ban đêm. Nỗi sợ hư thận chưa ai giải đáp nên ông dễ tự bỏ viên amlodipin.",
+    "nhap_vien": "Ông nhập viện để chỉnh huyết áp và tìm nguyên nhân. Tăng huyết áp không có tổn thương cơ quan đích cấp không cần nằm viện hạ áp nhanh (AHA/ACC 2025 mục 6.2); ông tốn viện phí, con gái bỏ buổi chợ, mất chỗ gác vài đêm. Việc quyết định vẫn là bỏ hai chế phẩm tự mua và chỉnh thuốc uống, làm được ngay hôm nay."
+   },
+   "loi_mo": "Bác sĩ coi giùm tui cái đầu, mấy bữa nay nó nặng, đứng dậy đi tuần là xây xẩm. Sáu bữa trước tui hít nhầm thuốc clo ở vựa, chắc trúng độc nó hành.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "178/76",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": [
+     "ha"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy bữa nay nặng đầu, đứng dậy là xây xẩm. Sáu ngày trước hít nhầm bột thuốc clo ở vựa, chắc trúng độc nên nó hành.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám: nặng đầu, choáng khi đứng, sau phơi nhiễm hóa chất"
+    },
+    {
+     "id": "hoa_chat",
+     "noi_dung": "Đêm đó mưa dột, một bao bột clo xử lý ao bị rách, tui hốt dọn chừng nửa tiếng, không đeo khẩu trang. Bụi bay lên cay mắt, rát họng, nghẹt mũi, hắt hơi, ho khan. Ra chỗ thoáng, rửa mặt thì đỡ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời điểm, kiểu phơi nhiễm hóa chất"
+    },
+    {
+     "id": "sau_hit",
+     "noi_dung": "Giờ hết cay mắt, còn hơi nghẹt mũi. Không khó thở, không khò khè, không đau ngực, không khạc đàm, không ói.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu tổn thương hô hấp sau hít"
+    },
+    {
+     "id": "thuoc_cam",
+     "noi_dung": "Từ hôm sau, tui ra tiệm thuốc gần vựa mua viên trị cảm nghẹt mũi, ngày uống 3 viên, nay đúng 5 ngày. Vỉ còn trong túi áo (trên vỉ: paracetamol 500 mg, phenylephrin 10 mg, clorpheniramin 2 mg).",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Tự uống 5 ngày thuốc cảm có chất co mạch và kháng histamin thế hệ 1",
+     "dieu_kien_lo": "Hỏi chung 'ông đang uống thuốc gì' chỉ kể thuốc huyết áp và thuốc bổ. Chỉ kể khi bác sĩ hỏi cụ thể mấy ngày nay (từ hôm hít hóa chất) có tự mua gì uống, thuốc cảm, thuốc nghẹt mũi, thuốc nhức đầu."
+    },
+    {
+     "id": "sui",
+     "noi_dung": "Tui mua thêm một ống thuốc sủi hạ sốt, paracetamol 500 mg, thả vô ly nước uống cho mát, giải độc: mỗi lần 2 viên, ngày 3 lần, cũng 5 ngày nay. Tui đâu có tính cái đó là thuốc.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Paracetamol viên sủi 6 viên/ngày: natri cao, trùng paracetamol",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi có uống viên sủi, nước sủi, thuốc giải độc, thuốc hạ sốt, hoặc khi hỏi tiếp 'còn gì nữa không' sau khi đã kể vỉ thuốc cảm."
+    },
+    {
+     "id": "buon_ngu",
+     "noi_dung": "Uống thuốc cảm vô thì khô miệng, đêm gác ngủ gà ngủ gật.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "y": "Tác dụng phụ của kháng histamin thế hệ 1"
+    },
+    {
+     "id": "choang",
+     "noi_dung": "Ba bữa nay đang nằm võng đứng phắt dậy đi tuần là tối mắt, lâng lâng, phải vịn cột. Khuya hôm kia suýt té; không ngất, không đụng đầu. Ngồi xuống chừng một phút thì hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Choáng theo tư thế, suýt té"
+    },
+    {
+     "id": "thuoc_ha",
+     "noi_dung": "Thuốc trạm y tế cấp: losartan 50 mg một viên, amlodipin một viên, uống buổi sáng. Hai tháng trước thấy huyết áp cao nên đổi viên amlodipin 5 thành viên 10.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đang 2 thuốc, chưa có lợi tiểu; amlodipin mới tăng liều"
+    },
+    {
+     "id": "dem_thuoc",
+     "noi_dung": "Thuốc lãnh 30 viên mỗi thứ cách đây 12 ngày, trong bọc còn đúng 18 viên mỗi thứ. Sáng nào tui cũng ghé nhà coi ba uống rồi mới đi chợ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đếm thuốc khớp: tuân thủ tốt",
+     "nguoi_noi": "nguoi_nha"
+    },
+    {
+     "id": "so_ha",
+     "noi_dung": "Chủ nhật nào tui cũng đo cho ba bằng máy bắp tay, hai tháng nay chừng 148–162 trên 70–78. Ba sáng nay ba kêu xây xẩm, tui đo 172–182 trên 74–80.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "HA tại nhà đã cao từ trước, cao hẳn lên mấy ngày nay",
+     "nguoi_noi": "nguoi_nha"
+    },
+    {
+     "id": "phu",
+     "noi_dung": "Chiều xuống hai cổ chân sưng, đi dép hằn quai, sáng ngủ dậy xẹp bớt. Bị chừng năm tuần nay, sau khi đổi viên thuốc mạnh hơn.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Phù cổ chân sau tăng liều amlodipin"
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Nói thiệt bác sĩ, tui nghi viên thuốc trắng mới đó làm hư thận nên chân mới sưng. Ông gác cổng kế bên sưng chân rồi phải chạy thận. Tui tính bỏ viên đó, mà chưa bỏ.",
+     "che_do": "giau",
+     "k": 1,
+     "y": "Động cơ thật: nghi tác dụng phụ của thuốc, sợ suy thận",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi ông lo nhất điều gì, ông nghĩ chân sưng do đâu, thuốc huyết áp có gì làm ông khó chịu, hoặc có định bỏ viên nào không."
+    },
+    {
+     "id": "vitamin",
+     "noi_dung": "Con gái mua cho chai vitamin tổng hợp loại thực phẩm chức năng, ngày một viên nén, uống nửa năm nay.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "than_kinh_am",
+     "noi_dung": "Không yếu tay chân, không méo miệng, không nói đớ, không nhìn mờ, không đau đầu dữ dội, không ói, tiểu vẫn như mọi khi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng tổn thương cơ quan đích cấp"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Đạp xe ra vựa, đi tuần vòng ao không đau ngực, không hụt hơi; đêm nằm một gối, không ngộp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng tim"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Huyết áp cao mười hai năm nay, tăng từ từ. Không có cơn hồi hộp vã mồ hôi, không yếu cơ, chuột rút. Đêm tiểu một lần. Con gái nói ba ngáy nhỏ, không thấy ngưng thở.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có chỉ điểm tăng huyết áp thứ phát"
+    },
+    {
+     "id": "muoi",
+     "noi_dung": "Cơm tối ở vựa ăn chung: cá kho mặn, mắm, dưa cải. Canh thì húp hết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn mặn"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Tự tắm rửa, đi chợ, đạp xe được. Trước vụ này chưa té lần nào, không sụt cân, trí nhớ còn tốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chức năng, suy yếu, tiền sử té ngã"
+    },
+    {
+     "id": "ruou",
+     "noi_dung": "Bỏ thuốc lá mười lăm năm. Rượu chỉ đám giỗ vài ly. Mấy bữa nay không uống.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "ca_gac",
+     "noi_dung": "Gác từ 7 giờ tối tới 6 giờ sáng, hai tiếng đi tuần một vòng, sáng về ngủ tới trưa. Sợ chủ vựa biết bị xây xẩm thì cho nghỉ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    }
+   ],
+   "kham": {
+    "ha_hai_tay": {
+     "a": "Ngồi nghỉ 5 phút, băng quấn vừa bắp tay: tay phải 174/74, tay trái 170/72 mmHg. Mạch đều 84 l/p.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 5 phút: 178/76 mmHg, mạch 80. Đứng 1 phút: 152/68, mạch 90, xây xẩm. Đứng 3 phút: 156/70. Tâm thu tụt 26 mmHg sau 1 phút.",
+     "k": 1
+    },
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, thể trạng trung bình (BMI 21,8), vòng eo 82 cm. Môi hơi khô. Không mặt tròn, không rạn da tím.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Phù mềm hai cổ chân, ấn lõm nhẹ, đối xứng; da không đỏ, không nóng; bắp chân mềm, không đau.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, T1, T2 rõ, không âm thổi, không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 84 l/p. Mỏm tim khoang liên sườn V đường trung đòn trái.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Nhịp thở 18, không co kéo; rì rào phế nang êm dịu, không ran, không khò khè.",
+     "k": 1,
+     "hien": "Lồng ngực cân đối, nhịp thở 18, không co kéo, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi phù nhẹ, họng hơi đỏ; không loét, không bỏng niêm mạc, không khàn tiếng.",
+     "k": 0
+    },
+    "mat": {
+     "a": "Kết mạc hơi đỏ nhẹ. Đồng tử hai bên 3 mm, phản xạ ánh sáng tốt.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt, không dấu thần kinh khu trú, nói rõ, không thất điều.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi, tuyến giáp không to, vòng cổ 36 cm.",
+     "k": 0
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, mu chân rõ hai bên. Không âm thổi động mạch cảnh, không âm thổi cạnh rốn.",
+     "k": 1
+    },
+    "bung": {
+     "a": "Bụng mềm, không gan lách to, không khối, không âm thổi.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Động mạch võng mạc hẹp nhẹ; không xuất huyết, xuất tiết, không phù gai.",
+     "k": 0
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đi không cần dụng cụ; đứng lên hơi chậm, phải vịn lúc đầu, sau đó đi vững.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,9 mmol/L · Creatinin 98 µmol/L (3 tháng trước: 95) · eGFR 68 mL/ph/1,73m²",
+     "n": "Trả lời nỗi lo 'hư thận' và là mốc trước khi thêm lợi tiểu (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 137 · K 4,2 · Cl 101 mmol/L",
+     "n": "Mốc trước khi thêm indapamid (lợi tiểu gây rối loạn điện giải, QĐ 5904 Phần 3 mục G); kali bình thường."
+    },
+    "ua": {
+     "v": "e",
+     "r": "Không protein · Không hồng cầu · Không glucose",
+     "n": "Tổng phân tích nước tiểu là xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "uacr": {
+     "v": "u",
+     "r": "18 mg/g",
+     "n": "Tìm tổn thương thận do THA (ESC 2024 Bảng 13: nhóm bệnh nhu mô thận)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 82 l/p, trục trung gian, không dày thất trái (Sokolow-Lyon 31 mm), không ST chênh, QT bình thường.",
+     "n": "Xét nghiệm cơ bản (QĐ 5904 Phần 1 Bước 2); loại rối loạn nhịp ở người choáng, suýt té."
+    },
+    "glu": {
+     "v": "u",
+     "r": "5,4 mmol/L",
+     "n": "Xét nghiệm cơ bản định kỳ (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "lipid": {
+     "v": "u",
+     "r": "Cholesterol TP 4,9 · LDL-C 2,9 · HDL-C 1,2 · TG 1,6 mmol/L",
+     "n": "Đánh giá yếu tố nguy cơ tim mạch đi kèm (QĐ 5904 Phần 1 Bước 2)."
+    },
+    "ctm": {
+     "v": "a",
+     "bang": {
+      "hgb": 134,
+      "hct": 0.4,
+      "wbc": 6.8,
+      "plt": 228
+     },
+     "r": "Công thức máu trong giới hạn bình thường."
+    },
+    "liver": {
+     "v": "a",
+     "r": "AST 32 · ALT 28 U/L",
+     "n": "Đã uống 4,5 g paracetamol/ngày × 5 ngày, trên mức 4 g (AHA/ACC 2025 Bảng 11): thử men gan là hợp lý."
+    },
+    "aldo": {
+     "v": "a",
+     "r": "Aldosteron 9 ng/dL · Renin hoạt tính 1,1 ng/mL/giờ · ARR 8 (không tăng)",
+     "n": "ESC 2024 cân nhắc tầm soát rộng, chưa bắt buộc khi chưa kháng trị, không hạ kali. Lúc này khó diễn giải: ARB gây âm tính giả, đang nạp nhiều natri (ESC 2024 Bảng 12)."
+    },
+    "holter_ha": {
+     "v": "a",
+     "r": "HA trung bình ban ngày 160/72, ban đêm (lúc đang gác) 152/68 mmHg.",
+     "n": "HA tại nhà đã đủ xác nhận chưa kiểm soát; ESH 2023 mục 15.3.1.4: ABPM có ích ở người cao tuổi dùng nhiều thuốc để tìm cơn tụt áp."
+    },
+    "echo": {
+     "v": "a",
+     "r": "EF 62%, thành thất trái không dày, rối loạn thư giãn độ I, van không tổn thương đáng kể.",
+     "n": "Không cấp thiết: không triệu chứng tim, ECG không dày thất."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mUI/L · FT4 14 pmol/L",
+     "n": "Không có gợi ý bệnh giáp (ESC 2024 Bảng 13)."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim không to, phổi không tổn thương.",
+     "n": "Phổi nghe sạch, SpO₂ 97%: không bắt buộc."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Choáng theo tư thế, không dấu thần kinh khu trú."
+    },
+    "doppler_than": {
+     "v": "n",
+     "n": "Không âm thổi bụng, không khởi phát đột ngột, creatinin ổn định."
+    },
+    "pche": {
+     "v": "n",
+     "n": "Hít bột clo, không phải thuốc trừ sâu phospho hữu cơ; đồng tử, tiết dịch bình thường."
+    },
+    "abg": {
+     "v": "n",
+     "n": "Không khó thở, SpO₂ 97%."
+    },
+    "metanephrin": {
+     "v": "n",
+     "n": "Không có cơn đau đầu, vã mồ hôi, hồi hộp."
+    },
+    "psg": {
+     "v": "n",
+     "n": "Ngáy nhỏ, không ngưng thở, không béo, cổ 36 cm."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Tăng huyết áp tâm thu đơn độc độ 2, kiểm soát kém trên hai thuốc (losartan, amlodipin), nặng thêm 5 ngày nay do tự uống thuốc cảm có phenylephrin và paracetamol viên sủi nhiều natri",
+     "n": "HA 174/74 sau nghỉ, HA nhà 2 tháng trước đã 148–162 (trên ngưỡng 135/85, ESC 2024 mục 5.2.3), tăng lên 172–182 đúng đợt tự uống thuốc; thuốc nghẹt mũi làm tăng HA phụ thuộc liều (ESH 2023 Bảng 20).",
+     "ok": 1
+    },
+    {
+     "t": "Hạ huyết áp tư thế đứng kèm tăng huyết áp khi nằm",
+     "n": "Tâm thu tụt 26 mmHg sau đứng 1 phút, có triệu chứng; ngưỡng ≥ 20/10 mmHg (ESC 2024 mục 5.5.3).",
+     "ok": 1
+    },
+    {
+     "t": "Phù cổ chân do amlodipin 10 mg",
+     "n": "Xuất hiện sau tăng liều, đối xứng, nặng về chiều; phù chi dưới của amlodipin phụ thuộc liều (AHA/ACC 2025 Bảng 13); không có dấu suy tim, thận.",
+     "ok": 1
+    },
+    {
+     "t": "Dùng trùng paracetamol từ hai chế phẩm, 4,5 g/ngày trong 5 ngày",
+     "n": "Viên cảm 1,5 g cộng viên sủi 3 g; vượt mức < 4 g/ngày (AHA/ACC 2025 Bảng 11) và < 3 g/ngày cho người cao tuổi, THA (QĐ 361/2014, phụ lục NSAID).",
+     "ok": 1
+    },
+    {
+     "t": "Tăng huyết áp kháng trị thật",
+     "n": "Chưa đủ: mới 2 thuốc, không có lợi tiểu; kháng trị cần liều tối ưu của phác đồ có lợi tiểu, xác nhận ngoài phòng khám, đã loại giả kháng trị và thứ phát (VSH/VNHA 2024 Hình 14.1; ESC 2024 Bảng 10)."
+    },
+    {
+     "t": "Tăng huyết áp thứ phát (thận, mạch thận, cường aldosteron, nội tiết, ngưng thở khi ngủ)",
+     "n": "K 4,2, creatinin ổn định, nước tiểu sạch, không âm thổi bụng, không cơn vã mồ hôi, không dấu ngưng thở; HA tăng từ từ 12 năm. Thứ đang đẩy HA lên là thuốc ngoại sinh. Nghĩ lại nếu kháng trị hoặc hạ kali. (AHA/ACC 2025 Bảng 10 xếp THA do thuốc, chất vào nhóm thứ phát; phần đó đã thấy rõ ở đây.)"
+    },
+    {
+     "t": "Tuân thủ điều trị kém",
+     "n": "Đếm thuốc khớp (còn 18/30 sau 12 ngày), con gái chứng kiến mỗi sáng. Ông mới định bỏ amlodipin, chưa bỏ."
+    },
+    {
+     "t": "Cơn tăng huyết áp cấp cứu",
+     "n": "HA 178/76, không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Ngộ độc hóa chất cấp (hít clo, hoặc thuốc trừ sâu)",
+     "n": "Triệu chứng kích ứng mũi họng, mắt đã giảm; không khó thở, phổi sạch, SpO₂ 97%, đồng tử bình thường. Choáng khi đứng có giải thích khác."
+    },
+    {
+     "t": "Bệnh thận do thuốc hạ áp gây phù",
+     "n": "Đây là điều ông sợ: eGFR 68, creatinin gần như không đổi, không protein niệu."
+    },
+    {
+     "t": "Đột quỵ hoặc cơn thiếu máu não thoáng qua",
+     "n": "Choáng hết khi ngồi xuống, theo tư thế, không dấu khu trú."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Ngưng ngay viên cảm có phenylephrin và clorpheniramin; còn nghẹt mũi thì rửa, nhỏ nước muối sinh lý",
+     "v": "c",
+     "n": "Thuốc co mạch chống nghẹt mũi làm tăng HA phụ thuộc liều (ESH 2023 Bảng 20); tránh khi HA chưa kiểm soát, thay bằng nước muối (AHA/ACC 2025 Bảng 11). Clorpheniramin: tránh ở người cao tuổi (AGS Beers 2023, Bảng 2)."
+    },
+    {
+     "t": "Ngưng paracetamol viên sủi; không dùng chồng hai thuốc có paracetamol. Còn nhức đầu thì paracetamol viên nén thường, tổng dưới 3 g/ngày",
+     "v": "c",
+     "n": "Viên sủi paracetamol 500 mg có thể chứa 16,9 mmol natri mỗi viên, 6 viên vượt mức natri khuyên cho cả ngày (George và cs., BMJ 2013; ESC 2024 mục 8.2.1.1). Liều: < 3 g/ngày ở người cao tuổi, THA (QĐ 361/2014); AHA/ACC 2025 Bảng 11 ghi < 4 g/ngày, chọn mức thận trọng hơn."
+    },
+    {
+     "t": "Tăng cường thuốc: giữ losartan 50 mg, giảm amlodipin 10 → 5 mg, thêm indapamid SR 1,5 mg buổi sáng; HOẶC giữ nguyên hai thuốc, đo lại HA nằm–đứng sau 2 tuần ngưng thuốc gây tăng HA rồi mới thêm",
+     "v": "c",
+     "n": "Cách 1: HA đã cao 2 tháng trước đợt này; bước 3 là A + C + D (QĐ 5904/2019 Phần 1 mục C; ESC 2024, I, B). Giảm amlodipin vì đang phù (AHA/ACC 2025 Bảng 13). Cách 2: mới có hạ HA tư thế, sửa nguyên nhân đảo ngược trước (ESC 2024 mục 9.5). Cả hai chấp nhận được."
+    },
+    {
+     "t": "Dặn đổi tư thế chậm (ngồi mép võng rồi mới đứng, nhất là khi dậy đi tuần), uống đủ nước, tránh rượu và bữa quá no",
+     "v": "c",
+     "n": "Hạ HA tư thế kèm THA: biện pháp không dùng thuốc là đầu tay (ESC 2024, Bảng khuyến cáo 24 và mục 9.5)."
+    },
+    {
+     "t": "Giải thích chân sưng nhiều khả năng do amlodipin, thận hiện chưa suy; thống nhất không tự bỏ thuốc, có tác dụng phụ thì quay lại ngay",
+     "v": "c",
+     "n": "Trả lời đúng nỗi lo thật. Không tự ý bỏ thuốc, giảm liều (QĐ 5904/2019 Phần 1 mục D.2); có tác dụng phụ thì không đợi hẹn (sơ đồ mục C)."
+    },
+    {
+     "t": "Thống nhất mục tiêu HA: 130 đến dưới 140 mmHg, hoặc dưới 130/80 (hướng 120–129) nếu dung nạp; đang choáng khi đứng thì đi từng bước",
+     "v": "c",
+     "n": "QĐ 5904/2019 Phần 1 Bước 5 mục A.2: 130–< 140 ở người ≥ 65 tuổi. VSH/VNHA 2024 Bảng 4: < 130/80 nếu dung nạp. ESC 2024: 120–129, không dung nạp thì thấp nhất hợp lý. ESH 2023: trước hết < 140/80. Khác nhau vì năm, bằng chứng, bối cảnh trạm xã."
+    },
+    {
+     "t": "Giảm muối dưới 5 g/ngày: bớt mắm, cá kho mặn, không húp hết canh; xem cả natri trong viên sủi",
+     "v": "c",
+     "n": "ESC 2024 mục 8.2.1.1: natri khoảng 2 g/ngày (khoảng 5 g muối); VSH/VNHA 2024 mục Đ3.7: muối < 5 g."
+    },
+    {
+     "t": "Hướng dẫn đo HA tại nhà sáng và tối, mỗi lần 2 lượt, thêm một số đo sau đứng 1 phút, ghi sổ, mang mọi vỉ thuốc khi tái khám",
+     "v": "c",
+     "n": "ESC 2024 Hình 4: 2 lần đo cách 1–2 phút, sáng và tối, 3–7 ngày."
+    },
+    {
+     "t": "Hẹn 2 tuần (thử Na, K, creatinin nếu đã thêm lợi tiểu), rồi mỗi 2–4 tuần đến khi đạt mục tiêu",
+     "v": "c",
+     "n": "AHA/ACC 2025 mục 5.2.8: xét nghiệm 2–4 tuần sau khi thêm lợi tiểu; VSH/VNHA 2024 Đ4.1: tái khám 2–4 tuần trong giai đoạn đầu; ESC 2024: nên đạt mục tiêu trong 3 tháng."
+    },
+    {
+     "t": "Tăng losartan lên 100 mg khi giảm amlodipin, chưa thêm lợi tiểu",
+     "v": "a",
+     "n": "Tăng ức chế RAS giảm được phù do chẹn kênh canxi (AHA/ACC 2025 mục 5.2.6) và có trong liều của QĐ 5904 (25–100 mg); nhưng vẫn thiếu thành phần lợi tiểu."
+    },
+    {
+     "t": "Tầm soát aldosteron/renin hoặc đo HA 24 giờ ngay hôm nay",
+     "v": "a",
+     "n": "Không sai (ESC 2024 Bảng khuyến cáo 13), nhưng nên làm sau khi hết thuốc gây nhiễu; chưa kháng trị, không hạ kali."
+    },
+    {
+     "t": "Giảm hoặc ngưng bớt thuốc hạ áp vì choáng khi đứng",
+     "v": "w",
+     "n": "HA nằm 178/76: ESC 2024 Bảng khuyến cáo 24 khuyên đổi thuốc làm nặng hạ áp tư thế, không đơn giản giảm điều trị."
+    },
+    {
+     "t": "Cho tiếp tục uống thuốc cảm cho hết vỉ, hoặc kê thuốc cảm khác có pseudoephedrin/phenylephrin",
+     "v": "w",
+     "n": "Giữ nguyên nguyên nhân làm HA tăng (ESH 2023 Bảng 20; AHA/ACC 2025 Bảng 11)."
+    },
+    {
+     "t": "Thêm spironolacton ngay vì coi là THA kháng trị",
+     "v": "w",
+     "n": "Chưa dùng lợi tiểu thiazide/giống thiazide, đang có giả kháng trị (ESC 2024 Bảng 10 và 11)."
+    },
+    {
+     "t": "Thêm thuốc chẹn alpha (doxazosin, prazosin) để hạ áp",
+     "v": "w",
+     "n": "AGS Beers 2023: tránh dùng làm thuốc hạ áp ở người cao tuổi vì hạ HA tư thế."
+    },
+    {
+     "t": "Chuyển tuyến chuyên khoa tim mạch vì THA kháng trị",
+     "v": "w",
+     "n": "Chưa đủ tiêu chuẩn: chuyển khi không đạt mục tiêu dù ≥ 3 thuốc có lợi tiểu hoặc không dung nạp (QĐ 5904 Phần 1 Bước 4 mục A)."
+    },
+    {
+     "t": "Chuyển cấp cứu vì huyết áp cao và choáng",
+     "v": "w",
+     "n": "Không có tổn thương cơ quan đích cấp (ESC 2024 mục 10.1.1; QĐ 5904 Phần 3 mục D.1)."
+    },
+    {
+     "t": "Cho ngậm hoặc uống nifedipin tác dụng nhanh để hạ áp ngay",
+     "v": "h",
+     "n": "QĐ 5904 Phần 3 mục D.1: tránh nifedipin tác dụng nhanh; người này còn đang tụt áp khi đứng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Tăng huyết áp tâm thu đơn độc độ 2 (174/74 mmHg), kiểm soát kém trên 2 thuốc",
+     "Chưa phải THA kháng trị",
+     "Yếu tố làm nặng 5 ngày nay: phenylephrin và natri từ paracetamol viên sủi (tự mua); ăn mặn",
+     "Hạ huyết áp tư thế đứng có triệu chứng (suýt té)",
+     "Phù cổ chân do amlodipin 10 mg",
+     "Paracetamol trùng lặp 4,5 g/ngày × 5 ngày; kích ứng mũi họng, mắt nhẹ sau hít bột clo đang hồi phục",
+     "Tuân thủ tốt; chưa có chỉ điểm THA thứ phát do bệnh lý; không phải cơn THA cấp cứu"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự nên làm: hỏi lý do và điều ông lo → hỏi từng loại thuốc, đặc biệt mấy ngày gần đây → đếm thuốc, xem sổ đo → đo HA ngồi đúng cách rồi nằm–đứng → khám tim, phổi, phù, thần kinh, mạch → ECG, creatinin, điện giải, nước tiểu → kết luận.",
+     "Vì sao là kiểm soát kém: HA nhà suốt 2 tháng 148–162 mmHg, trên ngưỡng 135/85 (ESC 2024 mục 5.2.3; VSH/VNHA 2024 Đ1.2.2), dù uống đều hai thuốc. Tâm thu cao, tâm trương < 90: THA tâm thu đơn độc (ESH 2023, bảng phân độ).",
+     "Điều không điển hình: người 78 tuổi đến vì choáng và suýt té, dễ khiến bác sĩ nghĩ 'tụt huyết áp' và bớt thuốc. Đo nằm–đứng cho thấy cả hai cùng có: HA nằm rất cao và tụt 26 mmHg khi đứng. ESH 2023 mục 15.3.1.4: tìm hạ HA tư thế có hệ thống ở tuổi 65–79.",
+     "Nghĩ tới thuốc tự mua vì HA nhảy từ khoảng 155 lên khoảng 178 trong vài ngày, trùng lúc nghẹt mũi. Câu hỏi then chốt: 'Từ hôm hít thuốc clo tới nay ông mua gì uống, kể cả thuốc sủi?'. Thuốc nghẹt mũi tăng HA phụ thuộc liều (ESH 2023 Bảng 20); thuốc có natri, thuốc cường giao cảm nằm trong nhóm gây tăng HA (AHA/ACC 2025 Bảng 10).",
+     "Phép tính natri: 6 viên × 16,9 mmol ≈ 101 mmol ≈ 2,3 g natri ≈ 5,9 g muối mỗi ngày, chỉ từ viên sủi (George và cs., BMJ 2013); ESC 2024 khuyên cả ngày khoảng 2 g natri. Hàm lượng natri đúng của chế phẩm ông mua phải xem trên nhãn.",
+     "Loại trừ tuân thủ kém không chỉ bằng lời: con gái nhìn ông uống mỗi sáng (ESC 2024 mục 7.4.2 nêu quan sát trực tiếp là một cách đánh giá khách quan) và đếm viên khớp. Loại trừ thứ phát bằng hỏi, khám, K, creatinin, nước tiểu; chưa cần chụp mạch hay đa ký giấc ngủ.",
+     "Tuổi ≥ 75: ông tự lo sinh hoạt, vẫn đi làm, không suy yếu vừa–nặng, dưới 85 tuổi nên điều trị theo nguyên tắc như người trẻ hơn nếu dung nạp (ESC 2024, Older and frail patients, I, A). Khả năng áp dụng: ESH 2023 mục 15.3.2 ghi chỉ có một thử nghiệm kết cục riêng cho ≥ 80 tuổi (HYVET); người suy yếu, tụt áp tư thế cần theo dõi sát hơn số liệu thử nghiệm."
+    ],
+    "phan_tich_xu_tri": [
+     "Bỏ chất làm tăng HA trước: hai chế phẩm tự mua. Thay viên co mạch bằng nước muối (AHA/ACC 2025 Bảng 11). Clorpheniramin có tính kháng cholinergic mạnh, nên tránh ở người cao tuổi (AGS Beers 2023), phù hợp với khô miệng, ngủ gật khi gác.",
+     "Rồi mới tăng điều trị: đáp án kê A + C liều thấp + lợi tiểu giống thiazide (QĐ 5904 Phần 1 mục C; ESC 2024; VSH/VNHA 2024). Hạ amlodipin về 5 mg để giải quyết chân sưng, lý do ông định bỏ thuốc. Chờ 2 tuần rồi mới thêm cũng đúng, vì vừa phát hiện hạ HA tư thế.",
+     "Lợi tiểu ở người này: kiểm Na, K, creatinin sau 2–4 tuần (AHA/ACC 2025 mục 5.2.8), xem lại choáng khi đứng. Không dùng chẹn alpha (AGS Beers 2023).",
+     "Hạ HA tư thế: không bớt thuốc một cách máy móc khi HA nằm cao; tìm nguyên nhân đảo ngược, đổi tư thế chậm, đủ nước, tránh rượu và bữa no; có thể kê cao đầu giường khi ngủ (ESC 2024 mục 9.5).",
+     "Mục tiêu có nhiều cách ghi (QĐ 5904: 130–< 140; VSH/VNHA, AHA/ACC: < 130/80; ESC: 120–129; ESH: trước hết < 140/80). Với ông, đạt < 140 mà đứng không choáng là mốc đầu, rồi mới xuống tiếp.",
+     "Không làm: CT não, Doppler thận, cholinesterase, khí máu; không chuyển cấp cứu, không nifedipin tác dụng nhanh (QĐ 5904 Phần 3 mục D.1); chưa thêm spironolacton."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Losartan",
+      "ham_luong": "50 mg",
+      "lieu": "1 viên/lần, ngày 1 lần",
+      "duong": "uống",
+      "thoi_diem": "buổi sáng",
+      "so_ngay": "lâu dài; lãnh đủ đến hẹn",
+      "ghi_chu": "Giữ nguyên liều đang dùng; khoảng liều 25–100 mg (QĐ 5904 Phần 3 mục G). Kiểm kali, creatinin."
+     },
+     {
+      "thuoc": "Amlodipin (giảm từ 10 mg)",
+      "ham_luong": "5 mg",
+      "lieu": "1 viên/lần, ngày 1 lần",
+      "duong": "uống",
+      "thoi_diem": "buổi sáng",
+      "so_ngay": "lâu dài",
+      "ghi_chu": "Giảm liều vì phù cổ chân phụ thuộc liều (AHA/ACC 2025 Bảng 13); khoảng liều 5–10 mg (QĐ 5904 Phần 3 mục G). Cất riêng viên 10 mg cũ để khỏi uống lẫn."
+     },
+     {
+      "thuoc": "Indapamid phóng thích chậm (thêm mới)",
+      "ham_luong": "1,5 mg",
+      "lieu": "1 viên/lần, ngày 1 lần",
+      "duong": "uống",
+      "thoi_diem": "buổi sáng khi đi gác về, cùng hai thuốc kia; mắc tiểu làm mất giấc ngủ ngày thì dời sang lúc ngủ dậy",
+      "so_ngay": "lâu dài; thử máu sau 2 tuần",
+      "ghi_chu": "Chọn giờ thuận tiện nhất để thành nếp (ESC 2024 mục 8.3.6). QĐ 5904 Phần 1 mục C (bước 3) và Phần 3 mục G: 1,5 mg; theo dõi Na, K, tiểu nhiều, choáng. Có viên phối hợp thì gộp để giảm số viên (VSH/VNHA 2024 Đ5.2)."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% (nhỏ, rửa mũi)",
+      "ham_luong": "chai nhỏ mũi",
+      "lieu": "vài giọt hoặc rửa nhẹ mỗi bên",
+      "duong": "nhỏ mũi",
+      "thoi_diem": "khi nghẹt mũi",
+      "so_ngay": "đến khi hết nghẹt",
+      "ghi_chu": "Thay thuốc co mạch (AHA/ACC 2025 Bảng 11); số lần cụ thể không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Paracetamol viên nén (không sủi)",
+      "ham_luong": "500 mg",
+      "lieu": "1 viên/lần khi đau, tối đa 3 lần/ngày",
+      "duong": "uống",
+      "thoi_diem": "chỉ khi nhức đầu, sau khi đã ngưng hai chế phẩm cũ",
+      "so_ngay": "vài ngày; còn đau thì khám lại",
+      "ghi_chu": "Tổng tối đa 1,5 g/ngày theo đơn, luôn dưới 3 g/ngày (QĐ 361/2014, phụ lục NSAID)."
+     },
+     {
+      "thuoc": "Viên cảm paracetamol + phenylephrin + clorpheniramin (NGƯNG)",
+      "ham_luong": "500 mg/10 mg/2 mg",
+      "lieu": "ngưng",
+      "duong": "uống",
+      "thoi_diem": "từ hôm nay",
+      "so_ngay": "không dùng lại",
+      "ghi_chu": "ESH 2023 Bảng 20; AHA/ACC 2025 Bảng 11; AGS Beers 2023 Bảng 2."
+     },
+     {
+      "thuoc": "Paracetamol viên sủi (NGƯNG)",
+      "ham_luong": "500 mg",
+      "lieu": "ngưng",
+      "duong": "uống",
+      "thoi_diem": "từ hôm nay",
+      "so_ngay": "không dùng lại",
+      "ghi_chu": "Natri cao và trùng paracetamol (George và cs., BMJ 2013; QĐ 361/2014)."
+     }
+    ],
+    "dan_do": [
+     "Bỏ ngay vỉ thuốc cảm và ống thuốc sủi. Muốn mua thuốc gì ở tiệm thì đưa toa huyết áp cho người bán xem, hoặc hỏi trạm y tế trước.",
+     "Uống đủ ba thứ thuốc mỗi ngày vào giờ cố định, viên amlodipin là viên 5 mg; tiểu nhiều làm mất giấc ngủ ngày thì báo để dời giờ viên lợi tiểu. Đừng tự bỏ viên nào; chân còn sưng hoặc khó chịu thì quay lại (QĐ 5904 Phần 1 mục D.2).",
+     "Dậy đi tuần: ngồi mép võng một lát, cử động chân, rồi mới đứng, tay vịn chắc; xây xẩm thì ngồi xuống ngay (ESC 2024 mục 9.5). Uống đủ nước, tránh rượu, đừng ăn quá no.",
+     "Đo huyết áp sáng và tối, mỗi lần 2 lượt cách 1–2 phút, 3–7 ngày trước hẹn; thêm một lượt sau khi đứng 1 phút (ESC 2024 Hình 4).",
+     "Ăn bớt mắm, cá kho mặn, không húp hết nước canh; muối dưới 5 g/ngày (VSH/VNHA 2024 Đ3.7).",
+     "Đi cấp cứu ngay nếu đau ngực, khó thở, thở nhanh nông, nhìn mờ, đau đầu dữ dội, nôn, lơ mơ, co giật, yếu tay chân, nói khó, tiểu ít hẳn (QĐ 5904 Phần 3 mục D.1); ngất hoặc té đập đầu cũng đi ngay (dặn thêm theo tình huống của ông).",
+     "Quay lại sau 2 tuần, đi cùng con gái, mang sổ đo và mọi vỉ, chai thuốc; thử máu kali, natri, creatinin (AHA/ACC 2025 mục 5.2.8)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Ông bỏ hai chế phẩm tự mua, uống ba thuốc theo đơn mới. Sau 2 tuần HA nhà khoảng 160/72, đứng dậy bớt xây xẩm, Na 136, K 3,9, creatinin 104 µmol/L; chân còn sưng nhẹ. Tuần thứ 4 còn 150/70, losartan được tăng lên 100 mg. Tuần 10 là 142/68, hết phù, không choáng. Gần 4 tháng mới xuống 134/68, chậm hơn mốc 3 tháng mong đợi. Bài học về quỹ đạo: phần do thuốc co mạch và natri giảm sớm, phần THA nền cần chỉnh từng bước; chậm mà không có dấu nguy hiểm thì kiểm lại thuốc, cách đo, muối trước khi đổi nhãn thành kháng trị.",
+ "nhieu": [
+  "Bột clo trong kho: kích ứng mũi họng, mắt nhẹ là có thật, nhưng không giải thích HA cao và choáng khi đứng. Nó chỉ là khởi đầu của việc tự mua thuốc.",
+  "Chai vitamin tổng hợp (thực phẩm chức năng, viên nén) uống nửa năm: không trùng thời điểm; vẫn nên xem nhãn.",
+  "'Chắc trúng độc' và câu chuyện ông gác cổng chạy thận."
+ ],
+ "bai_hoc_bien": [
+  "Tự uống thuốc 5 ngày: phải hỏi tên, số viên, số ngày, và hỏi riêng viên sủi, thuốc cảm; người bệnh thường không tính là thuốc.",
+  "Rất cao tuổi: choáng, suýt té có thể là cách biểu hiện; luôn đo HA nằm–đứng trước khi tăng hay giảm thuốc.",
+  "Nghi tác dụng phụ: phải hỏi mới ra, và cần trả lời bằng kết quả thận cụ thể, nếu không người bệnh sẽ tự bỏ thuốc.",
+  "Nguồn lực đầy đủ không có nghĩa làm hết: chỉ định xét nghiệm trả lời được câu hỏi hôm nay.",
+  "Khỏi chậm hơn dự kiến: hẹn mốc đánh giá rõ, chỉnh từng bước ở người có hạ HA tư thế."
+ ],
+ "diem_nho": [
+  "Trước khi gọi là kháng trị: kiểm tuân thủ, cách đo, thuốc làm tăng HA, muối, rượu, THA thứ phát (ESC 2024 Bảng 11).",
+  "Kháng trị: ≥ 140/90 dù liều tối đa dung nạp của lợi tiểu thiazide/giống thiazide + ức chế RAS + chẹn canxi, xác nhận ngoài phòng khám (ESC 2024 Bảng 10).",
+  "Thuốc cảm co mạch, NSAID, thuốc chứa natri làm HA tăng (AHA/ACC 2025 Bảng 10, 11; ESH 2023 Bảng 20).",
+  "Hạ HA tư thế: tụt ≥ 20/10 mmHg sau đứng 1–3 phút (ESC 2024 mục 5.5.3); HA nằm cao thì không bớt thuốc máy móc."
+ ],
+ "nguon": [
+  "BYT – QĐ 5904/QĐ-BYT 2019 – TL-0284 – Phần 1 (Bước 2, 4, 5 mục A, C – sơ đồ trang in 5, D); Phần 3 mục D.1, G.",
+  "VSH/VNHA 2024 – TL-0288 – Bảng 4; Đ1.2.2; Đ3.7; Hình 14.1; Đ4.1.",
+  "ESC 2024 Elevated BP and hypertension – TL-0305 – mục 5.5.3; 7.4.2; 8.2.1.1; 9.5; 10.1.1; Hình 4; Bảng 10–13; Bảng khuyến cáo Older and frail, 13, 24.",
+  "ESH 2023 – TL-0312 – bảng phân độ; Bảng 20; mục 15.3.1.4; 15.3.2.",
+  "2025 AHA/ACC High BP Guideline – TL-0297 – Bảng 10, 11, 13; mục 5.2.6; 5.2.8; 6.2.",
+  "AGS Beers 2023 – TL-0022 – Bảng 2.",
+  "BYT – QĐ 361/QĐ-BYT 2014 – TL-0286 – phụ lục NSAID, bảng nguy cơ.",
+  "Nguồn bổ sung tự tìm: George J và cs. Sodium-containing effervescent, dispersible, and soluble drugs… BMJ 2013;347:f6954. https://doi.org/10.1136/bmj.f6954"
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2027-01-02. Đọc: TL-0284, TL-0288, TL-0305, TL-0312, TL-0297, TL-0022, TL-0286; thêm BMJ 2013 (PubMed).",
+  "Chỗ thiếu: tài liệu đã tải không có hướng dẫn riêng về hít bột clo (ca chỉ dựa dấu hiệu khám); không có hàm lượng natri của chế phẩm sủi tại Việt Nam; số lần nhỏ nước muối.",
+  "Mâu thuẫn theo mục cũ: mục tiêu HA người ≥ 65 tuổi (MT-0042/0018); hạ HA tư thế khi HA chưa đạt (MT-0212); paracetamol tối đa; thuốc thông mũi uống (HH-0005); tầm soát aldosteron chấm a.",
+  "Kết cục và thời gian đáp ứng là tình tiết thiết kế, không phải số liệu y văn."
+ ]
+}

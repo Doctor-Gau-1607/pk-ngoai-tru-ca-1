@@ -1,0 +1,744 @@
+{
+ "ma_ca": "MT-0310",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": 1,
+ "benh": "MT_dtd_tip2_theo_doi",
+ "so_cai": {
+  "chuyen_khoa": "Bệnh mạn tính người lớn",
+  "chan_doan_dich": "Đái tháo đường type 2 (theo dõi)",
+  "chan_doan_phai_loai_tru": [
+   "ĐTĐ type 1/LADA",
+   "ĐTĐ thứ phát"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Giấu tiền sử",
+  "rang_buoc_nguon_luc": "Không có siêu âm",
+  "nghe_nghiep": "Nông dân đã nghỉ hưu",
+  "yeu_to_khoi_phat": "Sau đi xa ngồi lâu",
+  "thuoc_dang_dung": "Thuốc nhỏ mũi kéo dài",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Khỏi chậm hơn dự kiến"
+ },
+ "benh_nhan": {
+  "ten": "Lâm Thị Ráng",
+  "tuoi": 78,
+  "gioi": "Nữ",
+  "nghe": "Nông dân đã nghỉ (hơn 40 năm làm ruộng, làm vườn ở miền Tây)",
+  "can_nang": 47,
+  "chieu_cao": 150,
+  "xung_ho": "Bác sĩ gọi bà là 'bà' hoặc 'bác'. Bà tự xưng 'tui', gọi bác sĩ là 'bác sĩ'.",
+  "tinh_cach": "Cứng cỏi, ít than, quen tự lo. Nói giọng miền Tây chậm rãi, hay nhắc con gái út ở xa. Sợ con trai ở sát nhà biết mình từng đau nặng thì không cho đi xe nữa. Biết chữ, đọc chậm, giữ giấy tờ kỹ trong túi xách.",
+  "kieu_nhieu": "Giấu tiền sử: hỏi bệnh cũ thì nói 'có tiểu đường với cao máu thôi'. Chỉ kể cơn yếu tay, nói đớ và đưa giấy ra viện khi bác sĩ hỏi thẳng từng triệu chứng, hỏi có nằm viện ở chỗ con gái không, hỏi từng uống thuốc loãng máu hay thuốc mỡ máu, hoặc nói rõ chuyện khám được giữ kín rồi hỏi lại. Nếu bị trách 'sao giấu' thì bà im, chỉ xin thuốc rồi về.",
+  "nguoi_nha": null,
+  "ngoai_hinh": {
+   "da": "#c99a74",
+   "toc": "#d4d1cc",
+   "kieuToc": "bui",
+   "ao": "#6b5b4a",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 3,
+   "bieuCam": "met"
+  }
+ },
+ "ly_do_kham": "Đi xe đò về mệt rã người, ê ẩm; xin lấy thuốc tiểu đường và thuốc huyết áp",
+ "khoa_cls": {
+  "nhom": [
+   "sieu_am"
+  ],
+  "loi_bao": "Phòng khám không có máy siêu âm (không siêu âm bụng, tim hay động mạch cảnh; CT và nội soi cũng không có tại chỗ). Làm được: đường huyết mao mạch, xét nghiệm máu và nước tiểu, điện tim, X-quang."
+ },
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "ket_luan": "ve_hen",
+   "tiep_don": "Bà Lâm Thị Ráng, 78 tuổi, làm ruộng nay đã nghỉ, đái tháo đường típ 2 khoảng 12 năm, lĩnh thuốc ở trạm y tế, đến một mình. Than mệt và ê ẩm người từ khi đi xe đò về cách đây 6 ngày, thuốc sắp hết. Cân 47 kg, cao 150 cm (BMI 20,9). Sinh hiệu: HA 152/86 mmHg, mạch 82 l/p đều, nhiệt độ 36,7 °C, nhịp thở 18 l/p, SpO₂ 97%.",
+   "loi_mo": "Chào bác sĩ. Tui lên con Út ở trên đó rồi đi xe đò về, mà cả tuần nay người nó mệt rã rời, ê ẩm hết trơn, đêm đi tiểu hoài. Bác sĩ cho tui xin thuốc tiểu đường với thuốc cao máu, gần hết rồi.",
+   "sinh_hieu": {
+    "mach": 82,
+    "ha": "152/86",
+    "nhiet": "36,7",
+    "nhip_tho": 18,
+    "spo2": 97,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Đi xe đò từ nhà con gái út trên Tây Nguyên về cách đây 6 ngày, ngồi gần 10 tiếng. Về tới giờ người mệt, ê ẩm cổ vai và thắt lưng, đêm dậy tiểu nhiều. Thuốc tiểu đường với huyết áp gần hết.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "chuyen_di",
+     "noi_dung": "Ở trên con gái gần một tháng. Trên xe không dám uống nước vì sợ mắc tiểu giữa đường. Ở nhà con thì ăn bánh, chè, mít nhiều hơn ở nhà mình.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bối cảnh sau chuyến đi"
+    },
+    {
+     "id": "trieu_chung",
+     "noi_dung": "Khoảng 3 tuần nay khát hơn, đêm tiểu 3 lần (trước chỉ 1 lần), buổi chiều mệt, ăn hơi kém; cân không sụt. Không đau bụng, không nôn, không lơ mơ, không sốt, không tiểu buốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Tăng đường huyết có triệu chứng, chưa có dấu mất bù"
+    },
+    {
+     "id": "dau_moi",
+     "noi_dung": "Ê ẩm cổ vai và hai bên thắt lưng, đỡ khi nằm, không lan xuống chân, không tê yếu chân, không đau nhức về đêm, không té ngã hay va đập.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đau cơ sau ngồi lâu, không có dấu báo động"
+    },
+    {
+     "id": "tsu_dtd",
+     "noi_dung": "Phát hiện tiểu đường típ 2 khoảng 12 năm trước (66 tuổi) ở bệnh viện huyện. Từ đó chỉ uống thuốc viên, chưa tiêm insulin, chưa từng nằm viện vì đường huyết. Sổ trạm: HbA1c 6 tháng trước 7,9%.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thời gian bệnh, điều trị, HbA1c cũ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Trạm cấp metformin 850 mg ngày 2 lần sau ăn và amlodipin 5 mg buổi sáng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Thuốc kê đơn"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "Đem theo thuốc lên con gái không đủ: mấy tuần đó metformin còn uống ngày 1 viên, amlodipin bữa có bữa không. Về nhà 6 ngày nay uống lại đủ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Gián đoạn thuốc trong chuyến đi"
+    },
+    {
+     "id": "nho_mui",
+     "noi_dung": "Nghẹt mũi nhiều năm, tự mua lọ naphazolin 0,05% nhỏ ngày 4–5 lần, hơn 2 năm nay; trên xe máy lạnh nhỏ nhiều hơn. Lọ chỉ ghi naphazolin.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì khác' thì nói 'hổng có'. Kể khi hỏi thuốc nhỏ, thuốc xịt, thuốc tự mua ở tiệm, hoặc hỏi nghẹt mũi.",
+     "k": 1,
+     "y": "Thuốc co mạch mũi dùng kéo dài"
+    },
+    {
+     "id": "tia",
+     "noi_dung": "Khoảng 14 tháng trước, đang ở nhà con gái, sáng sớm tự nhiên tay phải yếu, rớt chén cơm, nói đớ, chừng nửa tiếng thì hết hẳn. Nằm bệnh viện tỉnh 3 ngày, bác sĩ nói 'cơn thiếu máu não thoáng qua'. Giấy ra viện còn trong túi xách: CT não không chảy máu; siêu âm động mạch cảnh có mảng xơ vữa hai bên, hẹp dưới 50%; điện tim nhịp xoang; đường máu lúc vào 9,6 mmol/L; LDL-C 3,5 mmol/L; eGFR 57. Toa về: aspirin 81 mg, atorvastatin 20 mg, amlodipin 5 mg.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'trước giờ có bệnh gì khác, có nằm viện không' lần đầu thì đáp 'hổng có, chỉ tiểu đường với cao máu'. Kể khi hỏi cụ thể đã bao giờ yếu liệt tay chân, méo miệng, nói đớ, mờ mắt thoáng qua; hỏi có nằm viện trên chỗ con gái; hỏi từng được kê aspirin hay thuốc mỡ máu; hoặc khi bác sĩ hứa giữ kín, không tự ý báo con, rồi hỏi lại.",
+     "k": 1,
+     "y": "Tiền sử cơn thiếu máu não thoáng qua: đổi phân tầng nguy cơ và điều trị"
+    },
+    {
+     "id": "tu_ngung",
+     "noi_dung": "Uống aspirin với thuốc mỡ máu đúng 1 tháng thì hết toa, về dưới nhà không mua nữa; bà hàng xóm nói uống aspirin lâu ngày lủng bao tử. Từ đó tới nay chưa bị lại lần nào.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói sau khi đã kể cơn yếu tay, hoặc khi hỏi trúng aspirin, thuốc mỡ máu.",
+     "k": 1,
+     "y": "Bỏ thuốc dự phòng thứ phát"
+    },
+    {
+     "id": "canh_bao_am",
+     "noi_dung": "Từ sau lần đó tới nay, kể cả chuyến đi này, không yếu tay chân, méo miệng, nói khó, mờ mắt hay chóng mặt quay cuồng; không đau ngực, không khó thở, nằm đầu bằng ngủ được, không phù.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có triệu chứng thần kinh, tim mạch mới"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Chưa từng loét dạ dày, chưa đi cầu phân đen, không đau thượng vị, không dị ứng thuốc. Đau nhức thì thỉnh thoảng uống 1 viên paracetamol 500 mg, không uống thuốc đau khớp hay NSAID.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ chảy máu trước khi dùng lại aspirin"
+    },
+    {
+     "id": "thu_phat",
+     "noi_dung": "Không uống corticoid, thuốc bắc, thuốc tễ, không chích khớp. Chưa từng viêm tụy, không đau bụng tái đi tái lại, không tiêu phân mỡ, không có bệnh tuyến giáp.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Rà nguyên nhân đái tháo đường thứ phát"
+    },
+    {
+     "id": "lao_khoa",
+     "noi_dung": "Ở một mình, con trai ở sát nhà qua lại; tự nấu ăn, tự lo thuốc. Một năm nay không té. Không són tiểu, không ngứa vùng kín. Trí nhớ ổn; mấy bữa nay ngủ chập chờn vì đi tiểu và nghẹt mũi.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Đánh giá lão khoa: tự chăm sóc, té ngã, són tiểu"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Chị ruột bị tiểu đường típ 2. Chưa bao giờ hút thuốc, không uống rượu.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "Ăn cơm với cá kho, rau vườn; thích chè và trái cây ngọt. Sáng vẫn ra vườn tưới rau, không tập gì thêm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "bien_chung",
+     "noi_dung": "Mắt mờ dần vài năm nay, hơn 2 năm chưa khám mắt. Chân không tê rát, không vết loét.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "dong_co",
+     "noi_dung": "Lý do thật: muốn được 'khám tổng quát một lượt' coi còn đủ sức đi xe lên con Út ăn Tết không. Trong bụng sợ bị 'trúng gió' lại như năm ngoái mà không dám nói, sợ thằng Hai (con trai) biết thì cấm đi.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ hỏi bà lo điều gì nhất, mong gì ở lần khám này, hay sắp tới có dự định đi đâu.",
+     "k": 1,
+     "y": "Động cơ thật: muốn kiểm tra tổng quát"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Cân 47 kg (giấy ra viện 14 tháng trước: 48 kg), BMI 20,9, vòng eo 80 cm. Niêm mạc hồng, ẩm. Không phù. Mặt không tròn đỏ, không rạn da tím, không sạm da. Tuyến giáp không to.",
+     "k": 1
+    },
+    "ha_hai_tay": {
+     "a": "Ngồi nghỉ 5 phút đo lại: tay phải 146/82, tay trái 144/80 mmHg.",
+     "k": 1
+    },
+    "ha_tu_the": {
+     "a": "Nằm 146/80; đứng sau 1 và 3 phút 136/78 mmHg, không chóng mặt: không hạ huyết áp tư thế.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Tỉnh, định hướng đúng, nói rõ. Mặt cân đối. Sức cơ tứ chi 5/5, giơ hai tay không rơi. Cảm giác, phản xạ đều hai bên, Babinski âm tính. Hiện không dấu thần kinh khu trú.",
+     "k": 1
+    },
+    "tim": {
+     "a": "Tim đều 82 l/p, không âm thổi. Tĩnh mạch cổ không nổi.",
+     "k": 1,
+     "hien": "Tim đều, tần số 82 l/p. Tĩnh mạch cổ không nổi ở tư thế 45 độ.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "phoi": {
+     "a": "Rì rào phế nang êm, không ran.",
+     "k": 0,
+     "hien": "Lồng ngực cân đối, nhịp thở 18 l/p.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi hai bên",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm, không ran."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Bắp chân mềm, không đau dọc tĩnh mạch sâu, chu vi hai bên chênh dưới 1 cm, không phù. Bàn chân khô, gót nứt nhẹ, không loét, không chai. Monofilament 10 g cảm nhận đủ; âm thoa 128 Hz giảm nhẹ ở hai ngón cái.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch mu chân, chày sau bắt được hai bên. Không nghe âm thổi động mạch cảnh.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Cơ cạnh sống cổ và thắt lưng căng, đau nhẹ khi ấn; không đau chói mỏm gai, không biến dạng cột sống, Lasègue âm tính. Gối lạo xạo nhẹ.",
+     "k": 1
+    },
+    "hong_tai_mui": {
+     "a": "Niêm mạc mũi đỏ, cuốn mũi dưới sưng nề hai bên, ít dịch trong; không polyp, không mủ. Họng bình thường.",
+     "k": 1
+    },
+    "nhan_thuc_moca": {
+     "a": "Định hướng đúng, nhớ lại đủ 3 từ, vẽ đồng hồ đúng: sàng lọc nhanh chưa thấy suy giảm nhận thức.",
+     "k": 0
+    },
+    "tam_than": {
+     "a": "Khí sắc hơi lo khi nhắc chuyện đi xa; GDS-5 được 1/5 (không gợi ý trầm cảm). Không ý tưởng tự hại.",
+     "k": 0
+    },
+    "dang_di_thang_bang": {
+     "a": "Đứng dậy vịn nhẹ tay ghế, đi vững, không cần gậy.",
+     "k": 0
+    },
+    "day_mat": {
+     "a": "Soi trực tiếp: chưa thấy xuất huyết, xuất tiết rõ; thủy tinh thể đục nhẹ. Không thay được khám mắt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "glu_mm": {
+     "v": "u",
+     "r": "11,8 mmol/L (2 giờ sau ăn sáng)",
+     "ab": 1,
+     "n": "Xác nhận tăng đường huyết ngay tại bàn."
+    },
+    "hba1c": {
+     "v": "e",
+     "r": "8,5% (6 tháng trước 7,9%)",
+     "ab": 1,
+     "n": "Đang không đạt mục tiêu và sẽ đổi thuốc: đo nay, làm lại sau 3 tháng (ADA 2026 KC 6.2)."
+    },
+    "creat": {
+     "v": "e",
+     "r": "Ure 6,4 mmol/L · Creatinin 94 µmol/L · eGFR 53 mL/ph/1,73m²",
+     "bang": {
+      "ure": 6.4,
+      "creat": 94,
+      "egfr": 53
+     },
+     "ab": 1,
+     "n": "So với eGFR 57 cách 14 tháng: giảm dưới 60 kéo dài quá 3 tháng, đủ tính mạn (KDIGO 2024 PP 1.1.3.1). Cần cho liều metformin, chọn SGLT2i và ức chế thụ thể."
+    },
+    "lyte": {
+     "v": "e",
+     "r": "Na 138 · K 4,4 · Cl 103 mmol/L",
+     "bang": {
+      "na": 138,
+      "k": 4.4,
+      "cl": 103
+     },
+     "n": "Kali nền trước thuốc ức chế thụ thể angiotensin (ADA 2026 KC 10.11)."
+    },
+    "uacr": {
+     "v": "e",
+     "r": "68 mg/g (mức A2), một mẫu",
+     "ab": 1,
+     "n": "Cần 2/3 mẫu bất thường trong 3–6 tháng mới xác nhận (ADA 2026 mục 11)."
+    },
+    "lipid": {
+     "v": "e",
+     "r": "Cholesterol TP 5,3 · LDL-C 3,3 · HDL-C 1,2 · TG 1,8 mmol/L",
+     "ab": 1,
+     "n": "Nền trước khi dùng lại statin; xa đích sau cơn thiếu máu não (ADA 2026 KC 10.17, 10.27)."
+    },
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang 80 l/p đều, không rung nhĩ, không sóng Q bệnh lý, không biến đổi ST–T.",
+     "n": "Rà rung nhĩ sau cơn thiếu máu não và thiếu máu cơ tim im lặng ở người già mệt. Rung nhĩ sẽ đổi sang chống đông (QĐ 3312/2024, mục chống đông)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "BC 6,8 G/L · Hb 122 g/L · TC 232 G/L",
+     "bang": {
+      "wbc": 6.8,
+      "neu_pct": 62,
+      "lym_pct": 28,
+      "hgb": 122,
+      "hct": 0.37,
+      "mcv": 88,
+      "plt": 232
+     },
+     "n": "Nền trước aspirin, loại thiếu máu gây mệt (QĐ 5481 Bảng 2)."
+    },
+    "ua": {
+     "v": "u",
+     "r": "Glucose 2+ · Ceton âm tính · Protein vết · Bạch cầu, nitrit âm tính",
+     "bang": {
+      "u_glu": "2+",
+      "u_ket": "Âm tính",
+      "u_pro": "Vết",
+      "u_leu": "Âm tính",
+      "u_nit": "Âm tính",
+      "u_ery": "Âm tính"
+     },
+     "n": "Ceton âm, không gợi nhiễm khuẩn tiết niệu (cần biết trước khi khởi SGLT2i)."
+    },
+    "liver": {
+     "v": "u",
+     "r": "AST 26 · ALT 22 U/L",
+     "n": "Nền trước statin."
+    },
+    "b12": {
+     "v": "u",
+     "r": "Vitamin B12 trong giới hạn bình thường.",
+     "n": "Metformin trên 4 năm: theo dõi B12 hằng năm (ADA 2026 mục 3), nhất là khi mệt và giảm rung âm thoa."
+    },
+    "chup_day_mat": {
+     "v": "u",
+     "r": "Chưa thấy tổn thương võng mạc rõ; đục thủy tinh thể nhẹ làm giảm chất lượng ảnh.",
+     "n": "Hơn 2 năm chưa khám mắt (ADA 2026 KC 12.5); ảnh không rõ thì vẫn chuyển khám mắt."
+    },
+    "glu": {
+     "v": "a",
+     "r": "11,2 mmol/L (đã ăn sáng, không phải glucose đói)",
+     "n": "QĐ 5481 Bảng 2 làm mỗi lần khám; đã có mao mạch và HbA1c."
+    },
+    "ketone_mm": {
+     "v": "a",
+     "r": "0,2 mmol/L",
+     "n": "Không có dấu toan ceton; ceton niệu đã đủ."
+    },
+    "gad_cpep": {
+     "v": "a",
+     "r": "Anti-GAD65 âm tính; C-peptid trong giới hạn bình thường",
+     "n": "12 năm chỉ cần thuốc viên, không sụt cân, không ceton: chẩn đoán LADA chính xác hơn khi chỉ xét nghiệm kháng thể ở người có đặc điểm gợi ý tự miễn (ADA 2026 mục 2); QĐ 5481 Bảng 2 liệt kê insulin/C-peptid ở lần khám đầu."
+    },
+    "cxr": {
+     "v": "a",
+     "r": "Tim không to, phổi chưa thấy bất thường.",
+     "n": "QĐ 5481 Bảng 2 có; không bắt buộc hôm nay."
+    },
+    "tsh": {
+     "v": "a",
+     "r": "TSH 2,1 mUI/L · FT4 13 pmol/L",
+     "n": "Mệt ở người già: làm cũng được, không có dấu tuyến giáp."
+    },
+    "doppler_canh": {
+     "v": "a",
+     "r": "Nơi có máy (kết quả trong giấy ra viện 14 tháng trước): mảng xơ vữa hai bên, hẹp dưới 50%.",
+     "n": "Phòng khám không có siêu âm; đã có kết quả, hôm nay không có triệu chứng thần kinh mới: không phải chuyển đi làm ngay."
+    },
+    "abdus": {
+     "v": "a",
+     "r": "Nơi có máy: gan tăng âm nhẹ, hai thận kích thước bình thường theo tuổi.",
+     "n": "QĐ 5481 Bảng 2 có; không đổi xử trí hôm nay, làm khi có dịp lên bệnh viện."
+    },
+    "echo": {
+     "v": "n",
+     "n": "Không triệu chứng suy tim, điện tim bình thường."
+    },
+    "ct_nao": {
+     "v": "n",
+     "n": "Không có triệu chứng thần kinh mới; cơn cũ đã được chụp."
+    },
+    "mri_so_nao": {
+     "v": "n",
+     "n": "Không có triệu chứng thần kinh mới."
+    },
+    "ddimer": {
+     "v": "n",
+     "n": "Hai chân không sưng, không đau: lâm sàng không nghi huyết khối."
+    },
+    "lipase": {
+     "v": "n",
+     "n": "Không đau bụng, không tiền sử viêm tụy."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Đái tháo đường típ 2 tăng đường huyết, chưa đạt mục tiêu (HbA1c 8,5%) ở người 78 tuổi",
+     "ok": 1,
+     "n": "12 năm, thuốc viên; khát, tiểu đêm, mệt sau một chuyến đi uống ít nước, ăn ngọt, uống thiếu thuốc. Mục tiêu người nhiều bệnh: < 8,0%."
+    },
+    {
+     "t": "Tiền sử cơn thiếu máu não thoáng qua (14 tháng), đã tự ngưng aspirin và statin",
+     "ok": 1,
+     "n": "Yếu tay phải, nói đớ, hết hẳn; có giấy ra viện. Là bệnh tim mạch xơ vữa lâm sàng: đổi phân tầng và điều trị."
+    },
+    {
+     "t": "Bệnh thận mạn G3a, albumin niệu A2 (mẫu đầu) do đái tháo đường và tăng huyết áp",
+     "ok": 1,
+     "n": "eGFR 57 rồi 53 cách 14 tháng; UACR 68 mg/g cần mẫu lặp lại."
+    },
+    {
+     "t": "Tăng huyết áp chưa đạt mục tiêu",
+     "ok": 1,
+     "n": "146/82 sau nghỉ, đang amlodipin 5 mg."
+    },
+    {
+     "t": "Viêm mũi do thuốc (lạm dụng naphazolin nhỏ mũi kéo dài)",
+     "ok": 1,
+     "n": "Hơn 2 năm nhỏ 4–5 lần/ngày, cuốn mũi sưng đỏ (EPOS 2020 mục 6.1.10)."
+    },
+    {
+     "t": "Đau mỏi cơ cổ vai, thắt lưng sau ngồi xe lâu",
+     "ok": 1,
+     "n": "Đau cơ cạnh sống, không đau mỏm gai, không dấu thần kinh, không chấn thương."
+    },
+    {
+     "t": "Đái tháo đường típ 1 / LADA",
+     "n": "Khởi phát 66 tuổi, 12 năm chỉ thuốc viên, không sụt cân, ceton âm (QĐ 5481 Bảng 1). Gầy vừa không đủ để nghi khi cân ổn định."
+    },
+    {
+     "t": "Đái tháo đường thứ phát (thuốc, bệnh tụy, bệnh nội tiết)",
+     "n": "Không corticoid, thuốc tễ, thiazide; lọ nhỏ mũi chỉ có naphazolin; không viêm tụy, đau bụng, sụt cân; không dấu Cushing hay tuyến giáp (QĐ 5481 Phần 2 mục 2.4)."
+    },
+    {
+     "t": "Biến chứng cấp tăng đường huyết (toan ceton, tăng áp lực thẩm thấu)",
+     "n": "Tỉnh, không nôn, không mất nước rõ, ceton âm, glucose 11,8 mmol/L."
+    },
+    {
+     "t": "Đột quỵ hoặc cơn thiếu máu não tái phát",
+     "n": "Không triệu chứng khu trú từ sau cơn cũ, khám thần kinh bình thường."
+    },
+    {
+     "t": "Huyết khối tĩnh mạch sâu sau ngồi xe lâu",
+     "n": "Hai chân không phù, không đau, chu vi cân."
+    },
+    {
+     "t": "Hạ đường huyết",
+     "n": "Chỉ dùng metformin, glucose cao, không có cơn run đói vã mồ hôi."
+    },
+    {
+     "t": "Xẹp đốt sống do loãng xương",
+     "n": "Không chấn thương, không đau chói mỏm gai, đau cơ hai bên đỡ khi nằm; còn đau kéo dài hay đau tăng về đêm thì chụp X-quang."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Đặt mục tiêu nới theo tuổi và bệnh kèm: HbA1c < 8,0% (hoặc ≤ 7% nếu đạt được không hạ đường), tránh hạ đường huyết",
+     "v": "c",
+     "n": "Bà có ≥ 3 bệnh mạn (THA, thận mạn G3, tiền sử mạch máu não): ADA 2026 Bảng 13.2, KC 13.7b < 8,0%; QĐ 5481/2020 Bảng 5 < 8,0%. QĐ 3312/2024 (phòng tái phát đột quỵ, không tách theo tuổi) ghi ≤ 7%. Ghi cả hai."
+    },
+    {
+     "t": "Tiếp tục metformin 850 mg × 2 lần/ngày, uống đều, theo dõi eGFR",
+     "v": "c",
+     "n": "eGFR 53: chưa phải giảm liều (QĐ 5481: giảm khi 30–45, chống chỉ định < 30; thận trọng > 80 tuổi)."
+    },
+    {
+     "t": "Thêm thuốc ức chế SGLT2 hoặc đồng vận thụ thể GLP-1 có lợi ích tim mạch đã chứng minh",
+     "v": "c",
+     "n": "Bệnh xơ vữa lâm sàng và bệnh thận mạn: chọn bất kể HbA1c (ADA 2026 KC 10.40a, 13.14d; QĐ 5481 Phần 4 mục 4.1i; KDIGO 2024 KC 3.7.1). Bà gầy, sợ tiêm: ưu tiên SGLT2i; GLP-1 RA là lựa chọn thay thế khi ăn uống tốt, không sụt cân; bà đang ăn hơi kém nên xếp sau (ADA 2026 mục 13)."
+    },
+    {
+     "t": "Dùng lại aspirin liều thấp 81 mg/ngày (clopidogrel 75 mg nếu không dung nạp)",
+     "v": "c",
+     "n": "Dự phòng thứ phát: QĐ 3312/2024 (duy trì 81–100 mg), ADA 2026 KC 10.33 (75–162 mg), QĐ 5481 mục 7.2 (75–160 mg), KDIGO 2024 KC 3.15.2.1. AGS Beers 2023 chỉ khuyên tránh khi dự phòng tiên phát."
+    },
+    {
+     "t": "Dùng lại statin: atorvastatin 20 mg rồi tăng 40 mg sau 4–12 tuần, hoặc 40 mg ngay",
+     "v": "c",
+     "n": "Statin cường độ cao cho mọi tuổi khi có bệnh xơ vữa (ADA 2026 KC 10.26). Đích LDL-C < 1,4 mmol/L và giảm ≥ 50% (ADA 2026 KC 10.27; QĐ 5481 mục 6.2.2) hoặc < 1,8 mmol/L (QĐ 3312/2024 mục 6.2). Thêm ezetimibe nếu chưa đạt."
+    },
+    {
+     "t": "Thêm thuốc ức chế thụ thể angiotensin (vd losartan 25 mg), ngay hoặc ở lần hẹn 2 tuần; kiểm creatinin, kali sau 2–4 tuần",
+     "v": "c",
+     "n": "THA + albumin niệu + eGFR < 60: ADA 2026 KC 10.10, 11.6a; KDIGO 2024 KC 3.6.3; QĐ 5481 mục 6.1.3d. Đích < 130/80 nếu dung nạp (ADA 2026 KC 13.9; QĐ 3312/2024) hoặc < 140/90 (QĐ 5481 Bảng 5)."
+    },
+    {
+     "t": "Ngưng nhỏ naphazolin, rửa mũi natri clorid 0,9%; báo trước sẽ nghẹt hơn một thời gian",
+     "v": "c",
+     "n": "Dùng kéo dài gây viêm mũi do thuốc (EPOS 2020 mục 6.1.10); không quá 5 ngày, người cao tuổi nên tránh (ARIA-EAACI 2024–2025 mục 5.2.2); thuốc thông mũi làm tăng HA (AHA/ACC 2025 Bảng 11). Rửa NaCl 0,9% (QĐ 5643/2015, Ngạt mũi mục 4.1)."
+    },
+    {
+     "t": "Xịt corticoid mũi trong giai đoạn cai thuốc co mạch",
+     "v": "a",
+     "n": "AHA/ACC 2025 Bảng 11 nêu corticoid xịt mũi là lựa chọn thay thế thuốc thông mũi. Liều cho viêm mũi do thuốc không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Dặn dấu hiệu đột quỵ (méo mặt, yếu tay, nói khó): gọi cấp cứu 115 ngay, kể cả khi đã hết",
+     "v": "c",
+     "n": "Đã có cơn thiếu máu não, nguy cơ tái phát (QĐ 3312/2024: nguy cơ tái phát sớm rất cao); FAST (QĐ 5331/2020, Chương 3)."
+    },
+    {
+     "t": "Dặn an toàn khi đi xa và khi ốm: mang đủ thuốc, uống đủ nước, tạm ngưng SGLT2i khi nhịn ăn lâu hoặc bệnh nặng, biết dấu nhiễm ceton và nhiễm trùng sinh dục",
+     "v": "c",
+     "n": "SGLT2i ở người già: mất dịch, nhiễm nấm sinh dục (ADA 2026 mục 13; AGS Beers 2023); tạm ngưng (KDIGO 2024 PP 3.7.2); dạy dấu ceton (ADA 2026 KC 10.46)."
+    },
+    {
+     "t": "Khám mắt chuyên khoa và chăm sóc bàn chân hằng ngày",
+     "v": "c",
+     "n": "ADA 2026 KC 12.5 (khám mắt 1–2 năm khi chưa có tổn thương và đạt mục tiêu; có tổn thương thì ít nhất hằng năm), KC 12.23–12.24 (khám bàn chân hằng năm), KC 12.30 (tự xem chân mỗi ngày)."
+    },
+    {
+     "t": "Khuyến khích bà cho con biết tiền sử, mang giấy ra viện mỗi lần khám; chỉ nói với con khi bà đồng ý",
+     "v": "c",
+     "n": "Bà ở một mình, cần người nhận ra dấu đột quỵ và nhắc thuốc; ADA 2026 mục 13 khuyên đưa người chăm sóc vào quyết định chung."
+    },
+    {
+     "t": "Hẹn tái khám sau 2 tuần; HbA1c sau 3 tháng; lipid sau 4–12 tuần; lặp UACR trong 3–6 tháng",
+     "v": "c",
+     "n": "Đang chỉnh thuốc: 0,5–1 tháng/lần (QĐ 5481 Phần 3); ADA 2026 KC 6.2, 10.17, mục 11."
+    },
+    {
+     "t": "Tiêm vắc xin cúm, phế cầu",
+     "v": "a",
+     "n": "QĐ 5481/2020 Phần 4 mục 8."
+    },
+    {
+     "t": "Chuyển khám chuyên khoa thần kinh – tim mạch không khẩn để xem lại dự phòng",
+     "v": "a",
+     "n": "Giấy ra viện đã có hình ảnh; hiện không triệu chứng. Chuyển không khẩn hợp lý nếu phòng khám không tự theo dõi được."
+    },
+    {
+     "t": "Thêm sulfonylurea (vd glibenclamid, gliclazid) để hạ đường nhanh",
+     "v": "w",
+     "n": "Người già: chọn thuốc ít hạ đường huyết (ADA 2026 KC 13.13); AGS Beers 2023: tránh sulfonylurea đầu tay hay thêm vào khi còn thuốc an toàn hơn."
+    },
+    {
+     "t": "Bắt đầu insulin ngay",
+     "v": "w",
+     "n": "Chưa tăng đường huyết nặng; ADA 2026 mục 13: ưu tiên thuốc không insulin vì ít hạ đường huyết. Bà ở một mình."
+    },
+    {
+     "t": "Kê aspirin cùng clopidogrel dùng lâu dài",
+     "v": "w",
+     "n": "Hai thuốc chỉ ngắn ngày ngay sau cơn (QĐ 3312/2024: 21 đến tối đa 90 ngày rồi đơn trị); 14 tháng sau chỉ tăng chảy máu."
+    },
+    {
+     "t": "Bỏ qua aspirin và statin vì cơn đã lâu, đã hết hẳn và bà đã 78 tuổi",
+     "v": "w",
+     "n": "Dự phòng thứ phát duy trì lâu dài (QĐ 3312/2024 mục 6.2; QĐ 5481 mục 7.2 và 6.2.2: > 75 tuổi vẫn nên dùng statin)."
+    },
+    {
+     "t": "Cho nhỏ tiếp naphazolin như cũ hoặc đổi lọ co mạch khác",
+     "v": "w",
+     "n": "ARIA-EAACI 2024–2025 mục 5.2.2; EPOS 2020 mục 6.1.10."
+    },
+    {
+     "t": "Chụp CT/MRI não và làm loạt xét nghiệm 'tổng quát' theo ý muốn đi xa",
+     "v": "w",
+     "n": "Không có triệu chứng mới; đánh giá theo biến chứng ưu tiên cá thể hóa (ADA 2026 KC 13.8)."
+    }
+   ],
+   "neu_sai": {
+    "chuyen_tuyen": "Bà Ráng bị chuyển lên bệnh viện tỉnh để 'khám tổng quát' vì tuổi cao và mệt. Bà đi một mình, lại phải ngồi xe, chờ cả ngày, trong khi việc cần nhất (dùng lại aspirin, statin, thêm thuốc đái tháo đường, bỏ lọ nhỏ mũi) làm được tại phòng khám (ADA 2026 KC 10.26, 10.33, 10.40a). Nhiều khả năng bà ngại đi, về nhà dùng tiếp đơn cũ và không quay lại.",
+    "nhap_vien": "Bà 78 tuổi bị cho nhập viện chỉ để chỉnh đường, dù tỉnh táo, ceton âm, không biến chứng cấp. Nằm viện không cần thiết làm bà tốn kém, phải nhờ con nghỉ làm chăm và càng tin rằng 'nói bệnh ra là bị giữ lại', sau này dễ giấu tiếp. Đổi thuốc uống và theo dõi sát ngoại trú là đủ (QĐ 5481 Phần 3: tái khám 0,5–1 tháng khi đang chỉnh thuốc).",
+    "cap_cuu": "Coi cơn thiếu máu não hơn một năm trước như đang diễn ra và gọi xe đưa bà đi cấp cứu, trong khi khám thần kinh bình thường, không có dấu méo mặt, yếu tay, nói khó (QĐ 5331/2020, FAST). Bà hoảng, cả xóm và con trai biết chuyện theo cách bà sợ nhất; lên viện không có việc cấp để làm. Dấu hiệu cần gọi 115 nên được dạy kỹ, không phải dùng cho hôm nay."
+   },
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Đái tháo đường típ 2 (12 năm) tăng đường huyết có triệu chứng, chưa biến chứng cấp; HbA1c 8,5% (mục tiêu < 8,0%)",
+     "Tiền sử cơn thiếu máu não thoáng qua 14 tháng trước (bệnh tim mạch xơ vữa lâm sàng), đã tự ngưng aspirin và statin",
+     "Bệnh thận mạn G3a (eGFR 53), albumin niệu A2 (UACR 68 mg/g, cần xác nhận)",
+     "Tăng huyết áp chưa đạt mục tiêu (146/82 mmHg)",
+     "Viêm mũi do thuốc do naphazolin kéo dài",
+     "Đau mỏi cơ sau ngồi xe lâu; người ≥ 75 tuổi còn tự lập, sàng lọc nhận thức, té ngã, trầm cảm chưa bất thường"
+    ],
+    "phan_tich_chan_doan": [
+     "Mệt, ê ẩm, ăn kém ở người 78 tuổi dễ bị gán ngay cho tuổi già và chuyến đi. Dừng lại tự hỏi: ngoài 'tuổi già đi xe mệt' còn gì? Rà biến chứng cấp, hạ đường huyết, đột quỵ, tim (điện tim), nhiễm trùng, huyết khối chân, xương cột sống; tất cả không phù hợp hôm nay.",
+     "Đường huyết cao có lý do cộng dồn: uống thiếu metformin trong chuyến đi, ăn ngọt hơn, uống ít nước. HbA1c phản ánh khoảng 3 tháng (QĐ 5481 Phần 3 mục 2.4) nên không phải chỉ do chuyến đi: 6 tháng trước đã 7,9%, sát ngưỡng.",
+     "Típ 1/LADA: khởi phát 66 tuổi, 12 năm chỉ uống thuốc, không ceton, không sụt cân (QĐ 5481 Phần 2 mục 2.1, Bảng 1). LADA có thể uống thuốc viên nhiều năm rồi thiếu insulin dần, nên nếu sụt cân hay đường tăng nhanh thì đo kháng thể, C-peptid. BMI thấp không loại típ 2.",
+     "Thứ phát: hỏi thuốc (corticoid, thiazide, thuốc tễ), tụy, nội tiết (QĐ 5481 Phần 2 mục 2.4). Lọ nhỏ mũi phải xem nhãn: chỉ naphazolin.",
+     "Mảnh bệnh sử bị giấu đổi cả bài toán. Câu hỏi chung 'có bệnh gì khác không' thất bại; câu hỏi cụ thể, không phán xét, nói rõ giữ kín mới ra. TIA là bệnh tim mạch xơ vữa lâm sàng (ACC/AHA 2026).",
+     "Thận: hai lần eGFR < 60 cách 14 tháng là đủ tính mạn (KDIGO 2024 PP 1.1.3.1); albumin niệu mới một mẫu, cần 2/3 mẫu trong 3–6 tháng (ADA 2026 mục 11).",
+     "Nghẹt mũi bà coi là vặt, nhưng là thuốc đang dùng thật: co mạch ở người có THA và tiền sử mạch máu não (AHA/ACC 2025).",
+     "Lưu ý áp dụng (≥ 75 tuổi): ít nghiên cứu dài hạn chứng minh lợi ích của điều trị tích cực ở người cao tuổi (ADA 2026 mục 13). Quyết định theo sức khỏe, kỳ vọng sống, thời gian cần để có lợi và điều bà coi trọng (còn đi thăm được con)."
+    ],
+    "phan_tich_xu_tri": [
+     "Trình tự: trấn an và giữ kín; hỏi bệnh sử đủ (kể cả thuốc tự mua); khám thần kinh, HA nằm–đứng, chân; xét nghiệm và điện tim; giải thích; đơn thuốc; hẹn.",
+     "Mục tiêu: < 8,0% (ADA 2026 Bảng 13.2; QĐ 5481 Bảng 5); đường đói hoặc trước ăn 90–150 mg/dL, tức 5,0–8,3 mmol/L (ADA 2026 Bảng 13.2; QĐ 5481 Bảng 5). QĐ 3312 ghi ≤ 7% cho phòng tái phát nói chung; metformin và SGLT2i ít gây hạ đường nên đạt thấp hơn cũng được.",
+     "Thuốc thứ hai: cần thuốc bảo vệ tim và thận hơn là chỉ hạ đường (ADA 2026 KC 13.14d). SGLT2i: uống, ít hạ đường huyết, làm chậm bệnh thận; cảnh giác mất dịch, nấm sinh dục, són tiểu (ADA 2026 mục 13). Hỏi són tiểu trước khi kê. GLP-1 RA cũng giảm đột quỵ trong phân tích gộp (ADA 2026 mục 13) nhưng gây buồn nôn, sụt cân.",
+     "Aspirin 81 mg: đã hỏi loét, phân đen, NSAID. Tin 'aspirin lủng bao tử' phải được trả lời, không gạt đi: dặn phân đen, đau thượng vị thì báo ngay. Aspirin ở người có bệnh xơ vữa là dự phòng thứ phát, duy trì lâu dài (QĐ 3312/2024 mục 6.2).",
+     "Statin: 20 mg rồi tăng là cách thận trọng (ACC/AHA 2026: người gốc Đông Á dễ gặp tác dụng phụ, nên khởi liều thấp hơn); 40 mg ngay cũng đúng. Đích < 1,4 hay < 1,8 mmol/L: hai nhóm nguồn khác nhau (ADA 2026 và QĐ 5481 xếp nguy cơ rất cao; QĐ 3312 đặt < 1,8).",
+     "HA: thêm ức chế thụ thể vì albumin niệu; không phối hợp ức chế men chuyển với ức chế thụ thể (KDIGO 2024 KC 3.6.4). Giãn cách với SGLT2i 2 tuần để không thêm bốn thuốc cùng ngày; đây là lựa chọn của ca.",
+     "Không có siêu âm: không đổi hướng hôm nay vì siêu âm cảnh đã có trong giấy ra viện; triệu chứng thần kinh mới thì đi cấp cứu, không chờ siêu âm.",
+     "Hồi phục: người già thường chậm hơn. Báo trước và đặt mốc tái khám 2 tuần (QĐ 5481 Phần 3: 0,5–1 tháng/lần khi đang chỉnh thuốc) để phân biệt chậm bình thường với bất thường (sụt cân, sốt, đau về đêm, dấu thần kinh, hạ đường)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Metformin",
+      "ham_luong": "850 mg",
+      "lieu": "1 viên × 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng và tối",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "Đang dùng, giữ nguyên (QĐ 5481 Bảng 14: 1–2,5 g/ngày). eGFR 30–45 thì giảm liều, < 30 ngưng."
+     },
+     {
+      "thuoc": "Empagliflozin",
+      "ham_luong": "10 mg",
+      "lieu": "10 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Dùng lâu dài",
+      "ghi_chu": "QĐ 5481 Bảng 14 (khởi 10 mg); hoặc dapagliflozin 10 mg/ngày. Tạm ngưng khi nhịn ăn lâu, bệnh nặng (KDIGO 2024 PP 3.7.2). Giờ uống không có trong tài liệu đã tải."
+     },
+     {
+      "thuoc": "Aspirin",
+      "ham_luong": "81 mg",
+      "lieu": "81 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Sau ăn sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "QĐ 3312/2024: duy trì 81–100 mg/ngày; QĐ 5481 mục 7.2. Không dung nạp: clopidogrel 75 mg/ngày."
+     },
+     {
+      "thuoc": "Atorvastatin",
+      "ham_luong": "20 mg",
+      "lieu": "20 mg × 1 lần/ngày, tăng 40 mg sau 4–12 tuần nếu dung nạp (hoặc 40 mg ngay)",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "QĐ 3312/2024 (20–80 mg/ngày); ACC/AHA 2026 Bảng 6 (40–80 mg là cường độ cao); ADA 2026 KC 10.26."
+     },
+     {
+      "thuoc": "Losartan (từ lần hẹn 2 tuần)",
+      "ham_luong": "25 mg",
+      "lieu": "25 mg × 1 lần/ngày, chỉnh tăng theo HA và dung nạp",
+      "duong": "Uống",
+      "thoi_diem": "Một giờ cố định (QĐ 5481: nên uống trước khi ngủ)",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "QĐ 3192/2010 (25–100 mg). Creatinin, kali sau 2–4 tuần; tiếp tục nếu creatinin tăng không quá 30% (KDIGO 2024 PP 3.6.2, 3.6.4). ESC 2024: uống lúc thuận tiện."
+     },
+     {
+      "thuoc": "Amlodipin",
+      "ham_luong": "5 mg",
+      "lieu": "5 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Buổi sáng",
+      "so_ngay": "Lâu dài",
+      "ghi_chu": "Đang dùng, giữ nguyên; uống đủ trở lại."
+     },
+     {
+      "thuoc": "Natri clorid 0,9% rửa mũi",
+      "ham_luong": "0,9%",
+      "lieu": "Rửa hai bên 2–3 lần/ngày",
+      "duong": "Rửa/nhỏ mũi",
+      "thoi_diem": "Khi nghẹt và trước ngủ",
+      "so_ngay": "Đến khi hết nghẹt",
+      "ghi_chu": "QĐ 5643/2015 Ngạt mũi mục 4.1. Số lần mỗi ngày là lựa chọn của ca, không có trong tài liệu đã tải."
+     }
+    ],
+    "dan_do": [
+     "Đột nhiên méo miệng, yếu hay tê tay chân một bên, nói khó, mờ mắt: gọi 115 ngay và nhớ giờ bắt đầu, dù sau đó hết (QĐ 5331/2020: FAST).",
+     "Aspirin và thuốc mỡ uống hằng ngày, lâu dài, hết thì lĩnh tiếp. Đi cầu phân đen, nôn ra máu, đau thượng vị: đi khám ngay.",
+     "Thuốc đường mới làm đi tiểu nhiều hơn một ít: uống nước rải trong ngày, đừng nhịn khát trên xe. Rửa sạch vùng kín; ngứa rát, tiểu buốt thì báo (ADA 2026 mục 13; AGS Beers 2023).",
+     "Ăn không được, nôn, tiêu chảy hay bệnh nặng: tạm ngưng thuốc đường mới và báo phòng khám; buồn nôn, đau bụng, thở mệt, lơ mơ: đi cấp cứu (KDIGO 2024 PP 3.7.2; ADA 2026 KC 10.46).",
+     "Bỏ lọ nhỏ mũi; rửa nước muối. Thời gian đầu nghẹt hơn là do thuốc cũ (EPOS 2020 mục 6.1.10), đừng mua lọ khác.",
+     "Đi khám mắt sớm vì hơn 2 năm chưa khám; mỗi ngày xem hai bàn chân (sờ, nhìn, soi gương không vỡ), thấy vết nứt sâu, loét, sưng đỏ thì đi khám (ADA 2026 KC 12.5, 12.30).",
+     "Đi xa: mang thuốc dư vài ngày và hộp chia thuốc, mang giấy ra viện; dừng xe thì đứng dậy đi lại.",
+     "Bớt chè, bánh; ăn đủ đạm, đi bộ, làm vườn nhẹ đều đặn (ADA 2026 KC 13.11a–b).",
+     "Hẹn 2 tuần đo HA, đường, creatinin, kali (QĐ 5481 Phần 3; KDIGO 2024 PP 3.6.2); mệt tăng, sụt cân, đau lưng nhiều về đêm thì đến sớm."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà Ráng đồng ý uống lại aspirin, atorvastatin, thêm empagliflozin và bỏ lọ nhỏ mũi; sau khi bác sĩ hỏi ý, bà tự kể cho con trai. Tái khám 2 tuần: đường đói 8,6 mmol/L, creatinin 98 µmol/L, kali 4,5, HA 142/82, bắt đầu losartan. Người vẫn mệt và ê ẩm, ngủ kém vì nghẹt mũi dội lại, bà tưởng thuốc mới làm mệt và muốn bỏ. Bác sĩ khám lại: không hạ huyết áp tư thế, không hạ đường, không dấu thần kinh, không sụt cân; giải thích và tiếp tục. Đến tuần thứ 6 mới hết mệt và thông mũi, chậm hơn mức 1–2 tuần mà bà và bác sĩ trông đợi. Sau 3 tháng: HbA1c 7,4%, HA 128/76, LDL-C 1,7 mmol/L (đạt đích < 1,8, chưa đạt < 1,4; atorvastatin đã lên 40 mg, bàn thêm ezetimibe), UACR lặp lại 52 mg/g xác nhận mức A2. Gần Tết bà đi xe lên con Út, mang đủ thuốc, có con trai đưa ra bến.",
+ "nhieu": [
+  "'Đi xe về mệt, già rồi' dễ làm dừng ở đơn thuốc cũ: phải hỏi tăng đường huyết và khám thần kinh.",
+  "Câu trả lời 'chỉ tiểu đường với cao máu' khi hỏi bệnh cũ: tiền sử mạch máu não và toa đã bỏ nằm ở phía sau.",
+  "Đau mỏi lưng sau ngồi xe, nghẹt mũi kéo dài: nghe như chuyện phụ, một cái cần loại cờ đỏ, một cái là thuốc đang dùng cần ngưng."
+ ],
+ "bai_hoc_bien": [
+  "Giấu tiền sử: hỏi từng sự kiện cụ thể (yếu tay, nói đớ, nằm viện nơi khác, thuốc từng được kê), nói trước về giữ kín, không trách khi bà kể.",
+  "≥ 75 tuổi: mục tiêu nới, sàng lọc nhận thức, té ngã, són tiểu, trầm cảm; chọn thuốc ít hạ đường; nói rõ bằng chứng ở tuổi này còn hạn chế.",
+  "Không có siêu âm: tận dụng kết quả cũ trong giấy ra viện; phân biệt thứ cần chuyển ngay (triệu chứng mới) với thứ làm khi có dịp.",
+  "Sau đi xa ngồi lâu: kể cho đủ (uống ít nước, ăn ngọt, thiếu thuốc), kiểm hai chân, nhưng không gán mọi thứ cho chuyến đi.",
+  "Nhỏ mũi kéo dài: hỏi riêng thuốc nhỏ, xịt, thuốc tiệm; giải thích nghẹt dội lại trước khi ngưng.",
+  "Muốn kiểm tra tổng quát: đáp bằng đánh giá có chủ đích (thận, mỡ, tim, mắt, chân, thần kinh), không bằng loạt chụp chiếu.",
+  "Khỏi chậm: báo trước quỹ đạo, đặt mốc xem lại và dấu bất thường, đừng đổi thuốc vội."
+ ],
+ "diem_nho": [
+  "Người cao tuổi ≥ 3 bệnh mạn: HbA1c < 8,0% (ADA 2026 Bảng 13.2; QĐ 5481 Bảng 5).",
+  "TIA là bệnh tim mạch xơ vữa lâm sàng: aspirin, statin cường độ cao, SGLT2i/GLP-1 RA bất kể HbA1c (ADA 2026 KC 10.26, 10.33, 10.40a, 13.14d).",
+  "eGFR 53: metformin giữ liều; giảm khi 30–45, ngưng < 30 (QĐ 5481).",
+  "SGLT2i ở người già: hỏi són tiểu, dặn uống nước, nấm sinh dục, ngày ốm.",
+  "Thuốc co mạch mũi không quá 5 ngày, người cao tuổi nên tránh (ARIA-EAACI 2024–2025 mục 5.2.2)."
+ ],
+ "nguon": [
+  "Bộ Y tế – QĐ 5481/QĐ-BYT 2020, đái tháo đường típ 2 (TL-0031): Phần 2 mục 2.1, 2.4, Bảng 1; Phần 3 Bảng 2, tái khám; Phần 4 Bảng 4, 5, mục 4.1i, 6.1.3, 6.2.2, 7.2, 8; Phụ lục metformin, Bảng 14.",
+  "Bộ Y tế – QĐ 3312/QĐ-BYT 2024, đột quỵ não: cơn thiếu máu não thoáng qua mục 4–5; dự phòng thứ phát mục 6.2 và phần chống huyết khối, chống đông.",
+  "Bộ Y tế – QĐ 5331/QĐ-BYT 2020, đột quỵ não (TL-0030): Chương 3, FAST.",
+  "Bộ Y tế – QĐ 3192/QĐ-BYT 2010, tăng huyết áp: bảng liều thuốc (losartan).",
+  "Bộ Y tế – QĐ 5643/QĐ-BYT 2015, Tai Mũi Họng (TL-0130): Ngạt mũi mục 4.1.",
+  "ADA Standards of Care in Diabetes 2026 (TL-0296): mục 2 (LADA, kháng thể), 3, 6 (KC 6.2), 10 (KC 10.10, 10.11, 10.17, 10.26, 10.27, 10.33, 10.40a, 10.46), 11, 12 (KC 12.5, 12.23–12.24, 12.30), 13 (KC 13.7b, 13.8, 13.9, 13.11, 13.13, 13.14d, Bảng 13.2).",
+  "KDIGO 2024 bệnh thận mạn (TL-0308): PP 1.1.3.1, 3.6.2–3.6.4, KC 3.6.3, 3.7.1, PP 3.7.2, KC 3.15.1.1, 3.15.2.1.",
+  "ACC/AHA 2026 rối loạn lipid (TL-0292): định nghĩa bệnh xơ vữa lâm sàng, Bảng 6, lưu ý người gốc Đông Á.",
+  "AHA/ACC 2025 tăng huyết áp (TL-0297): Bảng 11, thuốc làm tăng huyết áp (thuốc thông mũi).",
+  "AGS Beers 2023 (TL-0022): aspirin, sulfonylurea, SGLT2i.",
+  "EPOS 2020 (TL-0087) mục 6.1.10; ARIA-EAACI 2024–2025 (TL-0546) mục 5.2.2; ESC 2024 tăng huyết áp (giờ uống thuốc)."
+ ],
+ "ghi_chu_bien_tap": [
+  "Viết 2027-01-02. Đã đọc: TL-0031, TL-0296 (mục 2, 3, 6, 9, 10, 11, 12, 13), QĐ 3312/2024 đột quỵ, TL-0030 (FAST), QĐ 3192/2010, TL-0130, TL-0308, TL-0292, TL-0297, TL-0022, TL-0087, TL-0546.",
+  "Thiếu trong tài liệu đã tải: cách ngưng và thời gian hết nghẹt dội lại sau thuốc co mạch mũi; liều corticoid mũi cho viêm mũi do thuốc; giờ uống SGLT2i, statin; dự phòng huyết khối khi đi xe đường dài ở người không nguy cơ cao; giá xét nghiệm, BHYT.",
+  "Chi tiết tự chọn theo guideline: giãn losartan sang lần hẹn 2 tuần; số lần rửa mũi; mốc 2 tuần; các số xét nghiệm, tên nhân vật.",
+  "Mâu thuẫn: mục tiêu HbA1c sau đột quỵ ở người cao tuổi (QĐ 3312 ≤ 7% / ADA, QĐ 5481 < 8%) – mục mới; LDL-C (MT-0506), HA người cao tuổi (TH-0295/MT-0217), giờ uống thuốc hạ áp (MT-0741), C-peptid/GAD (MT-0325)."
+ ]
+}

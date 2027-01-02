@@ -1,0 +1,569 @@
+{
+ "ma_ca": "HH-0582",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn theo sổ cái, nguồn kèm vị trí (2027-01-02)",
+ "benh": "HH_viem_phe_quan_cap",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phế quản cấp",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi cộng đồng",
+   "Ho gà"
+  ],
+  "nhom_tuoi": "Nhũ nhi (1–12 tháng)",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "dien_tien_tai_kham": "Không áp dụng (ca 1 lượt khám)",
+  "nhieu_benh_nhan": "Đòi kháng sinh",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "loai_ket_cuc": "Tái phát",
+  "gioi": "Nữ",
+  "co_co_do": "Không",
+  "so_luot_kham": 1,
+  "nghe_nghiep": "Trẻ nhũ nhi",
+  "yeu_to_khoi_phat": "Sau sinh (nếp ở cữ: phòng đóng kín, hơ than từ ngày sinh)",
+  "thuoc_dang_dung": "Thuốc giảm đau khớp tự mua (mẹ đang cho con bú uống)",
+  "ly_do_that_su_den_kham": "Lo lắng về khả năng sinh sản (mẹ hiếm muộn; sợ thuốc khớp và tia X làm mẹ, con gái khó có con)"
+ },
+ "benh_nhan": {
+  "ten": "Cao Nhã Uyên",
+  "tuoi": 0.33,
+  "gioi": "Nữ",
+  "nghe": "Trẻ nhũ nhi (mẹ là kế toán đang nghỉ thai sản)",
+  "can_nang": 6.4,
+  "chieu_cao": 62,
+  "xung_ho": "Bé gái 4 tháng, chưa nói. Mẹ (chị Kim Ngân) kể bệnh chính: bác sĩ gọi 'chị', mẹ xưng 'em', gọi con là 'bé Uyên' hoặc 'con'. Bà ngoại (bà Năm) gọi bác sĩ là 'bác sĩ', xưng 'tui', gọi cháu là 'con Uyên', 'cháu'.",
+  "tinh_cach": "Mẹ 34 tuổi, cẩn thận, hay tra mạng, nói nhỏ nhẹ nhưng rất lo: làm thụ tinh ống nghiệm sau 5 năm mới có con. Bà ngoại 58 tuổi ở quê lên nuôi ở cữ, nói to, quyết đoán, tin kinh nghiệm cũ (kiêng gió, hơ than, kháng sinh mau hết). Bé mũi nghẹt, thỉnh thoảng ho, vẫn nhìn theo và cười khi được nựng.",
+  "kieu_nhieu": "Đòi kháng sinh: bà ngoại và mẹ nhắc lại nhiều lần 'cho cháu kháng sinh cho chắc', 'mũi vàng là có mủ', 'để lâu xuống phổi'. Nếu bác sĩ chỉ nói 'không cần' thì bà đòi ra tiệm mua amoxicillin. Dịu lại khi được giải thích bằng dấu hiệu cụ thể trên chính bé (đếm nhịp thở, xem lồng ngực, bú) và được hẹn lịch khám lại rõ.",
+  "nguoi_nha": "Mẹ bé là chị Kim Ngân, 34 tuổi, trả lời hầu hết câu hỏi. Bà ngoại (bà Năm) đi cùng, hay chen lời, biết rõ chuyện lò than và chuyện bà bị cảm trước đó. Bé chưa nói được: mọi câu trả lời là của người nhà (nguoi_noi = nguoi_nha).",
+  "ten_nguoi_nha": "Chị Kim Ngân (mẹ) và bà Năm (bà ngoại)",
+  "ngoai_hinh": {
+   "da": "#f1c7a3",
+   "toc": "#1d1512",
+   "kieuToc": "tre",
+   "ao": "#f6d5c4",
+   "aoKieu": "thun",
+   "kinh": false,
+   "nep": 0,
+   "bieuCam": "binh",
+   "nguoiNha": {
+    "da": "#e9b993",
+    "toc": "#241a15",
+    "kieuToc": "bui",
+    "ao": "#7f9bb3",
+    "aoKieu": "so_mi",
+    "kinh": true,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Bé ho, sổ mũi, khọt khẹt một tuần; nhà xin thuốc kháng sinh",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bé gái Cao Nhã Uyên, 4 tháng, 6,4 kg, dài 62 cm, mẹ và bà ngoại bế đến vì sổ mũi, ho, khọt khẹt khoảng một tuần. Người nhà xin kê kháng sinh và nói không muốn lấy máu hay chụp phim. Sinh hiệu: nhiệt độ nách 37,6 °C, mạch 142 l/p, nhịp thở 44 l/p, SpO₂ 98% khí trời. Bé tỉnh.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Bé Uyên tỉnh, bú được, thở 44 lần/phút, không rút lõm lồng ngực, SpO₂ 98% nên không có tiêu chuẩn nhập viện của viêm phổi (WHO 2013, Bảng 7, tr. 81) hay viêm tiểu phế quản (NICE NG9, mục 1.3.2). Nằm viện khiến bé dễ bị lấy máu, dùng kháng sinh 'cho chắc' và gặp thêm mầm bệnh của trẻ khác (WHO 2013 phải dặn biện pháp giảm lây chéo ở phòng bệnh, mục 4.5.1). Gia đình tin bé bệnh nặng hơn thực tế, còn lò than và nỗi lo của mẹ vẫn y nguyên.",
+    "chuyen_tuyen": "Chuyển bé lên bệnh viện để thử máu, chụp phim là quá mức: viêm phổi ngoại trú không chụp X-quang thường quy (QĐ 708/2015, Phụ lục 1 khuyến cáo 5.2) và xét nghiệm pha cấp không phân biệt được vi khuẩn hay virus (khuyến cáo 5.5). Mẹ đã từ chối chụp, chích nên dễ không đi, mất luôn phần dặn dấu hiệu nặng và hẹn khám lại. Bà ngoại khi đó dễ tự ra tiệm mua kháng sinh cho cháu."
+   },
+   "loi_mo": "(Mẹ) Bác sĩ ơi, bé nhà em sổ mũi, ho, khọt khẹt cả tuần rồi, hôm qua mũi chuyển vàng. (Bà ngoại) Bác sĩ cho cháu kháng sinh liền đi, để lâu nó xuống phổi. Mà đừng chích máu, chụp hình gì nghen, tội con nhỏ.",
+   "sinh_hieu": {
+    "mach": 142,
+    "ha": "Không đo",
+    "nhiet": "37,6",
+    "nhip_tho": 44,
+    "spo2": 98,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Bé sổ mũi, nghẹt mũi, ho và thở khọt khẹt khoảng một tuần nay. Nhà muốn có thuốc kháng sinh.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "mui_vang",
+     "noi_dung": "Hai ngày đầu mũi trong, hôm qua mũi và đờm ho ra chuyển vàng đục. Bà ngoại bảo 'có mủ rồi, phải kháng sinh'.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1,
+     "y": "Màu đờm, mũi"
+    },
+    {
+     "id": "dien_tien",
+     "noi_dung": "Ngày 1 (6 ngày trước) sổ mũi, hắt hơi. Ngày 2 bắt đầu ho. Ngày 3 sốt 38,1 °C một lần, tự hết. Nay là ngày thứ 7, ho có đờm, nhiều hơn về đêm và lúc mới dậy, không nặng hơn rõ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bắt đầu từ khi nào, triệu chứng nào trước, sốt ra sao.",
+     "k": 1,
+     "y": "Diễn tiến theo ngày"
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Không thấy bé thở nhanh, rút lõm ngực, thở rít, tím môi hay có lúc ngưng thở. Lúc ngủ thở đều, chỉ khọt khẹt ở mũi, hút mũi xong đỡ.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bé có thở mệt, thở nhanh, rút ngực, tím, ngưng thở không.",
+     "k": 1,
+     "y": "Dấu hiệu khó thở, ngưng thở"
+    },
+    {
+     "id": "con_ho",
+     "noi_dung": "Ho từng tiếng hoặc vài tiếng liền, không thành cơn dài, không rít vào sau ho, mặt không đỏ tím. Đêm qua trớ một ít sữa sau ho đúng một lần.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ho thành cơn không, sau ho có rít, tím, ói không.",
+     "k": 1,
+     "y": "Kiểu ho (sàng lọc ho gà)"
+    },
+    {
+     "id": "bu",
+     "noi_dung": "Bú mẹ hoàn toàn. Nghẹt mũi nên mỗi cữ ngắn hơn, bà cho bú thêm cữ. Tã ướt khoảng 7 cái một ngày. Vẫn chơi, cười.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bú, tiểu, chơi.",
+     "k": 1,
+     "y": "Bú, nước tiểu, tri giác"
+    },
+    {
+     "id": "sac",
+     "noi_dung": "Không sặc sữa hay hóc gì trước khi bệnh. Bé chưa ăn dặm.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi sặc, hóc.",
+     "k": 0,
+     "y": "Loại hít sặc, dị vật"
+    },
+    {
+     "id": "nguon_lay",
+     "noi_dung": "Bà ngoại sổ mũi, ho nhẹ khoảng 10 ngày trước, 5 ngày thì khỏi. Không ai trong nhà ho kéo dài trên 2 tuần, không ai mắc lao.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi trong nhà ai ho, cảm; ai ho lâu.",
+     "k": 1,
+     "y": "Nguồn lây"
+    },
+    {
+     "id": "tiem",
+     "noi_dung": "Đã tiêm viêm gan B sơ sinh, lao. Vắc xin 5 trong 1 tiêm 2 mũi lúc 2 và 3 tháng; mũi 3 hẹn tuần này, mẹ đang phân vân.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi tiêm chủng, sổ tiêm.",
+     "k": 1,
+     "y": "Tiêm chủng (ho gà)"
+    },
+    {
+     "id": "sinh",
+     "noi_dung": "Thụ tinh ống nghiệm, một thai, mổ lấy thai lúc 39 tuần, nặng 3,1 kg, không phải nằm hồi sức. Chưa từng nhập viện, chưa khò khè lần nào, không bệnh tim phổi được phát hiện.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi lúc sinh, đủ tháng không, bệnh trước đây.",
+     "k": 1,
+     "y": "Tiền sử, yếu tố nguy cơ"
+    },
+    {
+     "id": "hoi_than",
+     "noi_dung": "(Bà ngoại) Từ ngày mẹ con về nhà sau sinh, phòng đóng kín cửa kiêng gió, tối nào cũng để lò than dưới giường hơ cho ấm. Đã ngưng được một tháng, nhưng từ tối thứ hai của đợt ốm này trời lạnh nên đốt lại mỗi tối. Ba bé không hút thuốc.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ khai khi hỏi phòng bé ngủ thế nào, có sưởi, đốt than, xông, khói gì không. Bà ngập ngừng vì sợ bị mắng, mẹ nhìn bà rồi nói.",
+     "k": 1,
+     "y": "Khói than trong phòng kín"
+    },
+    {
+     "id": "thuoc_be",
+     "noi_dung": "Bé chỉ được nhỏ nước muối vài lần, chưa uống thuốc gì, chưa dùng kháng sinh. Bà định tối nay chưng tắc với mật ong cho cháu uống.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đã cho bé uống gì, định cho uống gì.",
+     "k": 1,
+     "y": "Thuốc và mẹo dân gian cho bé"
+    },
+    {
+     "id": "thuoc_me",
+     "noi_dung": "(Mẹ) Đau cổ tay, đầu gối từ sau sinh, ra tiệm gần nhà mua 'thuốc khớp' chia sẵn từng gói, không nhãn, hai tuần nay uống gần như mỗi ngày. Vẫn cho bé bú.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ khai khi hỏi mẹ đang uống thuốc gì, có bệnh gì, thuốc lúc cho bú.",
+     "k": 1,
+     "y": "Thuốc của mẹ đang cho con bú"
+    },
+    {
+     "id": "lo_sinh_san",
+     "noi_dung": "(Mẹ, nói nhỏ) Em hiếm muộn 5 năm, còn một phôi trữ định chuyển khi bé hơn một tuổi. Từ sau sinh chưa có kinh lại, đọc trên mạng nói thuốc khớp làm hư trứng. Em cũng sợ chụp phim vì tia X làm hỏng trứng con gái, sau này con khổ như em. Em đưa bé đi khám chứ không để bà mua thuốc ngoài, cũng là muốn hỏi bác sĩ chuyện này.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ nói khi bác sĩ hỏi chị lo nhất điều gì, vì sao không muốn chụp phim, hoặc hỏi nhẹ nhàng thêm về thuốc khớp. Bà ngoại không biết chuyện đọc mạng.",
+     "k": 1,
+     "y": "Nỗi lo thật: khả năng sinh sản"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nhìn theo, cười khi được nựng, khóc to. Môi hồng, không tím. Thóp trước phẳng, mắt không trũng, miệng ướt, khóc có nước mắt, véo da mất nhanh: không mất nước. SpO₂ 98% khí trời.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 44 l/p đếm đủ 1 phút lúc bé nằm yên. Không rút lõm lồng ngực, không phập phồng cánh mũi, không thở rên, không thở rít. Hai phổi thông khí đều, ran ngáy rải rác, giảm sau khi làm sạch mũi và bé ho; không ran rít, không ran nổ nhỏ hạt khu trú.",
+     "k": 1,
+     "hien": "Nhịp thở 44 l/p đếm đủ 1 phút lúc bé nằm yên. Không rút lõm lồng ngực, không phập phồng cánh mũi, không thở rên, không thở rít. Nên nghe lại sau khi làm sạch mũi và bé ho.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NGAY-01",
+       "chu": "Ran ngáy."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim nhanh đều 142 l/p (phù hợp nhũ nhi đang được khám), T1 T2 rõ, không âm thổi.",
+     "k": 0,
+     "hien": "Tim đều, tần số 142 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Tim nhanh đều, T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "hong_tai_mui": {
+     "a": "Nghẹt mũi, hai hốc mũi đầy nhầy đục vàng. Họng đỏ nhẹ, không giả mạc. Màng nhĩ hai bên sáng, không phồng.",
+     "k": 1
+    },
+    "mat": {
+     "a": "Không xuất huyết dưới kết mạc, kết mạc không đỏ.",
+     "k": 1
+    },
+    "quan_sat_bu_me": {
+     "a": "Ngậm bắt vú tốt, ngừng hai lần để thở bằng miệng vì nghẹt mũi. Sau khi nhỏ nước muối và lau mũi thì bú liền mạch, không sặc, không tím.",
+     "k": 1
+    },
+    "nhan_tram_tre": {
+     "a": "Cân 6,4 kg, dài 62 cm, vòng đầu 40,5 cm. Sổ sức khỏe cho thấy cân tăng đều.",
+     "k": 0
+    },
+    "dau_mat_co": {
+     "a": "Thóp trước phẳng. Không hạch cổ to, cổ mềm.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không chướng, gan lách không to. Rốn lành.",
+     "k": 0
+    },
+    "da": {
+     "a": "Không ban, không chấm xuất huyết.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Tỉnh, trương lực cơ bình thường, bú mút tốt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ctm": {
+     "v": "n",
+     "r": "(Bà ngoại) 'Đừng chích cháu, nó bé xíu.' Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "Không cần: xét nghiệm pha cấp không phân biệt được vi khuẩn hay virus và không nên làm thường quy (QĐ 708/2015, Phụ lục 1 khuyến cáo 5.5). Không ép, ghi từ chối vào hồ sơ."
+    },
+    "crp": {
+     "v": "n",
+     "r": "Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "CRP không có ích trong viêm phổi không biến chứng (QĐ 708/2015 khuyến cáo 5.5); bé còn chưa có viêm phổi."
+    },
+    "pct": {
+     "v": "n",
+     "r": "Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "Không có chỉ định ở trẻ ngoại trú không có dấu hiệu viêm phổi (QĐ 708/2015 khuyến cáo 5.5)."
+    },
+    "cxr": {
+     "v": "n",
+     "r": "(Mẹ) 'Thôi bác sĩ, đừng chụp, tia đó hại con gái lắm.' Không có phim.",
+     "n": "Không cần: trẻ không phải nhập viện thì không chụp X-quang thường quy (QĐ 708/2015 khuyến cáo 5.2). Lời từ chối này là cửa để hỏi nỗi lo thật của mẹ."
+    },
+    "flu": {
+     "v": "a",
+     "r": "Mẹ không đồng ý ngoáy mũi. Không có kết quả.",
+     "n": "Có thể cân nhắc khi cúm, COVID-19 đang lưu hành (AWaRe 2022, Bronchitis, tr. 30–31); không bắt buộc để quyết định hôm nay."
+    },
+    "pcr_ho_hap": {
+     "v": "n",
+     "r": "Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "Không đổi xử trí ở trẻ nhẹ, chăm sóc tại nhà."
+    },
+    "pcr_ho_ga": {
+     "v": "n",
+     "r": "Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "Chưa nghi ho gà: không ho cơn, không tiếng rít, không ngưng thở, đã tiêm 2 mũi. Nghi khi ho nặng kéo dài trên 2 tuần (WHO 2013, mục 4.7.1), hoặc có ngưng thở, tím."
+    },
+    "ecg": {
+     "v": "n",
+     "r": "Gia đình không muốn làm thêm. (Bắt mạch, nghe tim: đều, 142 l/p.)",
+     "n": "Không có chỉ định: tim đều, không âm thổi."
+    },
+    "sa_phoi": {
+     "v": "n",
+     "r": "Không làm: chưa có chỉ định.",
+     "n": "Không có dấu hiệu khu trú, không suy hô hấp."
+    },
+    "glu_mm": {
+     "v": "n",
+     "r": "Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "Bé tỉnh, bú tốt: không cần chích đầu ngón."
+    },
+    "lyte": {
+     "v": "n",
+     "r": "Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "Không mất nước, bú tốt."
+    },
+    "ua": {
+     "v": "n",
+     "r": "Gia đình không đồng ý. Đã ghi vào hồ sơ. Không có kết quả.",
+     "n": "Sốt nhẹ một lần, đã có ổ nhiễm ở đường hô hấp; không làm hôm nay."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phế quản cấp, nghĩ do virus, ở nhũ nhi gái 4 tháng, ngày thứ 7, chưa có dấu hiệu viêm phổi hay dấu hiệu nguy hiểm; bị khói than trong phòng kín kích thích thêm",
+     "ok": 1,
+     "n": "Sổ mũi rồi ho trên 5 ngày, sốt nhẹ, mũi đờm vàng, ran ngáy thay đổi sau ho, không thở nhanh, không rút lõm (AWaRe 2022, Bronchitis, tr. 29–31)."
+    },
+    {
+     "t": "Viêm phổi cộng đồng",
+     "n": "Thở 44 l/p, dưới ngưỡng 50 của trẻ 2–12 tháng (QĐ 708/2015, Viêm phổi trẻ em mục 3.1) và dưới 60 của trẻ 0–5 tháng (NICE NG143, mục 1.2.22); không rút lõm, không ran nổ, SpO₂ 98% (NG143 lấy ≤ 95% để nghĩ viêm phổi)."
+    },
+    {
+     "t": "Ho gà",
+     "n": "Không ho cơn rũ, không tiếng rít, không ngưng thở, không tím, không xuất huyết kết mạc; đã tiêm 2 mũi; không nguồn lây ho kéo dài. Chưa loại trừ hẳn: tuần đầu ho gà giống hệt cảm lạnh (WHO 2013, mục 4.7.1) nên phải dặn quay lại."
+    },
+    {
+     "t": "Viêm tiểu phế quản",
+     "n": "Bé đúng lứa tuổi hay mắc, nhưng tiêu chuẩn đòi sau 1–3 ngày viêm long phải có ho dai dẳng kèm thở nhanh hoặc co rút, và khò khè hoặc ran (NICE NG9, mục 1.1.3). Bé không thở nhanh, không co rút."
+    },
+    {
+     "t": "Ngộ độc khí CO do hơ than trong phòng đóng kín",
+     "n": "Chưa có biểu hiện ở bé, nhưng đốt than trong phòng kín là hoàn cảnh ngộ độc thường gặp ở Việt Nam và khí CO không nhận biết được bằng giác quan (QĐ 3610/2015, bài Ngộ độc CO mục 2): phải bỏ ngay."
+    },
+    {
+     "t": "Hen phế quản / khò khè do dị ứng",
+     "n": "Không ran rít, chưa khò khè lần nào; khò khè tái phát và hen ít gặp ở trẻ dưới 1 tuổi (NICE NG9, mục 1.1.7)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Cho về chăm sóc tại nhà, KHÔNG dùng kháng sinh",
+     "v": "c",
+     "n": "Viêm phế quản cấp do virus: kháng sinh không được khuyến cáo (AWaRe 2022, tr. 31); ho, cảm lạnh không cho kháng sinh vì không hiệu quả, không phòng được viêm phổi (WHO 2013, mục 4.4); NICE NG120 mục 1.1.9. Bé không thuộc nhóm nguy cơ biến chứng (đủ tháng, không bệnh nền; mục 1.1.15)."
+    },
+    {
+     "t": "Giải thích vì sao không kê kháng sinh bằng chính dấu hiệu trên bé, nói rõ mũi vàng không phải là mủ vi khuẩn, đồng thời đưa việc làm thay thế và lịch khám lại",
+     "v": "c",
+     "n": "NG120 mục 1.1.12: không kê thì phải giải thích. Màu đờm vàng, xanh không chứng tỏ nhiễm khuẩn (AWaRe 2022, tr. 29). Kháng sinh gần như không rút ngắn bệnh, có thể gây tiêu chảy, nôn (NG120 mục 1.1.10)."
+    },
+    {
+     "t": "Nhỏ nước muối sinh lý, làm sạch mũi trước cữ bú và trước khi ngủ; bú mẹ nhiều cữ hơn",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4: lau sạch mũi trước bú, cho thêm sữa mẹ khi sốt, uống ít một nhiều lần; QĐ 101/2014 mục VII.1: làm thông thoáng mũi, uống đủ."
+    },
+    {
+     "t": "Không dùng thuốc ho, long đờm, thuốc cảm, thuốc co mạch nhỏ mũi; không mật ong (bỏ ý định chưng tắc mật ong)",
+     "v": "c",
+     "n": "WHO 2013 mục 4.4: tránh thuốc chứa atropin, codein, cồn, thuốc long đờm, thuốc nhỏ mũi có hoạt chất; NG120 mục 1.1.7 và 1.2.1: không long đờm, mật ong chỉ cho trên 1 tuổi vì lo ngộ độc botulinum ở nhũ nhi. QĐ 101/2014 mục VII.1 có dặn về thuốc ho dân gian an toàn: tắc chưng mật ong không an toàn ở tuổi này; bú mẹ nhiều cữ là đủ."
+    },
+    {
+     "t": "Paracetamol chỉ khi sốt làm bé quấy khó chịu hoặc sốt từ 38,5 °C: 80 mg/lần (≈ 12,5 mg/kg), cách ít nhất 6 giờ, tối đa 4 lần/ngày; không hạ sốt chỉ để hạ con số",
+     "v": "c",
+     "n": "10–15 mg/kg mỗi 6 giờ (AWaRe 2022, tr. 31; QĐ 101/2014 mục VII.2.3 hạ sốt khi > 38,5 °C); không quá 60 mg/kg/ngày (QĐ 708/2015). NG143 mục 1.6.4–1.6.5: dùng khi trẻ khó chịu. WHO 2013 mục 4.4: từ 39 °C và khó chịu. Lau nước ấm: QĐ 101/2014 (mục VII.2.3) có dặn, NICE NG143 mục 1.6.2 không khuyến cáo."
+    },
+    {
+     "t": "Bỏ hẳn lò than trong phòng, mở thông thoáng, giữ ấm bằng quần áo, chăn; không khói thuốc, khói bếp quanh bé",
+     "v": "c",
+     "n": "Đốt than trong phòng kín gây ngộ độc CO (QĐ 3610/2015, mục 2.2); phòng viêm phổi trẻ em: tránh đun bếp than, giảm khói bếp, khói thuốc trong nhà (QĐ 708/2015, Viêm phổi trẻ em mục 6). Nói với bà bằng sự trân trọng công chăm ở cữ."
+    },
+    {
+     "t": "Dặn đưa bé khám ngay nếu: thở nhanh hoặc rút lõm ngực, thở rên, tím hoặc ngưng thở, ho thành cơn rũ, bú dưới một nửa đến 3/4 bình thường hay 12 giờ không ướt tã, li bì khó đánh thức, co giật, sốt từ 39 °C hoặc sốt kéo dài",
+     "v": "c",
+     "n": "NG9 mục 1.6.1; QĐ 708/2015 mục 4.4; WHO 2013 mục 4.4, 4.7.1; NG143 mục 1.2.13 (3–6 tháng sốt ≥ 39 °C là nguy cơ trung bình trở lên), 1.7.3 (sốt từ 5 ngày)."
+    },
+    {
+     "t": "Hẹn tái khám sau 5 ngày nếu chưa đỡ; khám lại để tìm nguyên nhân khác nếu ho quá 14 ngày hoặc không đỡ sau 3–4 tuần",
+     "v": "c",
+     "n": "WHO 2013 Bảng 7 (tái khám sau 5 ngày; ho > 14 ngày sang phần ho mạn); NG120 mục 1.1.5 (ho cấp có thể 3–4 tuần); AWaRe 2022 (ho thường 10–20 ngày). Ghi cả hai mốc."
+    },
+    {
+     "t": "Tôn trọng việc từ chối xét nghiệm, chụp phim: nói hôm nay chưa cần, nêu khi nào sẽ cần, ghi vào hồ sơ",
+     "v": "c",
+     "n": "Khám lâm sàng đủ để phân loại: chẩn đoán viêm phổi ở trẻ chủ yếu dựa lâm sàng (QĐ 101/2014 mục V). Phương án thay thế là theo dõi có mốc và dấu hiệu quay lại (NG9 mục 1.6.1)."
+    },
+    {
+     "t": "Với mẹ: ngưng 'thuốc khớp' không nhãn, mang gói thuốc đến, hẹn khám đau cổ tay, gối cho chính mẹ; đau thì tạm dùng paracetamol, vẫn cho bé bú",
+     "v": "c",
+     "n": "Không biết thành phần thì không đánh giá được an toàn khi cho bú. Nếu là NSAID: QĐ 361/2014 mục 3.2 chống chỉ định khi cho con bú, còn ACR 2020 và EULAR 2024 coi là dùng được (ưu tiên ibuprofen) – ghi cả hai, QĐ thận trọng hơn. Paracetamol liều điều trị dùng được khi cho bú (WHO 2025, dengue, phụ lục thuốc)."
+    },
+    {
+     "t": "Hỏi riêng và giải đáp nỗi lo sinh sản: bé không cần chụp phim; tia X liều chẩn đoán không gây hại đo được cho buồng trứng; chưa có kinh khi đang bú mẹ hoàn toàn là sinh lý; mẹ đi khám bác sĩ hiếm muộn trước khi chuyển phôi",
+     "v": "c",
+     "n": "AAPM PS 8-A (2019): liều chẩn đoán không liên quan tổn hại đo được lên tuyến sinh dục. Tiết sữa là trạng thái không có progesteron, giảm estrogen sinh lý (SfE 2024, tr. 434). NSAID: ACR 2020 (khuyến cáo có điều kiện cho người bệnh thấp khớp) khuyên ngưng trước thụ thai nếu đang khó thụ thai."
+    },
+    {
+     "t": "Tiêm mũi 5 trong 1 thứ 3 sớm ngay khi bé khỏi bệnh",
+     "v": "c",
+     "n": "Bé đang bệnh cấp: tạm hoãn, tiêm khi ổn định (QĐ 1575/QĐ-BYT 2023). Lịch 2–3–4 tháng, các mũi cách nhau ít nhất 1 tháng (TT 10/2024); đủ mũi là bảo vệ chính trước ho gà."
+    },
+    {
+     "t": "Test nhanh cúm/SARS-CoV-2 nếu đang mùa dịch và gia đình đồng ý",
+     "v": "a",
+     "n": "AWaRe 2022 (Bronchitis): cân nhắc khi cúm, COVID-19 lưu hành."
+    },
+    {
+     "t": "Kê amoxicillin 'cho chắc' vì mũi, đờm vàng hoặc vì nhà yêu cầu",
+     "v": "w",
+     "n": "Không lợi ích, có tác dụng phụ (AWaRe 2022, tr. 31; NG120 mục 1.1.10); chiều theo yêu cầu làm đợt sau nhà lại tự mua."
+    },
+    {
+     "t": "Kê siro long đờm (acetylcystein, carbocistein) hoặc thuốc ho cho bé",
+     "v": "w",
+     "n": "WHO 2013 mục 4.4 (tr. 90–91): không cho thuốc long đờm, thuốc có thể gây hại; NG120 mục 1.1.7. AWaRe 2022 (tr. 31) cho phép cân nhắc theo thói quen địa phương nhưng nói chưa có bằng chứng rõ (tr. 34)."
+    },
+    {
+     "t": "Khí dung salbutamol, corticoid",
+     "v": "w",
+     "n": "Không khò khè, không ran rít; NG120 mục 1.1.6 không dùng giãn phế quản, corticoid khi không có bệnh đường thở. AWaRe 2022 chỉ cân nhắc giãn phế quản khi có khò khè."
+    },
+    {
+     "t": "Để gia đình cho uống mật ong, siro ho có codein hoặc thuốc cảm phối hợp",
+     "v": "h",
+     "n": "Mật ong không cho trẻ dưới 1 tuổi (NG120, phần bằng chứng về mật ong); thuốc có atropin, codein, cồn có thể gây hại (WHO 2013 mục 4.4)."
+    },
+    {
+     "t": "Đồng ý cho tiếp tục hơ than trong phòng đóng kín miễn là mở hé cửa",
+     "v": "h",
+     "n": "Nguy cơ ngộ độc CO, khí không nhận biết được (QĐ 3610/2015); khói là yếu tố làm bệnh hô hấp nặng và dễ tái lại."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phế quản cấp, nghĩ do virus, ngày thứ 7, nhũ nhi gái 4 tháng (6,4 kg)",
+     "Mức nhẹ: chưa viêm phổi, không dấu hiệu nguy hiểm, không mất nước",
+     "Yếu tố làm nặng: khói than trong phòng đóng kín theo nếp ở cữ (nguy cơ ngộ độc CO)",
+     "Nguồn lây nhiều khả năng: bà ngoại cảm trước đó",
+     "Đã xét đến, chưa nghĩ: viêm phổi, ho gà (còn phải theo dõi), viêm tiểu phế quản",
+     "Vấn đề đi kèm của gia đình: mẹ uống thuốc khớp không rõ thành phần khi cho bú; mẹ lo về khả năng sinh sản; tiêm mũi 3 đang chờ"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự hỏi: ngày khởi phát và trình tự triệu chứng → dấu hiệu nguy hiểm (bú, tri giác, co giật, ngưng thở, tím) → kiểu ho → nguồn lây, tiêm chủng, tiền sử sinh → môi trường phòng ngủ → thuốc của bé và của mẹ → điều gia đình lo nhất.",
+     "Thứ tự khám: đếm nhịp thở đủ 1 phút khi bé nằm yên và nhìn lồng ngực trước khi làm bé khóc (QĐ 708/2015, Viêm phổi trẻ em mục 3.1) → SpO₂ → nghe phổi, nghe lại sau khi làm sạch mũi → tim, mũi họng, tai, mắt → nhìn bé bú.",
+     "Vì sao là viêm phế quản cấp: viêm long rồi ho trên 5 ngày, sốt nhẹ, không dấu hiệu viêm phổi; đa số do virus, ho thường 10–20 ngày (AWaRe 2022, tr. 29–33). Ran ngáy thay đổi sau ho cho thấy đờm ở phế quản lớn. Tài liệu đã tải không có bài viêm phế quản cấp riêng cho nhũ nhi của Bộ Y tế.",
+     "Viêm phổi: trẻ 2–12 tháng thở nhanh khi ≥ 50 l/p (WHO; QĐ 708/2015 mục 3.1); NICE NG143 mục 1.2.22 lấy > 60 cho 0–5 tháng vì sàng lọc trẻ sốt trong bối cảnh khác. Bé 44 l/p, dưới cả hai ngưỡng, không rút lõm, nên xếp 'không viêm phổi (ho, cảm lạnh)' (QĐ 708/2015 mục 4.1).",
+     "Ho gà: nhũ nhi dưới 6 tháng có thể giai đoạn viêm long ngắn, không có tiếng rít, biểu hiện bằng nôn oẹ, thở ngáp, ngưng thở, tim chậm (TL-0145, Manitoba 2025). Bé không có, đã tiêm 2 mũi, nhưng mới ngày 7 nên chưa loại hẳn; nếu nghi ho gà ở trẻ dưới 6 tháng thì nhập viện (WHO 2013, mục 4.7.1).",
+     "Viêm tiểu phế quản: cần viêm long 1–3 ngày rồi ho dai dẳng, thở nhanh hoặc co rút, kèm khò khè hoặc ran (NICE NG9, mục 1.1.3). Thiếu thở nhanh và co rút; xuất hiện hai dấu này thì đổi chẩn đoán.",
+     "Hai chi tiết gây nhiễu: mũi vàng (không chứng tỏ vi khuẩn, AWaRe 2022) và thuốc khớp của mẹ (không giải thích được bệnh cảnh nhiễm virus của bé, nhưng phải xử lý vì mẹ đang cho bú)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: tại nhà. Không có dấu hiệu viêm phổi hay nguy hiểm; theo ngưỡng của viêm tiểu phế quản (NICE NG9, mục 1.2.1–1.2.2) chỉ cần chuyển khi ngưng thở, vẻ bệnh nặng, suy hô hấp, tím, thở > 60–70, bú giảm, mất nước, SpO₂ < 92%.",
+     "Đòi kháng sinh – lời thoại mẫu: 'Con đếm bé thở 44 lần một phút, ngực không rút, bé bú được, phổi chỉ có tiếng đờm. Đây là viêm phế quản do siêu vi; kháng sinh không diệt được siêu vi, bé gần như không hết nhanh hơn mà dễ tiêu chảy. Mũi vàng không có nghĩa là có mủ. Con không bỏ mặc cháu: cả nhà làm giúp ba việc, và đây là những dấu hiệu phải quay lại ngay.' (NG120 mục 1.1.10, 1.1.12; AWaRe 2022, tr. 29, 31).",
+     "Nói với bà ngoại: ghi nhận bà thức chăm cháu, rồi đổi việc cụ thể (bỏ than, mặc ấm; thay tắc mật ong bằng bú mẹ nhiều cữ) thay vì chê cách cũ.",
+     "Từ chối xét nghiệm: hôm nay không xét nghiệm nào làm đổi quyết định (QĐ 708/2015 khuyến cáo 5.2, 5.5), nên không ép; ghi rõ đã giải thích và khi nào sẽ đề nghị lại: thở nhanh, rút lõm, sốt cao, ho quá 14 ngày (WHO 2013 Bảng 7).",
+     "Lý do thật: mẹ sợ mất khả năng sinh con (của mình và của con gái). Hỏi riêng, trả lời đúng phần biết được: bé không cần chụp; tia X chẩn đoán không gây hại đo được cho tuyến sinh dục (AAPM PS 8-A 2019); chưa có kinh khi đang bú mẹ hoàn toàn là trạng thái sinh lý của lúc tiết sữa (SfE 2024, tr. 434). Không hứa về phôi trữ: để bác sĩ hiếm muộn đánh giá.",
+     "Thuốc khớp: không rõ thành phần nên ngưng. Về NSAID khi cho bú, QĐ 361/2014 (mục 3.2, tr. 197) xếp chống chỉ định tuyệt đối; ACR 2020 và EULAR 2024 coi là tương hợp. Khác nhau vì năm, bằng chứng và đối tượng; QĐ thận trọng hơn. Với người bệnh thấp khớp đang khó thụ thai, ACR 2020 khuyên (có điều kiện) ngưng NSAID trước khi thụ thai.",
+     "Vì sao chặn mật ong và than ngay hôm nay: mật ong không dùng cho trẻ dưới 1 tuổi (NG120); khói là yếu tố làm nặng, bỏ sót thì bệnh dễ dai dẳng, tái lại (QĐ 708/2015, Viêm phổi trẻ em mục 6; NG9 mục 1.6.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Natri clorid 0,9% nhỏ mũi",
+      "ham_luong": "Dung dịch 0,9%",
+      "lieu": "Vài giọt mỗi bên mũi, rồi thấm, lau hoặc hút nhẹ (số giọt: không có trong tài liệu đã tải)",
+      "duong": "Nhỏ mũi",
+      "thoi_diem": "Trước cữ bú, trước khi ngủ, khi nghẹt",
+      "so_ngay": "Đến khi hết nghẹt mũi",
+      "ghi_chu": "WHO 2013 mục 4.4 (làm sạch mũi trước bú); QĐ 101/2014 mục VII.1; QĐ 5643/2015, Viêm V.A mục 4.2 (hút mũi, rỏ mũi cho dễ thở)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Siro 120 mg/5 mL (24 mg/mL) hoặc gói 80 mg – kiểm đúng hàm lượng trên bao bì",
+      "lieu": "80 mg/lần = 3,3 mL siro 120 mg/5 mL (≈ 12,5 mg/kg; khoảng cho phép 64–96 mg)",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt làm bé quấy khó chịu hoặc ≥ 38,5 °C; cách ít nhất 6 giờ",
+      "so_ngay": "Khi cần; tối đa 4 lần/24 giờ (320 mg = 50 mg/kg). Còn sốt từ 5 ngày phải khám lại",
+      "ghi_chu": "10–15 mg/kg mỗi 6 giờ (AWaRe 2022, tr. 31); trần 60 mg/kg/ngày (QĐ 708/2015). WHO 2013 Phụ lục 2 cho tới 6 lần/ngày – mức trên thận trọng hơn. Bảng theo cân AWaRe ghi 100 mg cho 6–<10 kg (≈ 15,6 mg/kg với bé 6,4 kg) nên tính theo mg/kg."
+     },
+     {
+      "thuoc": "Thuốc giảm đau khớp không nhãn (của mẹ)",
+      "ham_luong": "Không rõ",
+      "lieu": "Ngưng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Ngưng hẳn; mang gói thuốc đến khi khám",
+      "ghi_chu": "Không rõ thành phần nên không đánh giá được an toàn khi cho bú; nếu là NSAID xem QĐ 361/2014 mục 3.2."
+     },
+     {
+      "thuoc": "Paracetamol (cho mẹ, nếu đau)",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg/lần, cách ít nhất 6 giờ, không quá 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau cổ tay, gối",
+      "so_ngay": "Vài ngày, đến khi được khám",
+      "ghi_chu": "AWaRe 2022, tr. 30 (người lớn 500 mg–1 g mỗi 4–6 giờ, tối đa 4 g/ngày); dùng liều điều trị được khi cho bú (WHO 2025, dengue). Hỏi dị ứng, bệnh gan trước khi dùng."
+     }
+    ],
+    "dan_do": [
+     "Bé bị viêm phế quản do siêu vi, chưa xuống phổi. Không cần kháng sinh. Ho có thể kéo dài 10–20 ngày, có khi 3–4 tuần (AWaRe 2022; NG120 mục 1.1.5).",
+     "Nhỏ nước muối, làm sạch mũi trước khi bú; cho bú nhiều cữ hơn. Bé dưới 6 tháng bú mẹ thì không cần thêm nước lá, nước tắc (WHO 2013 mục 4.4: thêm sữa mẹ).",
+     "Không mật ong, không thuốc ho, thuốc cảm, thuốc nhỏ mũi co mạch; không dùng lại đơn của người khác (NG120; WHO 2013 mục 4.4).",
+     "Dẹp lò than, mở cửa cho thoáng; giữ ấm bằng áo, vớ, chăn, không ủ quá kín khi sốt (NG143 mục 1.6.3). Người đang cảm rửa tay, tránh ho vào mặt bé.",
+     "Đến ngay nếu: thở nhanh (từ 50 lần/phút khi nằm yên), rút lõm ngực, thở rên, tím hoặc ngưng thở, ho thành cơn rũ, bú giảm nhiều, 12 giờ không ướt tã, li bì, co giật, sốt từ 39 °C hoặc sốt quá 5 ngày (QĐ 708/2015; NG9 mục 1.6.1; NG143 mục 1.2.13, 1.7.3).",
+     "5 ngày chưa đỡ thì tái khám; ho quá 14 ngày cũng phải khám lại (WHO 2013 Bảng 7).",
+     "Bé khỏi thì đưa đi tiêm mũi 5 trong 1 thứ 3 (TT 10/2024; QĐ 1575/2023).",
+     "Mẹ: ngưng thuốc khớp không nhãn, mang gói thuốc đến khám khớp; hẹn bác sĩ hiếm muộn trước khi chuyển phôi."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Gia đình không mua kháng sinh, bà ngoại dẹp lò than. Sau 4 ngày bé bú tốt, mũi trong lại; ho hết khoảng ngày thứ 13, không phải khám thêm vì viêm phổi; mũi 5 trong 1 thứ 3 được tiêm sau đó. Mẹ mang gói thuốc đến: không nhãn, không xác định được thành phần; chị ngưng, khám cổ tay và hẹn bác sĩ hiếm muộn. Sáu tuần sau, đợt lạnh mới: bà đốt lại lò than vài đêm 'cho ấm một chút', một người cháu đang ho đến ở chơi, và bé sổ mũi, ho, khọt khẹt lại. Khám: thở 42 l/p, không rút lõm, không ran nổ – một đợt viêm đường hô hấp do virus mới, chưa viêm phổi, tiếp tục không kháng sinh. Lần này ba bé lắp máy sưởi dầu, cả nhà bỏ hẳn than. Bài học: tái phát không có nghĩa lần trước thiếu kháng sinh; một thói quen chỉ 'ngưng' mà chưa có cách thay thế thì sẽ quay lại.",
+ "nhieu": [
+  "Mũi, đờm chuyển vàng đục: cả nhà coi là 'có mủ, phải kháng sinh'; màu đờm không chứng tỏ nhiễm khuẩn (AWaRe 2022, Bronchitis).",
+  "Mẹ uống 'thuốc khớp' không nhãn khi cho bú: dễ bị đổ cho là làm bé ho; bệnh cảnh của bé là nhiễm virus có nguồn lây, còn thuốc của mẹ là vấn đề riêng phải xử lý.",
+  "Tiếng khọt khẹt làm người nhà tưởng suy hô hấp: phần lớn đến từ mũi nghẹt, giảm sau khi làm sạch mũi."
+ ],
+ "bai_hoc_bien": [
+  "Đòi kháng sinh: đếm nhịp thở trước mặt gia đình, chỉ vào lồng ngực, cho xem bé bú được; rồi mới nói 'không', kèm việc làm thay thế và hẹn lịch.",
+  "Từ chối xét nghiệm: hỏi vì sao. Ở ca này câu từ chối chụp phim dẫn thẳng tới nỗi lo thật của mẹ.",
+  "'Lo về khả năng sinh sản' ở ca nhũ nhi là chuyện của người mẹ và nỗi lo cho tương lai con gái: hỏi riêng, trả lời đúng phần biết, chuyển đúng người phần chưa biết.",
+  "'Sau sinh': tục ở cữ đóng kín phòng, hơ than kéo dài nhiều tháng; chỉ lộ khi hỏi cụ thể phòng bé ngủ.",
+  "Thuốc giảm đau khớp tự mua không ở trong người bé mà ở người cho bé bú: luôn hỏi thuốc của mẹ.",
+  "Tái phát: xem lại yếu tố nền (khói, nguồn lây) trước khi nghĩ đến đổi thuốc."
+ ],
+ "diem_nho": [
+  "Thở nhanh: dưới 2 tháng ≥ 60; 2–12 tháng ≥ 50 l/p, đếm đủ 1 phút khi nằm yên (QĐ 708/2015, Viêm phổi trẻ em mục 3.1). NG143 mục 1.2.22 dùng > 60 cho 0–5 tháng.",
+  "Viêm phế quản cấp: không kháng sinh, kể cả khi đờm vàng (AWaRe 2022; NG120 mục 1.1.9).",
+  "Nhũ nhi: không mật ong dưới 1 tuổi; không codein, atropin, long đờm, thuốc nhỏ mũi có hoạt chất (NG120; WHO 2013 mục 4.4).",
+  "Paracetamol 10–15 mg/kg mỗi 6 giờ, ≤ 60 mg/kg/ngày; tính theo cân, không theo tuổi (AWaRe 2022; QĐ 708/2015).",
+  "Ho gà ở trẻ dưới 6 tháng có thể chỉ ngưng thở, tím, không rít; nghi ho gà ở tuổi này thì nhập viện (WHO 2013 mục 4.7.1).",
+  "Hơ than trong phòng kín: nguy cơ ngộ độc CO (QĐ 3610/2015)."
+ ],
+ "nguon": [
+  "TL-0018 · WHO AWaRe antibiotic book 2022 – chương 4 Bronchitis (tr. 29–34, trang trẻ em tr. 31)",
+  "TL-0250 · WHO Pocket book of hospital care for children 2013 – Bảng 7 (tr. 81), mục 4.4 (tr. 90–91), 4.5.1 (tr. 94–97), 4.7.1 (tr. 111–113), Phụ lục 2",
+  "TL-0015 · QĐ 708/QĐ-BYT 2015 – Viêm phổi cộng đồng ở trẻ em mục 3.1, 4.1–4.4, 6; Phụ lục 1 khuyến cáo 5.2, 5.5; paracetamol (bài Viêm màng não mủ)",
+  "TL-0243 · QĐ 101/QĐ-BYT 2014 – Viêm phổi cộng đồng ở trẻ em mục V, VII.1, VII.2 (bản chữ OCR)",
+  "TL-0260 · NICE NG9 (2015, cập nhật 2021) – mục 1.1.3, 1.1.7, 1.2.1–1.2.2, 1.3.2, 1.6.1",
+  "TL-0262 · NICE NG143 (2019, cập nhật 2021) – mục 1.2.13, 1.2.22, 1.6.3–1.6.5, 1.7.3",
+  "NICE NG120 (2019) – Cough (acute), kho cũ 01 Hô hấp cấp tính/Quốc tế – mục 1.1.5–1.1.15, 1.2.1",
+  "TL-0145 · Manitoba 2025 – Specific Disease Protocol Pertussis – các giai đoạn, biểu hiện ở trẻ dưới 6 tháng",
+  "QĐ 3610/QĐ-BYT 2015 – Ngộ độc, bài Ngộ độc khí CO mục 2 (kho cũ 00 Dùng chung)",
+  "QĐ 5643/QĐ-BYT 2015 (TL-0130) – Viêm V.A mục 4.2",
+  "QĐ 361/QĐ-BYT 2014 (TL-0286) – Thuốc chống viêm không steroid mục 3.2",
+  "TL-0042 · WHO 2025 arboviral diseases – phụ lục paracetamol khi cho con bú",
+  "SfE 2024 – Female hypogonadism (kho cũ 12 Nội tiết khác) – phần nội tiết khi cho con bú",
+  "TT 10/2024/TT-BYT (TL-0005) – lịch tiêm chủng mở rộng (bản chữ OCR)",
+  "Nguồn bổ sung tự tìm: QĐ 1575/QĐ-BYT 2023 (qua luatvietnam.vn) https://luatvietnam.vn/tin-van-ban-moi/cac-truong-hop-chong-chi-dinh-tiem-chung-cho-tre-em-ngoai-benh-vien-186-93539-article.html",
+  "Nguồn bổ sung tự tìm: AAPM PS 8-A 2019 https://www.aapm.org/org/policies/details.asp?id=2552",
+  "Nguồn bổ sung tự tìm: ACR 2020 Reproductive Health guideline https://doi.org/10.1002/acr.24130",
+  "Nguồn bổ sung tự tìm: EULAR 2024 update (tóm tắt) https://doi.org/10.1016/j.ard.2025.02.023",
+  "Không có trong tài liệu đã tải: bài viêm phế quản cấp riêng cho nhũ nhi của Bộ Y tế; số giọt nước muối; thành phần thuốc khớp không nhãn; ảnh hưởng của thuốc đó lên trẻ bú và phôi trữ"
+ ],
+ "ghi_chu_bien_tap": [
+  "2027-01-02: soạn mới. Đã đọc: AWaRe 2022 (Bronchitis), WHO 2013 (4.4, 4.7.1, Bảng 7, Phụ lục 2), QĐ 708/2015 và QĐ 101/2014 (viêm phổi trẻ em), NG9, NG143, NG120, TL-0145, QĐ 3610, QĐ 361, sổ mâu thuẫn.",
+  "Biến sổ cái không hợp tuổi chuyển cho người nhà: thuốc giảm đau khớp (mẹ uống khi cho bú), lo khả năng sinh sản (mẹ hiếm muộn, sợ cho mình và cho con gái), 'sau sinh' (nếp ở cữ hơ than). Không đưa chuyện quan hệ tình dục.",
+  "Ghi cả hai cách theo sổ mâu thuẫn: ngưỡng thở nhanh dưới 6 tháng, mốc ho, ngưỡng hạ sốt, NSAID khi cho con bú.",
+  "Âm thanh: AT-PHOI-RAN-NGAY-01 hai đáy, AT-TIM-NHANH-01 (tệp khoảng 115 l/p, mạch ghi bằng chữ 142)."
+ ]
+}

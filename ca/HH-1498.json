@@ -1,0 +1,887 @@
+{
+ "ma_ca": "HH-1498",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1 – soạn theo đặc tả sổ cái (2027-01-02)",
+ "benh": "HH_thuyen_tac_phoi",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Thuyên tắc phổi",
+  "chan_doan_phai_loai_tru": [
+   "Viêm phổi",
+   "Nhồi máu cơ tim",
+   "Bóc tách ĐMC"
+  ],
+  "nhom_tuoi": "Cao tuổi (60–74 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Không điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Không đỡ",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Tái phát"
+ },
+ "benh_nhan": {
+  "ten": "Đinh Thị Sen",
+  "tuoi": 68,
+  "gioi": "Nữ",
+  "nghe": "Bán hàng xén ở chợ xã, tự đẩy xe hàng, bê thùng",
+  "can_nang": 56,
+  "chieu_cao": 153,
+  "xung_ho": "Bác sĩ gọi bà là 'bác'. Bà xưng 'tôi', gọi 'bác sĩ'. Con gái gọi bà là 'mẹ', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Chắc chiu, hay lam hay làm, ngại tốn tiền con, sợ bỏ chợ mất khách. Nói nhanh, hay gạt 'chả sao'. Không nhớ tên thuốc, gọi theo màu, theo gói. Chịu nghe khi được chỉ cho thấy cụ thể và không bị mắng.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi 'có khó thở, có đau không' thì chối; chỉ lộ khi hỏi theo việc làm (đẩy xe, bê thùng) hoặc khám tận nơi. Hỏi 'uống thuốc đều không' thì nói đều; chỉ lộ khi hỏi từng viên, từng giờ hoặc xem túi thuốc.",
+  "nguoi_nha": "Con gái, chị Thu, 40 tuổi, công nhân may, ở xã bên. Sốt ruột, biết mẹ đi chợ về sớm, mệt; không biết mẹ uống thuốc gì.",
+  "ten_nguoi_nha": "Chị Thu (con gái)",
+  "ngoai_hinh": {
+   "da": "#d6a27c",
+   "toc": "#b9b2aa",
+   "kieuToc": "bui",
+   "ao": "#6d4c6f",
+   "aoKieu": "baba",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#dfae88",
+    "toc": "#2a1d17",
+    "kieuToc": "bui",
+    "ao": "#4f7f8c",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 0,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Ho, mỏi người sau đợt rét, xin thuốc cảm",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Đinh Thị Sen, 68 tuổi, bán hàng xén ở chợ xã, con gái đưa đến xin thuốc vì ho, mỏi người sau đợt không khí lạnh. Bà bảo không cần xét nghiệm gì. Sinh hiệu: nhiệt độ 37,4 °C, mạch 104 l/p, HA 128/78 mmHg, nhịp thở 22 l/p, SpO₂ 94% khí trời, cân nặng 56 kg, cao 153 cm.",
+   "ket_luan": "chuyen_tuyen",
+   "neu_sai": {
+    "ve_hen": "Bà Sen cầm thuốc cảm về, sáng hôm sau lại đẩy xe hàng ra chợ, còn cục máu đông ở chân vẫn chưa được điều trị. Không chống đông thì huyết khối có thể tiếp tục trôi lên phổi, tăng nguy cơ tái phát và tử vong (AHA/ACC 2026, mục 4.2.1). Bà quen nói 'chả sao' và sống một mình nên dấu hiệu nặng dễ bị giấu tới khi đã muộn.",
+    "theo_doi": "Bà được giữ lại phòng khám vài giờ để đo lại mạch và SpO₂ rồi tính tiếp. Mạch có hạ khi nằm nghỉ cũng không loại được thuyên tắc phổi; xác suất đã cao thì phải chụp mạch phổi, thứ phòng khám không có (AHA/ACC 2026, mục 3.1.2; ESC 2019, mục 4.11). Nửa ngày trôi đi, bà sốt ruột đòi về dọn hàng và càng khó thuyết phục đi viện.",
+    "nhap_vien": "Bà được nằm giường lưu hoặc bệnh viện huyện không chụp được mạch phổi, dùng thuốc như viêm phế quản sau cảm. Người có xác suất cao cần chẩn đoán hình ảnh để xác nhận hoặc loại trừ (AHA/ACC 2026, mục 3.1.2), nên việc này chỉ làm chẩn đoán và chống đông chậm thêm. Bà tốn tiền nằm viện, nghỉ chợ mà vẫn phải chuyển đi sau đó."
+   },
+   "loi_mo": "Chào bác sĩ. Tôi chỉ ho với mỏi người sau đợt rét thôi, chả sao đâu, con bé nó cứ rối lên. Bác sĩ cho tôi ít thuốc cảm rồi tôi về dọn hàng, đừng xét nghiệm gì cho tốn.",
+   "sinh_hieu": {
+    "mach": 104,
+    "ha": "128/78",
+    "nhiet": "37,4",
+    "nhip_tho": 22,
+    "spo2": 94,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Ho khan, người mỏi mệt mấy hôm nay. Con gái thấy mẹ đi chợ về sớm nên bắt đi khám.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do đến khám"
+    },
+    {
+     "id": "ret",
+     "noi_dung": "Đợt rét đậm hơn một tuần trước: sổ mũi, hắt hơi, húng hắng ho, uống nước gừng, xông lá.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "nam",
+     "noi_dung": "Mấy ngày rét nhất, vừa cảm vừa đau gối, bà nghỉ chợ 4 ngày, nằm đắp chăn gần cả ngày, chỉ dậy đi vệ sinh, uống rất ít nước. Đi chợ lại 5 ngày nay.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi trong đợt rét sinh hoạt ra sao, có nằm nhiều, nghỉ chợ, ít đi lại không.",
+     "k": 1,
+     "y": "Nằm tại giường ≥ 3 ngày trong đợt ốm"
+    },
+    {
+     "id": "kho_tho",
+     "noi_dung": "Khoảng 4 ngày nay đẩy xe hàng ra chợ (chừng 300 m) phải dừng 2 lần, trước đẩy một mạch. Bê thùng mì xong phải ngồi xuống. Nói chuyện với khách có lúc phải ngắt để thở.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có khó thở không' thì nói 'không, thở bình thường'. Chỉ thừa nhận khi hỏi theo việc làm: đẩy xe, bê hàng, đi bộ, lên bậc có phải dừng nghỉ không, so với trước.",
+     "k": 1,
+     "y": "Khó thở khi gắng sức mới xuất hiện (hỏi theo chức năng)"
+    },
+    {
+     "id": "chan",
+     "noi_dung": "Bắp chân trái mỏi tức, hơi to hơn bên phải chừng 5–6 ngày nay. Bà cho là giãn tĩnh mạch do đứng bán, lại trời rét, tối bóp dầu gió.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Không tự kể. Chỉ nói khi bác sĩ hỏi cụ thể chân, bắp chân có đau, tức, sưng, to hơn một bên không.",
+     "k": 1,
+     "y": "Đau, sưng một bên chân"
+    },
+    {
+     "id": "nguc",
+     "noi_dung": "Không đau ngực, hít sâu không đau. Lúc đẩy xe tim đập thình thịch.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi đau ngực, đau khi hít thở, hồi hộp, trống ngực.",
+     "k": 1,
+     "y": "Không đau ngực; hồi hộp khi gắng sức"
+    },
+    {
+     "id": "co_do",
+     "noi_dung": "Chưa ngất lần nào, không choáng xỉu, không ho ra máu, không có cơn đau ngực hay đau lưng dữ dội đột ngột, không yếu liệt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc ngất, ho máu, đau kiểu bóc tách"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Hâm hấp, không đo, không rét run. Ho khan, không có đờm. Không ai trong nhà đang sốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không sốt cao, không đờm mủ"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ba bốn tháng nay đau gối thì mua 'liều thuốc gói' ở quầy gần chợ, mỗi gói mấy viên đủ màu, không nhãn; mấy ngày rét uống ngày 2 gói, kèm vài viên thuốc cảm. Bà không biết tên viên nào.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có uống thuốc gì không' thì nói 'không, có bệnh gì đâu'. Chỉ nói khi hỏi thuốc tự mua, thuốc đau xương khớp, thuốc gói, hoặc xin xem túi thuốc.",
+     "k": 1,
+     "y": "Không rõ loại thuốc đang dùng"
+    },
+    {
+     "id": "nen",
+     "noi_dung": "Chưa từng bị cục máu đông hay sưng chân kiểu này. Không mổ, không gãy xương gần đây. Không biết mình có bệnh tim, phổi, ung thư; có lần được bảo huyết áp hơi cao, không theo dõi. Không dùng thuốc nội tiết.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Yếu tố nguy cơ huyết khối và bệnh nền"
+    },
+    {
+     "id": "chay_mau",
+     "noi_dung": "Chưa từng đi ngoài phân đen, nôn ra máu hay chảy máu khó cầm; chưa từng tai biến.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Nguy cơ chảy máu trước khi dùng chống đông"
+    },
+    {
+     "id": "gia_dinh",
+     "noi_dung": "Không ai trong nhà bị cục máu đông. Chồng mất vì đột quỵ.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Không muốn lấy máu, chụp phim: 'năm ngoái lấy máu bầm tím cả tay, chụp chiếc tốn tiền, đi viện tỉnh thì bỏ chợ, ai trông hàng'. Đo điện tim dán ngoài da thì được. Nếu được chỉ cho thấy vì sao nguy hiểm và có con gái đi cùng thì bà chịu đi.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi bác sĩ đề nghị xét nghiệm, chuyển viện, hoặc hỏi vì sao ngại.",
+     "k": 1,
+     "y": "Từ chối xét nghiệm: lý do và điều còn chấp nhận"
+    },
+    {
+     "id": "nha",
+     "noi_dung": "(Con gái kể) Mẹ ở một mình, em ở xã bên, tối mới ghé. Bệnh viện tỉnh cách khoảng 35 km, em chở đi được. Mẹ có bảo hiểm y tế.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bà sống với ai, ai đưa đi viện.",
+     "k": 1,
+     "y": "Hỗ trợ gia đình, đường đến viện",
+     "nguoi_noi": "nguoi_nha"
+    },
+    {
+     "id": "that",
+     "noi_dung": "Thật ra con gái đưa tiền bảo mẹ đi 'khám tổng quát' một lần trước Tết. Bà thấy người xuống sức hẳn, cũng muốn biết tim phổi còn tốt không nhưng sợ khám ra bệnh rồi tốn tiền con.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi hôm nay bà mong được kiểm tra gì, điều gì làm bà lo, vì sao đi khám đúng hôm nay.",
+     "k": 1,
+     "y": "Lý do thật: muốn kiểm tra tổng quát"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt. Nói câu dài phải ngắt một nhịp. Không tím, không vã mồ hôi, chi ấm. BMI 23,9. Không mặt tròn, không rạn da tím.",
+     "k": 0
+    },
+    "phoi": {
+     "a": "Nhịp thở 22 l/p. Rung thanh đều, gõ trong hai bên, rì rào phế nang êm dịu, không ran, không tiếng cọ.",
+     "k": 1,
+     "hien": "Nhịp thở 22 l/p. Lồng ngực cân đối, rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 104 l/p, T1 T2 rõ, không âm thổi (không hở van động mạch chủ), không T3.",
+     "k": 1,
+     "hien": "Tim đều, tần số 104 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh, T1 T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Đo dưới lồi củ chày 10 cm: bắp chân trái 35 cm, phải 33 cm. Cổ chân trái ấn lõm nhẹ. Ấn sau bắp chân và hõm khoeo trái đau. Giãn tĩnh mạch nông nhẹ hai bên, không đỏ, không nóng rõ.",
+     "k": 1,
+     "hien": "Bắp chân trái 35 cm, phải 33 cm (đo dưới lồi củ chày 10 cm). Cổ chân trái ấn lõm nhẹ; ấn sau bắp chân, hõm khoeo trái đau. Giãn tĩnh mạch nông nhẹ hai bên."
+    },
+    "ha_hai_tay": {
+     "a": "Tay phải 128/78, tay trái 126/76 mmHg.",
+     "k": 1
+    },
+    "mach_ngoai_bien": {
+     "a": "Mạch quay, bẹn, mu chân hai bên đều, rõ, đối xứng.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi ở tư thế 45°. Không hạch cổ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không khối, gan lách không to.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo khi gấp duỗi, không sưng nóng. Lưng không đau khi ấn.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Mới đi vài chục bước trong phòng bà đã phải vịn bàn; SpO₂ 94% → 90%, mạch 104 → 122. Dừng nghiệm pháp.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "e",
+     "r": "Nhịp xoang nhanh 104 l/p. Sóng T đảo V1–V3. Không ST chênh lên hay chênh xuống, không sóng Q, không block nhánh.",
+     "ab": 1,
+     "n": "Bà đồng ý vì không lấy máu. Dùng để tìm hội chứng vành cấp; T đảo V1–V4, block nhánh phải, S1Q3T3 là dấu quá tải thất phải, ca nhẹ có thể chỉ có nhịp nhanh xoang (ESC 2019, mục 4.1). ECG không xác nhận cũng không loại trừ thuyên tắc phổi."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "Bà không đồng ý lấy máu (đã ghi hồ sơ).",
+     "n": "Xác suất lâm sàng cao: không khuyến cáo D-dimer vì kết quả bình thường không loại trừ được (ESC 2019, mục 4.11, III A). Bước tiếp theo là chẩn đoán hình ảnh (AHA/ACC 2026, mục 3.1.2)."
+    },
+    "trop": {
+     "v": "u",
+     "r": "Bà không đồng ý lấy máu.",
+     "n": "Cần để đánh giá nhồi máu cơ tim và phân tầng nếu là thuyên tắc phổi; chưa có thì không loại được, làm ở tuyến nhận (ESC 2019, mục 5.3.1). Không trì hoãn chuyển để chờ."
+    },
+    "ctm": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu.",
+     "n": "Có ích trước khi chống đông (thiếu máu, tiểu cầu); tuyến nhận làm. Không được để việc này làm chậm chuyển tuyến."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Bà không đồng ý lấy máu.",
+     "n": "Cần cho chọn liều chống đông và thuốc cản quang; tuyến nhận làm. Suy thận nặng CrCl ≤ 30 mL/ph phải thận trọng (QĐ 3908/2023, Bảng 16)."
+    },
+    "cxr": {
+     "v": "u",
+     "r": "Phòng khám có máy nhưng bà từ chối chụp phim.",
+     "n": "Giúp tìm viêm phổi hay nguyên nhân khác; phim thường không đặc hiệu cho thuyên tắc phổi (ESC 2019, mục 4.1). X-quang là cận lâm sàng quan trọng của viêm phổi (QĐ 2147/2026, mục 3.1.3) nên chưa loại được viêm phổi."
+    },
+    "ct_nguc": {
+     "v": "a",
+     "r": "Phòng khám không chụp được CT mạch phổi; phải làm ở bệnh viện tỉnh.",
+     "n": "CT động mạch phổi là phương tiện xác nhận được ưu tiên (AHA/ACC 2026, mục 3.1.2): làm ở tuyến nhận."
+    },
+    "doppler_tm_chi": {
+     "v": "a",
+     "r": "Phòng khám không làm siêu âm mạch; làm ở bệnh viện tỉnh.",
+     "n": "Thấy huyết khối tĩnh mạch gần ở người nghi thuyên tắc phổi là đủ chẩn đoán huyết khối thuyên tắc tĩnh mạch (ESC 2019, mục 4.11, I A)."
+    },
+    "echo": {
+     "v": "n",
+     "r": "Không có tại phòng khám.",
+     "n": "Siêu âm tim không dùng để xác nhận hay loại trừ thuyên tắc phổi ở người huyết động ổn định (AHA/ACC 2026, mục 3.1.2)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Nghi thuyên tắc phổi cấp (xác suất cao), kèm nghi huyết khối tĩnh mạch sâu chân trái, huyết động ổn định",
+     "ok": 1,
+     "n": "Khó thở gắng sức mới, mạch 104, SpO₂ 94%, bắp chân trái to hơn 2 cm và đau, vừa nằm 4 ngày: Wells 9, Geneva cải tiến 13."
+    },
+    {
+     "t": "Viêm phổi mắc phải cộng đồng",
+     "n": "Người cao tuổi có thể biểu hiện không rầm rộ (QĐ 2147/2026, mục 3.1.1), nhưng phổi không ran, không hội chứng đông đặc, ho khan, nhiệt 37,4 °C và không giải thích được chân trái. Chưa loại hẳn vì chưa có X-quang."
+    },
+    {
+     "t": "Nhồi máu cơ tim (không ST chênh)",
+     "n": "Khó thở có thể là triệu chứng tương đương đau ngực (ESC 2023 ACS, mục 3.1.1); ECG không ST chênh, T đảo V1–V3 giải thích được bằng quá tải thất phải. Chưa loại hẳn khi chưa có troponin."
+    },
+    {
+     "t": "Bóc tách động mạch chủ",
+     "n": "ADD-RS 0: không có bệnh nền nguy cơ cao, không đau đột ngột dữ dội, mạch và HA hai tay cân, không âm thổi hở chủ, không dấu thần kinh (ESC 2024 động mạch chủ, Hình 30). Đã hỏi và khám trước khi nghĩ tới chống đông."
+    },
+    {
+     "t": "Cảm lạnh, viêm phế quản sau đợt rét",
+     "n": "Sổ mũi, ho là thật nhưng không giải thích được khó thở gắng sức, mạch nhanh, chân sưng một bên."
+    },
+    {
+     "t": "Suy tim cấp",
+     "n": "Không tĩnh mạch cổ nổi, không ran, không T3, phù chỉ một bên."
+    },
+    {
+     "t": "Suy tĩnh mạch nông hoặc đau cơ bắp chân",
+     "n": "Giãn tĩnh mạch hai bên không giải thích được một bên to hơn, đau dọc tĩnh mạch sâu."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Giải thích rõ đang nghi cục máu đông từ chân lên phổi; chuyển tuyến đến bệnh viện tỉnh trong ngày để chụp CT động mạch phổi",
+     "v": "c",
+     "n": "Xác suất cao cần chẩn đoán hình ảnh (AHA/ACC 2026, mục 3.1.2, loại 1); phòng khám không làm được."
+    },
+    {
+     "t": "Mời con gái cùng nghe; dùng điều bà thấy được (chân to hơn, đẩy xe phải dừng) để thuyết phục, giải thích mỗi xét nghiệm ở viện đều được hỏi ý trước",
+     "v": "c",
+     "n": "Người bệnh có quyền lựa chọn sau khi được giải thích đầy đủ (Luật KBCB 2023, Điều 11)."
+    },
+    {
+     "t": "Ghi hồ sơ việc từ chối xét nghiệm tại phòng khám: đã tư vấn gì, bà và con hiểu gì, xin bà ký cam kết",
+     "v": "c",
+     "n": "Được từ chối nhưng phải cam kết bằng văn bản sau khi được tư vấn (Luật KBCB 2023, Điều 13 khoản 1); không được ép (Điều 10 khoản 4)."
+    },
+    {
+     "t": "Đi xe có người đi cùng (ưu tiên xe cấp cứu), không tự đi xe máy hay ghé chợ; theo dõi mạch, HA, SpO₂ đến khi bàn giao",
+     "v": "c",
+     "n": "Huyết động đang ổn định nhưng chưa phân tầng được thất phải, troponin (ESC 2019, mục 5.7)."
+    },
+    {
+     "t": "Gọi trước và viết phiếu chuyển: Wells 9, Geneva 13, sPESI 0, ECG, bắp chân 35/33 cm, thuốc gói không rõ loại, việc từ chối xét nghiệm",
+     "v": "c",
+     "n": "Tuyến nhận cần biết để chụp và đánh giá nguy cơ chảy máu ngay."
+    },
+    {
+     "t": "Tạm ngừng thuốc gói, gom toàn bộ thuốc mang theo cho bệnh viện xem; hỏi kỹ đã uống hằng ngày bao lâu",
+     "v": "c",
+     "n": "Thuốc kháng viêm không steroid làm tăng chảy máu khi chống đông (ESC 2019, mục 8.2). Nếu trong gói có corticoid dùng kéo dài, ngừng đột ngột có thể gây suy thượng thận (QĐ 3879/2014, bài Suy thượng thận) nên phải báo để bệnh viện kiểm tra."
+    },
+    {
+     "t": "Nhận lời khám tổng quát: hẹn làm có kế hoạch sau khi xử lý xong việc cấp bách",
+     "v": "c",
+     "n": "Đáp đúng lý do thật đi khám, giúp bà chịu đi viện hôm nay."
+    },
+    {
+     "t": "Cho một liều kháng đông điều trị trước khi chuyển nếu việc chụp bị chậm và không thấy chống chỉ định",
+     "v": "a",
+     "n": "ESC 2019, mục 4.11 (I C): xác suất cao hay trung gian thì bắt đầu không chậm trễ trong khi chờ chẩn đoán. AHA/ACC 2026, mục 4.2.1 (2a): chỉ nêu cho người nghi thuộc Category C2 trở lên, nguy cơ chảy máu thấp, khi chụp bị chậm. Bà chưa phân tầng được, còn thuốc không rõ loại, chưa có creatinin."
+    },
+    {
+     "t": "Chuyển ngay, để bệnh viện cho kháng đông sau khi đánh giá nguy cơ chảy máu (đường đi ngắn)",
+     "v": "a",
+     "n": "Đường đến viện ngắn. AHA/ACC 2026, mục 4.2.1 chỉ nêu chống đông trước chụp cho Category C2 trở lên khi chụp bị chậm; ESC 2019, mục 4.11 rộng hơn. Cả hai cách đều chấp nhận."
+    },
+    {
+     "t": "Kê thuốc cảm, kháng sinh và hẹn khám tổng quát sau vài ngày",
+     "v": "h",
+     "n": "Bỏ sót thuyên tắc phổi ở người xác suất cao; chống đông bị chậm (AHA/ACC 2026, mục 4.2.1)."
+    },
+    {
+     "t": "Chiều theo ý bà: không xét nghiệm được thì cho về theo dõi tại nhà",
+     "v": "h",
+     "n": "Từ chối xét nghiệm không làm xác suất giảm; vẫn phải tư vấn nguy cơ và đề nghị đi viện (Luật KBCB 2023, Điều 13; ESC 2019, mục 4.11)."
+    },
+    {
+     "t": "Cho giảm đau chống viêm không steroid cho chân và gối",
+     "v": "w",
+     "n": "Tăng nguy cơ chảy máu khi chống đông, nên tránh (ESC 2019, mục 8.2); người cao tuổi nên tránh (QĐ 361/2014, Phụ lục NSAID)."
+    },
+    {
+     "t": "Thở oxy thường quy vì SpO₂ 94%",
+     "v": "w",
+     "n": "Oxy chỉ định khi SaO₂ < 90% (ESC 2019, mục 6.1.1)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Nghi thuyên tắc phổi cấp, xác suất lâm sàng cao (Wells 9; Geneva cải tiến 13)",
+     "Kèm nghi huyết khối tĩnh mạch sâu chân trái",
+     "Huyết động ổn định (HA 128/78); sPESI 0 điểm, PESI 68 điểm (lớp II, ESC 2019, Bảng 7)",
+     "Yếu tố thuận lợi thoáng qua: nằm tại giường 4 ngày trong đợt ốm khi trời rét",
+     "Đang dùng thuốc gói không rõ loại; từ chối xét nghiệm",
+     "Chưa loại trừ viêm phổi, nhồi máu cơ tim không ST chênh; rất ít nghĩ bóc tách động mạch chủ"
+    ],
+    "phan_tich_chan_doan": [
+     "Bệnh cảnh không điển hình: không đau ngực, không ho máu, không khó thở đột ngột; bà chỉ xin thuốc cảm. Triệu chứng thuyên tắc phổi không đặc hiệu, khó thở có thể nhẹ, thoáng qua; tới 40% người bệnh có độ bão hòa oxy bình thường (ESC 2019, mục 4.1). SpO₂ 94% không phải lý do yên tâm.",
+     "Cái suýt làm ta bỏ qua: đợt rét và sổ mũi làm mọi thứ giống cảm lạnh; tuổi 68 làm mệt mỏi có vẻ bình thường; giãn tĩnh mạch 'giải thích' bắp chân; và lời 'chả sao'. Khó thở có thể nhẹ, thoáng qua (ESC 2019, mục 4.1): hỏi việc làm được hằng ngày (đẩy xe phải dừng 2 lần) mới lộ.",
+     "Không khí lạnh không thấy được liệt kê là yếu tố nguy cơ trong tài liệu đã tải; mắt xích là nằm đắp chăn 4 ngày, ít uống, trong một đợt ốm. Nằm tại giường ở nhà ≥ 3 ngày vì bệnh cấp là yếu tố thoáng qua (ESC 2019, Bảng 11; AHA/ACC 2026, Bảng 9 xếp yếu tố đảo ngược nhẹ).",
+     "Wells (AHA/ACC 2026, Bảng 3): dấu huyết khối tĩnh mạch sâu 3 + thuyên tắc phổi khả dĩ nhất 3 + mạch > 100 là 1,5 + bất động ≥ 3 ngày 1,5 = 9 (cao: > 6; 'có khả năng': > 4). Geneva cải tiến (ESC 2019, Bảng 5): tuổi > 65 là 1 + mạch ≥ 95 là 5 + đau chi dưới một bên 3 + ấn đau kèm phù một bên 4 = 13 (cao ≥ 11). PERC không dùng được vì từ 50 tuổi.",
+     "Bà từ chối lấy máu không làm kẹt chẩn đoán: xác suất cao thì không khuyến cáo D-dimer (ESC 2019, mục 4.11). Quyết định chuyển dựa hoàn toàn vào hỏi, khám; việc còn lại là chụp mạch phổi.",
+     "Viêm phổi và nhồi máu cơ tim phải nghĩ nhưng không loại được bằng khám: người già viêm phổi có thể không rầm rộ (QĐ 2147/2026, mục 3.1.1); khó thở là triệu chứng tương đương đau thắt ngực (ESC 2023 ACS, mục 3.1.1). Cả hai đều cần tuyến có X-quang, troponin, và không cái nào giải thích bắp chân trái.",
+     "T đảo V1–V3 hợp với quá tải thất phải (ESC 2019, mục 4.1) nhưng cũng buộc phải nhớ tới thiếu máu cơ tim. Bóc tách động mạch chủ: ADD-RS 0 (ESC 2024 động mạch chủ, Hình 30)."
+    ],
+    "phan_tich_xu_tri": [
+     "Chuyển tuyến đến bệnh viện tỉnh trong ngày: xác nhận bằng CT động mạch phổi, xạ hình V/Q khi không chụp được CT (AHA/ACC 2026, mục 3.1.2). sPESI 0 không cho phép điều trị tại nhà khi chưa chẩn đoán, chưa biết thất phải và troponin (ESC 2019, mục 5.7).",
+     "Kháng đông trước khi có hình ảnh: cho liều đầu tại chỗ hoặc chuyển ngay để tuyến nhận cho đều chấp nhận. ESC 2019 (mục 4.11, I C) khuyên bắt đầu ngay cho mọi người xác suất cao hay trung gian; AHA/ACC 2026 (mục 4.2.1, 2a) dè dặt hơn, chỉ nêu cho Category C2 trở lên có nguy cơ chảy máu thấp khi chụp bị chậm. Nếu cho thì loại trừ chảy máu đang tiến triển (QĐ 3908/2023, Bảng 16), ghi tên thuốc, liều, giờ vào phiếu chuyển.",
+     "Thuyết phục theo trình tự: hỏi bà sợ gì (tốn tiền, bỏ chợ, bầm tay); nói điều đã thấy trên người bà; nói rõ nguy cơ nếu không đi; đưa việc cụ thể (con chở, có bảo hiểm y tế, nhờ người trông hàng).",
+     "Nếu bà xin hoãn sang hôm sau: chống đông trong khi chờ chẩn đoán (ESC 2019, mục 4.11, I C), hẹn giờ đi cụ thể. Nếu từ chối hẳn: tiếp tục tư vấn, mời con, lấy cam kết (Luật KBCB 2023, Điều 13), dặn dấu hiệu cấp cứu và gọi lại trong ngày; điều trị dài tại nhà khi không có chẩn đoán: không có trong tài liệu đã tải.",
+     "Thuốc gói không rõ loại là rủi ro thật: có thể có thuốc kháng viêm (tăng chảy máu, ESC 2019, mục 8.2) hoặc corticoid (QĐ 3879/2014). Tuyến nhận cần thấy tận mắt.",
+     "Lý do thật là muốn khám tổng quát: nói với bà hôm nay đã tìm ra phần quan trọng nhất, phần còn lại làm có hẹn."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Rivaroxaban (tùy chọn, liều đầu trước chuyển)",
+      "ham_luong": "Viên 15 mg",
+      "lieu": "15 mg, một liều; phác đồ tiếp theo 15 mg × 2 lần/ngày × 21 ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa ăn",
+      "so_ngay": "Một liều tại phòng khám; tuyến nhận quyết định tiếp",
+      "ghi_chu": "AHA/ACC 2026, mục 5.2 (15 mg × 2/ngày × 21 ngày), mục 5.2.1 (uống cùng bữa ăn); không giảm liều khi CrCl 30–60 (ESC 2019, mục 6.2.2) nhưng bà chưa có creatinin. Không dùng khi đang chảy máu (QĐ 3908/2023, Bảng 16). Thay thế: enoxaparin 1 mg/kg, khoảng 56 mg tiêm dưới da (liều chuẩn × 2/ngày, AHA/ACC 2026, mục 4.2.1)."
+     },
+     {
+      "thuoc": "Thuốc gói đau khớp, thuốc cảm không rõ loại",
+      "ham_luong": "Không rõ",
+      "lieu": "Ngừng, mang theo",
+      "duong": "Uống",
+      "thoi_diem": "Từ lúc này",
+      "so_ngay": "Đến khi bệnh viện xác định thành phần",
+      "ghi_chu": "ESC 2019, mục 8.2 (tránh thuốc kháng viêm khi chống đông); QĐ 3879/2014 (thận trọng nếu có corticoid dùng kéo dài)."
+     }
+    ],
+    "dan_do": [
+     "Đi bệnh viện tỉnh ngay hôm nay cùng con gái; không về dọn hàng trước, không tự đi xe máy.",
+     "Trên đường hoặc bất cứ lúc nào: ngất, choáng, khó thở tăng, đau ngực, ho ra máu thì báo ngay, gọi 115 (ESC 2019, mục 4.1: triệu chứng thuyên tắc phổi; Bảng 4: tụt huyết áp, sốc là dấu nặng).",
+     "Mang theo toàn bộ gói thuốc, thẻ bảo hiểm y tế, phiếu chuyển và bản điện tim.",
+     "Ở viện bà được giải thích trước mỗi xét nghiệm, được hỏi và được giải thích chi phí (Luật KBCB 2023, Điều 9, Điều 12).",
+     "Khám tổng quát để sau, mang giấy ra viện đến để cùng lên kế hoạch."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 · ngày thứ 28",
+   "tiep_don": "Bà Sen tái khám, con gái đưa đến. Lượt trước bà được chuyển bệnh viện tỉnh: CT động mạch phổi thấy huyết khối động mạch phân thùy thùy dưới hai bên; siêu âm thấy huyết khối tĩnh mạch khoeo trái; thất phải không giãn, troponin bình thường; creatinin 78 µmol/L, Hb 127 g/L. Nằm 4 ngày, ra viện với rivaroxaban 15 mg × 2 lần/ngày đến hết ngày 21 rồi 20 mg × 1 lần/ngày; hẹn khám sau 1 tuần, bà không đi. Nay là ngày thứ 28. Sinh hiệu: nhiệt độ 36,6 °C, mạch 84 l/p, HA 130/76 mmHg, nhịp thở 18 l/p, SpO₂ 96% khí trời.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "chuyen_tuyen": "Bà Sen bị chuyển đi chụp lại mạch phổi chỉ vì còn mệt, trong khi mạch, SpO₂ đã khá hơn và không có dấu hiệu tái phát mới. Chụp lại là dành cho triệu chứng, dấu hiệu mới gợi ý tái phát (AHA/ACC 2026, mục 5.2.1). Bà mất thêm một ngày chợ, tốn tiền, có thể bỏ tái khám luôn, còn việc uống sai liều vẫn y nguyên.",
+    "nhap_vien": "Bà được cho nằm lại để 'tiêm thuốc cho chắc' hay truyền bổ dù huyết động ổn định, không chảy máu nặng. Nguyên nhân bà không đỡ là uống kháng đông thiếu liều và dùng lại thuốc gói, sửa được tại nhà với con gái giúp. Vận động sớm được khuyến khích hơn nằm nghỉ (AHA/ACC 2026, mục 5.1.2); nằm viện thêm chỉ tốn kém.",
+    "theo_doi": "Bà ngồi lại phòng khám vài giờ đo SpO₂ rồi về, không ai mở túi thuốc. Mạch và SpO₂ bình thường lúc nghỉ không cho biết bà uống kháng đông ra sao; thiếu liều kéo dài làm tăng nguy cơ huyết khối tái phát (AHA/ACC 2026, mục 5.2.1). Bà vẫn uống viên 15 mg mỗi ngày một lần và gói thuốc đau khớp."
+   },
+   "loi_mo": "Bác sĩ ơi, tôi uống thuốc cả tháng rồi, uống đều đấy, mà bê hàng vẫn phải nghỉ. Bác sĩ khám tổng quát cho tôi một lượt, nhưng đừng lấy máu nữa, ở viện họ lấy đủ rồi.",
+   "sinh_hieu": {
+    "mach": 84,
+    "ha": "130/76",
+    "nhiet": "36,6",
+    "nhip_tho": 18,
+    "spo2": 96,
+    "canh_bao": []
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Vẫn mệt, hụt hơi khi bê hàng, thấy thuốc 'chả ăn thua'.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Không đỡ"
+    },
+    {
+     "id": "chuc_nang",
+     "noi_dung": "Đẩy xe ra chợ giờ chỉ dừng 1 lần (trước khi đi viện dừng 2 lần). Nằm đầu ngang ngủ được, đêm không phải ngồi dậy.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "So với hôm đi khám, đẩy xe, bê hàng, đi bộ thế nào; đêm nằm có khó thở không.",
+     "k": 1,
+     "y": "Đỡ một phần khi đo bằng việc làm"
+    },
+    {
+     "id": "uong",
+     "noi_dung": "Ra viện được vài hôm, thấy chân xẹp thì từ khoảng ngày thứ 9 chỉ uống 1 viên 15 mg buổi sáng, viên tối để dành; có hôm quên; hay uống lúc bụng rỗng.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Lúc đầu nói 'uống đều'. Chỉ lộ khi hỏi cụ thể mỗi ngày mấy viên, giờ nào, ăn chưa, có hôm nào quên, và không trách.",
+     "k": 1,
+     "y": "Uống kháng đông sai liều, sai cách"
+    },
+    {
+     "id": "hop",
+     "noi_dung": "Trong túi còn hộp 15 mg dở (9 viên) và một hộp 20 mg chưa bóc: bà tưởng uống hết hộp cũ mới sang hộp mới. Bà không biết viên nào là thuốc chống đông tên gì.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ lộ khi bác sĩ xin xem túi thuốc, đếm viên, hoặc hỏi tên từng thuốc.",
+     "k": 1,
+     "y": "Không rõ loại thuốc đang dùng"
+    },
+    {
+     "id": "goi",
+     "noi_dung": "Một tuần nay gối đau, bà uống lại thuốc gói ở quầy, ngày 1–2 gói.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi có uống thêm gì ngoài thuốc viện, thuốc đau khớp, hoặc xem trong túi.",
+     "k": 1,
+     "y": "Dùng lại thuốc không rõ loại cùng kháng đông"
+    },
+    {
+     "id": "mau",
+     "noi_dung": "Đánh răng hơi rỉ máu, cẳng tay có hai vết bầm nhỏ. Phân vàng, không đen; không nôn ra máu, không đái đỏ.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Chảy máu nhẹ, không có chảy máu nặng"
+    },
+    {
+     "id": "moi",
+     "noi_dung": "Không đau ngực, không ho ra máu, không ngất, không khó thở đột ngột; bắp chân trái xẹp nhiều, chân phải bình thường.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Không có dấu tái phát mới"
+    },
+    {
+     "id": "sot",
+     "noi_dung": "Không sốt, hết sổ mũi, còn húng hắng ít, không đờm.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "lo",
+     "noi_dung": "Đêm hay nghĩ cục máu lại chạy lên phổi, ngủ chập chờn. Hộp thuốc mới đắt, sợ con tốn tiền.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Lo âu và lo chi phí"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "Không cho lấy máu nữa hôm nay: 'tay còn bầm'. Nếu tháng thứ ba bác sĩ bảo thật cần thì bà tính.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Khi đề nghị thử máu.",
+     "k": 1,
+     "y": "Vẫn từ chối xét nghiệm"
+    },
+    {
+     "id": "tong_quat",
+     "noi_dung": "Bà muốn khám tổng quát, thật ra sợ 'người ta bảo máu đông là do có u'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi bà muốn kiểm tra gì, còn lo gì.",
+     "k": 1,
+     "y": "Muốn kiểm tra tổng quát; sợ ung thư"
+    },
+    {
+     "id": "con",
+     "noi_dung": "(Con gái kể) Tối em ghé được, xếp thuốc theo ngày và nhắc mẹ được. Em không biết mẹ bỏ viên tối.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi ai giúp bà uống thuốc.",
+     "k": 1,
+     "y": "Người hỗ trợ uống thuốc",
+     "nguoi_noi": "nguoi_nha"
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, nói liền câu. Niêm mạc hồng. Cẳng tay hai vết bầm khoảng 2 cm. Không mặt tròn, không rạn da tím.",
+     "k": 0
+    },
+    "chi_duoi": {
+     "a": "Đo dưới lồi củ chày 10 cm: bắp chân trái 34 cm (lần trước 35), phải 33 cm. Không phù, ấn khoeo không đau.",
+     "k": 1,
+     "hien": "Bắp chân trái 34 cm, phải 33 cm (đo dưới lồi củ chày 10 cm). Không phù, ấn không đau."
+    },
+    "phoi": {
+     "a": "Nhịp thở 18 l/p. Rung thanh, gõ bình thường, không ran.",
+     "k": 1,
+     "hien": "Nhịp thở 18 l/p. Rung thanh đều, gõ trong hai bên.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      },
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 84 l/p, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 84 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi, không T3."
+      }
+     ]
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi. Niêm mạc mắt hồng.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Lợi viêm nhẹ, chạm vào rỉ ít máu, tự cầm.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Hai gối lạo xạo, không sưng nóng đỏ.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, không đau thượng vị.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi trong hành lang 6 phút được 330 m, dừng 1 lần; SpO₂ 96% → 95%, mạch 84 → 108, về 88 sau 2 phút.",
+     "k": 1
+    }
+   },
+   "cls": {
+    "ecg": {
+     "v": "a",
+     "r": "Nhịp xoang 84 l/p. Sóng T V1–V2 còn dẹt, V3 dương trở lại. Không ST chênh, không sóng Q.",
+     "n": "Không bắt buộc khi không có triệu chứng mới; làm được vì không lấy máu."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bà từ chối lấy máu. Gần nhất: Hb 127 g/L (lúc nằm viện).",
+     "n": "Có chảy máu lợi, vết bầm và còn mệt: nên kiểm tra Hb. Từ chối thì ghi hồ sơ, theo dõi phân đen, niêm mạc, mạch; đề nghị lại lần sau."
+    },
+    "creat": {
+     "v": "a",
+     "r": "Bà từ chối lấy máu. Gần nhất: creatinin 78 µmol/L (CrCl ước tính khoảng 54 mL/ph).",
+     "n": "Người dùng chống đông kéo dài cần đánh giá lại chức năng thận, gan định kỳ (ESC 2019, mục 8.4, I C). Bốn tuần trước CrCl ≈ 54 mL/ph (Cockcroft-Gault), không phải giảm liều (ESC 2019, mục 6.2.2)."
+    },
+    "ddimer": {
+     "v": "n",
+     "r": "Bà từ chối lấy máu.",
+     "n": "Không có dấu gợi ý tái phát. D-dimer tăng không được dùng đơn độc để chẩn đoán tái phát ở người đang chống đông (AHA/ACC 2026, mục 5.2.1)."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "n": "Chỉ chụp lại khi có triệu chứng, dấu hiệu mới gợi ý tái phát (AHA/ACC 2026, mục 5.2.1); chụp theo dõi để xem cục máu tan chưa không có lợi (mục 6.1)."
+    },
+    "doppler_tm_chi": {
+     "v": "n",
+     "n": "Chân đã xẹp, hết đau; không đổi xử trí."
+    },
+    "echo": {
+     "v": "n",
+     "n": "Lúc nằm viện thất phải bình thường. Khó thở còn từ 3 tháng chống đông trở lên mới đánh giá bệnh phổi do huyết khối mạn (AHA/ACC 2026, mục 6.1)."
+    },
+    "cxr": {
+     "v": "n",
+     "n": "Không sốt, phổi không ran."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Thuyên tắc phổi và huyết khối tĩnh mạch sâu chân trái đang điều trị (ngày 28), hồi phục một phần; chậm đỡ kèm uống rivaroxaban thiếu liều, dùng lại thuốc không rõ loại",
+     "ok": 1,
+     "n": "Mạch, SpO₂, vòng bắp chân, quãng đẩy xe đều tốt hơn; đếm thuốc cho thấy uống 15 mg một lần mỗi ngày, hộp 20 mg còn nguyên."
+    },
+    {
+     "t": "Huyết khối tiến triển hoặc tái phát",
+     "n": "Phải nghĩ vì thiếu liều. Hiện không đau ngực, không khó thở đột ngột, không ho máu, chân xẹp; có dấu mới thì chụp ngay."
+    },
+    {
+     "t": "Thiếu máu do chảy máu khi dùng chống đông cùng thuốc gói",
+     "n": "Chảy máu lợi, bầm nhỏ; không phân đen, niêm mạc hồng. Chưa loại hẳn vì chưa có công thức máu."
+    },
+    {
+     "t": "Viêm phổi",
+     "n": "Không sốt, không đờm, phổi không ran."
+    },
+    {
+     "t": "Nhồi máu cơ tim hoặc suy tim",
+     "n": "Không đau ngực, ECG ổn, tĩnh mạch cổ không nổi, không ran, không phù."
+    },
+    {
+     "t": "Bóc tách động mạch chủ",
+     "n": "Không đau đột ngột dữ dội, mạch và tim không có dấu gợi ý."
+    },
+    {
+     "t": "Bệnh huyết khối thuyên tắc phổi mạn",
+     "n": "Quá sớm để đánh giá; xét khi còn khó thở sau ít nhất 3 tháng chống đông đủ liều (AHA/ACC 2026, mục 6.1)."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Từ hôm nay uống rivaroxaban 20 mg mỗi ngày một lần cùng bữa ăn; cất riêng, không uống tiếp viên 15 mg còn lại",
+     "v": "c",
+     "n": "Đã qua ngày 21. Liều 15 mg × 2 × 21 ngày rồi 20 mg × 1 (AHA/ACC 2026, mục 5.2; QĐ 3908/2023, Bảng 42); viên 15 và 20 mg phải uống cùng bữa ăn (AHA/ACC 2026, mục 5.2.1)."
+    },
+    {
+     "t": "Gọi cho khoa đã điều trị ngay trong buổi khám: báo gần 3 tuần uống thiếu liều, hỏi có cần chỉnh phác đồ hay khám sớm",
+     "v": "c",
+     "n": "Không dùng thuốc đúng cách có thể góp phần gây tái phát (AHA/ACC 2026, mục 5.2.1). Cách bù khi thiếu liều kéo dài không có trong tài liệu đã tải."
+    },
+    {
+     "t": "Cùng con gái lập bảng thuốc ghi tên, liều, giờ; hộp chia theo ngày; đặt chuông; mang cả túi thuốc mỗi lần khám",
+     "v": "c",
+     "n": "Gỡ đúng nguyên nhân 'không biết mình uống gì'; bảo đảm tuân thủ là nội dung của khám sau ra viện (AHA/ACC 2026, mục 5.1.1)."
+    },
+    {
+     "t": "Ngừng thuốc gói; đau gối dùng paracetamol, dưới 3 g/ngày",
+     "v": "c",
+     "n": "Tránh thuốc kháng viêm khi chống đông (ESC 2019, mục 8.2); người cao tuổi dùng paracetamol < 3 g/ngày (QĐ 361/2014, Phụ lục NSAID). Hỏi lại thời gian dùng thuốc gói để không bỏ sót corticoid (QĐ 3879/2014)."
+    },
+    {
+     "t": "Ghi nhận bà từ chối thử máu, có cam kết; theo dõi chảy máu bằng dấu hiệu lâm sàng và đề nghị lại ở lần sau",
+     "v": "c",
+     "n": "Quyền từ chối kèm cam kết sau tư vấn (Luật KBCB 2023, Điều 13); cần đánh giá lại thận, gan, chảy máu định kỳ (ESC 2019, mục 8.4)."
+    },
+    {
+     "t": "Giải thích phải uống đủ ít nhất 3 tháng, không tự giảm hay ngừng; dặn dấu chảy máu và tái phát phải đi cấp cứu",
+     "v": "c",
+     "n": "Chống đông điều trị ít nhất 3 tháng cho mọi người bị thuyên tắc phổi (ESC 2019, mục 8.4, I A)."
+    },
+    {
+     "t": "Hẹn lại sau 1 tuần (đếm thuốc) và mốc 3 tháng ở chuyên khoa để đánh giá khó thở còn lại, quyết định thời gian chống đông",
+     "v": "c",
+     "n": "Khám tại hoặc trước 3 tháng, hỏi triệu chứng, hạn chế chức năng mỗi lần (AHA/ACC 2026, mục 5.1.1; ESC 2019, mục 10.4: 3–6 tháng)."
+    },
+    {
+     "t": "Khuyến khích đi bộ, đi chợ lại tăng dần, không nằm nhiều kể cả ngày rét",
+     "v": "c",
+     "n": "Vận động sớm hơn là nằm nghỉ (AHA/ACC 2026, mục 5.1.2)."
+    },
+    {
+     "t": "Lên kế hoạch khám tổng quát: hỏi bệnh, khám toàn thân, xét nghiệm cơ bản khi bà đồng ý; nói thật về nỗi lo u bướu",
+     "v": "c",
+     "n": "Đáp đúng lý do thật. Tìm ung thư ẩn có thể giới hạn ở hỏi, khám kỹ, xét nghiệm cơ bản, X-quang nếu chưa chụp CT mạch phổi; không cần CT bụng hay PET tràn lan (ESC 2019, mục 8.5, bàn cho huyết khối không rõ yếu tố)."
+    },
+    {
+     "t": "Sàng lọc lo âu, mất ngủ sau thuyên tắc phổi",
+     "v": "a",
+     "n": "Dùng bộ câu hỏi là hợp lý (AHA/ACC 2026, mục 5.1.1, 2a)."
+    },
+    {
+     "t": "Chuyển đi chụp CT mạch phổi lại ngay để xem cục máu tan chưa",
+     "v": "w",
+     "n": "Không có dấu mới; chụp theo dõi không có lợi (AHA/ACC 2026, mục 6.1)."
+    },
+    {
+     "t": "Bảo uống gấp đôi những viên đã bỏ cho đủ",
+     "v": "h",
+     "n": "Nguy cơ chảy máu, nhất là đang uống thuốc gói; không nguồn đã tải nào khuyên uống bù nhiều ngày."
+    },
+    {
+     "t": "Thêm aspirin hoặc thuốc kháng viêm cho 'chắc'",
+     "v": "h",
+     "n": "Thuốc kháng tiểu cầu, kháng viêm làm tăng chảy máu khi chống đông (ESC 2019, mục 8.2)."
+    },
+    {
+     "t": "Ngừng rivaroxaban vì chảy máu lợi, vết bầm",
+     "v": "h",
+     "n": "Chảy máu nhẹ; ngừng ở tuần thứ 4 khi chưa đủ 3 tháng làm tăng nguy cơ tái phát (ESC 2019, mục 8.4)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Thuyên tắc phổi phân thùy hai bên kèm huyết khối tĩnh mạch khoeo trái, ngày 28, huyết động ổn định",
+     "Hồi phục một phần, chưa có dấu tái phát",
+     "Uống rivaroxaban thiếu liều, sai cách do không nhận biết được thuốc",
+     "Dùng lại thuốc gói không rõ loại; chảy máu nhẹ",
+     "Lo âu, sợ ung thư; tiếp tục từ chối xét nghiệm máu"
+    ],
+    "phan_tich_chan_doan": [
+     "'Không đỡ' phải đi theo trình tự: chẩn đoán đúng chưa (CT đã xác nhận), thuốc đúng chưa, uống thế nào, có biến chứng không, có bệnh khác không.",
+     "Câu 'uống đều' chưa đủ. Chỉ khi xem túi thuốc mới thấy: viên 15 mg ngày một lần, hộp 20 mg chưa bóc, trong khi 15 mg chỉ dùng ngày 2 lần trong 21 ngày đầu (AHA/ACC 2026, mục 5.2).",
+     "Khách quan bà đã đỡ: mạch 104 → 84, SpO₂ 94 → 96%, bắp chân 35 → 34 cm, đẩy xe dừng 1 lần thay vì 2. Khó thở còn lại ở tuần thứ 4 là thường gặp: 1/3 đến 1/2 người bệnh còn khó thở hay hạn chế gắng sức nhiều tháng, nhiều năm (AHA/ACC 2026, mục 5.1.1).",
+     "Đỡ không có nghĩa là an toàn: thiếu liều vẫn là nguy cơ tái phát (AHA/ACC 2026, mục 5.2.1), phải sửa ngay hôm nay."
+    ],
+    "phan_tich_xu_tri": [
+     "Cho về vì huyết động ổn, không dấu tái phát, không chảy máu nặng, nguyên nhân sửa được tại nhà và có con gái hỗ trợ; kèm lịch gặp lại gần.",
+     "Liều sau ngày 21 là 20 mg ngày một lần (QĐ 3908/2023, Bảng 42, liều gợi ý theo điều trị huyết khối tĩnh mạch). Việc có dùng lại giai đoạn 15 mg × 2 sau nhiều ngày thiếu liều hay không: không có trong tài liệu đã tải, nên hỏi khoa đã điều trị.",
+     "Thời gian: ít nhất 3 tháng (ESC 2019, mục 8.4). Bà có yếu tố thuận lợi thoáng qua nhẹ nên sau đó không mặc nhiên ngừng: ESC 2019 (mục 8.4, IIa C) nói nên cân nhắc kéo dài; AHA/ACC 2026 (mục 5.2, 2a) nói cùng người bệnh quyết định ngừng hay tiếp tục. Khi đã kéo dài thì ESC 2019 (IIa A) cho giảm liều rivaroxaban 10 mg sau 6 tháng, AHA/ACC 2026 (loại 1) khuyến cáo nửa liều.",
+     "Từ chối thử máu: tôn trọng, ghi lại (Luật KBCB 2023, Điều 13), nêu rõ cái mất (không biết Hb, chức năng thận hiện tại) và cái thay thế (dấu hiệu lâm sàng, kết quả lúc nằm viện), hẹn lại mốc xét; người chống đông kéo dài cần được đánh giá lại định kỳ (ESC 2019, mục 8.4).",
+     "Khám tổng quát là lý do thật: đưa vào kế hoạch có ngày, nói thật là đợt nằm giường giải thích được một phần, vẫn nên hỏi và khám kỹ toàn thân. Tầm soát ung thư theo tuổi được khuyến cáo rõ cho người không có yếu tố nguy cơ nhận ra được (AHA/ACC 2026, mục 5.1.1)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Rivaroxaban",
+      "ham_luong": "Viên 20 mg",
+      "lieu": "20 mg × 1 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng bữa ăn chính, giờ cố định, bắt đầu hôm nay",
+      "so_ngay": "Đến mốc 3 tháng, rồi đánh giá lại",
+      "ghi_chu": "QĐ 3908/2023, Bảng 42; AHA/ACC 2026, mục 5.2 và 5.2.1; ESC 2019, mục 8.4. CrCl ≈ 54 mL/ph: không giảm liều (ESC 2019, mục 6.2.2). Cách xử trí khi quên một liều: không có trong tài liệu đã tải, hỏi khoa điều trị."
+     },
+     {
+      "thuoc": "Rivaroxaban 15 mg (viên còn dư)",
+      "ham_luong": "Viên 15 mg",
+      "lieu": "Ngừng",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng tiếp",
+      "ghi_chu": "AHA/ACC 2026, mục 5.2 (giai đoạn 15 mg chỉ 21 ngày); nộp lại để khỏi uống nhầm."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 500 mg",
+      "lieu": "500 mg mỗi lần, cách ít nhất 6 giờ, khi đau gối; không quá 2 g/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Khi đau",
+      "so_ngay": "Ngắn ngày, xem lại sau 1 tuần",
+      "ghi_chu": "Người cao tuổi dùng < 3 g/ngày (QĐ 361/2014, Phụ lục NSAID); mức 2 g là lựa chọn thận trọng của ca."
+     },
+     {
+      "thuoc": "Thuốc gói đau khớp không rõ loại",
+      "ham_luong": "Không rõ",
+      "lieu": "Ngừng hẳn",
+      "duong": "Uống",
+      "thoi_diem": "Từ hôm nay",
+      "so_ngay": "Không dùng lại",
+      "ghi_chu": "ESC 2019, mục 8.2; mang gói còn lại đến lần sau."
+     }
+    ],
+    "dan_do": [
+     "Mỗi ngày một viên 20 mg cùng bữa ăn; con gái xếp hộp thuốc và kiểm tra mỗi tối (AHA/ACC 2026, mục 5.2.1).",
+     "Đi cấp cứu ngay nếu khó thở đột ngột, đau ngực, ngất, ho ra máu, chân sưng đau trở lại (ESC 2019, mục 4.1).",
+     "Đi cấp cứu ngay nếu phân đen, nôn ra máu, chảy máu không cầm, đau đầu dữ dội, ngã đập đầu. Chống đông có nguy cơ chảy máu nặng (ESC 2019, mục 8.2); danh sách dấu hiệu này không có nguyên văn trong tài liệu đã tải.",
+     "Không tự mua thuốc gói, thuốc đau khớp; muốn uống gì thêm thì đưa tên cho bác sĩ xem trước.",
+     "Đi bộ, bán hàng lại từ từ; ngày rét không nằm lì, dậy đi lại thường xuyên trong nhà (AHA/ACC 2026, mục 5.1.2).",
+     "Hẹn 1 tuần nữa mang cả túi thuốc; mốc 3 tháng khám chuyên khoa, khi đó sẽ bàn thử máu và thời gian uống thuốc (AHA/ACC 2026, mục 5.1.1)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Con gái chở bà đến bệnh viện tỉnh ngay chiều đó; sau khi được giải thích, bà đồng ý lấy máu và chụp. Chẩn đoán xác nhận thuyên tắc phổi phân thùy hai bên kèm huyết khối tĩnh mạch khoeo trái, thất phải bình thường: nguy cơ thấp theo ESC 2019, Category B2 theo AHA/ACC 2026 (mục 3.2). Sau lượt 2 bà uống đủ, tháng thứ 3 đi chợ không còn phải dừng; được bàn kéo dài chống đông nhưng bà chọn ngừng vì tiếc tiền, hứa quay lại nếu có dấu hiệu. Bảy tháng sau, đợt rét đầu mùa, bà lại nằm nhà ít ngày rồi sưng bắp chân trái, hụt hơi; lần này bà đi khám ngay: huyết khối tĩnh mạch sâu và thuyên tắc phổi tái phát, được chống đông không định ngày ngừng (ESC 2019, mục 8.4, I B).",
+ "nhieu": [
+  "Đợt rét, sổ mũi, ho khan: cảm lạnh thật nhưng không giải thích được khó thở gắng sức, mạch nhanh và chân sưng một bên.",
+  "Giãn tĩnh mạch nông hai chân: bà dùng để giải thích bắp chân trái; dấu đáng kể là chênh vòng chân và đau dọc tĩnh mạch sâu."
+ ],
+ "bai_hoc_bien": [
+  "Không điển hình ở người cao tuổi: 'mỏi người sau rét' cũng cần đếm mạch, đo SpO₂ và nhìn hai bắp chân.",
+  "Phủ nhận triệu chứng: thay 'có khó thở không' bằng 'đẩy xe ra chợ phải dừng mấy lần, trước thì sao'.",
+  "Từ chối xét nghiệm: tính xác suất bằng hỏi, khám; tư vấn, ghi hồ sơ, lấy cam kết, và vẫn đề nghị đi tiếp.",
+  "Không rõ thuốc đang dùng: xin xem cả túi thuốc, đếm viên, viết bảng thuốc; hỏi riêng về thuốc gói.",
+  "Không đỡ: kiểm cách uống thuốc trước khi nghĩ thuốc không hiệu quả.",
+  "Tái phát: yếu tố thuận lợi nhẹ không bảo đảm an toàn khi ngừng; quyết định thời gian chống đông phải nói rõ nguy cơ và hẹn dấu hiệu quay lại.",
+  "Muốn khám tổng quát: nhận lời và xếp lịch, đừng để nó che mất việc cấp."
+ ],
+ "diem_nho": [
+  "Xác suất lâm sàng cao: không dựa vào D-dimer, đi thẳng tới chẩn đoán hình ảnh.",
+  "Huyết động ổn không có nghĩa là được về khi chưa chẩn đoán.",
+  "Rivaroxaban: 15 mg × 2 trong 21 ngày rồi 20 mg × 1, viên 15–20 mg uống cùng bữa ăn.",
+  "Chống đông ít nhất 3 tháng; ngừng hay kéo dài là quyết định có bàn bạc, theo nguy cơ tái phát và chảy máu."
+ ],
+ "nguon": [
+  "TL-0089 · ESC/ERS 2019 – Acute pulmonary embolism (Eur Heart J 2020;41:543) – mục 4.1, 4.11, 5.3.1, 5.7, 6.1.1, 6.2.2, 8.2, 8.4, 8.5, 10.4; Bảng 4, 5, 7, 11",
+  "TL-0045 · AHA/ACC 2026 – Acute pulmonary embolism (Circulation 2026;153:e977) – mục 3.1.1 (Bảng 3), 3.1.2, 3.2, 4.2.1, 5.1.1, 5.1.2, 5.2, 5.2.1, 6.1, Bảng 9",
+  "TL-0126 · QĐ 3908/QĐ-BYT 2023 – Dự phòng thuyên tắc huyết khối tĩnh mạch – Bảng 16, Bảng 42",
+  "TL-0121 · QĐ 2147/QĐ-BYT 2026 – Viêm phổi mắc phải cộng đồng người lớn – mục 3.1.1, 3.1.3",
+  "TL-0069 · ESC 2023 – Acute coronary syndromes – mục 3.1.1",
+  "TL-0058 · ESC 2024 – Peripheral arterial and aortic diseases – Hình 30 (ADD-RS)",
+  "TL-0286 · QĐ 361/QĐ-BYT 2014 – Cơ xương khớp – Phụ lục hướng dẫn dùng thuốc chống viêm không steroid",
+  "TL-0039 · QĐ 3879/QĐ-BYT 2014 – Nội tiết, chuyển hóa – bài Suy thượng thận",
+  "TL-0007 · Luật Khám bệnh, chữa bệnh số 15/2023/QH15 – Điều 9–13"
+ ],
+ "ghi_chu_bien_tap": [
+  "Tài liệu đã đọc: TL-0089 (mục 4, 5, 6, 8, 10.4), TL-0045 (mục 3, 4.2.1, 5, 6.1), TL-0126 (Bảng 16, 42), TL-0121 (mục 3.1), TL-0069 (mục 3.1.1), TL-0058 (Hình 30), TL-0286 (phụ lục NSAID), TL-0039 (Suy thượng thận), TL-0007 (Điều 9–13).",
+  "2027-01-02: soạn mới theo đặc tả sổ cái HH-1498 (lượt 1 chuyển tuyến; lượt 2 ngày 28, không đỡ do uống rivaroxaban thiếu liều và thuốc gói, cho về; kết cục tái phát sau khi ngừng ở tháng 3).",
+  "Biến từ chối xét nghiệm dựng bằng lời người bệnh và kết quả CLS, khoa_cls để null (theo các ca trước). Bà đồng ý điện tim.",
+  "Mâu thuẫn nguồn áp dụng mục có sẵn trong sổ: chống đông trước hình ảnh (a/a); phân tầng ESC và AHA/ACC; thời gian chống đông khi yếu tố nhẹ.",
+  "Không có trong tài liệu đã tải: xử trí quên liều và thiếu liều kéo dài rivaroxaban; điều trị dài tại nhà khi chưa chẩn đoán; không khí lạnh như yếu tố nguy cơ; danh sách dấu hiệu chảy máu để dặn người bệnh. Liều 20 mg lấy từ QĐ 3908 Bảng 42 (bảng HIT, ghi liều gợi ý theo điều trị TTHKTM) và AHA/ACC 2026. Tờ thông tin FDA của rivaroxaban không tải được (yêu cầu quyền truy cập không được trả lời)."
+ ]
+}

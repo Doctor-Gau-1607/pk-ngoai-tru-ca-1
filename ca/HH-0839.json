@@ -1,0 +1,972 @@
+{
+ "ma_ca": "HH-0839",
+ "phien_ban_kho": "0.3",
+ "phien_ban_ca": "1",
+ "benh": "HH_viem_phoi_cong_dong",
+ "so_cai": {
+  "chuyen_khoa": "Hô hấp cấp tính",
+  "chan_doan_dich": "Viêm phổi cộng đồng",
+  "chan_doan_phai_loai_tru": [
+   "Lao phổi",
+   "Thuyên tắc phổi"
+  ],
+  "nhom_tuoi": "Rất cao tuổi (≥75 tuổi)",
+  "gioi": "Nữ",
+  "do_kho": "Điển hình",
+  "loai_bay": "Không cài bẫy cấu trúc",
+  "co_co_do": "Không",
+  "so_luot_kham": 2,
+  "dien_tien_tai_kham": "Đỡ một phần",
+  "nhieu_benh_nhan": "Phủ nhận triệu chứng nặng",
+  "rang_buoc_nguon_luc": "Bệnh nhân từ chối xét nghiệm",
+  "nghe_nghiep": "Buôn bán nhỏ",
+  "yeu_to_khoi_phat": "Sau đợt không khí lạnh",
+  "thuoc_dang_dung": "Không rõ loại thuốc đang dùng",
+  "ly_do_that_su_den_kham": "Muốn kiểm tra tổng quát",
+  "loai_ket_cuc": "Xử trí đúng nhưng diễn tiến xấu"
+ },
+ "benh_nhan": {
+  "ten": "Trịnh Thị Ngải",
+  "tuoi": 79,
+  "gioi": "Nữ",
+  "nghe": "Bán ngô luộc, khoai nướng, nước chè nóng trước cổng trường tiểu học thị trấn",
+  "can_nang": 45,
+  "chieu_cao": 149,
+  "xung_ho": "Bác sĩ gọi bà là 'bà' hoặc 'bà Ngải'. Bà tự xưng 'bà', gọi 'bác sĩ'. Con gái gọi bà là 'mẹ', xưng 'em' với bác sĩ.",
+  "tinh_cach": "Nhanh nhẹn, hóm, tự ái chuyện tuổi già, tự kiếm tiền tiêu và không muốn phiền con. Tin rằng đo huyết áp, nghe tim phổi là 'khám tổng quát'. Sợ kim, tin người già 'ít máu', rút một ống là mệt cả tháng. Lúc khám đầu tỉnh táo, nhớ rõ.",
+  "kieu_nhieu": "Phủ nhận triệu chứng nặng: hỏi 'có sốt, có khó thở, có mệt không' thì đều 'không', đổ cho trời rét và đau gối. Chỉ lộ khi hỏi theo việc làm hằng ngày (đẩy xe, ăn mấy bát, ra nhà vệ sinh) hoặc hỏi đúng tên triệu chứng.",
+  "nguoi_nha": "Con gái, chị Tươi, 52 tuổi, may gia công tại nhà nên cả ngày ở cùng mẹ. Biết việc đẩy xe, ăn uống, giấc ngủ; không biết tên các thuốc mẹ tự mua. Khi được nhờ sẽ chạy về lấy túi thuốc (nhà cách 1,5 km). Khi hỏi sinh hoạt, thuốc, đêm qua thế nào thì chị thường là người trả lời.",
+  "ten_nguoi_nha": "Chị Tươi (con gái)",
+  "ngoai_hinh": {
+   "da": "#d6a681",
+   "toc": "#dedbd5",
+   "kieuToc": "bui",
+   "ao": "#6d4c41",
+   "aoKieu": "blouse",
+   "kinh": false,
+   "nep": 2,
+   "bieuCam": "met",
+   "nguoiNha": {
+    "da": "#e0ae86",
+    "toc": "#241a16",
+    "kieuToc": "dai",
+    "ao": "#4e8f7a",
+    "aoKieu": "so_mi",
+    "kinh": false,
+    "nep": 1,
+    "bieuCam": "lo"
+   }
+  }
+ },
+ "ly_do_kham": "Mệt mấy hôm trời rét, muốn khám tổng quát",
+ "khoa_cls": null,
+ "luot": [
+  {
+   "ten": "Lượt 1",
+   "tiep_don": "Bà Trịnh Thị Ngải, 79 tuổi, bán ngô khoai, nước chè trước cổng trường, con gái đưa đến, kêu mệt mấy hôm trời rét và xin khám tổng quát. Sinh hiệu: nhiệt độ 38,4 °C, mạch 92 l/p, HA 134/76 mmHg, nhịp thở 24 l/p, SpO₂ 95% khí trời, cân nặng 45 kg.",
+   "ket_luan": "ve_hen",
+   "neu_sai": {
+    "nhap_vien": "Nhập viện ngay hôm nay không sai về nguyên tắc: bà có CRB-65 = 1 và QĐ 2147/2026 (mục 3.2.1) bảo cân nhắc nhập viện. Nhưng bà đang uống được, SpO₂ 95%, tỉnh, con gái ở cùng cả ngày, nên ngoại trú có kiểm soát cũng được nguồn cho phép (NICE NG250 khuyến cáo 1.2.3). Ép nằm viện khi bà đang từ chối cả lấy máu dễ làm bà bỏ về, mất luôn cơ hội uống kháng sinh đúng và tái khám.",
+    "chuyen_tuyen": "Chuyển bệnh viện tỉnh là quá mức: bà không sốc, không suy hô hấp, không có tiêu chuẩn chính nào của ATS và không cần ICU (QĐ 2147/2026 mục 3.2.3). Đường xa trong trời rét, tốn tiền của con, mất chỗ bán ở cổng trường khiến bà dễ từ chối hết và về nhà tự mua thuốc. Khi đó liều kháng sinh đầu bị chậm quá mốc 4 giờ mà hướng dẫn đặt ra (QĐ 2147 mục 5.2; NICE NG250 khuyến cáo 1.5.1)."
+   },
+   "loi_mo": "Bà có làm sao đâu, con bé nó lo quá bắt đi. Đã đi thì bác sĩ khám tổng quát cho bà một lượt: đo huyết áp, nghe tim nghe phổi, xem bà còn khỏe bán được đến Tết không.",
+   "sinh_hieu": {
+    "mach": 92,
+    "ha": "134/76",
+    "nhiet": "38,4",
+    "nhip_tho": 24,
+    "spo2": 95,
+    "canh_bao": [
+     "nhiet",
+     "nhip_tho"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "ly_do",
+     "noi_dung": "Mấy hôm trời rét người hơi mệt. Con bắt đi thì nhân tiện khám tổng quát một thể.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Lý do khám"
+    },
+    {
+     "id": "khoi_phat",
+     "noi_dung": "Đợt không khí lạnh tràn về cách đây 5 ngày, bà vẫn ngồi ngoài cổng trường từ 5 giờ rưỡi sáng đến chiều tối bên bếp than tổ ong. Ngay hôm đó thấy gai rét, mỏi người.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi bắt đầu mệt từ bao giờ, trước đó có gì khác.",
+     "k": 1,
+     "y": "Khởi phát cấp sau đợt lạnh"
+    },
+    {
+     "id": "ho_dom",
+     "noi_dung": "Ho từ 3 hôm nay, hai hôm nay khạc đờm vàng đục. Không lẫn máu.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi chung 'có ho không' thì đáp 'húng hắng do gió thôi'. Hỏi có khạc đờm không, đờm màu gì thì mới tả.",
+     "k": 1,
+     "y": "Ho khạc đờm mủ mới xuất hiện"
+    },
+    {
+     "id": "sot_ret",
+     "noi_dung": "Đêm thứ ba lạnh run, đắp hai chăn vẫn run. Người hâm hấp, ở nhà không có nhiệt kế.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi 'có sốt không' thì đáp 'không'. Hỏi có gai rét, lạnh run, đắp chăn vẫn rét không thì kể.",
+     "k": 1,
+     "y": "Sốt, rét run"
+    },
+    {
+     "id": "dau_suon",
+     "noi_dung": "Đau nhói mạng sườn trái phía sau mỗi khi ho hoặc hít sâu, từ hôm qua. Bà nghĩ tại đẩy xe.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có đau ngực không' thì đáp 'không'. Hỏi đau sườn, đau lưng, đau khi ho hoặc hít sâu thì mới nhận.",
+     "k": 1,
+     "y": "Đau kiểu màng phổi bên trái"
+    },
+    {
+     "id": "day_xe",
+     "noi_dung": "Hôm qua đẩy xe hàng ra cổng trường phải đứng nghỉ hai lần, đoạn cuối con gái phải đẩy hộ. Mọi ngày đẩy một mạch.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có khó thở không' thì đáp 'không'. Chỉ lộ khi hỏi theo việc làm: đẩy xe, đi chợ, lên dốc có phải dừng không (hoặc hỏi con gái).",
+     "k": 1,
+     "y": "Khó thở khi gắng sức (câu hỏi chức năng)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "(Con gái) Hai hôm nay mỗi bữa nửa bát cháo. Bà uống ít nước vì ngại đi tiểu khi ngồi bán. Không nôn, không sặc khi ăn uống.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống, khả năng uống thuốc"
+    },
+    {
+     "id": "tri_giac",
+     "noi_dung": "(Con gái) Mẹ vẫn tỉnh, tính tiền lẻ không sai, ngủ như mọi khi, không ngã.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi mấy hôm nay bà có lẫn, ngủ li bì, nói lạ hay ngã không.",
+     "k": 1,
+     "y": "Chưa có lú lẫn (mốc nền)"
+    },
+    {
+     "id": "thuoc",
+     "noi_dung": "Ngày nào bà cũng uống mấy viên: 'thuốc đầy bụng', 'thuốc mỡ máu', thỉnh thoảng 'viên cho dễ ngủ'. Không biết tên, không mang theo.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi thẳng đang uống thuốc gì hằng ngày, kể cả thuốc tự mua ở hiệu, thuốc ngủ, thuốc đau. Hỏi qua loa 'có bệnh gì không' thì đáp 'không'.",
+     "k": 1,
+     "y": "Thuốc đang dùng chưa rõ loại"
+    },
+    {
+     "id": "tui_thuoc",
+     "noi_dung": "Túi ni lông chị Tươi mang đến: vỉ cắt rời còn chữ 'Domperidon 10 mg' (hiệu thuốc bán vì đầy bụng, uống ngày 3 viên, đã một tuần); vỉ 'Simvastatin 20 mg' (theo đơn phòng khám tư năm ngoái, uống tối); và mấy viên nhỏ màu vàng không còn vỏ mua lẻ, 'uống cho dễ ngủ', không ai nhận ra được.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Chỉ có khi bác sĩ đề nghị mang toàn bộ thuốc, vỏ thuốc, đơn cũ đến xem.",
+     "k": 1,
+     "y": "Nhận diện thuốc: domperidon, simvastatin, một loại không rõ"
+    },
+    {
+     "id": "di_ung",
+     "noi_dung": "Không dị ứng thuốc hay thức ăn nào. Ba tháng nay không dùng kháng sinh, không nằm viện.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Dị ứng, kháng sinh 3 tháng gần đây"
+    },
+    {
+     "id": "tien_su",
+     "noi_dung": "Được báo mỡ máu cao năm ngoái; hay đầy bụng. Không ai nói bà bị tăng huyết áp, tiểu đường, bệnh tim, phổi, thận. Không hút thuốc, không uống rượu. Chưa tiêm vắc xin cúm, phế cầu.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Bệnh nền, tiêm chủng"
+    },
+    {
+     "id": "lao_am",
+     "noi_dung": "Trước đợt rét này không ho, không sụt cân, không sốt về chiều, không ra mồ hôi đêm. Trong nhà và mấy hàng bán cạnh không ai mắc lao.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc lao phổi"
+    },
+    {
+     "id": "tdp_am",
+     "noi_dung": "Không sưng đau một bên chân, không nằm bất động, không mổ hay bó bột gần đây, chưa từng bị huyết khối hay ung thư. Hai mắt cá hơi phù buổi chiều đã mấy năm.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc thuyên tắc phổi"
+    },
+    {
+     "id": "tim_am",
+     "noi_dung": "Nằm đầu thấp ngủ được, không phải ngồi dậy thở; không đau ngực khi đi lại.",
+     "che_do": "khi_hoi",
+     "k": 0
+    },
+    {
+     "id": "hoan_canh",
+     "noi_dung": "(Con gái) Bà ở với vợ chồng chị; chị may tại nhà cả ngày. Nhà cách phòng khám 1,5 km, có điện thoại, bà có thẻ BHYT.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Người theo dõi tại nhà (quyết định nơi điều trị)"
+    },
+    {
+     "id": "tu_choi",
+     "noi_dung": "'Lấy máu với chụp phim thì thôi. Già rồi ít máu, rút một ống mệt cả tháng; chụp phim tốn tiền của con.' Quệt mũi, đo điện tim thì được vì không chích.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Nói khi bác sĩ đề nghị xét nghiệm và hỏi vì sao bà ngại.",
+     "k": 1,
+     "y": "Từ chối lấy máu, chụp phim; lý do"
+    },
+    {
+     "id": "mong_muon",
+     "noi_dung": "Bà muốn bác sĩ nói 'bà còn khỏe' để con thôi bắt nghỉ bán. Bà bạn bán bóng bay cạnh đó mới nằm liệt sau một trận ốm, bà cũng lo nên muốn 'kiểm tra hết một lượt'.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi bà đi khám mong điều gì, lo điều gì nhất.",
+     "k": 1,
+     "y": "Lý do thật: muốn kiểm tra tổng quát, muốn được đi bán"
+    },
+    {
+     "id": "dau_goi",
+     "noi_dung": "Đau hai đầu gối mỗi khi trở trời, bà kể rất dài và xin thuốc khớp.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    },
+    {
+     "id": "ca_xom",
+     "noi_dung": "Cả xóm đang sổ mũi, ho vì gió mùa, bà bảo mình cũng thế, vài hôm là hết.",
+     "che_do": "tu_ke",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Tỉnh, tiếp xúc tốt, nói rành mạch. Gầy vừa (BMI 20,3). Môi hơi khô, lưỡi bẩn. Không tím, không phù mặt, da niêm không nhợt.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 0 điểm: tỉnh; nói đúng tuổi, ngày sinh, nơi đang ở, năm nay; đọc ngược được các tháng; con gái xác nhận không có thay đổi đột ngột.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 24 l/p. Lồng ngực di động đều, không co kéo. Đáy phổi trái: rung thanh hơi tăng, gõ hơi đục, ran nổ. Không có dấu tràn dịch. Phổi phải bình thường.",
+     "k": 1,
+     "hien": "Nhịp thở 24 l/p. Lồng ngực hai bên di động đều, không co kéo. Đáy phổi trái: rung thanh hơi tăng, gõ hơi đục, không có vùng mất rung thanh. Phổi phải: rung thanh, gõ bình thường.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ nhỏ hạt cuối thì hít vào, đáy phổi trái."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-BT-NL-01",
+       "chu": "Rì rào phế nang êm dịu, không ran."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều 92 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 92 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-BT-NL-01",
+       "chu": "T1, T2 rõ, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Phù ấn lõm nhẹ quanh hai mắt cá, đối xứng. Bắp chân hai bên mềm, không đau, chu vi bằng nhau.",
+     "k": 1
+    },
+    "dau_mat_co": {
+     "a": "Tĩnh mạch cổ không nổi. Không hạch cổ, thượng đòn.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 134/76 mmHg, mạch 92. Đứng 1 phút 126/74 mmHg, mạch 100. Không hạ huyết áp tư thế.",
+     "k": 0
+    },
+    "di_bo_spo2": {
+     "a": "Đi chậm 30 m phải đứng lại một lần. SpO₂ 95% → 93%, nhịp thở 28; ngồi nghỉ 2 phút SpO₂ về 95%.",
+     "k": 0
+    },
+    "hong_tai_mui": {
+     "a": "Họng không đỏ. Răng giả hàm trên. Uống thử ngụm nước không sặc.",
+     "k": 0
+    },
+    "bung": {
+     "a": "Bụng mềm, hơi đầy, không điểm đau; gan lách không to.",
+     "k": 0
+    },
+    "co_xuong_khop": {
+     "a": "Không có điểm đau chói khi ấn dọc xương sườn trái. Hai gối lạo xạo khi gấp duỗi, không sưng nóng.",
+     "k": 0
+    },
+    "than_kinh": {
+     "a": "Không dấu thần kinh khu trú, cổ mềm.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "u",
+     "r": "Bà không đồng ý chụp ('tốn tiền của con, bà có bị lao đâu'). Đã giải thích, bà vẫn từ chối; ghi vào hồ sơ.",
+     "n": "X-quang là cận lâm sàng quan trọng (QĐ 2147/2026 mục 3.1.3); gọi và giải thích là đúng. Không có phim thì chẩn đoán bằng lâm sàng và phân tầng bằng CRB-65 (NICE NG250 khuyến cáo 1.2.1)."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Bà không đồng ý rút máu. Đã ghi nhận từ chối.",
+     "n": "Giúp đánh giá nhiễm khuẩn (QĐ 2147 mục 3.1.2); bà từ chối thì không ép, không hoãn điều trị."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Bà không đồng ý rút máu: chưa có ure, creatinin.",
+     "n": "Thiếu ure nên không tính được CURB-65, PSI; dùng CRB-65 (QĐ 2147 mục 3.2.1). Không có creatinin nên không biết Clcr: chọn liều theo người già, nhẹ cân."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Bà không đồng ý rút máu.",
+     "n": "Có thể giúp theo dõi (QĐ 2147 mục 3.1.2); không bắt buộc để kê kháng sinh khi lâm sàng đã rõ."
+    },
+    "flu": {
+     "v": "u",
+     "r": "Bà đồng ý quệt mũi: cúm A, cúm B, SARS-CoV-2 đều âm tính.",
+     "n": "Mùa virus lưu hành nên xét nghiệm cả người ngoại trú (QĐ 2147 mục 2.2.1); dương tính cúm thì thêm oseltamivir (mục 5.3.1)."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Bà đồng ý vì không phải chích. Nhịp xoang đều 92 l/p, trục trung gian. Không S1Q3T3, không block nhánh phải, không biến đổi ST–T. QTc (Bazett) 455 ms.",
+     "n": "Cần trước khi chọn thuốc khi bà đang uống domperidon và một viên không rõ tên (QĐ 2147 mục 4.4). QTc 455 ms chưa tới mốc > 460 ms gợi ý QT dài (đồng thuận ngất EUSEM 2024) nhưng ở sát mốc. Tìm dấu tâm phế cấp (QĐ 2147 mục 3.4.2)."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Bà không đồng ý làm thêm vì sợ tốn tiền.",
+     "n": "Siêu âm phổi là lựa chọn thay thế khi không chụp được (QĐ 2147 mục 3.1.5; ATS 2025 câu hỏi 1); đáng đề nghị vì không có tia."
+    },
+    "ddimer": {
+     "v": "a",
+     "r": "Bà không đồng ý rút máu.",
+     "n": "Wells 0 (xác suất thấp, AHA/ACC 2026); Geneva cải tiến 4 điểm (tuổi, mạch 75–94) là trung gian (ESC 2019 Bảng 5). Hai thang lệch nhau; đã có chẩn đoán thay thế rõ, không dấu huyết khối tĩnh mạch sâu."
+    },
+    "lyte": {
+     "v": "a",
+     "r": "Bà không đồng ý rút máu."
+    },
+    "pct": {
+     "v": "n",
+     "r": "Bà không đồng ý rút máu."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Bà không đồng ý chụp."
+    },
+    "xpert": {
+     "v": "n",
+     "n": "Chưa cần: không ho kéo dài trên 2 tuần, bệnh mới 5 ngày (QĐ 162/2024 Phần II Bảng 1). Làm khi nghi lao hoặc không đáp ứng (QĐ 2147 mục 5.3.2.1, 5.5.2.2)."
+    },
+    "cay": {
+     "v": "n",
+     "n": "Không cần ở ngoại trú không nặng: không thuộc nhóm phải cấy (QĐ 2147 mục 2.2.1)."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi mắc phải cộng đồng (chẩn đoán lâm sàng), đáy phổi trái, CRB-65 = 1, ở người rất cao tuổi; chưa có dấu hiệu nặng",
+     "n": "Khởi phát cấp sau đợt lạnh, rét run, ho đờm vàng, đau sườn trái khi hít, sốt 38,4 °C, thở 24, hội chứng đông đặc và ran nổ đáy trái (QĐ 2147 mục 3.1.1). Không có phim vẫn đặt được chẩn đoán lâm sàng (NICE NG250 1.2.1). CRB-65 = 1: chỉ có tuổi (QĐ 2147 mục 3.2.1). ICD-10 J18.9.",
+     "ok": 1
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Không ho kéo dài trên 2 tuần, không sụt cân, không mồ hôi đêm, không tiếp xúc (QĐ 162/2024 Bảng 1; QĐ 2147 mục 3.4.1). Xét lại nếu không đáp ứng kháng sinh."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Đau kiểu màng phổi nhưng không bất động, không mổ, không dấu huyết khối tĩnh mạch sâu, mạch < 100, có sốt, đờm, đông đặc (QĐ 2147 mục 3.4.2). Wells 0."
+    },
+    {
+     "t": "Cảm lạnh, viêm phế quản cấp do gió mùa",
+     "n": "Cái neo của bà và cả xóm. Rét run, đau kiểu màng phổi, thở 24, ran nổ khu trú một đáy kèm gõ đục là tổn thương nhu mô."
+    },
+    {
+     "t": "Suy tim sung huyết mất bù",
+     "n": "Phù mắt cá nhẹ đã nhiều năm, tĩnh mạch cổ không nổi, không T3, không khó thở khi nằm, ran chỉ một bên."
+    },
+    {
+     "t": "Đau cơ thành ngực do đẩy xe",
+     "n": "Không có điểm đau chói khi ấn; không giải thích được sốt, đờm, ran."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Điều trị ngoại trú có kiểm soát: cân nhắc rồi nói rõ phương án nhập viện, con gái ở cùng theo dõi, hẹn tái khám sau 48 giờ",
+     "v": "c",
+     "n": "QĐ 2147 mục 3.2.1: CRB-65 1–2 cân nhắc nhập viện; mục 3.2.3 (ghi chú) nhập viện nếu nhiều thùy, tràn dịch, không uống được, không người chăm sóc: bà chưa có yếu tố nào. NICE NG250 1.2.3: CRB65 = 1 được chăm sóc ban đầu kèm dặn dò an toàn. Đánh giá lại sau 48–72 giờ (QĐ 2147 mục 5.2)."
+    },
+    {
+     "t": "Uống kháng sinh ngay tại phòng khám: amoxicilin/acid clavulanic 875/125 mg mỗi 12 giờ phối hợp doxycyclin 100 mg mỗi 12 giờ",
+     "v": "c",
+     "n": "QĐ 2147 mục 5.3.1 (> 65 tuổi: beta-lactam/ức chế beta-lactamase hoặc cephalosporin phổ rộng + macrolid/doxycyclin, hoặc quinolon hô hấp); ATS/IDSA 2019 Bảng 3 có cùng cặp này. Doxycyclin được chọn vì domperidon chống chỉ định phối hợp với mọi macrolid kể trên và quinolon (Phụ lục 3). Liều đầu trong 4 giờ (NICE NG250 1.5.1)."
+    },
+    {
+     "t": "Nhận diện thuốc: nhờ con gái mang toàn bộ túi thuốc; ngừng domperidon và viên không rõ tên, dặn không mua thêm thuốc lẻ",
+     "v": "c",
+     "n": "Không xem túi thuốc thì không biết có domperidon: chống chỉ định phối hợp với clarithromycin, erythromycin, azithromycin, quinolon do kéo dài QT, và simvastatin chống chỉ định với clarithromycin, erythromycin (QĐ 2147/2026 Phụ lục 3). Viên không nhận ra được thì không đoán, ngừng và giữ lại. Simvastatin không bị cấm với hai kháng sinh đã chọn."
+    },
+    {
+     "t": "Tôn trọng quyền từ chối sau khi tư vấn: ghi hồ sơ, cam kết bằng văn bản, nói rõ giới hạn và phương án thay thế (CRB-65, SpO₂, tái khám)",
+     "v": "c",
+     "n": "Luật Khám bệnh, chữa bệnh 2023 Điều 13 khoản 1. Nói thẳng: không có phim, không có máu thì không biết hết mức độ và chức năng thận."
+    },
+    {
+     "t": "Đáp ứng đúng mong muốn 'khám tổng quát': khám kỹ hôm nay, giải thích vì sao chữa bệnh cấp trước, hẹn đợt kiểm tra sức khỏe khi đã khỏi",
+     "v": "c",
+     "n": "Không gạt mong muốn của bà; đây là đòn bẩy để bà giữ hẹn và có thể đồng ý xét nghiệm sau."
+    },
+    {
+     "t": "Dặn đi cấp cứu ngay khi lẫn, ngủ li bì, thở nhanh hơn, tím môi, ho ra máu, đau ngực tăng, không ăn uống hay không uống được thuốc",
+     "v": "c",
+     "n": "Dấu nặng theo CURB-65 và tiêu chuẩn ATS (QĐ 2147 mục 3.2.1, 3.2.3); chuyển viện khi không cải thiện (NICE NG250 1.11.3)."
+    },
+    {
+     "t": "Nghỉ bán, giữ ấm cổ ngực, uống đủ nước; paracetamol 0,5 g khi sốt trên 38,5 °C, không quá 4 viên/ngày",
+     "v": "c",
+     "n": "QĐ 4235/2012: hạ sốt khi > 38,5 °C, cân bằng nước điện giải (viêm phổi cộng đồng); paracetamol 0,5 g, ngày không quá 4 viên (bài viêm phổi bệnh viện mục 3.4). QĐ 2147 mục 6.1 (giữ ấm)."
+    },
+    {
+     "t": "Khuyên nhập viện ngay hôm nay để theo dõi ngắn ngày",
+     "v": "a",
+     "n": "QĐ 2147 mục 3.2.1 cho phép cả hai ở CRB-65 = 1–2. Chọn cách này phải có sự đồng ý của bà."
+    },
+    {
+     "t": "Ngừng domperidon, đo điện tim rồi phối hợp azithromycin thay doxycyclin",
+     "v": "a",
+     "n": "QĐ 2147 mục 5.3.1, Bảng 4.4; cần theo dõi QT (mục 4.4). Bà mới uống domperidon sáng nay; khoảng cách an toàn sau khi ngừng không có trong tài liệu đã tải, nên doxycyclin an toàn hơn."
+    },
+    {
+     "t": "Amoxicilin đơn trị 500 mg – 1 g, 3 lần/ngày",
+     "v": "a",
+     "n": "NICE NG250 Bảng 1 (mức vừa: 500 mg × 3, có thể cao hơn; thêm thuốc bao phủ không điển hình khi nghi); QĐ 4235 mục 3.2.1 (CURB-65 0–1). Hướng dẫn Việt Nam 2026 ưu tiên phối hợp ở người > 65 tuổi (QĐ 2147 mục 5.3.1)."
+    },
+    {
+     "t": "Levofloxacin hoặc moxifloxacin đơn trị, chỉ sau khi đã ngừng domperidon và đo điện tim",
+     "v": "a",
+     "n": "QĐ 2147 mục 5.3.1 cho phép ở > 65 tuổi; Phụ lục 3 cấm phối hợp domperidon. Bà mới uống sáng nay, chưa có creatinin (levofloxacin chỉnh theo thận, Phụ lục 1) nên kém phù hợp hơn."
+    },
+    {
+     "t": "Tiêm vắc xin cúm và phế cầu khi đã khỏi",
+     "v": "a",
+     "n": "HHHVN 2025 mục 6.2.1–6.2.2: > 65 tuổi tiêm cúm hằng năm; PCV20, hoặc PCV15 rồi PPSV23 sau ít nhất 1 năm."
+    },
+    {
+     "t": "Kê clarithromycin, erythromycin; hoặc azithromycin, quinolon trong khi bà vẫn uống domperidon (không hỏi thuốc)",
+     "v": "h",
+     "n": "QĐ 2147 Phụ lục 3: chống chỉ định phối hợp (kéo dài QT, xoắn đỉnh; tăng nồng độ simvastatin với clarithromycin, erythromycin)."
+    },
+    {
+     "t": "Nghĩ là cảm gió mùa: cho thuốc cảm, thuốc ho, vitamin rồi về, không kháng sinh",
+     "v": "w",
+     "n": "Bỏ sót viêm phổi; cần kháng sinh sớm trong 4 giờ (NICE NG250 1.5.1)."
+    },
+    {
+     "t": "Từ chối kê đơn hoặc ép bà phải chụp phim, lấy máu mới chữa",
+     "v": "w",
+     "n": "Trái quyền từ chối (Luật KCB 2023 Điều 13); trì hoãn kháng sinh. Chẩn đoán lâm sàng là đủ để điều trị (NICE NG250 1.2.1)."
+    },
+    {
+     "t": "Truyền dịch, truyền đạm tại phòng khám cho 'khỏe lại' theo yêu cầu khám tổng quát",
+     "v": "w",
+     "n": "Không tài liệu đã tải nào nêu chỉ định truyền ở người còn uống được; QĐ 4235 chỉ yêu cầu bảo đảm nước, điện giải."
+    },
+    {
+     "t": "Tiêm corticoid cho hạ sốt, đỡ mệt",
+     "v": "h",
+     "n": "ATS 2025 câu hỏi 4: không dùng corticoid ở viêm phổi không nặng (viết cho người nội trú; ngoại trú còn nhẹ hơn). QĐ 2147 mục 5.3.2.2 chỉ dùng ở thể nặng."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi mắc phải cộng đồng, đáy phổi trái, chẩn đoán lâm sàng (chưa có X-quang vì bà từ chối); ICD-10 J18.9",
+     "Mức độ theo CRB-65 = 1 (tuổi ≥ 65); không lẫn, thở < 30, huyết áp không thấp (QĐ 2147 mục 3.2.1)",
+     "Người rất cao tuổi; đang dùng domperidon, simvastatin và một viên chưa rõ tên",
+     "Chưa nghĩ lao phổi, thuyên tắc phổi (kèm lý do)"
+    ],
+    "phan_tich_chan_doan": [
+     "Thứ tự: hỏi khởi phát → hỏi đúng tên triệu chứng (gai rét, đờm, đau khi hít) và hỏi theo việc làm (đẩy xe) → đo sinh hiệu, 4AT, nghe phổi → ECG, test cúm bà chịu làm → phân tầng CRB-65.",
+     "Đủ bộ: cấp tính, nhiễm trùng (sốt, rét run), hô hấp (ho đờm vàng, đau kiểu màng phổi, thở 24), thực thể khu trú (đông đặc, ran nổ đáy trái) (QĐ 2147 mục 3.1.1). Người cao tuổi biểu hiện ban đầu có thể không rầm rộ, nên lời 'không sao' không có giá trị loại trừ.",
+     "CRB-65 (QĐ 2147 mục 3.2.1; NICE NG250 Box 1): lú lẫn 0, thở ≥ 30: 0, HA tâm thu < 90 hoặc tâm trương ≤ 60: 0, tuổi ≥ 65: 1. Không có ure nên không tính CURB-65; thang này cũng bỏ qua SpO₂ và sức yếu, phải xét riêng (NICE NG237 1.3.2: ngưỡng xử trí thấp hơn ở người suy yếu).",
+     "4AT 0 điểm hôm nay là mốc nền: nhờ nó mà lần sau nhận ra thay đổi tri giác 'mới xuất hiện'.",
+     "Phân biệt: lao (không ho kéo dài trên 2 tuần, QĐ 162/2024 Bảng 1); thuyên tắc phổi (Wells 0, không dấu huyết khối, đã có ổ phổi); suy tim (phù cũ, không dấu ứ huyết)."
+    ],
+    "phan_tich_xu_tri": [
+     "Nơi điều trị: CRB-65 = 1 ở người 79 tuổi là vùng phải cân nhắc, không phải tự động cho về. Yếu tố giữ được ngoại trú: tỉnh, SpO₂ 95%, uống được, con gái ở cùng, nhà gần, hẹn 48 giờ. Thiếu một trong các điều này thì nên nhập viện (QĐ 2147 mục 3.2.3 ghi chú, 5.3.1).",
+     "Từ chối xét nghiệm: hỏi lý do, giải thích từng xét nghiệm để làm gì, nhận phần bà chịu (quệt mũi, điện tim), ghi từ chối và cam kết (Luật KCB 2023 Điều 13), dùng phương án B. Nói rõ giới hạn: không biết tổn thương rộng bao nhiêu, có tràn dịch không, thận ra sao.",
+     "Thuốc chưa rõ loại: phải nhìn vỏ thuốc trước khi kê. Domperidon loại luôn clarithromycin, erythromycin, azithromycin, levofloxacin, moxifloxacin (QĐ 2147 Phụ lục 3), còn lại doxycyclin phối hợp beta-lactam.",
+     "Liều khi không có creatinin: bà 79 tuổi, 45 kg, Clcr nhiều khả năng giảm; amoxicilin/acid clavulanic 875/125 mg mỗi 12 giờ nằm trong liều của cả Clcr > 50 và 30–50, không dùng mỗi 8 giờ (QĐ 2147 Phụ lục 1, Bảng 4.4). Doxycyclin không chỉnh theo thận.",
+     "Vì sao không macrolid đơn trị: phế cầu ở Việt Nam kháng macrolid trên 90% (QĐ 2147 mục 2.1.5).",
+     "Thời gian: tối thiểu 5 ngày, đến khi hết sốt 3–5 ngày nếu phế cầu (mục 5.4.1.1); đáp ứng tốt thường 5–7 ngày (mục 5.6.2), hướng chung 7–10 ngày (mục 5.2). NICE NG250 1.6.3 dừng sau 5 ngày nếu ổn định; ATS 2025 cho phép dưới 5 ngày (≥ 3) khi đã ổn định. Bà rất cao tuổi: xét theo đáp ứng ở lần khám lại."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Amoxicilin/acid clavulanic",
+      "ham_luong": "Viên 875/125 mg",
+      "lieu": "1 viên mỗi lần, 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Liều đầu tại phòng khám, sau đó mỗi 12 giờ",
+      "so_ngay": "5–7 ngày (QĐ 2147 mục 5.6.2) hoặc 3–4 ngày nếu sau 48–72 giờ đã ổn định (ATS 2025 câu hỏi 3); quyết định khi khám lại",
+      "ghi_chu": "QĐ 2147 mục 5.3.1, Bảng 4.4, Phụ lục 1. QĐ 4235 mục 3.2.2 (CURB65 = 2) dùng 1 g × 3; liều 875/125 mg thận trọng hơn cho bà 45 kg chưa biết creatinin."
+     },
+     {
+      "thuoc": "Doxycyclin",
+      "ham_luong": "Viên 100 mg",
+      "lieu": "100 mg mỗi lần, 2 lần/ngày",
+      "duong": "Uống",
+      "thoi_diem": "Cùng lúc với amoxicilin/acid clavulanic, mỗi 12 giờ; uống lúc no với một cốc nước đầy, không nằm trong 1 giờ; cách sữa, thuốc dạ dày, calci, sắt ít nhất 2 giờ",
+      "so_ngay": "Theo cùng liệu trình",
+      "ghi_chu": "QĐ 2147 mục 5.3.1, Phụ lục 1 (không chỉnh theo thận). Cách uống theo CDC 2024 (hướng dẫn doxycyclin, viết cho chỉ định khác)."
+     },
+     {
+      "thuoc": "Paracetamol",
+      "ham_luong": "Viên 0,5 g",
+      "lieu": "1 viên mỗi lần",
+      "duong": "Uống",
+      "thoi_diem": "Khi sốt trên 38,5 °C",
+      "so_ngay": "Khi cần, không quá 4 viên/ngày",
+      "ghi_chu": "QĐ 4235/2012: ngưỡng 38,5 °C (viêm phổi cộng đồng mục 3.2.2), liều tối đa (viêm phổi bệnh viện mục 3.4)."
+     }
+    ],
+    "dan_do": [
+     "Bà bị viêm phổi đáy bên trái, không phải chỉ cảm lạnh. Uống đủ hai thuốc, đúng giờ, không tự ngừng khi thấy đỡ.",
+     "Ngừng thuốc đầy bụng và viên vàng. Giữ nguyên túi thuốc mang theo lần khám sau.",
+     "Nghỉ bán, ở nhà ấm, không ngồi cạnh bếp than trong chỗ kín; uống nước đều dù ngại đi tiểu.",
+     "Chị Tươi: đo nhiệt độ sáng chiều, đếm nhịp thở, để ý bà ăn uống và nói năng, nhất là ban đêm.",
+     "Đi viện ngay khi lẫn, ngủ li bì, thở nhanh, tím môi, ho ra máu, đau ngực tăng hoặc không uống được thuốc.",
+     "Tái khám sau 2 ngày dù đã đỡ (QĐ 2147 mục 5.2: đánh giá lại sau 48–72 giờ). Khỏi rồi sẽ kiểm tra sức khỏe tổng quát như bà muốn."
+    ]
+   }
+  },
+  {
+   "ten": "Lượt 2 (sau 48 giờ)",
+   "tiep_don": "Bà Trịnh Thị Ngải tái khám đúng hẹn sau 48 giờ, con gái dìu vào. Bà nói đã đỡ, xin thêm thuốc bổ để đi bán. Sinh hiệu: nhiệt độ 37,6 °C, mạch 106 l/p, HA 112/66 mmHg, nhịp thở 28 l/p, SpO₂ 91% khí trời.",
+   "ket_luan": "nhap_vien",
+   "neu_sai": {
+    "ve_hen": "Bà hạ sốt và bớt ho nhưng thở 28 lần, SpO₂ còn 91%, mạch 106 và có thay đổi tri giác. Cho về nghĩa là để một người 79 tuổi, CRB-65 = 2 tiếp tục uống thuốc đã không giữ được bệnh, đêm đến không ai đo được oxy. Suy hô hấp, sặc, ngã hoặc nhiễm khuẩn huyết có thể xảy ra ở nhà (QĐ 2147/2026 mục 3.5.1, 5.2; NICE NG250 khuyến cáo 1.11.3).",
+    "theo_doi": "Nằm theo dõi vài giờ ở phòng khám, thở oxy cho số đẹp rồi về không giải quyết được gì: phác đồ chưa đổi, đêm vẫn là lúc sảng dễ nặng. Giờ vàng để bắt đầu kháng sinh tĩnh mạch và lấy bệnh phẩm bị trôi qua (QĐ 2147 mục 5.2, 5.3.1).",
+    "chuyen_tuyen": "Lúc này bà chưa có tiêu chuẩn vào ICU (thở dưới 30, huyết áp giữ được, chưa đủ 3 tiêu chuẩn phụ; QĐ 2147 mục 3.2.3), khoa Nội tại huyện truyền được kháng sinh và thở oxy. Đưa thẳng đi tỉnh không sai nguy hiểm nhưng đường xa, đổi chỗ lạ dễ làm bà lẫn thêm (NICE CG103 khuyến cáo 1.4.1) và con gái khó ở bên. Nếu chuyển phải đi cùng oxy và bàn giao đủ."
+   },
+   "loi_mo": "Bà đỡ rồi bác sĩ ạ, hết sốt, ho ít hẳn. Cho bà ít thuốc bổ, mai hửng nắng bà ra cổng trường.",
+   "sinh_hieu": {
+    "mach": 106,
+    "ha": "112/66",
+    "nhiet": "37,6",
+    "nhip_tho": 28,
+    "spo2": 91,
+    "canh_bao": [
+     "mach",
+     "nhip_tho",
+     "spo2"
+    ]
+   },
+   "su_that": [
+    {
+     "id": "do_mot_phan",
+     "noi_dung": "Sốt giảm (tối qua 37,8 °C), ho ít hơn, đờm loãng hơn, đau sườn trái đỡ nhiều.",
+     "che_do": "tu_ke",
+     "k": 1,
+     "y": "Đỡ một phần"
+    },
+    {
+     "id": "tuan_thu",
+     "noi_dung": "(Con gái) Uống đủ hai thuốc đúng giờ. Đã ngừng thuốc đầy bụng và viên vàng, chị giữ túi thuốc. Không thêm thuốc nào, không rượu.",
+     "che_do": "khi_hoi",
+     "dieu_kien_lo": "Hỏi uống thuốc thế nào, có uống thêm gì không.",
+     "k": 1,
+     "y": "Tuân thủ tốt: xấu đi không do quên thuốc"
+    },
+    {
+     "id": "dem_qua",
+     "noi_dung": "(Con gái) Khoảng 2 giờ đêm qua bà dậy đòi đẩy xe ra cổng trường, gọi chị bằng tên người em đã mất, không biết đang là đêm. Sáng nay ngủ gà, gọi mấy lần mới dậy, rồi lại nói chuyện như thường. Chưa bao giờ như vậy.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi bà thì đáp 'ngủ ngon, già hay mê'. Phải hỏi riêng con gái về đêm qua: giấc ngủ, lời nói, hành vi, so với mọi ngày.",
+     "k": 1,
+     "y": "Thay đổi tri giác mới, dao động (sảng)"
+    },
+    {
+     "id": "an_uong",
+     "noi_dung": "(Con gái) Từ hôm qua chỉ húp vài thìa cháo, uống chừng hai chén nước. Sáng nay tiểu một lần, vàng sậm, không buốt.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Ăn uống kém, thiếu nước"
+    },
+    {
+     "id": "ra_ve_sinh",
+     "noi_dung": "Đi từ giường ra nhà vệ sinh phải vịn tường, ngồi xuống thở một lúc mới đứng lên.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Hỏi 'có khó thở không' thì đáp 'tại đau gối'. Hỏi theo việc làm: ra nhà vệ sinh, thay áo, nói một câu dài.",
+     "k": 1,
+     "y": "Khó thở tăng"
+    },
+    {
+     "id": "am_tinh",
+     "noi_dung": "Không ho ra máu, không đau ngực kiểu mới, không sưng đau bắp chân; không ngã, không đập đầu, không yếu tay chân, không méo miệng.",
+     "che_do": "khi_hoi",
+     "k": 1,
+     "y": "Sàng lọc thuyên tắc phổi, đột quỵ, chấn thương"
+    },
+    {
+     "id": "so_vien",
+     "noi_dung": "Bà sợ nằm viện là bị lấy máu, tốn tiền, mất chỗ bán. Chịu nằm nếu con gái ở cùng, được nói rõ vì sao, và lấy máu ít.",
+     "che_do": "giau",
+     "dieu_kien_lo": "Nói khi bác sĩ bàn nhập viện và hỏi bà sợ điều gì.",
+     "k": 1,
+     "y": "Rào cản nhập viện và cách gỡ"
+    },
+    {
+     "id": "meo_keu",
+     "noi_dung": "Bà bảo đêm qua trằn trọc vì mèo hàng xóm kêu, lại nhớ còn nợ tiền than.",
+     "che_do": "khi_hoi",
+     "k": 0,
+     "nhieu": 1
+    }
+   ],
+   "kham": {
+    "toan_than": {
+     "a": "Mệt lả, ngồi phải tựa. Môi khô, lưỡi khô. Không tím. Không ai hỏi thì lim dim, gọi là mở mắt và tỉnh ngay.",
+     "k": 1
+    },
+    "sang_loc_sang": {
+     "a": "4AT 6 điểm: tỉnh trong lúc khám (0); AMT4 sai một ý, nói sai năm (1); đọc ngược các tháng được 4 tháng thì lạc (1); thay đổi cấp tính, dao động theo con gái (4). Điểm ≥ 4: nghĩ tới sảng.",
+     "k": 1
+    },
+    "phoi": {
+     "a": "Nhịp thở 28 l/p, co kéo nhẹ cơ hô hấp phụ. Bên trái: gõ đục, rung thanh tăng từ đáy lên giữa trường phổi, ran nổ. Đáy phải: mới xuất hiện gõ hơi đục và ran nổ.",
+     "k": 1,
+     "hien": "Nhịp thở 28 l/p, co kéo nhẹ cơ hô hấp phụ. Bên trái: gõ đục, rung thanh tăng từ đáy lên giữa phổi. Đáy phải: gõ hơi đục.",
+     "media": [
+      {
+       "vi_tri": "Đáy phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ, đáy phổi trái."
+      },
+      {
+       "vi_tri": "Giữa phổi trái (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ, đã lan lên giữa."
+      },
+      {
+       "vi_tri": "Đáy phổi phải (phía sau)",
+       "id": "AT-PHOI-RAN-NO-01",
+       "chu": "Ran nổ, đáy phổi phải (mới)."
+      }
+     ]
+    },
+    "tim": {
+     "a": "Tim đều, nhanh 106 l/p, T1 T2 rõ, không âm thổi, không T3.",
+     "k": 0,
+     "hien": "Tim đều, tần số 106 l/p.",
+     "media": [
+      {
+       "vi_tri": "Mỏm tim",
+       "id": "AT-TIM-NHANH-01",
+       "chu": "Nhịp nhanh đều, không âm thổi."
+      }
+     ]
+    },
+    "chi_duoi": {
+     "a": "Phù nhẹ hai mắt cá như lần trước. Bắp chân mềm, không đau, chu vi bằng nhau.",
+     "k": 1
+    },
+    "than_kinh": {
+     "a": "Không yếu liệt, đồng tử đều, không méo miệng, cổ mềm.",
+     "k": 1
+    },
+    "tiet_nieu": {
+     "a": "Không có cầu bàng quang, hố thắt lưng không đau.",
+     "k": 0
+    },
+    "ha_tu_the": {
+     "a": "Nằm 112/66 mmHg, mạch 106. Ngồi dậy 104/62 mmHg, mạch 116, chóng mặt nhẹ. Không cho đứng vì mệt.",
+     "k": 0
+    }
+   },
+   "cls": {
+    "cxr": {
+     "v": "u",
+     "r": "Tại phòng khám bà vẫn lắc: 'vào viện rồi tính'. Ghi nhận.",
+     "n": "Cần để thấy tổn thương lan, tràn dịch khi diễn biến xấu (QĐ 2147 mục 5.5.2.2). Không chờ phim mới nhập viện."
+    },
+    "ctm": {
+     "v": "u",
+     "r": "Chưa đồng ý rút máu tại phòng khám.",
+     "n": "Xin lại lần nữa vì giờ kết quả đổi xử trí; lấy tại khoa (QĐ 2147 mục 5.5.2.2d)."
+    },
+    "creat": {
+     "v": "u",
+     "r": "Chưa đồng ý rút máu tại phòng khám.",
+     "n": "Ure để tính CURB-65, creatinin để chỉnh liều (QĐ 2147 mục 3.2.1, 5.2); lấy tại khoa."
+    },
+    "crp": {
+     "v": "a",
+     "r": "Chưa đồng ý rút máu tại phòng khám."
+    },
+    "lyte": {
+     "v": "u",
+     "r": "Chưa đồng ý rút máu tại phòng khám.",
+     "n": "Lẫn mới, ăn uống kém: lấy tại khoa."
+    },
+    "pct": {
+     "v": "a",
+     "r": "Chưa đồng ý rút máu tại phòng khám."
+    },
+    "sa_phoi": {
+     "v": "a",
+     "r": "Bà lắc: 'vào viện rồi tính'."
+    },
+    "ct_nguc": {
+     "v": "n",
+     "r": "Bà lắc: 'vào viện rồi tính'."
+    },
+    "glu_mm": {
+     "v": "u",
+     "r": "Bà chịu chích đầu ngón: 6,1 mmol/L.",
+     "n": "Người già ăn kém, lú lẫn: loại hạ đường huyết là nguyên nhân sửa được (NICE CG103 khuyến cáo 1.7.1)."
+    },
+    "ecg": {
+     "v": "u",
+     "r": "Nhịp xoang nhanh 106 l/p, QTc (Bazett) 448 ms. Không S1Q3T3, không ST–T mới, không rung nhĩ.",
+     "n": "Đo lại trước khi thêm macrolid (QĐ 2147 mục 4.4); tìm rối loạn nhịp, dấu tâm phế cấp (mục 3.4.2)."
+    },
+    "que_nt": {
+     "v": "a",
+     "r": "Bà đồng ý lấy nước tiểu: bạch cầu âm, nitrit âm, tỷ trọng 1,030.",
+     "n": "Tìm nguyên nhân sảng kèm theo (NICE CG103 1.7.1); tỷ trọng cao hợp với uống ít."
+    },
+    "ddimer": {
+     "v": "a",
+     "r": "Bà chưa đồng ý rút máu.",
+     "n": "Wells 1,5 (mạch > 100): thấp (AHA/ACC 2026); Geneva cải tiến 6: trung gian (ESC 2019 Bảng 5). Ổ viêm lan giải thích được thiếu oxy; khoa Nội xét D-dimer theo tuổi nếu thiếu oxy không tương xứng (ESC 2019 mục 4.4.1)."
+    },
+    "cay": {
+     "v": "a",
+     "r": "Chưa lấy tại phòng khám.",
+     "n": "Lấy đờm nhuộm Gram, cấy và cấy máu trước liều kháng sinh mới khi vào khoa (QĐ 2147 mục 2.2.2, 5.2)."
+    },
+    "xpert": {
+     "v": "a",
+     "r": "Bà không khạc được mẫu đạt lúc này.",
+     "n": "Làm tại khoa vì đáp ứng không như mong đợi (QĐ 2147 mục 5.5.2.2)."
+    },
+    "abg": {
+     "v": "a",
+     "r": "Bà không đồng ý chích động mạch.",
+     "n": "Có ích khi thiếu oxy (tính PaO₂/FiO₂, QĐ 2147 mục 3.2.3); không làm chậm oxy và kháng sinh."
+    }
+   },
+   "chan_doan": [
+    {
+     "t": "Viêm phổi cộng đồng đáp ứng không đầy đủ, tiến triển lan hai bên, kèm thiếu oxy và sảng cấp; CRB-65 = 2",
+     "n": "Sốt, ho đỡ nhưng thở 24 → 28, SpO₂ 95 → 91%, ran lan lên giữa phổi trái và sang đáy phải; 4AT 0 → 6. CRB-65 = 2: tuổi + thay đổi tri giác mới (QĐ 2147 mục 3.2.1). Mạch > 100, thở > 24 là chưa ổn định (NICE NG250 1.6.3). Xấu đi trong 48–72 giờ: đổi phác đồ (mục 5.2); chưa đủ định nghĩa thất bại sớm ở mục 5.5.1b vì chưa có phim, chưa cần thở máy.",
+     "ok": 1
+    },
+    {
+     "t": "Đang hồi phục chậm bình thường do tuổi cao",
+     "n": "Tuổi cao làm cải thiện chậm (QĐ 2147 mục 5.5.1c), nhưng 'chậm' không bao gồm lú lẫn mới, oxy tụt, tổn thương lan."
+    },
+    {
+     "t": "Thuyên tắc phổi",
+     "n": "Phải xét lại vì mạch nhanh, thiếu oxy, nằm nhiều: không sưng đau chân, không ho máu, ECG không tâm phế, ổ phổi lan giải thích được. Wells thấp, Geneva trung gian: chưa loại hẳn bằng khám."
+    },
+    {
+     "t": "Lao phổi",
+     "n": "Bệnh một tuần, khởi phát cấp, sốt đã giảm với kháng sinh: ít nghĩ; xét nghiệm đờm tại khoa nếu tiếp tục không đáp ứng (QĐ 2147 mục 5.5.2.2)."
+    },
+    {
+     "t": "Đột quỵ não, hạ đường huyết",
+     "n": "Không dấu khu trú; đường mao mạch 6,1 mmol/L."
+    },
+    {
+     "t": "Lẫn do thuốc ngủ không rõ loại hoặc do ngừng thuốc đó",
+     "n": "Bà đã ngừng 2 ngày, trước đó chỉ uống thỉnh thoảng; không đủ giải thích oxy tụt và tổn thương lan. Vẫn ghi vào bàn giao."
+    },
+    {
+     "t": "Suy tim cấp; nhiễm khuẩn tiết niệu gây sảng",
+     "n": "Tĩnh mạch cổ không nổi, không T3; nước tiểu không bạch cầu, nitrit."
+    }
+   ],
+   "xu_tri": [
+    {
+     "t": "Nhập viện khoa Nội Trung tâm Y tế huyện ngay hôm nay",
+     "v": "c",
+     "n": "CRB65 ≥ 2: chuyển vào viện (NICE NG250 1.2.3); không cải thiện như mong đợi (1.11.3). QĐ 2147 mục 5.3.1: người > 65 tuổi suy kiệt hoặc có tổn thương tiến triển trong 48–72 giờ (nguồn nói về X-quang) nên nội trú, kháng sinh tĩnh mạch, dù điểm chưa đủ."
+    },
+    {
+     "t": "Giải thích cho bà và con gái bằng lời đơn giản, gỡ từng nỗi sợ, con gái được ở cùng; nếu vẫn từ chối thì ghi cam kết và sắp xếp người theo dõi",
+     "v": "c",
+     "n": "Luật KCB 2023 Điều 13 khoản 1; nếu bà không còn đủ khả năng quyết định thì theo Điều 15 khoản 2 (người đại diện). Sảng dao động nên hỏi lúc bà tỉnh."
+    },
+    {
+     "t": "Theo dõi SpO₂, nhịp thở, mạch, huyết áp liên tục và thở oxy, đích 94–98% (NICE NG253 2025) hoặc > 90% (QĐ 4235/2012); có oxy đi cùng khi chuyển khoa",
+     "v": "c",
+     "n": "NICE NG253 khuyến cáo 1.10.1 (viết cho nhiễm khuẩn huyết; 88–92% nếu nguy cơ tăng CO₂); QĐ 4235/2012 bài Viêm phổi bệnh viện mục 3.4. QĐ 2147/2026 không nêu đích oxy. SpO₂ 91% cần thở oxy theo đích thứ nhất; theo đích thứ hai thì đang sát ngưỡng, phải có oxy sẵn."
+    },
+    {
+     "t": "Đổi sang ceftriaxon 1–2 g truyền tĩnh mạch mỗi 24 giờ; lấy đờm, cấy máu trước liều nếu bà đồng ý nhưng không trì hoãn thuốc",
+     "v": "c",
+     "n": "QĐ 2147 mục 5.2 (xấu hơn thì đổi phác đồ; nhập viện bắt đầu tĩnh mạch, đủ liều), mục 5.3.2.1. Không chỉnh theo thận (Phụ lục 1)."
+    },
+    {
+     "t": "Giữ bao phủ vi khuẩn không điển hình: azithromycin 500 mg/ngày (domperidon đã ngừng, ECG vừa đo) hoặc tiếp tục doxycyclin 100 mg × 2",
+     "v": "c",
+     "n": "QĐ 2147 mục 5.3.2.1 (± macrolid), Bảng 4.4; ATS/IDSA 2019: beta-lactam + doxycyclin là lựa chọn khi không dùng được macrolid, quinolon. Nếu dùng azithromycin: theo dõi QT (mục 4.4) và không phối hợp domperidon (Phụ lục 3)."
+    },
+    {
+     "t": "Chăm sóc sảng không dùng thuốc: con gái ở cạnh, nhắc giờ, nơi chốn, đèn đủ sáng, cho uống nước đều, hạn chế chuyển giường",
+     "v": "c",
+     "n": "NICE CG103 khuyến cáo 1.4.1, 1.4.4, 1.4.5, 1.7.1, 1.7.2: trước hết trị nguyên nhân."
+    },
+    {
+     "t": "Bàn giao đủ: diễn tiến 7 ngày, hai kháng sinh và giờ liều cuối, 4AT 0 → 6, SpO₂, ECG, túi thuốc, việc đã từ chối xét nghiệm",
+     "v": "c",
+     "n": "Khoa nhận cần biết để chọn thuốc, theo dõi QT và không cho lại domperidon (QĐ 2147 Phụ lục 3)."
+    },
+    {
+     "t": "Bù dịch thận trọng tại khoa khi không uống đủ, nghe phổi lại thường xuyên",
+     "v": "a",
+     "n": "NICE CG103 1.4.5; QĐ 4235 (bảo đảm nước, điện giải)."
+    },
+    {
+     "t": "Tại khoa: đánh giá Padua trong 24 giờ và dự phòng huyết khối theo nguy cơ chảy máu",
+     "v": "a",
+     "n": "QĐ 3908/2023 Bảng 8 (≥ 70 tuổi 1, nhiễm khuẩn cấp 1, suy hô hấp 1, bất động 3; ≥ 4 dự phòng), Bảng 11 (chỉnh khi cân nặng < 50 kg)."
+    },
+    {
+     "t": "Levofloxacin hoặc moxifloxacin tĩnh mạch đơn trị thay cho phối hợp",
+     "v": "a",
+     "n": "QĐ 2147 mục 5.3.2.1 cho phép; domperidon phải đã ngừng (Phụ lục 3), theo dõi QT; chưa có Clcr để chỉnh liều levofloxacin (Phụ lục 1)."
+    },
+    {
+     "t": "Chuyển thẳng bệnh viện đa khoa tỉnh (có oxy, người đi cùng)",
+     "v": "a",
+     "n": "Chưa tới tiêu chuẩn ICU (QĐ 2147 mục 3.2.3); chọn khi huyện không theo dõi được."
+    },
+    {
+     "t": "Thấy đỡ sốt, đỡ ho nên giữ nguyên thuốc uống, cho về hẹn thêm 2 ngày",
+     "v": "w",
+     "n": "Bỏ qua lú lẫn, thiếu oxy, tổn thương lan (QĐ 2147 mục 5.2; NICE NG250 1.11.3)."
+    },
+    {
+     "t": "Cho thuốc ngủ, an thần (diazepam, haloperidol) để bà khỏi dậy đêm",
+     "v": "h",
+     "n": "Che lấp tri giác đang xấu, thêm nguy cơ ức chế hô hấp và ngã. NICE CG103 1.7.4 chỉ cân nhắc haloperidol ngắn ngày khi bà kích động, nguy hiểm và biện pháp xuống thang thất bại; haloperidol còn nên tránh phối hợp với azithromycin (QĐ 2147 Phụ lục 3)."
+    },
+    {
+     "t": "Corticoid toàn thân cho đỡ khó thở",
+     "v": "h",
+     "n": "Viêm phổi không nặng: ATS 2025 câu hỏi 4 khuyến cáo mạnh không dùng; QĐ 2147 mục 5.3.2.2 chỉ khi nặng hoặc sốc. Corticoid dễ làm sảng nặng thêm (suy luận lâm sàng, không có trong tài liệu đã tải)."
+    },
+    {
+     "t": "Truyền đạm, vitamin tại phòng khám rồi cho về",
+     "v": "w",
+     "n": "Không trị được nguyên nhân; truyền nhanh ở người 79 tuổi đang thiếu oxy có nguy cơ quá tải (suy luận lâm sàng)."
+    }
+   ],
+   "dap_an": {
+    "thanh_phan_chan_doan": [
+     "Viêm phổi cộng đồng đáp ứng không đầy đủ sau 48 giờ, tổn thương lan (trái lên giữa, thêm đáy phải) theo khám",
+     "Thiếu oxy: SpO₂ 91% khí trời",
+     "Sảng cấp (4AT 6), thiếu nước",
+     "CRB-65 = 2 (tuổi, thay đổi tri giác mới); chưa đạt tiêu chuẩn ICU"
+    ],
+    "phan_tich_chan_doan": [
+     "So từng con số với mốc lần trước: nhiệt độ 38,4 → 37,6 (đỡ); thở 24 → 28, mạch 92 → 106, SpO₂ 95 → 91, HA 134/76 → 112/66, 4AT 0 → 6 (xấu). Nhiệt độ hạ ở người già không bảo đảm bệnh đang lui.",
+     "Lời 'đỡ rồi' và nhiệt kế đẹp dễ làm yên tâm giả: hỏi riêng con gái về đêm qua, hỏi theo việc làm (ra nhà vệ sinh), đếm nhịp thở đủ một phút, đo SpO₂.",
+     "Sảng thể giảm động (ngủ gà, chậm, ăn kém) dễ bị bỏ sót (NICE CG103 1.3.2); 4AT ≥ 4 gợi ý sảng, cần chẩn đoán xác định bởi người có chuyên môn (1.6.2).",
+     "Dừng lại xét lại chẩn đoán (diagnostic time-out) trước khi đổi thuốc. Vì sao không còn là hồi phục chậm: hồi phục chậm giữ nguyên hoặc cải thiện từ từ; xuất hiện rối loạn mới và tổn thương lan là thất bại lâm sàng. Xem lại: chẩn đoán, biến chứng, vi khuẩn kháng thuốc, tuân thủ, tương tác (QĐ 2147 mục 5.5.2.2)."
+    ],
+    "phan_tich_xu_tri": [
+     "Quyết định chính là đổi nơi điều trị: CRB-65 = 2, xấu đi dù uống đúng thuốc, người rất cao tuổi (QĐ 2147 mục 5.2, 5.3.1; NICE NG250 1.2.3, 1.11.3).",
+     "Việc làm ngay: oxy, giải thích và xin đồng ý, bàn giao; tại khoa lấy bệnh phẩm rồi truyền kháng sinh sớm (trong 4 giờ đầu nhập viện, QĐ 2147 mục 5.2).",
+     "Kháng sinh: ceftriaxon + macrolid (hoặc doxycyclin). Domperidon đã ngừng theo lượt 1 nên azithromycin dùng được nếu theo dõi QT; đó là thành quả của việc xem túi thuốc.",
+     "Thời gian: đáp ứng chậm hoặc có biến chứng thì dài hơn 5–7 ngày (QĐ 2147 mục 5.6.2); chuyển uống khi nhiệt độ ≤ 37,8 °C, mạch ≤ 100, thở ≤ 24, HA tâm thu ≥ 90, SaO₂ ≥ 90%, ăn uống được, tâm thần bình thường (mục 4.5).",
+     "Không thuốc an thần, không corticoid, không giữ ở nhà. Theo dõi sát 72 giờ: nếu thở ≥ 30, tụt huyết áp, cần oxy tăng, đánh giá lại tiêu chuẩn ICU và chuyển tỉnh (QĐ 2147 mục 3.2.3)."
+    ],
+    "don_thuoc": [
+     {
+      "thuoc": "Ceftriaxon",
+      "ham_luong": "Lọ 1 g",
+      "lieu": "1–2 g mỗi 24 giờ",
+      "duong": "Truyền tĩnh mạch",
+      "thoi_diem": "Liều đầu ngay khi vào khoa, sau khi lấy bệnh phẩm (nếu được)",
+      "so_ngay": "Thường 7–10 ngày tính cả giai đoạn uống; kéo dài nếu đáp ứng chậm (QĐ 2147 mục 5.2, 5.6.2)",
+      "ghi_chu": "QĐ 2147 mục 5.3.2.1, Bảng 4.4, Phụ lục 1; không truyền chung đường với calci (Phụ lục 3)."
+     },
+     {
+      "thuoc": "Azithromycin (hoặc tiếp tục doxycyclin 100 mg × 2)",
+      "ham_luong": "Lọ hoặc viên 500 mg",
+      "lieu": "500 mg mỗi 24 giờ",
+      "duong": "Truyền tĩnh mạch hoặc uống",
+      "thoi_diem": "Cùng ngày với ceftriaxon, sau khi đọc ECG",
+      "so_ngay": "Theo đáp ứng và kết quả vi sinh; số ngày riêng cho thể này không có trong tài liệu đã tải",
+      "ghi_chu": "QĐ 2147 mục 5.3.2.1, Bảng 4.4, Phụ lục 1 (không chỉnh theo thận), Phụ lục 3 (không phối hợp domperidon)."
+     },
+     {
+      "thuoc": "Oxy",
+      "ham_luong": "Gọng mũi",
+      "lieu": "Lưu lượng đủ đạt đích",
+      "duong": "Thở",
+      "thoi_diem": "Ngay tại phòng khám và trên đường vào khoa",
+      "so_ngay": "Đến khi SpO₂ giữ được khi thở khí trời",
+      "ghi_chu": "Đích 94–98% (NICE NG253 1.10.1) hoặc > 90% (QĐ 4235/2012)."
+     }
+    ],
+    "dan_do": [
+     "Phổi của bà viêm rộng hơn và thiếu oxy, nên đêm qua bà lẫn. Lần này phải nằm viện, truyền thuốc.",
+     "Chị Tươi ở lại với mẹ, mang kính, đồ ấm, thẻ BHYT và túi thuốc.",
+     "Cho bà uống từng ngụm, ngồi thẳng khi ăn uống; báo ngay khi bà khó thở hơn, lơ mơ hơn hoặc không nuốt được.",
+     "Lấy ít máu để biết thuốc có hợp không và thận có chịu được thuốc không; bà có quyền hỏi trước từng việc.",
+     "Ra viện tái khám trong 1 tuần (QĐ 2147 mục 5.6.3)."
+    ]
+   }
+  }
+ ],
+ "ket_cuc": "Bà đồng ý nhập viện khi chị Tươi hứa ở cùng. Tại khoa Nội, bà chịu lấy một lần máu: bạch cầu 17,8 G/L, ure 6,8 mmol/L; X-quang đông đặc hai thùy dưới; Xpert đờm âm, cấy máu không mọc. Được truyền ceftriaxon, azithromycin, thở oxy. Đêm thứ hai ở viện, dù thuốc đúng giờ, bà thở 34 lần/phút, SpO₂ 86% khi đang thở oxy, huyết áp 86/50 mmHg phải truyền dịch nhanh, lơ mơ: đủ tiêu chuẩn hồi sức (QĐ 2147/2026 mục 3.2.3) và được chuyển bệnh viện tỉnh, thở oxy dòng cao, dùng thêm vận mạch. Bà qua khỏi, ra viện sau 19 ngày, sụt 4 kg, đi phải vịn, hai tháng sau vẫn chưa đẩy được xe ra cổng trường. Chị Tươi hỏi: 'Sao hôm đầu không cho mẹ em nằm viện luôn?'. Nhìn lại theo dữ kiện ngày đầu (CRB-65 = 1, SpO₂ 95%, tỉnh, uống được, có người theo dõi, đã hẹn 48 giờ), cho về có kiểm soát đúng hướng dẫn; nhập viện khi đó cũng được phép, nhưng không có gì bảo đảm đã ngăn được diễn tiến. Chính lời hẹn và lời dặn giúp bà quay lại trước khi suy hô hấp ở nhà.",
+ "nhieu": [
+  "Đau hai đầu gối và 'cả xóm đang cảm vì gió mùa': kéo bác sĩ về chẩn đoán nhẹ; ran nổ khu trú, rét run, đau khi hít không khớp với cảm lạnh.",
+  "Phù nhẹ mắt cá đã nhiều năm: đối xứng, không đau nên không phải dấu huyết khối (QĐ 2147 mục 3.4.2); cũng không đủ để nghĩ suy tim mất bù.",
+  "Lượt 2: mèo kêu, nợ tiền than được đưa ra giải thích cho đêm thức; thực chất là sảng."
+ ],
+ "bai_hoc_bien": [
+  "Rất cao tuổi (≥ 75): biểu hiện có thể không rầm rộ (QĐ 2147 mục 3.1.1), xấu đi bằng lẫn, ăn kém hơn là sốt cao. Khả năng áp dụng: các ngưỡng CRB-65, liều, thời gian lấy từ hướng dẫn cho người lớn nói chung; không thấy khuyến cáo riêng cho ≥ 75 tuổi trong các tài liệu đã đọc, ngoài việc hạ ngưỡng xử trí ở người suy yếu (NICE NG237 1.3.2).",
+  "Phủ nhận triệu chứng nặng: thay 'có mệt không' bằng 'hôm qua đẩy xe phải nghỉ mấy lần'.",
+  "Từ chối xét nghiệm: quyền của người bệnh; việc của bác sĩ là tư vấn, ghi nhận, nêu giới hạn, có phương án B và mốc xem lại. Từ chối một phần không phải từ chối hết.",
+  "Thuốc không rõ loại: đừng kê khi chưa nhìn vỏ thuốc; một vỉ domperidon loại đi năm kháng sinh (QĐ 2147 Phụ lục 3).",
+  "Khởi phát sau đợt lạnh, bán hàng ngoài trời cạnh bếp than: hỏi phơi nhiễm, dặn giữ ấm (QĐ 2147 mục 6.1) và nghỉ bán có thời hạn.",
+  "Muốn kiểm tra tổng quát: lý do thật là muốn được nghe 'còn khỏe'; đáp lại bằng kế hoạch khám khi khỏi, đừng hứa suông.",
+  "Đỡ một phần: phải so từng chỉ số, không gộp thành 'đỡ'.",
+  "Quyết định đúng vẫn có thể ra kết cục xấu: chấm quyết định theo dữ kiện lúc quyết định và theo lưới an toàn đã đặt, không theo kết cục."
+ ],
+ "diem_nho": [
+  "CRB-65: lú lẫn mới, thở ≥ 30, HA tâm thu < 90 hoặc tâm trương ≤ 60, tuổi ≥ 65; 1–2 điểm cân nhắc nhập viện (QĐ 2147 mục 3.2.1); ≥ 2 chuyển vào viện (NICE NG250 1.2.3).",
+  "Domperidon + macrolid hoặc quinolon: chống chỉ định phối hợp (QĐ 2147 Phụ lục 3).",
+  "Đánh giá lại sau 48–72 giờ; không cải thiện hoặc xấu hơn thì đổi phác đồ (QĐ 2147 mục 5.2).",
+  "Người già nhiễm trùng mà lẫn hoặc ngủ gà: làm 4AT (≥ 4 nghĩ sảng) và tìm nguyên nhân."
+ ],
+ "nguon": [
+  "TL-0121 · Bộ Y tế · QĐ 2147/QĐ-BYT 15/07/2026 – Viêm phổi mắc phải cộng đồng ở người lớn: mục 2.1.5, 2.2, 3.1–3.5, 4.4, 4.5, 5.2–5.6, 6.1; Bảng 4.4; Phụ lục 1, 3",
+  "TL-0131 · Bộ Y tế · QĐ 4235/2012 – Bệnh hô hấp: viêm phổi cộng đồng mục 3.2.1–3.2.2 (phác đồ CURB-65 0–1, hạ sốt, nước điện giải); viêm phổi bệnh viện mục 3.4 (paracetamol, SpO₂)",
+  "NICE NG250 (2025) Pneumonia (kho cũ): khuyến cáo 1.2.1, Box 1, 1.2.3, 1.5.1, 1.6.3, 1.11.3, Bảng 1",
+  "TL-0146 · NICE NG237 – khuyến cáo 1.3.2",
+  "TL-0153 · ATS/IDSA 2019 – Bảng 3; lựa chọn beta-lactam + doxycyclin ở người nội trú",
+  "TL-0141 · ATS 2025 – câu hỏi 1, 3, 4",
+  "TL-0057 · NICE NG253 (2025) – khuyến cáo 1.10.1 (đích SpO₂)",
+  "TL-0007 · Luật Khám bệnh, chữa bệnh 2023 – Điều 13, 15",
+  "TL-0108 · NICE CG103 Delirium – khuyến cáo 1.3.2, 1.4, 1.6, 1.7",
+  "TL-0597 · Bellelli 2014 – thang 4AT (điểm ≥ 4)",
+  "TL-0123 · QĐ 162/QĐ-BYT 2024 – Lao: Phần II, Bảng 1",
+  "TL-0089 · ESC 2019 Thuyên tắc phổi – Bảng 5, mục 4.4.1; TL-0045 · AHA/ACC 2026 – thang Wells",
+  "TL-0461 · Đồng thuận xử trí ngất tại cấp cứu 2024 – mốc QTc > 460 ms",
+  "TL-0126 · QĐ 3908/2023 – Dự phòng huyết khối tĩnh mạch: Bảng 8, 11",
+  "TL-0523 · CDC 2024 – cách uống doxycyclin (viết cho dự phòng nhiễm khuẩn lây qua đường tình dục; chỉ lấy cách uống)",
+  "Hội Hô hấp Việt Nam 2025 – Viêm phổi mắc phải cộng đồng: mục 6.2.1–6.2.2 (vắc xin)"
+ ],
+ "ghi_chu_bien_tap": [
+  "2027-01-02: viết mới theo sổ cái. Tài liệu đã đọc như mục nguồn (QĐ 2147/2026 là nguồn chính).",
+  "Không có trong tài liệu đã tải: khoảng cách cần thiết sau khi ngừng domperidon trước khi dùng macrolid; khuyến cáo riêng cho người ≥ 75 tuổi về liều, thời gian kháng sinh; số ngày riêng cho azithromycin ở thể này; tác dụng làm nặng sảng của corticoid và nguy cơ quá tải dịch ở ca này (ghi là suy luận lâm sàng).",
+  "Mâu thuẫn đã áp dụng theo sổ: đích SpO₂ (HH-0902), Wells và Geneva (HH-0902), thời gian kháng sinh (HH-0930 #1, cập nhật HH-0842), phối hợp và liều amoxicilin/acid clavulanic người > 65 tuổi (HH-0916), xét nghiệm virus và D-dimer (HH-0930 #4, #5), quy trình từ chối xét nghiệm (TH-0395)."
+ ]
+}
